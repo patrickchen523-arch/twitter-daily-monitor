@@ -1,0 +1,500 @@
+{
+  "date": "2026-11-30",
+  "meta": {
+    "raw_count": 144,
+    "filtered_count": 138,
+    "selected_count": 11,
+    "crawl_time": "2026-11-30 09:35"
+  },
+  "lede": "Karpathy 70 分钟屏幕演示拆解 AI 工作流；腾讯公开近战吃鸡《狩 SHOTIME》；EA 被砍的《星球大战：Orca》实机泄露；两款靠「手工感」取胜的独游——徒手给蜘蛛分类、逐帧手绘解谜——同天破圈。",
+  "editors_pick": [
+    {
+      "section_id": "ai",
+      "item_index": 0,
+      "hook": "1.5 小时做出 34 关水上物理平台：4000 人试玩、1000 人通关，整包 250 KB"
+    },
+    {
+      "section_id": "indie",
+      "item_index": 0,
+      "hook": "锁在满是活蜘蛛的房间里徒手分类：站着不动它们就爬上腿——63 万浏览"
+    },
+    {
+      "section_id": "industry",
+      "item_index": 0,
+      "hook": "腾讯公开近战吃鸡《狩 SHOTIME》：轻/重/破招三向克制，2027 年 1 月首测"
+    }
+  ],
+  "digest": [
+    {
+      "id": "ai",
+      "text": "1.5 小时做出的水上物理平台游戏：34 关、4000 人试玩、整包 250 KB\nKarpathy 70 分钟零幻灯片演示：把模型、上下文、工具当成一套系统\nMiniMax 让 AI 调度 2000 个子 Agent 逆向闭源二进制，VMProtect 还原率超 90%"
+    },
+    {
+      "id": "industry",
+      "text": "腾讯公开近战吃鸡《狩 SHOTIME》：1v1 / 3v3 / 三人 BR，2027 年 1 月首次限测\nEA 被砍《星球大战：Orca》3 分钟实机泄露，为赶 PS5 首发改做小体量后全砍\nRuneScape 遭入侵：邮箱、加密密码、验证器令牌疑泄露，Jagex 强制全员重置"
+    },
+    {
+      "id": "indie",
+      "text": "《The Spider Shift》：锁在满是活蜘蛛的房间里徒手分类，站着不动它们就爬上腿\n《Unboxing Mr. Coo》：每一帧手绘、没有一个字的点击解谜叙事\n全 3D 点云渲染游戏：7 张主地图、三种结局，全程不用任何建模"
+    },
+    {
+      "id": "tools",
+      "text": "做「不像 AI」的动画：15 个 GitHub 仓库拼出手绘/循环/抠图/放大流水线\n一人 AI 做独游的完整技术栈：Claude Code + Godot + ComfyUI + GitHub Actions"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI科技热点",
+      "title_en": "AI & TECH",
+      "color": "#a78bfa",
+      "items": [
+        {
+          "idx": "AI科技热点 01",
+          "source": "S · AI 游戏实验",
+          "tags": [
+            "AI编程",
+            "浏览器游戏",
+            "物理平台"
+          ],
+          "title": "开发者用 AI 1.5 小时做出水上物理平台游戏：34 关、4000 人试玩、整包 250 KB",
+          "en_title": "I built a physics platformer with AI in just 1.5 hours. You play as shapeshifting water",
+          "full_text": "I built a physics platformer with AI in just 1.5 hours. You play as shapeshifting water 💧\n\nIn just a few days, 4,000 people have played and over 1,000 have beaten all 34 levels.\n\nFrom idea to a polished browser game in 90 minutes. Entirely procedural. Just 250 KB. \n\nPlay here 👇 https://t.co/74PhFLxVtT",
+          "author": "S",
+          "date": "2026-11-28",
+          "likes": 296,
+          "views": 57174,
+          "link": "https://x.com/Rubzem/status/2126786146789396689",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126783841021186048/img/9ulV6oegsoub0Np1.jpg",
+            "video_url": "https://x.com/Rubzem/status/2126786146789396689/video/1"
+          },
+          "summary": "开发者 S（@Rubzem）称用 AI 在 1.5 小时内做完一款浏览器物理平台游戏，玩家扮演可变形的水。上线几天有 4,000 人试玩、1,000 多人通关全部 34 关；从想法到成品 90 分钟，内容完全程序化生成，整包仅 250 KB。推文 5.7 万浏览。",
+          "analysis": "把「想法 → 可玩 → 有人通关」压缩到 90 分钟，意味着玩法验证的单位成本已经接近零，团队可以把预算挪到真正稀缺的关卡设计与调优上。反过来看，250 KB 的纯程序化内容也说明：生成速度快，不等于内容深度够，34 关的留存仍要靠人来设计难度曲线。",
+          "recommendation": "1.5 小时做出的水上物理平台：34 关、4000 人试玩、整包仅 250 KB",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 02",
+          "source": "Hux · 中文 KOL 拆解",
+          "tags": [
+            "AI工作流",
+            "Agent",
+            "上下文工程"
+          ],
+          "title": "Karpathy 70 分钟零幻灯片演示：把模型、上下文、工具当成一套系统来用",
+          "en_title": "OpenAI 联合创始人 Andrej Karpathy 直接打开屏幕，把每天怎么用 AI 的完整过程摊开了。",
+          "full_text": "OpenAI 联合创始人 Andrej Karpathy 直接打开屏幕，把每天怎么用 AI 的完整过程摊开了。\n\n70 分钟，一张幻灯片都没有。就是顶级 1% 真正在用的方式。\n\n大多数人还在堆复杂 prompt、换框架、装各种插件。他的路径其实很直接：\n\n选对模型 → 喂对上下文 → 把工具接上 → 让工作流自己转。\n\n上下文窗口怎么用、文件怎么塞进去、语音和图像怎么进、Python 解释器怎么跑、记忆和自定义怎么设，全是真实屏幕操作，没有包装。\n\n任何人都能打开 ChatGPT 打字。\n\n几乎没人像他这样，把模型、上下文和工具当成一套完整系统来用。\n\n这比那些卖 2000 刀的课还值钱。\n\n看完你会发现，差距从来不是模型多贵，而是你有没有把“上下文 + 工具 + 工作流”这三层真正建起来。\n\n先看这个，再去配 Harness、Loop 和 Graph，Agent 才不会只是聊天机器人。 https://t.co/KJhQ4L6lnp",
+          "author": "Hux",
+          "date": "2026-11-29",
+          "likes": 715,
+          "views": 84587,
+          "link": "https://x.com/huxlab/status/2126854692055699794",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126378857527693312/img/ePYi7nDPJwu0O8XG.jpg",
+            "video_url": "https://x.com/huxlab/status/2126854692055699794/video/1"
+          },
+          "summary": "Hux 总结 Andrej Karpathy 一段 70 分钟、零幻灯片的屏幕录制：逐项演示日常怎么选模型、喂上下文、接工具、配记忆与自定义，并跑 Python 解释器、接语音与图像。核心结论是「差距不在模型多贵，而在你有没有把上下文、工具、工作流这三层建起来」。推文 8.4 万浏览。",
+          "analysis": "这类「真人屏幕操作」比任何 prompt 模板都更有参考价值：它把 Agent 当系统配置而非聊天技巧。对团队来说，可落地的是把选模型、上下文供给、工具接线、验收回路写进内部 harness 规范，而不是继续堆提示词。",
+          "recommendation": "Karpathy 70 分钟演示：差距不在模型价格，而在「上下文+工具+工作流」三层",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 03",
+          "source": "Jerry Xiong · AI 技术观察",
+          "tags": [
+            "AI Agent",
+            "逆向工程",
+            "代码生成"
+          ],
+          "title": "MiniMax 实测：2000 个子 Agent 逆向闭源二进制，VMProtect 逻辑还原率破 90%",
+          "en_title": "以后只要你敢发二进制包，就等于在给全网开源。",
+          "full_text": "以后只要你敢发二进制包，就等于在给全网开源。\n\nMiniMax 刚披露了内部最强模型的逆向工程实测，看完太疯狂了。他们直接给模型配齐 Ghidra、GDB、Rust 编译器和多 Agent 脚手架，让它去克隆一款极复杂的知名二进制分析闭源软件。跑出来的结果直接毁我三观。\n\n1. 自主调度 2000 个子 Agent，硬写出 200 万行 Rust 代码和 1 万个测试用例。\n\n2. 编译后的核心共享库，直接塞回原版程序替换官方组件，宿主照常启动、照常反编译，速度甚至比原版还快。\n\n3. 面对 100 个强混淆与虚拟化样本，验证器反馈 8 次采样还原率飙到 94%；连安全圈最头疼的 VMProtect 3.x 和 Themida，逻辑还原率都干破了 90%。\n\n测完后 MiniMax 赶紧把代码和编译产物全销毁了，称公开版可能限制这项能力。\n前几天刚用 AI 破密码，现在连闭源二进制加 VMP 都被扒个精光。以后本地软件的护城河，真只剩搬上云端这一条路了？",
+          "author": "Jerry Xiong",
+          "date": "2026-11-29",
+          "likes": 78,
+          "views": 22125,
+          "link": "https://x.com/Jerry_Galaxy/status/2126979769208352780",
+          "media": null,
+          "summary": "Jerry Xiong 转述 MiniMax 披露的内部逆向工程实测：给模型配齐 Ghidra、GDB、Rust 编译器和多 Agent 脚手架，去克隆一款复杂的闭源二进制分析软件。结果自主调度 2000 个子 Agent，写出约 200 万行 Rust 与 1 万个测试用例；编译出的核心共享库能直接替换原版组件并正常运行；100 个强混淆/虚拟化样本上还原率 94%，VMProtect 3.x 与 Themida 逻辑还原率超过 90%。测试后 MiniMax 称已销毁代码与产物。",
+          "analysis": "这条的价值不在「AI 能写代码」，而在闭环已经走到「编译 → 替换 → 验证通过」。对工具类软件来说，本地二进制的护城河正在变薄，把核心能力搬到云端服务是更现实的防线；对防守方，反混淆与检测也需要同等量级的 AI 投入。",
+          "recommendation": "MiniMax 让 AI 自主调度 2000 个子 Agent 逆向闭源软件，VMProtect 还原率超 90%"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "游戏行业动态",
+      "title_en": "INDUSTRY",
+      "color": "#D7263D",
+      "items": [
+        {
+          "idx": "游戏行业 01",
+          "source": "Niche Gamer · 新作公布",
+          "tags": [
+            "腾讯",
+            "近战吃鸡",
+            "多平台"
+          ],
+          "title": "腾讯公开近战吃鸡《狩 SHOTIME》：1v1 / 3v3 / 三人 BR，2027 年 1 月首次限测",
+          "en_title": "Tencent revealed SHOTIME, a stylish multiplayer fighting action game",
+          "full_text": "Tencent revealed SHOTIME, a stylish multiplayer fighting action game: https://t.co/8ETRKjxyY4 https://t.co/nvuZSsn8Nj",
+          "author": "Niche Gamer",
+          "date": "2026-11-27",
+          "likes": 5741,
+          "views": 219618,
+          "link": "https://x.com/nichegamer/status/2126369168630894858",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2126369140168400896/pu/img/-KzJ1xl6fhkwoGmt.jpg",
+            "video_url": "https://x.com/nichegamer/status/2126369168630894858/video/1"
+          },
+          "summary": "腾讯 Cube Studio 公布《狩 SHOTIME》，把近战格斗搬进多人竞技：1v1 决斗、3v3 竞技场和三人小队吃鸡三种模式。主武器负责轻重攻击、副武器负责破招，形成「轻克破招、破招克重、重克轻」的三角；用破招接住重击会触发 SHOTIME 高伤害演出，队友可抓取打断。已展示双刀、球棒、足球等武器，芯片可改配装；BR 模式三人一队在缩圈大地图上跑墙、滑板、双人自行车移动。登录 PC / Android / iOS，TapTap 已开放预约与限测报名，限测计划 2027 年 1 月，海外发行未定。推文 5,741 赞、22 万浏览。",
+          "analysis": "把格斗游戏的「猜拳」读招做成 BR 的核心循环，比纯射击 BR 更依赖操作与判断，也更容易做出观赏性。首发只在国内预约、海外未定，说明腾讯先用本土市场验证这套近战 BR 的手感与留存，再决定出海节奏。",
+          "recommendation": "腾讯《狩 SHOTIME》：轻重破招三向克制做成三人近战 BR，2027 年 1 月首测",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业 02",
+          "source": "PC Gamer · 泄露实机",
+          "tags": [
+            "EA",
+            "星球大战",
+            "项目取消"
+          ],
+          "title": "EA 被砍《星球大战：Orca》3 分钟实机泄露：开放世界 + 掩体射击，复用 Ragtag 资产",
+          "en_title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca",
+          "full_text": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca https://t.co/oLDBzoJC8M",
+          "author": "PC Gamer",
+          "date": "2026-11-29",
+          "likes": 151,
+          "views": 31345,
+          "link": "https://x.com/pcgamer/status/2126884356044296195",
+          "media": null,
+          "summary": "Reddit「Gaming Leaks and Rumours」流出一段 3 分钟的《星球大战：Orca》玩法概念片：EA Vancouver 开发，复用被砍项目 Ragtag（Visceral、Amy Hennig 主导）的资产，做开放世界星战。片段里是灰白灰盒角色、第三人称掩体射击加近战，主角是典型星战流氓（甚至穿着汉·索罗式走私犯背心），带点内森·德雷克气质。Orca 最终被砍，EA 转向更小体量、能赶上 PS5 / Xbox Series 首发窗口的《星球大战：前线》衍生项目 Viking，Viking 后来也没赶上，一并取消。",
+          "analysis": "两个项目连续为「赶主机首发窗口」被砍，暴露的是项目管理把档期置于产品之上的结构性问题：先砍开放世界，再砍应急的小体量项目，最后两头落空。对 3A 从业者，这是判断「项目是否值得投入几年」的现实参照。",
+          "recommendation": "EA 被砍《星球大战：Orca》实机泄露：为赶 PS5 首发改做小体量，结果两个项目全砍",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业 03",
+          "source": "Polygon · 安全事件",
+          "tags": [
+            "Jagex",
+            "账号安全",
+            "数据泄露"
+          ],
+          "title": "RuneScape 遭入侵：玩家邮箱、加密密码与验证器令牌疑泄露，Jagex 强制全员重置",
+          "en_title": "RuneScape Hack Potentially Exposes Millions Of Player Account Emails",
+          "full_text": "RuneScape Hack Potentially Exposes Millions Of Player Account Emails https://t.co/vLPefv9uaj https://t.co/tgPznPtju4",
+          "author": "Polygon",
+          "date": "2026-11-29",
+          "likes": 2,
+          "views": 3679,
+          "link": "https://x.com/Polygon/status/2127065087974297777",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYTabQdWoAA7pfU.jpg"
+          },
+          "summary": "Jagex 在 11 月 28 日的公告中确认检测到对系统的未授权访问：玩家邮箱地址、加密后的哈希密码与验证器（authenticator）令牌信息可能已泄露。公司认为游戏内信息与支付信息未受影响，但一度下线 RuneScape 服务器，并重置了所有账号的登录认证令牌，同时建议玩家改密码、重新启用多因素验证、警惕钓鱼邮件。Jagex 称已启动完整调查并加强了安全控制，还表示会在本周内公布对停机时间的「Make Good」补偿。RuneScape 系列此前公布的整体账号量超过 3 亿。",
+          "analysis": "加密哈希与认证令牌同时外泄，意味着风险不是「密码被看到」，而是撞库加 MFA 绕过的组合拳。对运营方，令牌全量轮换的速度、以及对玩家的通知时效，比事后补偿更决定信任损失的大小。",
+          "recommendation": "RuneScape 数据泄露：邮箱、加密密码、验证器令牌疑外泄，Jagex 强制全员重置"
+        }
+      ]
+    },
+    {
+      "id": "indie",
+      "title": "新游推文",
+      "title_en": "INDIE GAMES",
+      "color": "#E8B04B",
+      "items": [
+        {
+          "idx": "新游推文 01",
+          "source": "Indie Game Joe · 新游曝光",
+          "tags": [
+            "第一人称",
+            "恐怖",
+            "模拟整理"
+          ],
+          "title": "《The Spider Shift》：锁在满是活蜘蛛的房间里徒手分类，站着不动它们就爬上腿",
+          "en_title": "You are locked in a room with thousands of live spiders and you must sort every one of them by hand",
+          "full_text": "You are locked in a room with thousands of live spiders and you must sort every one of them by hand\n\n- Carry each spider to its terrarium\n- Stand still and they climb up your legs\n- Hold one too long and it can bite you\n\nWelcome to The Spider Shift. https://t.co/FImAwgeBwM",
+          "author": "Indie Game Joe",
+          "date": "2026-11-28",
+          "likes": 2648,
+          "views": 629805,
+          "link": "https://x.com/IndieGameJoe/status/2126769062680420708",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126767221296795648/img/VzzTdYMUbsqHV6F7.jpg",
+            "video_url": "https://x.com/IndieGameJoe/status/2126769062680420708/video/1"
+          },
+          "summary": "Indie Game Joe 曝光《The Spider Shift》：玩家被锁在一间有上千只活蜘蛛的房间里，必须徒手把每只蜘蛛按大小与花纹送进对应的饲养箱。规则反过来利用人的本能——站着不动，蜘蛛会爬上腿；同一只拿太久，它会咬你。Steam 页面显示由 CubeQuad Games 开发、即将推出。推文 2,648 赞、63 万浏览。",
+          "analysis": "",
+          "recommendation": "《The Spider Shift》：把「整理」做成恐怖——站着不动，蜘蛛就爬上你的腿",
+          "featured": true,
+          "enrichment": {
+            "game_name": "The Spider Shift",
+            "genre": "第一人称恐怖 / 模拟整理",
+            "developer": "CubeQuad Games",
+            "platforms": [
+              "Steam（Windows）"
+            ],
+            "price": "未公布",
+            "release_date": null,
+            "steam_rating": "未发售",
+            "steam_url": "https://store.steampowered.com/app/5628160/The_Spider_Shift/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628160/b20208ce8c82ef65ff3a8d740000b935ca46cefd/header.jpg?t=1795453884",
+            "youtube_video": null,
+            "description": "【是什么】《The Spider Shift》是一款第一人称恐怖模拟游戏，玩法一句话就能讲完：你被锁在一间装满了活蜘蛛的房间里，必须徒手把每一只蜘蛛送回它对应的饲养箱。Steam 页由 CubeQuad Games 自行开发与发行，目前状态为「即将推出」。\n\n【核心玩法】三条规则撑起全部张力：其一，搬运动作要慢——从地上把蜘蛛捧起来，按体型和花纹判断种类，再放进正确的箱子；其二，站立不动时蜘蛛会顺着腿往上爬，逼你持续移动；其三，同一只蜘蛛在手里握太久会被咬。于是「整理」这件本来枯燥的事，被改造成了持续移动、持续观察、持续承压的循环。\n\n【恐怖来源】它不靠 jump scare，而靠生理性厌恶与失控感：数量上的压迫（上千只）、触感想象的压迫（爬腿）、以及规则上的不可兼得——你必须停下来判断，但停下来就会被爬。\n\n【美术与氛围】从预告看是低成本的写实向第一人称，视觉重点放在蜘蛛的密集度与房间的封闭感，而不是精细建模。\n\n【优势】概念极度清晰、一句话可传播，天然适配短视频与直播；把恐惧与整理癖两种相反的情绪拧在一起，记忆点强。\n\n【不确定】目前只有概念片，尚无实机循环、关卡数量与时长信息；上千只蜘蛛的同屏表现与手感，是这类概念最容易翻车的地方。\n\n【综合评价】属于「概念先行」的恐怖小品，成败取决于操作手感与密度调度能否撑住 63 万浏览带来的期待。",
+            "why_notable": "把「整理类」玩法与生理性恐怖嫁接，一条推文 63 万浏览，是典型的可传播型独游概念"
+          }
+        },
+        {
+          "idx": "新游推文 02",
+          "source": "Indie Game Joe · 新游曝光",
+          "tags": [
+            "手绘",
+            "解谜",
+            "无文字叙事"
+          ],
+          "title": "《Unboxing Mr. Coo》：每一帧手绘、没有一个字的点击解谜叙事游戏",
+          "en_title": "Every frame of this puzzle game is drawn by hand and it tells its story without a single word",
+          "full_text": "Every frame of this puzzle game is drawn by hand and it tells its story without a single word\n\n- Mr. Coo is trying to open a gift box\n- Soon things get out of hand and you must explore inside it\n- You click your way through its puzzles\n\nThis is Unboxing Mr. Coo. https://t.co/QrSY9TEO3N",
+          "author": "Indie Game Joe",
+          "date": "2026-11-28",
+          "likes": 503,
+          "views": 36224,
+          "link": "https://x.com/IndieGameJoe/status/2126813469722972587",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126806773151449088/img/2gpqxDWHChdgWxBY.jpg",
+            "video_url": "https://x.com/IndieGameJoe/status/2126813469722972587/video/1"
+          },
+          "summary": "Indie Game Joe 介绍《Unboxing Mr. Coo》：每一帧都是手绘，全片没有一个字。故事从 Mr. Coo 想打开一个礼物盒开始，很快失控，玩家要点进盒子内部、一路点击解谜。Steam 页显示由 Nacho Rodríguez 开发、发售时间「即将宣布」。推文 3.6 万浏览。",
+          "analysis": "",
+          "recommendation": "《Unboxing Mr. Coo》：全手绘、零文字的点击解谜，靠动画讲完一个故事",
+          "enrichment": {
+            "game_name": "Unboxing Mr. Coo",
+            "genre": "手绘解谜 / 无文字叙事",
+            "developer": "Nacho Rodríguez（个人开发者）",
+            "platforms": [
+              "Steam（Windows）"
+            ],
+            "price": "未公布",
+            "release_date": null,
+            "steam_rating": "未发售",
+            "steam_url": "https://store.steampowered.com/app/3873720/Unboxing_Mr_Coo/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3873720/341f7815a81aa19a9392365a99c49b6ddcb3909a/header.jpg?t=1793668144",
+            "youtube_video": null,
+            "description": "【是什么】《Unboxing Mr. Coo》是一款全手绘的点击解谜叙事游戏，核心承诺是「没有一个字」：所有故事、情绪与引导都靠动画和画面完成。Steam 页由 Nacho Rodríguez 独立开发与发行，发售时间为「即将宣布」。\n\n【核心玩法】从一个很日常的动作开始——Mr. Coo 想打开一个礼物盒。事情很快失控，玩家需要点进盒子内部，在一个不断嵌套、变形的玩具世界里点击解谜，一层层往里走。解谜的驱动不是文字提示，而是动画给出的因果暗示：你看到什么不对劲，就点它。\n\n【美术与叙事】逐帧手绘带来强烈的定格动画质感，角色是圆润的卡通造型，场景像可以打开的立体书。因为不能用文字，叙事必须依赖动作、表情与转场，这对动画节奏的要求远高于普通解谜游戏。\n\n【对标定位】接近于《Machinarium》一类的无字解谜，但更偏向「玩具箱」式的连续变形与把玩感，而不是机械装置逻辑。\n\n【优势】美术辨识度高，天然适合作为预告片传播；无文字设计天然跨语言，出海门槛低。\n\n【不确定】目前只有概念片，谜题难度曲线、游戏时长与点击判定的容错都还没有公开；无文字叙事一旦暗示不清，很容易变成「乱点」。\n\n【综合评价】是一款把「手绘动画」当作核心卖点而非包装的解谜小品，适合关注叙事表达与美术驱动型独游的读者。",
+            "why_notable": "全手绘 + 零文字的叙事解谜，靠动画而非文本讲故事的少见路线"
+          }
+        },
+        {
+          "idx": "新游推文 03",
+          "source": "雷电芽衣 · 技术原型",
+          "tags": [
+            "3D点云",
+            "实验游戏",
+            "性能"
+          ],
+          "title": "国内开发者做出全 3D 点云渲染游戏：7 张主地图、三种结局，全程不用任何建模",
+          "en_title": "这应该是，世界上第一个，真正由 3D点云全部实现的游戏",
+          "full_text": "这应该是，世界上第一个，真正由 3D点云全部实现的游戏，对比第一版，添加了非常多的游戏内容，探索区域，隐藏地图，开场动画，Boss动画，切换地图动画，真正的剧情，交互，两种正常结局加一个隐藏结局线路等。全部由点云进行渲染，没有使用任何建模。这不再是一个Demo，不是一个小场景，第一个进入的地图就已经有了非常大的探索量，尤其是主地图目前已有 7 张。\n非常非常消耗资源，我这里录屏只能使用最低精度，最高精度情况下像素量是这个的 9 倍。等我旅游回家用我的 4090 跑跑试试看。。。\n@Geekerwan198068 以后感觉可以用这个来做手机性能测试了，相信我，没有任何一个手机可以吃得消这个性能消耗。。。。🤦‍♂️🤦‍♂️\n\n在这里，非常感谢 @JungleSilicon 提供的 3D点云用来制作游戏的灵感。",
+          "author": "雷电芽衣",
+          "date": "2026-11-29",
+          "likes": 59,
+          "views": 6611,
+          "link": "https://x.com/ZacharyZhang/status/2126862755051290795",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYQhiGcXwAAQVGT.jpg"
+          },
+          "summary": "开发者「雷电芽衣」称做出了世界上第一个完全由 3D 点云渲染的游戏：全程不使用任何建模，画面全部由点云构成。相比第一版补充了大量内容——探索区域、隐藏地图、开场动画、Boss 动画、切图动画、真正的剧情与交互，以及两个正常结局加一个隐藏结局；首个进入的地图探索量已经很大，主地图目前共 7 张。代价是资源消耗极高：录屏只能用最低精度，最高精度的像素量是录屏的 9 倍，作者打算回家用 4090 实测。",
+          "analysis": "",
+          "recommendation": "全 3D 点云渲染游戏：7 张地图、三种结局，全程不用任何建模",
+          "featured": true,
+          "enrichment": {
+            "game_name": "3D 点云游戏（未定名）",
+            "genre": "点云渲染 / 探索 / 实验性动作冒险",
+            "developer": "雷电芽衣（个人开发者）",
+            "platforms": [
+              "PC（未上架）"
+            ],
+            "price": "未上架",
+            "release_date": null,
+            "steam_rating": "未上架",
+            "steam_url": null,
+            "header_image": null,
+            "youtube_video": null,
+            "description": "【是什么】这是一款由国内开发者「雷电芽衣」个人制作的实验性游戏，最大的特点是渲染方式：整个游戏世界全部由 3D 点云构成，没有使用任何传统建模。作者称这可能是世界上第一个真正由点云实现的完整游戏，而不只是 demo 或单个场景。\n\n【内容规模】相比第一版，这一版补齐了相当多游戏内容：可探索区域、隐藏地图、开场动画、Boss 动画、切换地图动画、真正的剧情与交互，以及两个正常结局加一条隐藏结局线路。首个进入的地图探索量已经不小，主地图目前共有 7 张。\n\n【技术代价】点云渲染的开销极高。作者录屏时只能用最低精度，最高精度的像素量是录屏的 9 倍；他打算回家用 4090 实测，并调侃未来可以拿它当手机性能测试工具——因为「没有任何一台手机吃得消」。\n\n【为什么特别】它绕开了「建模 → UV → 贴图 → 光照」的传统管线，直接用点云表达体积与材质，视觉上会出现传统多边形渲染没有的颗粒感与密度感，也为「扫描现实场景直接进游戏」提供了一条极端路线。\n\n【不确定】目前没有可下载版本，性能门槛极高，能否在消费级硬件上稳定运行仍是最大问号；点云在动画、碰撞与 LOD 上的工程方案也未见披露。\n\n【综合评价】更像一次把渲染方式推到极限的技术宣言，短期不具备可玩性，但对关注渲染管线与扫描重建的开发者有参考价值。",
+            "why_notable": "用全点云替代建模与多边形渲染，走的是完全不同的美术生产管线"
+          }
+        },
+        {
+          "idx": "新游参考 01",
+          "source": "Niche Gamer · 新作公布",
+          "tags": [
+            "增量游戏",
+            "采矿锻造",
+            "Steam"
+          ],
+          "title": "《Mello & Omega》：少女铁匠 + 机器人伙伴的采矿锻造增量游戏，2027 年春季",
+          "en_title": "Cute mining and blacksmithing game Mello &amp; Omega was announced",
+          "full_text": "Cute mining and blacksmithing game Mello &amp; Omega was announced: https://t.co/9kU4GriD7I https://t.co/QOqpiNj0do",
+          "author": "Niche Gamer",
+          "date": "2026-11-29",
+          "likes": 16,
+          "views": 1327,
+          "link": "https://x.com/nichegamer/status/2127053442921193491",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2127053405981978624/pu/img/EqCX88Sw4hvY71F5.jpg",
+            "video_url": "https://x.com/nichegamer/status/2127053442921193491/video/1"
+          },
+          "summary": "《Neko Odyssey》开发商 Secret Character 公布《Mello & Omega》：一款采矿与锻造题材的增量游戏，玩家跟着少女铁匠 Mello 和她的机器人好友 Omega 下矿、把矿石锻成武器卖给镇上居民，再用收入升级 Omega。特色包括在 Omega 电量耗尽前用技能破矿、通过传送门深入地下、后期建造助手机器人自动锻造/搬运/接待，以及 4 个层级共 91 项升级。PC（Steam）开发中，计划 2027 年春季推出。",
+          "analysis": "",
+          "recommendation": "《Mello & Omega》：下矿、锻武器、升级机器人，91 项升级的采矿增量游戏",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 02",
+          "source": "Niche Gamer · 定档",
+          "tags": [
+            "地牢爬行",
+            "新哥特",
+            "复古"
+          ],
+          "title": "《HARK THE GHOUL（古骸低语）》定档 2027 年 1 月 21 日：雨中都市里的复古新哥特地牢爬行",
+          "en_title": "Retro neo-gothic dungeon crawler HARK THE GHOUL has a release date!",
+          "full_text": "Retro neo-gothic dungeon crawler HARK THE GHOUL has a release date!\n\nhttps://t.co/bDYZ4oWO0p \n\nWake from your cocoon, forge your own path with tools and ingenuity through a rain-lashed city and a darkness filled with unimaginable horrors~ https://t.co/EGKtjicDnk",
+          "author": "Niche Gamer",
+          "date": "2026-11-29",
+          "likes": 17,
+          "views": 1247,
+          "link": "https://x.com/nichegamer/status/2127063010933940480",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2127062983687712768/pu/img/NObl5n3GnreD3fbz.jpg",
+            "video_url": "https://x.com/nichegamer/status/2127063010933940480/video/1"
+          },
+          "summary": "复古新哥特地牢爬行游戏《HARK THE GHOUL》确定 2027 年 1 月 21 日发售（Steam 中文名「古骸低语」，Deep Denizens 开发）。设定是被雨水抽打的城市与充满不可名状恐怖的黑暗，玩家从茧中醒来，靠工具与机巧自己开路。Demo 已于 2024 年上线。",
+          "analysis": "",
+          "recommendation": "《古骸低语》定档 2027 年 1 月 21 日：复古新哥特地牢爬行",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 03",
+          "source": "Don Bon · 独立开发",
+          "tags": [
+            "音游",
+            "竞技",
+            "抢先体验"
+          ],
+          "title": "《BEATSHIFT ARENA》：打击让方块膨胀到能跳进去，节奏竞技场免费 Demo 已上线",
+          "en_title": "every hit makes them bigger. big enough and you can jump inside them",
+          "full_text": "every hit makes them bigger. big enough and you can jump inside them 🫠\nBEATSHIFT ARENA · free demo on Steam\nMusic: Donkey in the Mine by icansin\n\n#indiegame #gamedev #rhythmgame #indiedev #gaming #steam #weirdgames #fyp https://t.co/BRZ2oV0IRq",
+          "author": "Don Bon",
+          "date": "2026-11-29",
+          "likes": 4,
+          "views": 47,
+          "link": "https://x.com/bondigigames/status/2127055068843192792",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2127055021539790848/pu/img/n0riShXvJiTQDFBc.jpg",
+            "video_url": "https://x.com/bondigigames/status/2127055068843192792/video/1"
+          },
+          "summary": "开发者 Don Bon 展示《BEATSHIFT ARENA》：每一次击打都会让目标方块膨胀，够大之后玩家可以直接跳进去。游戏是节奏竞技场类型，Steam 已上线免费 Demo；正式版（Bondigi Games 开发）为抢先体验、售价 ¥16，2026 年 8 月 14 日上线。",
+          "analysis": "",
+          "recommendation": "《BEATSHIFT ARENA》：打击让方块膨胀到能跳进去，节奏竞技场免费 Demo",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 04",
+          "source": "Niche Gamer · 平台扩展",
+          "tags": [
+            "恐怖",
+            "店铺模拟",
+            "主机版"
+          ],
+          "title": "《Retail Hell（零售地狱）》登陆主机：闹鬼商店模拟，Steam 649 条评价",
+          "en_title": "Horror shop sim Retail Hell is coming to consoles",
+          "full_text": "Horror shop sim Retail Hell is coming to consoles: https://t.co/FSRLpZdVji https://t.co/y0F1KuemVw",
+          "author": "Niche Gamer",
+          "date": "2026-11-29",
+          "likes": 4,
+          "views": 1114,
+          "link": "https://x.com/nichegamer/status/2127059165264621574",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2127059134679855104/pu/img/P6UWlen_KjBRXSyJ.jpg",
+            "video_url": "https://x.com/nichegamer/status/2127059165264621574/video/1"
+          },
+          "summary": "恐怖向商店模拟游戏《Retail Hell（零售地狱）》宣布登陆主机平台。Steam 版由 LEAP Game Studios 开发，2026 年 5 月 21 日发售、售价 ¥32，目前有 649 条评价，另有免费 Demo。玩法是经营一家闹鬼的商店，在接待顾客的同时应对超自然事件。",
+          "analysis": "",
+          "recommendation": "《零售地狱》登陆主机：一边接待顾客一边应付闹鬼商店，Steam 649 条评价",
+          "unselected": true
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "开发工具",
+      "title_en": "DEV TOOLS",
+      "color": "#60a5fa",
+      "items": [
+        {
+          "idx": "开发工具 01",
+          "source": "wood · 工具合集",
+          "tags": [
+            "动画",
+            "开源工具",
+            "去 AI 味"
+          ],
+          "title": "做「不像 AI」的动画：15 个 GitHub 仓库拼出的手绘/循环/抠图/放大流水线",
+          "en_title": "I make animations that don't look like AI, these 15 GitHub repos are my secret",
+          "full_text": "I make animations that don't look like AI, these 15 GitHub repos are my secret\n\na f*cking goldmine for every Fable 5.2 fan\n\nLoops. Paper. Styles. Cutouts. Upscale. Taste.\n\nanidoodle → doodles and loops that draw themselves\nhttps://t.co/JSbzxdEuMO\n\npapercraft → pop-up paper scenes that fold open\nhttps://t.co/sm9FcxsTRt\n\nExcalidraw → quick hand-drawn plans for every scene\nhttps://t.co/Aqu4lpEKPS\n\nmg-styles-15 → 15 animation styles in one place\nhttps://t.co/61EpebToTY\n\nLottie → tiny After Effects files that play anywhere\nhttps://t.co/irNfCROfq2\n\nrembg → removes any background in one click\nhttps://t.co/AIYrFjp5Ue\n\nReal-ESRGAN → makes blurry clips sharp again\nhttps://t.co/rvgLa2N0ZC\n\nunslop → AI-looking screens, redesigned to feel human\nhttps://t.co/dFijxpIeor\n\nHallmark → keeps your work from looking like every other AI demo",
+          "author": "wood",
+          "date": "2026-11-28",
+          "likes": 3532,
+          "views": 256426,
+          "link": "https://x.com/woodxbt/status/2126674130615312458",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126669829012676608/img/Jju6Rt_CwB_pIyt8.jpg",
+            "video_url": "https://x.com/woodxbt/status/2126674130615312458/video/1"
+          },
+          "summary": "wood 分享了自己做「不像 AI 的动画」的 15 个 GitHub 工具，按环节串成流水线：anidoodle（会自己画的涂鸦与循环）、papercraft（可打开的立体纸艺场景）、Excalidraw（手绘感分镜）、mg-styles-15（15 种动画风格）、Lottie、rembg（一键抠图）、Real-ESRGAN（模糊片段放大修复）、unslop（把 AI 味界面重设计得更像人做的）、Hallmark（避免作品长得像千篇一律的 AI demo）。推文 3,532 赞、25.6 万浏览。",
+          "analysis": "这套清单的真正价值不是「换更强的生成模型」，而是补上生成之后的后期链：抠图 → 放大 → 重设计 → 定风格。对做 PV、买量素材和原型演示的团队，这基本是一套可直接照搬的 SOP；「去 AI 味」已经变成可以工程化的工序，而不是审美玄学。",
+          "recommendation": "15 个 GitHub 仓库拼出「不像 AI」的动画流水线：循环、纸片、抠图、放大、去 AI 味",
+          "featured": true
+        },
+        {
+          "idx": "开发工具 02",
+          "source": "沧瑶 · 工作流",
+          "tags": [
+            "AI开发",
+            "独立游戏",
+            "工作流"
+          ],
+          "title": "一个人用 AI 做独游的完整技术栈：Claude Code + Godot + ComfyUI + GitHub Actions",
+          "en_title": "如果现在准备一个人用 AI 做独立游戏，可以尝试这套完整的技术路线。",
+          "full_text": "如果现在准备一个人用 AI 做独立游戏，可以尝试这套完整的技术路线。\n\n开发工具：Claude Code / Codex。\n技能库：awesome-gamedev-agent-skills。\n游戏引擎：Godot / Phaser。\n美术制作：ComfyUI。\n版本管理：Git + GitHub。\n自动化测试：GitHub Actions。\n\n开发流程：\n\n1. game-docs：编写游戏设计文档。\n2. prototype-fast：快速制作玩法原型。\n3. create-game-assets：批量生成美术资产。\n4. game-feel：优化操作体验。\n5. save-systems：建立游戏存档系统。\n6. performance-optimization：优化运行性能。\n7. 自动化测试与游戏打包。\n8. steam-publish / itch-publish：辅助发布游戏。\n\n网页小游戏可以尝试 CrazyGames，独立游戏可以考虑 Steam 或 itch。\n\n现在有了 AI真好啊，越来越多的开发环节可以被自动化。",
+          "author": "沧瑶",
+          "date": "2026-11-29",
+          "likes": 125,
+          "views": 7212,
+          "link": "https://x.com/CryY666666/status/2126868591614288359",
+          "media": null,
+          "summary": "沧瑶给出一人用 AI 做独游的完整技术路线：开发用 Claude Code / Codex，技能库用 awesome-gamedev-agent-skills，引擎选 Godot / Phaser，美术用 ComfyUI，版本管理 Git + GitHub，自动化测试用 GitHub Actions。流程拆成 8 步：写设计文档 → 快速原型 → 批量生成资产 → 调游戏手感 → 做存档系统 → 性能优化 → 自动化测试与打包 → 辅助发布到 Steam / itch；网页小游戏则走 CrazyGames。",
+          "analysis": "它的意义在于把「AI 做游戏」从单点 demo 变成可复制流水线：设计文档、资产、手感、存档、发布都被固化成可复用的步骤与 skill。真正的门槛也随之转移到验收——每一步产出好不好，仍然需要人来判断，否则流水线只会更快地生产不可玩的东西。",
+          "recommendation": "一人 AI 做独游的完整栈：Claude Code + Godot + ComfyUI + GitHub Actions 八步流水线"
+        }
+      ]
+    }
+  ],
+  "daily_summary": "**AI 把「做出来」的门槛压到很低，把「验收」的门槛抬得很高**\n开发者 S 用 1.5 小时做出 34 关的水上物理平台游戏，几天内 4000 人试玩、1000 人通关，整包只有 250 KB；另一头，Karpathy 用 70 分钟零幻灯片的屏幕演示说明，真正的差距不在模型价格，而在有没有把上下文、工具和工作流搭成一套系统。同一天，MiniMax 披露的实测显示，AI 已经能自主调度 2000 个子 Agent 克隆闭源二进制软件，VMProtect 的逻辑还原率超过 90%。\n\n**腾讯把格斗的「猜拳」塞进吃鸡**\nCube Studio 公布《狩 SHOTIME》，用轻/重/破招三向克制串起 1v1、3v3 与三人 BR，破招接重击会触发高伤害演出，跑墙、滑板、双人自行车负责位移。PC 与移动端同步开发，TapTap 已开放预约，限测定在 2027 年 1 月，海外发行尚未公布。\n\n**大厂的旧账：两个星战项目为赶首发被连续砍掉**\nPC Gamer 报道，EA 被砍项目《星球大战：Orca》流出 3 分钟灰盒实机，复用 Visceral 时代 Ragtag 的资产；它先被换成能赶上 PS5 首发的小体量项目 Viking，结果 Viking 也没赶上，一并取消。同期 RuneScape 确认遭入侵，玩家邮箱、加密密码与验证器令牌信息可能泄露，Jagex 已重置全部登录令牌。\n\n**独游侧：手工感重新变成卖点**\n《The Spider Shift》让你锁在满是活蜘蛛的房间里徒手分类，站着不动它们就爬上腿，63 万浏览；《Unboxing Mr. Coo》每帧手绘、没有一个字，靠动画讲完一个开礼物盒的故事；国内开发者还把整款游戏做成了纯 3D 点云渲染，7 张主地图、三种结局，完全不用建模。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
