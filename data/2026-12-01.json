@@ -1,0 +1,543 @@
+{
+ "date": "2026-12-01",
+ "meta": {
+  "raw_count": 232,
+  "filtered_count": 168,
+  "selected_count": 12,
+  "crawl_time": "2026-12-01 09:45"
+ },
+ "lede": "PC Gamer 给《战争黎明 4》打出 93 分，称其为「15 年来最好的 RTS」；《丝之歌》免费资料片定档 12 月 11 日；AI 侧，Claude + Tripo 串成 2 小时出整条街场景的资产流水线，日本大一学生用 AI 在 50 天里做了 52 款小游戏。",
+ "editors_pick": [
+  {
+   "section_id": "ai",
+   "item_index": 0,
+   "hook": "Claude + Tripo + Blender 串成流水线：2 小时 oneshot 出华强北整条街的资产与布局"
+  },
+  {
+   "section_id": "indie",
+   "item_index": 0,
+   "hook": "把黄油涂满面包的解压小游戏：一条推文 70 万浏览，日本市场的流量密码"
+  },
+  {
+   "section_id": "industry",
+   "item_index": 0,
+   "hook": "PC Gamer 93 分：四套战役 + Last Stand 回归，《战争黎明 4》被称 15 年来最好 RTS"
+  }
+ ],
+ "digest": [
+  {
+   "id": "ai",
+   "text": "Claude + Tripo + Blender 2 小时 oneshot 出华强北街景：数百件资产建模与布局全自动\n日本大一学生 50 天用 AI 做 52 款小游戏：1039 万曝光，起步仅 2253 粉丝\nOPUS 5.6 两小时从零生成完整 3D 世界：全代码、零外部资产、只花 1% 周额度"
+  },
+  {
+   "id": "industry",
+   "text": "《战争黎明 4》PC Gamer 93 分：四阵营四套战役，被称 15 年来最好的 RTS\n《Fortnite Infinite》首曝：Epic 预告「新纪元」，外界解读为生成式 AI 大改版\nGTA 6 缺席 PC，玩家回流把《荒野大镖客 2》推上 Steam 历史最高同时在线"
+  },
+  {
+   "id": "indie",
+   "text": "《涂黄油》：把黄油抹满面包的解压小游戏，一条推文 70 万浏览\n《哞琪牛奶屋 Milki Delivery》：骑车送牛奶把村庄重新连起来，Minami Lane 团队新作\n《丝之歌》免费资料片「Sea of Sorrow」定档 12 月 11 日\n《IRON SIROCCO》：机甲幸存者 like，挂机在桌面刷资源、出击打数万敌群"
+  },
+  {
+   "id": "tools",
+   "text": "CloakBrowser 3.3 万 Star：改 Chromium 源码过 Cloudflare，可平替 Playwright\nleanrea：8 KB 单文件替代 207 个工具的逆向 MCP，初始上下文几乎为零"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "title": "AI科技热点",
+   "title_en": "AI & TECH",
+   "color": "#a78bfa",
+   "items": [
+    {
+     "idx": "AI科技热点 01",
+     "source": "Sac · AI 游戏美术工作流",
+     "tags": [
+      "AI 建模",
+      "场景搭建",
+      "工作流"
+     ],
+     "title": "Claude + Tripo 2 小时 oneshot 出华强北街景：数百件资产建模与布局全流程自动化",
+     "en_title": "分享我在近一个月做AI游戏开发时，不断总结、进化得到的一套场景搭建工作流！配合相关工具你可以一键搭建出细节丰富、真实感拉满的游戏场景",
+     "full_text": "分享我在近一个月做AI游戏开发时，不断总结、进化得到的一套场景搭建工作流！配合相关工具你可以一键搭建出细节丰富、真实感拉满的游戏场景（后附工作流开源链接）\n\n比如下面这个GTA Shenzhen最新华强北场景的实机演示，是我用Claude+这套工作流在不到2h oneshot 出来的，而这其中包括了数百个物品的建模和布局\n\n核心流程是：Image 2.5设计场景参考图 — Tripo 画布完成场景资产的拆分与建模生成 — Blender 对资产微调加工、质感优化 — 用Blender/Unity/Unreal完成最终资产的布局（根据游戏引擎进行选择）\n\n其中最核心的资产建模流程可以进行如下拆解：\n\n1、从 Tripo Agentic Canvas 进入最新的画布功能界面，并在内置的Agent里上传场景图片，让Agent分析拆解哪些资产适合用Tripo生成，而哪些资产适合用Blender构建\n\n2、跑通单个资产的建模全流程，包括多视图生成、3D模型生成以及重拓扑、贴图等后续处理（见下图）。可以对画布Agent输入下述提示词，让其帮你直接自动化建模：\n\n对「资产名」进行建模操作：多视图 → 3D 模型 → 重拓扑 → UV 与贴图 → PBR 材质，输出可直接进游戏的GLB模型\n\n3、最后复用上述跑通的建模流程，让Agent一次性批量生成剩余资产模型\n\n这绝对是建模的最正确打开方式，不仅生成效率高，而且沉淀下来的工作流还能在后续反复使用\n\n我也直接将我的画布工作流开源出来，链接传送门至评论区，希望对大家有所启发",
+     "author": "Sac",
+     "date": "2026-11-30",
+     "likes": 160,
+     "views": 13228,
+     "link": "https://x.com/Saccc_c/status/2127356976036503957",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2127353902131748864/img/IwKQgWma1epYLXnt.jpg",
+      "video_url": "https://x.com/Saccc_c/status/2127356976036503957/video/1"
+     },
+     "summary": "国内开发者 Sac（@Saccc_c）公开了一套自己迭代近一个月的 AI 场景搭建工作流：图像模型出场景参考图，Tripo 的 Agentic Canvas 判断哪些资产交给 3D 生成、哪些留给 Blender；单件资产跑通「多视图 → 3D 模型 → 重拓扑 → UV 与贴图 → PBR 材质 → GLB」后，让 Agent 批量生成剩余资产，最后在 Blender / Unity / Unreal 里完成布局。演示的《GTA Shenzhen》华强北街景是他用 Claude 加这套流程在不到 2 小时内 oneshot 出来的，包含数百件物品的建模与摆放，工作流已开源。",
+     "analysis": "这条的价值不在「2 小时」的噱头，而在于它把 3D 场景生产拆成了可复用流水线：参考图 → 资产拆解 → 单体跑通 → 批量复制 → 引擎内布局。真正被压缩的是「资产从无到有」的等待时间，人力转移到筛选、微调与布局这些仍然吃审美判断的环节；数百件资产的风格同质化、碰撞体与贴图规范，仍需要人兜底。",
+     "recommendation": "Claude + Tripo + Blender 串成流水线：2 小时 oneshot 出华强北整条街的资产与布局",
+     "featured": true
+    },
+    {
+     "idx": "AI科技热点 02",
+     "source": "MX狗哥 · AI 小游戏运营",
+     "tags": [
+      "AI 开发",
+      "网页小游戏",
+      "流量测试"
+     ],
+     "title": "日本大一学生 50 天用 Claude 做 52 款网页小游戏：1039 万曝光，起步只有 2253 粉丝",
+     "en_title": "50天，52款游戏，1039万次曝光，107万次游戏链接点击，而他的粉丝当时只有2253人",
+     "full_text": "卧槽！日本一个大一学生，用Claude在50天内做了52款小游戏，累计狂揽1039万曝光！其中一款专门测试你命中注定该住在哪座城市的游戏，直接爆了359万曝光！\n\n这哥们的游戏创意真的一个比一个离谱！\n\n他的个人游戏网站叫 N.K. Works。\n\n最近爆火的这款游戏，玩法特别有意思。\n\n打开网页，日本地图上密密麻麻地亮着1843个光点，每个光点代表一个地区。\n\n接下来，你需要回答20道关于性格、生活习惯和个人喜好的问题。\n\n喜欢繁华都市还是安静小镇？喜欢大海还是森林？周末喜欢怎么度过？\n\n每回答一道题，地图上的光点就会熄灭一批。\n\n答完最后一道题，只剩下三个地方，镜头直接飞向最适合你的那座城市！\n\n还会告诉你匹配度、城市特点，以及为什么你适合住在那里。\n\n谁能忍住不测一下自己命中注定该住在哪儿？\n\n而且测试结果还能分享给朋友，看看两个人的命运之城相距多少公里。\n\n但这只是他众多小游戏中的一个。\n\n他还做过：\n\n- 自助餐只允许拿一个盘子，看看你能不能一盘吃回本。\n- 变成一只苍蝇，在正在上课的教室里到处乱飞。\n- 趁爸爸洗澡时偷偷往他头上倒洗发水，让泡沫永远洗不完。\n- 通过回答问题，猜出你是哪里人。\n- 过年面对亲戚的灵魂拷问，躲避他们发射的催婚、催生弹幕。\n\n目前他的网站已经积累了70多款小游戏，全部免费，打开网页就能玩！\n\n更值得研究的是他的运营模式！\n\n用Claude辅助开发，每天发布一款小游戏，再录制一段游戏演示视频发到X上测试流量。\n\n哪种玩法爆了，就沿着这个方向继续开发。\n\n他之前做的猜测用户出生地的游戏，登上了日本X热搜第一，据他统计，两天就有约150万人参与！\n\n于是他沿用测试类玩法，又开发了这款命运之城游戏，曝光量直接翻了三倍！\n\n50天，52款游戏，1039万次曝光，107万次游戏链接点击，而他的粉丝当时只有2253人！\n\n那怎么变现？\n\n他原本计划接入Google AdSense，通过免费游戏获取流量，再赚取广告收入。不过截至11月20日，广告申请已经被拒绝三次。\n\n现在他也在利用游戏流量推广自己开发的其他APP。\n\n这个模式完全可以借鉴到国内：\n\n- 测测你最适合在哪座中国城市生活。\n- 测测你上辈子是什么职业。\n- 测测你的性格适合干什么副业。\n- 测测你在古代能当多大的官。\n- 测测你和另一半最适合去哪里旅居。\n\n用AI开发网页小游戏，通过小红书、抖音、X获取流量，再尝试广告、付费报告、个性化测试等变现方式。\n\n以前开发一款游戏需要投入大量时间和资金，现在有了AI，一个人就能不断测试几十个不同的创意！\n\n别人还在研究怎么用AI做出一款完美的游戏，这个日本大学生已经做了70多款，让市场帮他筛选爆款了！\n\n游戏试玩：\nhttps://t.co/UhNulPtPqt\n\n全部小游戏：\nhttps://t.co/KvQ05jPcO5",
+     "author": "MX狗哥",
+     "date": "2026-11-30",
+     "likes": 148,
+     "views": 7643,
+     "link": "https://x.com/RachidSettas/status/2127299417770283204",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYWvgRlXwAA3bQE.jpg"
+     },
+     "summary": "MX狗哥（@RachidSettas）拆解了一位日本大一学生的做法：用 Claude 辅助开发，50 天上线 52 款网页小游戏，累计 1039 万曝光、107 万次链接点击，而他当时只有 2253 个粉丝。爆款是「命中注定住哪座城市」的测试游戏——1843 个地区光点随 20 道题逐轮熄灭，最后镜头飞向匹配城市并可分享，单款 359 万曝光；此前一款「猜你出生地」曾登日本 X 热搜第一、两天约 150 万人参与。他的节奏固定为：每天发一款、录演示视频发到 X 测流量，哪种玩法爆就沿同方向继续做。变现上，Google AdSense 申请截至 11 月 20 日已被拒三次，目前靠游戏流量导流自家 App。",
+     "analysis": "这是把「买量验证」换成了「发布验证」：单款成本被 AI 压到一天以内，于是可以用几十款去撞题材，而不是先赌一款。可迁移的不是照抄玩法，而是「测试类玩法 + 结果可分享 + 每天一发」这套低成本试错节奏；代价是内容深度与留存几乎为零，天花板取决于流量变现渠道能不能跑通。",
+     "recommendation": "50 天 52 款小游戏、1039 万曝光：他用 AI 让市场替他筛爆款"
+    },
+    {
+     "idx": "AI科技热点 03",
+     "source": "Ainthropos · AI 3D 世界生成",
+     "tags": [
+      "AI 生成",
+      "3D 世界",
+      "零外部资产"
+     ],
+     "title": "OPUS 5.6 两小时从零生成完整 3D 世界：全代码实现、零外部美术资产",
+     "en_title": "OPUS 5.6 BUILT THIS WHOLE WORLD FROM SCRATCH IN 2 HOURS — ALL CODE, ZERO EXTERNAL ASSETS",
+     "full_text": "OPUS 5.6 BUILT THIS WHOLE WORLD IN 2 HOURS !!!!!!!!!!!\n\nI DON't THINK YOU UNDERSTAND!!!!!\n\nOPUS 5.6 BUILT THIS WHOLE WORLD FROM SCRATCH (!!!!!!)  IN 2 HOURS !!!!!!!!!!\n\nALL CODE !!!!!\nZERO EXTERRNAL ASSETS !!!!!!!\n\n2 HOURS !!!\n\n1% of my weekly usage !!! https://t.co/CzzyZ9b18J",
+     "author": "Ainthropos",
+     "date": "2026-11-29",
+     "likes": 1456,
+     "views": 163005,
+     "link": "https://x.com/Ainthropos/status/2127051476904063206",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2127050998568849408/img/igCWjo85e89s8qNH.jpg",
+      "video_url": "https://x.com/Ainthropos/status/2127051476904063206/video/1"
+     },
+     "summary": "开发者 Ainthropos（@Ainthropos）称用 OPUS 5.6 在 2 小时内从零生成了一个可运行的 3D 世界：全部由代码生成，未使用任何外部美术资产，且只消耗其周额度的 1%。推文 1,456 赞、16.3 万浏览。",
+     "analysis": "「零外部资产 + 2 小时」意味着程序化生成正从贴图纹理走向完整场景，原型期的美术外包环节可以继续后移。但演示终归是演示：全代码场景在材质一致性、碰撞体与性能预算上仍要人工介入，能不能撑住可玩关卡而不是一段可逛的 demo，才是分水岭。",
+     "recommendation": "OPUS 5.6 两小时从零生成完整 3D 世界：全代码、零外部资产、只花 1% 周额度",
+     "featured": true
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "游戏行业动态",
+   "title_en": "INDUSTRY",
+   "color": "#D7263D",
+   "items": [
+    {
+     "idx": "游戏行业 01",
+     "source": "PC Gamer · 评测",
+     "tags": [
+      "RTS",
+      "评测 93 分",
+      "Warhammer 40K"
+     ],
+     "title": "《战锤 40K：战争黎明 4》获 PC Gamer 93 分：四阵营四套战役，被称「15 年来最好的 RTS」",
+     "en_title": "Warhammer 40,000: Dawn of War 4 review – The best RTS since StarCraft 2",
+     "full_text": "Warhammer 40,000: Dawn of War 4 review – The best RTS since StarCraft 2 https://t.co/tgr430X4xQ",
+     "author": "PC Gamer",
+     "date": "2026-11-30",
+     "likes": 508,
+     "views": 30016,
+     "link": "https://x.com/pcgamer/status/2127433727861272836",
+     "media": null,
+     "summary": "PC Gamer 给《战锤 40,000：战争黎明 4》打出 93 分，评语是「自《星际争霸 2》以来最好的 RTS」「过去 15 年最好的 RTS」。游戏由 King Art 开发、Deep Silver 发行，12 月 3 日发售，定价 50 英镑 / 60 美元。四个阵营（星际战士、兽人、死灵、机械修会）各有完整战役，另有 30 张多人地图、4 种对局模式，以及回归的 Last Stand 三人合作 PvE；评测认为它同时满足了怀念初代大规模战争与偏爱二代战术设计的两派玩家。",
+     "analysis": "RTS 这些年缺的不是玩法点子，而是「单机战役做得足够厚」——这篇评测把功劳明确给到四套多分支战役，而不是电竞化。对国内厂商的启示是：与其把预算全压在多人长线，不如先把单人内容做成可被推荐的理由；Last Stand 这类低门槛合作 PvE，仍是留存性价比最高的补位。",
+     "recommendation": "PC Gamer 93 分：《战争黎明 4》四套战役 + Last Stand 回归，被称 15 年来最好 RTS",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业 02",
+     "source": "The Game Awards · 首曝",
+     "tags": [
+      "Fortnite",
+      "Epic",
+      "首曝"
+     ],
+     "title": "《Fortnite Infinite》首个画面公开：Epic 预告「新纪元」，外界解读为生成式 AI 大改版",
+     "en_title": "A first look at Fortnite Infinite.",
+     "full_text": "A first look at Fortnite Infinite. https://t.co/L5JNXG8vKn",
+     "author": "The Game Awards",
+     "date": "2026-11-30",
+     "likes": 5505,
+     "views": 288215,
+     "link": "https://x.com/thegameawards/status/2127410369551634718",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYYUdJsa8AAP01X.jpg"
+     },
+     "summary": "The Game Awards 放出《Fortnite Infinite》首张画面，推文 5,505 赞、28.8 万浏览；Polygon 报道 Epic 已正式公布这一「新纪元」并预告大规模改动。Destructoid 指出，考虑到 Epic CEO Tim Sweeney 一贯力推生成式 AI，外界普遍把「Infinite」解读为一次以生成式 AI 为核心的重启式更新——这一点目前仍属媒体推测，官方尚未给出玩法细节。",
+     "analysis": "Fortnite 每次「纪元切换」都会重设 UGC 内容的生产门槛。若真如外界推测押注生成式 AI，受冲击的不只是 Epic 自己，而是围绕 Fortnite 生态做地图和素材的中小团队——工具链与审核规则会跟着改写。现在只有一张画面，需要等正式公布才能判断是功能升级还是平台换代。",
+     "recommendation": "《Fortnite Infinite》首曝：Epic 预告「新纪元」，外界普遍解读为生成式 AI 大改版",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业 03",
+     "source": "Eurogamer · 市场数据",
+     "tags": [
+      "GTA 6",
+      "Steam 同时在线",
+      "RDR2"
+     ],
+     "title": "GTA 6 缺席 PC 把玩家挤回《荒野大镖客 2》：RDR2 创下 Steam 历史最高同时在线",
+     "en_title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+     "full_text": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever\n\nhttps://t.co/mDOv8ipcLh https://t.co/wsiZi7coP1",
+     "author": "Eurogamer",
+     "date": "2026-11-30",
+     "likes": 48,
+     "views": 6998,
+     "link": "https://x.com/eurogamer/status/2127333361937269023",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYXNOcabIAAmvuo.jpg"
+     },
+     "summary": "Eurogamer 报道，GTA 6 目前只登陆主机、PC 玩家无法参与，这股 FOMO 把《荒野大镖客 2》重新推上 Steam，并创下其历史最高同时在线人数；GameSpot、Polygon、TheGamer、Destructoid 等多家媒体同日跟进同一现象。",
+     "analysis": "一次平台独占缺席，直接把一款 2018 年的老游戏顶到历史峰值，说明 Rockstar 系玩家对「同世界观开放世界」的替代需求有多强。对发行侧的启示是：大作档期与平台窗口的错配，会给同品类老产品带来一次免费的二次发行机会，关键是有没有提前准备内容更新和促销来承接这波流量。",
+     "recommendation": "GTA 6 没有 PC 版：玩家回流把《荒野大镖客 2》推上 Steam 历史最高同时在线"
+    }
+   ]
+  },
+  {
+   "id": "indie",
+   "title": "新游推文",
+   "title_en": "INDIE GAMES",
+   "color": "#E8B04B",
+   "items": [
+    {
+     "idx": "新游推文 01",
+     "source": "トドネロ · 新游曝光",
+     "tags": [
+      "解压",
+      "日本市场",
+      "网页小游戏"
+     ],
+     "title": "《涂黄油》：把黄油抹满面包的解压小游戏，单条推文 70 万浏览",
+     "en_title": "バターを塗るゲームを作りました🍳",
+     "full_text": "バターを塗るゲームを作りました🍳 https://t.co/k2v5Tgmeo0",
+     "author": "トドネロ【新作ゲーム開発中！】",
+     "date": "2026-11-29",
+     "likes": 936,
+     "views": 703513,
+     "link": "https://x.com/x282665/status/2126965923525644634",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2126965852994211842/img/zN-CVwsKZxEv565s.jpg",
+      "video_url": "https://x.com/x282665/status/2126965923525644634/video/1"
+     },
+     "summary": "日本个人开发者トドネロ（@x282665）发布解压小游戏《涂黄油》，玩法只有一件事：把黄油尽可能均匀地抹满整片面包；单条推文 936 赞、70.3 万浏览。国内开发者左海同日转推讨论，指出这类零压力解压题材在日本特别火——此前还有「给小猪洗澡」的同类作品，并提醒开发者这就是日本市场的流量方向。",
+     "analysis": "",
+     "recommendation": "把黄油涂满面包的解压小游戏：一条推文 70 万浏览，日本市场的流量密码",
+     "featured": true,
+     "enrichment": {
+      "game_name": "バターを塗るゲーム（涂黄油）",
+      "genre": "解压 / 模拟 / 网页小游戏",
+      "developer": "トドネロ（@x282665，个人开发者）",
+      "platforms": [
+       "网页（浏览器）"
+      ],
+      "price": "免费",
+      "release_date": "已发售 · 2026年11月29日",
+      "steam_rating": "未上 Steam",
+      "steam_url": null,
+      "header_image": null,
+      "youtube_video": null,
+      "description": "【是什么】《涂黄油》（バターを塗るゲーム）是日本个人开发者トドネロ在 X 上发布的一款网页解压小游戏，全部玩法只有一件事：把黄油尽可能均匀地抹满整片面包。\n\n【核心玩法】拖动黄油在面包表面涂抹，覆盖越均匀越接近「完美」；没有计时、没有分数、没有失败判定，反馈全部集中在涂抹的物理手感与听觉/视觉满足感上。它的规则三秒能看懂，十秒能上手。\n\n【为什么在日本成立】「无目标、只求手感」的解压题材在日本短视频与 X 上长期有流量：此前同类作品「给小猪洗澡」也曾刷屏。这类游戏的共同特征是画面直给、录屏即内容，天然适配短视频分发，不需要玩法深度就能拿到几十万曝光。\n\n【优势】概念一句话可传播，开发成本极低，一个人几天可以做完；对平台没有任何依赖，网页即可试玩，转化路径极短。\n\n【不足】内容深度接近于零，用户停留时间以分钟计，商业上更适合当流量入口而不是付费产品；一旦同类题材被大量复制，注意力会快速衰减。\n\n【综合评价】它是「解压题材 + 短视频分发」这套打法的又一个样本。对想做日本市场的团队，参考价值不在抄这个题材，而在验证「手感型小游戏在日本仍然拿得到流量」这个前提。",
+      "why_notable": "零压力解压玩法 + 短视频分发，70 万浏览验证了「日本市场吃手感型小游戏」这一判断"
+     }
+    },
+    {
+     "idx": "新游推文 02",
+     "source": "Eurogamer · 新游评测",
+     "tags": [
+      "治愈",
+      "叙事",
+      "Wholesome"
+     ],
+     "title": "《哞琪牛奶屋 Milki Delivery》：骑车送牛奶把村庄重新连起来，Minami Lane 团队新作",
+     "en_title": "From the makers of Minami Lane, this cosy game about delivering milk on a bicycle offers one of this year's most disarming lessons in the power of community",
+     "full_text": "From the makers of Minami Lane, this cosy game about delivering milk on a bicycle offers one of this year's most disarming lessons in the power of community\n\nhttps://t.co/ME4PHe4syP https://t.co/uiJ645ikBu",
+     "author": "Eurogamer",
+     "date": "2026-11-30",
+     "likes": 13,
+     "views": 3358,
+     "link": "https://x.com/eurogamer/status/2127406305203900539",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYYQsG9WcAAjwQU.jpg"
+     },
+     "summary": "Eurogamer 评测《哞琪牛奶屋》（Milki Delivery）：玩家扮演搬到 Nodoka Fields 的小女孩 Neha，带着她的奶牛 Milki 骑单车挨家送牛奶，用一次次配送把搬走的、失联的、放弃旧生活的村民重新连起来。游戏由 Blibloop 与 Doot 开发（Doot 也是《Minami Lane》团队），Doot Tiny Games 与 Wholesome Games Presents 发行，11 月 17 日已上线 Steam，国区 20 元。评测称它是「今年最动人的社区寓言」之一。",
+     "analysis": "",
+     "recommendation": "骑单车送牛奶、把村庄重新连起来：Minami Lane 团队的治愈新作已上线 Steam",
+     "featured": true,
+     "enrichment": {
+      "game_name": "Milki Delivery",
+      "genre": "治愈 / 叙事 / 生活模拟",
+      "developer": "Blibloop、Doot（《Minami Lane》团队）",
+      "platforms": [
+       "Steam（Windows / Mac / Linux）"
+      ],
+      "price": "¥20",
+      "release_date": "已发售 · 2026年11月17日",
+      "steam_rating": "1,296 条评测",
+      "steam_url": "https://store.steampowered.com/app/4259360/Milki_Delivery/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259360/b044669062683adfca51067d465dc70f0fa07caf/header_schinese.jpg?t=1795642558",
+      "youtube_video": "https://www.youtube.com/watch?v=-8Af2wegPME",
+      "description": "【是什么】《哞琪牛奶屋》（Milki Delivery）是一款短篇治愈向叙事冒险：小女孩 Neha 带着奶牛 Milki 搬到人口稀疏的农业村落 Nodoka Fields，靠骑单车送牛奶把散掉的社区一点点接回去。由 Blibloop 与 Doot 开发（Doot 即《Minami Lane》团队），Doot Tiny Games 与 Wholesome Games Presents 发行。\n\n【核心玩法】循环很轻：收集资源、喂养 Milki、把新鲜牛奶送到村民手上。每完成一条配送线，就修好一条「断掉的生活线」——说服老人重开面包房、让退休邮差重新跑信件、把隐居山里的旧友请回村里。没有计时压力，也没有失败惩罚，推进靠的是村民关系的变化。\n\n【叙事与气质】Eurogamer 的评价点是「社区」而不是「经营」：故事里既有被公司工作磨平的成年人，也有因城市生活耗尽而退居林间的人，还有因为悲伤而放弃与动物相处的人。游戏用一次次送货把这些「主动选择孤立」的人请回来，情绪落点是安静的收束，而不是煽情。\n\n【美术与音乐】插画式暖色调，草甸、海岸与乡间小路构成全部舞台；自行车链条的棘轮声被评测者单拎出来称道——它把「骑车」这件事的听觉记忆做成了游戏的核心质感。\n\n【优势】极强的情绪定位与主题一致性；Wholesome 系发行渠道对这类作品的曝光非常友好；20 元定价与短篇体量匹配，试错成本低。\n\n【不足】玩法深度有限，重度玩家容易觉得「只是走走送送」；悲喜混搭的叙事需要玩家愿意慢下来才成立，节奏偏快的人会错过它的重点。\n\n【综合评价】不是靠机制取胜，而是靠「把一件小事做到底」的气质取胜。对做治愈品类的团队，它示范了如何用一个具体动作（骑车送奶）承载整个主题。",
+      "why_notable": "用「骑车送牛奶」这个单一动作承载整个社区重建主题，是 Wholesome 治愈品类里叙事与玩法贴合度最高的样本之一"
+     }
+    },
+    {
+     "idx": "新游推文 03",
+     "source": "GameSpot · 新内容",
+     "tags": [
+      "DLC",
+      "免费",
+      "类银河恶魔城"
+     ],
+     "title": "《空洞骑士：丝之歌》免费资料片「Sea of Sorrow」定档 12 月 11 日",
+     "en_title": "Hollow Knight: Silksong - Sea of Sorrow expansion is coming December 11, free for all players.",
+     "full_text": "Hollow Knight: Silksong - Sea of Sorrow expansion is coming December 11, free for all players. https://t.co/ZnBPG9RuJB",
+     "author": "GameSpot",
+     "date": "2026-11-30",
+     "likes": 132,
+     "views": 17653,
+     "link": "https://x.com/GameSpot/status/2127414999588950441",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYYYqvmWYAEm3y7.jpg"
+     },
+     "summary": "GameSpot 报道，《空洞骑士：丝之歌》将推出免费资料片「Sea of Sorrow」，12 月 11 日上线，对所有已购买玩家免费。原作由 Team Cherry 开发，2025 年 9 月 4 日发售，Steam 国区 76 元，累计评测已超过 40 万条，是近年体量最大的独立游戏之一。",
+     "analysis": "",
+     "recommendation": "《丝之歌》免费资料片「Sea of Sorrow」12 月 11 日上线，全玩家免费",
+     "featured": true,
+     "enrichment": {
+      "game_name": "Hollow Knight: Silksong",
+      "genre": "类银河恶魔城 / 动作冒险",
+      "developer": "Team Cherry（三人团队）",
+      "platforms": [
+       "Steam",
+       "Switch",
+       "PS4/5",
+       "Xbox"
+      ],
+      "price": "¥76（本体）",
+      "release_date": "已发售 · 2025年9月4日（资料片 2026年12月11日）",
+      "steam_rating": "401,967 条评测",
+      "steam_url": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
+      "youtube_video": null,
+      "description": "【是什么】《空洞骑士：丝之歌》是 Team Cherry 开发的类银河恶魔城续作，玩家扮演 Hornet 在由丝线与歌声统治的地下王国 Pharloom 中攀登、战斗与探索，2025 年 9 月 4 日发售，Steam 国区 76 元。\n\n【本次更新】「Sea of Sorrow」是首个大型免费资料片，12 月 11 日对所有玩家开放，不额外收费。GameSpot 只公布了定档与免费属性，具体新增区域、Boss 与敌人尚未展开。\n\n【核心玩法】以高难度的精准平台跳跃与招式对抗为核心，配合护符/工具构筑调整战斗风格；地图探索采用类银河恶魔城的回溯式结构，区域之间靠能力解锁连通。\n\n【为什么值得看】对一个已卖出千万级、评测超 40 万条的独立游戏来说，免费资料片是「低成本重启讨论度」的最优解：不需要新作立项，就能把老玩家拉回来并带动本体折扣转化。\n\n【风险】Team Cherry 历来对内容与时间表守口如瓶，定档后仍可能出现延期；资料片体量与难度曲线也未知，若难度继续上扬，会进一步收窄受众。\n\n【综合评价】这是 12 月最确定的独立游戏事件之一：本体基数极大、更新免费、档期紧邻圣诞，属于典型的「用内容把长尾再拉一段」的运营动作。",
+      "why_notable": "40 万条评测的独立游戏巨兽用免费资料片重启热度，12 月档期几乎没有同量级对手"
+     }
+    },
+    {
+     "idx": "新游推文 04",
+     "source": "Niche Gamer · 新作公布",
+     "tags": [
+      "幸存者 like",
+      "机甲",
+      "合作"
+     ],
+     "title": "《IRON SIROCCO》公布：机甲幸存者 like，挂机在桌面刷资源、出击打数万敌群",
+     "en_title": "Mech survivors-like game IRON SIROCCO was announced!",
+     "full_text": "Mech survivors-like game IRON SIROCCO was announced!\n\nhttps://t.co/13mw7vIG4L \n\nTake control of a big mech with even bigger weapons as you slay tens of thousands of enemies in a desertified, far-future Earth~ https://t.co/z3yNgYpYWD",
+     "author": "Niche Gamer",
+     "date": "2026-11-30",
+     "likes": 12,
+     "views": 1008,
+     "link": "https://x.com/nichegamer/status/2127428036874097125",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2127428000568180736/pu/img/HapkbfEdmBMMJQeL.jpg",
+      "video_url": "https://x.com/nichegamer/status/2127428036874097125/video/1"
+     },
+     "summary": "Niche Gamer 报道，机甲题材幸存者 like 新作《IRON SIROCCO》正式公布：玩家驾驶一台体型巨大、武器更巨大的机甲，在荒漠化的未来地球上屠戮数以万计的敌人。Steam 页面显示它还带「桌面挂件」模式——工作时让机甲停在桌面自动作战、收集资源，出击时再空降沙暴肆虐的废墟都市与轨道战场迎战巨型 Boss，支持单人及最多 3 人在线合作。开发商为 faanaworks，发售日未定。",
+     "analysis": "",
+     "recommendation": "机甲幸存者 like《IRON SIROCCO》：挂机时在桌面自动刷，出击时打数万敌群",
+     "enrichment": {
+      "game_name": "IRON SIROCCO",
+      "genre": "动作 / 幸存者 like / 机甲",
+      "developer": "faanaworks",
+      "platforms": [
+       "Steam（Windows）"
+      ],
+      "price": "未公布",
+      "release_date": null,
+      "steam_rating": "未发售",
+      "steam_url": "https://store.steampowered.com/app/5579240/IRON_SIROCCO/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579240/ea29820faf243ae157a7fdb225304153c28bdffd/header.jpg?t=1795618917",
+      "youtube_video": null,
+      "description": "【是什么】《IRON SIROCCO》是一款机甲题材的同屏割草（幸存者 like）游戏，由 faanaworks 开发，Steam 页面已上线、发售日未定。\n\n【核心玩法】驾驶一台体型巨大的机甲，用比机甲还大的武器在数万敌群中推进；场景设定在荒漠化的未来地球，包含沙暴肆虐的废墟都市与轨道战场，并有巨型 Boss 战。\n\n【差异化设计】最有意思的是「桌面挂件」模式：不玩游戏时可以把机甲停在桌面挂件里自动作战、收集资源，等于把放置/挂机循环做进了 Windows 桌面；正式出击时再切回手动战斗。这套设计把「上班也想养号」的需求直接产品化了。\n\n【平台与联机】支持单人以及最多 3 人在线合作，对幸存者 like 这个历来偏单机的品类来说，合作是有效的加留存手段。\n\n【优势】机甲 + 割草 + 挂机挂件三重钩子，主题直接、便于传播；同屏数万敌人的规模感天然适合做短视频素材。\n\n【风险】同屏敌人数上限与实际性能表现高度相关，这类卖点最容易在低配机上翻车；挂机模式如何与手动战斗的数值平衡，也容易变成「挂着就够、不用玩」。\n\n【综合评价】属于把「幸存者 like」的成熟框架移植到机甲题材、再用桌面挂件做差异化的产品，成败取决于同屏性能与挂机/手动之间的收益设计。",
+      "why_notable": "把挂机循环做成 Windows 桌面挂件，是幸存者 like 这个红海品类里少见的场景创新"
+     }
+    },
+    {
+     "idx": "新游参考 01",
+     "source": "Niche Gamer · 新作公布",
+     "tags": [
+      "战棋",
+      "SRPG",
+      "续作"
+     ],
+     "title": "《战争交响曲 2：王权》公布：大规模军事战争题材回合制战棋 RPG",
+     "en_title": "Ambitious SRPG sequel Symphony of War 2: Dominion was announced!",
+     "full_text": "Ambitious SRPG sequel Symphony of War 2: Dominion was announced! https://t.co/dMr8RVzkX0 https://t.co/Kqn391UvA7",
+     "author": "Niche Gamer",
+     "date": "2026-11-30",
+     "likes": 28,
+     "views": 2109,
+     "link": "https://x.com/nichegamer/status/2127374587373523374",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYXz6d3XQAAjjQa.jpg"
+     },
+     "summary": "Niche Gamer 报道，《战争交响曲 2：王权》（Symphony of War II: Dominion）正式公布：Dancing Dragon Games 开发、Hooded Horse 发行的回合制战棋 RPG 续作，主打大规模军事战争——集结英雄、招募并训练部队，在沦陷帝国中打出反攻。Steam 页面已上线，发售日未定。",
+     "analysis": "",
+     "recommendation": "《战争交响曲 2：王权》：大规模军事战争的回合制战棋续作，Steam 页已上线",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 02",
+     "source": "Niche Gamer · 愿望单数据",
+     "tags": [
+      "地牢 RPG",
+      "美少女",
+      "Mod 支持"
+     ],
+     "title": "《LitGirls: Bookbound Dungeons》愿望单破 9 万，预告新角色与 Mod 支持",
+     "en_title": "Sexy dungeon RPG LitGirls tops 90K wishlists, teases new character and mod support",
+     "full_text": "Sexy dungeon RPG LitGirls tops 90K wishlists, teases new character and mod support: https://t.co/RNRMHmF8K9 https://t.co/vAHeJG8rlu",
+     "author": "Niche Gamer",
+     "date": "2026-11-30",
+     "likes": 86,
+     "views": 2816,
+     "link": "https://x.com/nichegamer/status/2127427850621902850",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYYkW0sWIAAfYP0.jpg"
+     },
+     "summary": "Niche Gamer 报道，地牢探索 RPG《LitGirls: Bookbound Dungeons（至高少女与文学迷宫）》Steam 愿望单突破 9 万，官方预告将追加新角色并支持 Mod。游戏由 NANAIRO ENTERPRISE 开发、DANGEN Entertainment 发行，把爱丽丝、茱丽叶、但丁等文学名作角色做成少女队友，组队挑战怪物、陷阱与宝藏，计划 2027 年推出。",
+     "analysis": "",
+     "recommendation": "《LitGirls》愿望单破 9 万：文学名作少女化的地牢 RPG，2027 年推出",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 03",
+     "source": "Niche Gamer · 测试招募",
+     "tags": [
+      "丧尸",
+      "殖民地模拟",
+      "等距视角"
+     ],
+     "title": "《Wakefolk》开启 playtest：等距视角丧尸殖民地生存模拟",
+     "en_title": "Isometric zombie colony survival sim Wakefolk gets a playtest",
+     "full_text": "Isometric zombie colony survival sim Wakefolk gets a playtest: https://t.co/4nPiygU4cj https://t.co/Cblatg9ios",
+     "author": "Niche Gamer",
+     "date": "2026-11-30",
+     "likes": 2,
+     "views": 705,
+     "link": "https://x.com/nichegamer/status/2127436289301434687",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2127436268900360192/pu/img/R_MSsgc7VaedSTMT.jpg",
+      "video_url": "https://x.com/nichegamer/status/2127436289301434687/video/1"
+     },
+     "summary": "Niche Gamer 报道，等距视角丧尸殖民地生存模拟《Wakefolk》开启 playtest：玩家不逐个指挥幸存者，而是设定任务优先级，白天采集资源、制作物品、扩建营地，入夜则死守防线抵御尸潮。开发者 Jengal Yazilim，Steam 页面已上线，发售日未定。",
+     "analysis": "",
+     "recommendation": "《Wakefolk》开测：设优先级而不是点单位，白天建造、入夜守尸潮",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 04",
+     "source": "PC Gamer · 治愈推荐",
+     "tags": [
+      "治愈",
+      "拼装",
+      "无压力"
+     ],
+     "title": "《Book Nook》今日上线：逐件摆出迷你书角，冬天最适合的治愈小品",
+     "en_title": "Book Nook is the perfect cozy game to play as the winter nights start to roll in",
+     "full_text": "Book Nook is the perfect cozy game to play as the winter nights start to roll in https://t.co/ObtkV9O1Nu",
+     "author": "PC Gamer",
+     "date": "2026-11-30",
+     "likes": 15,
+     "views": 8429,
+     "link": "https://x.com/pcgamer/status/2127360747420397651",
+     "media": null,
+     "summary": "PC Gamer 把《Book Nook》列为入冬后最适合的治愈游戏：玩家在一个个迷你书角场景里逐件摆放家具、装饰和细小道具，没有计时器也没有压力，享受「所有东西归位」的踏实感。游戏由 Malapata Studio 开发，Steam 页面显示 12 月 1 日推出。",
+     "analysis": "",
+     "recommendation": "《Book Nook》：无计时无压力，把家具一件件摆进迷你书角",
+     "unselected": true
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "开发工具",
+   "title_en": "DEV TOOLS",
+   "color": "#60a5fa",
+   "items": [
+    {
+     "idx": "开发工具 01",
+     "source": "明子206 · 开源工具",
+     "tags": [
+      "反反爬",
+      "Playwright 平替",
+      "开源"
+     ],
+     "title": "CloakBrowser 3.3 万 Star：改 Chromium 源码过 Cloudflare，可直接平替 Playwright",
+     "en_title": "好了，你的 AI Agent 终于可以随便爬网页，再也不被 Cloudflare 盾死了",
+     "full_text": "好了，你的 AI Agent 终于可以随便爬网页，再也不被 Cloudflare 盾死了\n\nGitHub 上最近杀出一个核弹级开源项目 CloakBrowser，狂揽 3.3 万 Star，直接从底层把所有反爬盾给干穿了\n\n以前跑 Agent 或自动化脚本，刚打开页面就被 Cloudflare 拦截、弹 reCAPTCHA、报指纹异常，靠写 JS 注入和插件怎么伪装都是漏洞百出\n\nCloakBrowser 走的是极其硬核的纯源码路线：直接拉下 Chromium 的 C++ 源码级动手术，无缝平替 Playwright，实测打穿 50+ 项顶级反爬检测！\n\n它的核心能力极其残暴：\n\n· 源码级底层伪装：Canvas、WebGL、CDP 全部在 C++ 底层打原生补丁，开箱即用，直接过 Cloudflare、reCAPTCHA 和 FingerprintJS\n\n· 真人级操作模拟：内置人性化模式，自带自然的鼠标移动轨迹和键盘敲击节奏，彻底抹掉机器人的生硬特征\n\n· 多开与持久会话：支持多个独立配置文件同时并发跑，重启后 Cookie 和登录态原封不动保留\n\nMIT 协议完全开源免费，也不用每个月给商业指纹浏览器交订阅费了。做 AI Agent 和网页自动化的兄弟建议直接马住！\n\n👉 开源仓库见评论区\n#AI #Agent #反爬 #开源 #Playwright #爬虫",
+     "author": "明子206",
+     "date": "2026-11-29",
+     "likes": 4645,
+     "views": 304454,
+     "link": "https://x.com/mingzi206/status/2127007082595680260",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2127007010533363712/img/Sv9bjdB4Yyp3Ocuq.jpg",
+      "video_url": "https://x.com/mingzi206/status/2127007082595680260/video/1"
+     },
+     "summary": "明子206（@mingzi206）介绍开源项目 CloakBrowser：直接改 Chromium 的 C++ 源码做底层伪装，在 Canvas、WebGL、CDP 层面打补丁，宣称可通过 Cloudflare、reCAPTCHA、FingerprintJS 等 50 多项反爬检测，自带拟人化鼠标轨迹与键盘节奏，支持多开与持久会话，可作为 Playwright 的平替，MIT 协议免费。推文 4,645 赞、30.4 万浏览。",
+     "analysis": "对游戏行业的实际用途是竞品商店页/评分/舆情的大规模采集，以及自家风控的对抗测试；但它大部分场景都跨过了平台 ToS 边界，企业级使用前必须先过法务与合规。另一层信号是：反爬与反反爬的成本正被 AI Agent 生态一起推高，自建采集管线的维护成本只会越来越贵。",
+     "recommendation": "3.3 万 Star 的 CloakBrowser：Chromium 源码级伪装，平替 Playwright 过 50+ 反爬检测",
+     "featured": true
+    },
+    {
+     "idx": "开发工具 02",
+     "source": "明子206 · 开源工具",
+     "tags": [
+      "逆向工程",
+      "Skill 化",
+      "Token 优化"
+     ],
+     "title": "leanrea：8 KB 单文件替代 207 个工具的逆向 MCP，初始上下文几乎为零",
+     "en_title": "48 万 Star 的庞大逆向生态，居然被 8 KB 纯文本给干碎了",
+     "full_text": "疯了吧？！48 万 Star 的庞大逆向生态，居然被 8 KB 纯文本给干碎了！\n\n为了搞逆向，之前爆火的 REA 硬生生塞进了 207 个工具的重型 MCP 架构，还没等问正事，底层的初始上下文就被吃掉一大截，跑两轮逆向 Token 账单直接肉痛\n\n今天 GitHub 杀出一个离谱至极的纯血项目：leanrea\n作者嫌现有的重型方案太臃肿，反手把整个 MCP 中间层直接扬了，硬是把整套逆向能力压缩进了一个仅 8 KB 的 Skill 文件！\n\n这波极客操作直接看呆一众开发者：\n\n· 彻底告别 Token 刺客：砍光 200 多个臃肿工具定义，初始上下文干干净净，首屏秒出响应\n· 硬核逆向零阉割：二进制分析、Electron 解包、Go/Rust 逆向、安卓脱壳一个不漏\n· 直接榨干系统性能：不搞多余的中间层，教 AI 像老黑客一样直接就地调度系统的 nm、jadx、ripgrep 原生命令\n· 编码助手秒装：Antigravity、Claude Code、Codex 一行命令直接注入，即插即战\n\n大家还在为重型逆向工具的庞大体积和 Token 账单头疼，野生极客已经用 8 KB 单文件把巨兽给偷家了\n\n想给本地 AI 加上极简逆向神技的兄弟，赶紧马住备用！\n\n一键安装与开源地址放一楼了 👇 #AI #逆向工程 #ClaudeCode #开源",
+     "author": "明子206",
+     "date": "2026-11-30",
+     "likes": 457,
+     "views": 32020,
+     "link": "https://x.com/mingzi206/status/2127305541726912952",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYW04DLbEAAoKIq.png"
+     },
+     "summary": "明子206 介绍新开源项目 leanrea：把此前塞了 207 个工具的逆向 MCP 架构整体拆掉，压成一个约 8 KB 的 Skill 文件，覆盖二进制分析、Electron 解包、Go/Rust 逆向与安卓脱壳；改为让 AI 直接调度系统原生的 nm、jadx、ripgrep 等命令，不再占用首屏上下文，并可一行命令注入 Claude Code、Codex、Antigravity。推文 457 赞、3.2 万浏览。",
+     "analysis": "用一份「工具说明书」替换几百个工具定义，是对「上下文即成本」最直接的回应：Agent 的初始上下文越干净，长任务的成功率越高、账单越低。这套思路可以搬到游戏侧的重复型分析任务上——资源解包、配置表比对、构建产物审计——关键是把领域知识写成可执行的调度规则，而不是继续堆工具。",
+     "recommendation": "8 KB 单文件干翻 207 个工具的逆向 MCP：leanrea 把 Agent 上下文成本压到接近零"
+    }
+   ]
+  }
+ ],
+ "daily_summary": "**AI 把「做一个场景」变成流水线，把「做对」留给人**\nSac 公开的场景搭建工作流把 3D 资产生产拆成五步：参考图 → 资产拆解 → 单体跑通 → 批量生成 → 引擎内布局，华强北整条街的数百件物品塞进不到 2 小时的 oneshot；Ainthropos 则用 OPUS 5.6 在 2 小时里从零生成一整个 3D 世界，全部代码、零外部资产，只花了 1% 周额度。工具这一侧同一天也都在「减负」：CloakBrowser 用 Chromium 源码级伪装平替 Playwright，leanrea 把 207 个工具的逆向 MCP 压成 8 KB 的 Skill 文件——上下文越干净，Agent 跑得越长。\n\n**RTS 的回魂靠的是战役，不是电竞**\nPC Gamer 给《战锤 40K：战争黎明 4》打出 93 分，评语直接封它为「自《星际争霸 2》以来最好的 RTS」：星际战士、兽人、死灵、机械修会四个阵营各有一套完整战役，附赠 30 张多人地图、4 种模式和回归的 Last Stand 三人合作 PvE，12 月 3 日发售。\n\n**同一件事的另一面：大作窗口的错配正在制造二次发行机会**\nGTA 6 只有主机版，PC 玩家转头涌进《荒野大镖客 2》，把它推上 Steam 历史最高同时在线，Eurogamer、GameSpot、Polygon 同日跟进；而 Epic 这边，《Fortnite Infinite》只放出一张画面就让 28.8 万人围观，媒体普遍把它解读为一次以生成式 AI 为核心的重启。\n\n**独游侧：治愈与解压两种相反的情绪同时卖得动**\n《涂黄油》这种「只有涂抹」的解压小游戏拿到 70 万浏览，印证了日本市场对手感型小游戏的偏好；《哞琪牛奶屋》用骑车送奶把散掉的村庄重新连起来，走的是另一条路——用 20 元的短篇体量卖情绪；《丝之歌》则用 12 月 11 日的免费资料片，给 40 万条评测的巨兽再续一段长尾。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
