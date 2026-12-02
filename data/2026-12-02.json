@@ -1,0 +1,535 @@
+{
+ "date": "2026-12-02",
+ "meta": {
+  "raw_count": 230,
+  "filtered_count": 190,
+  "selected_count": 12,
+  "crawl_time": "2026-12-02 09:30"
+ },
+ "lede": "Fable 5.2+fal MCP 一天做出纯 WebGL2 像素银河城；Valve 取消 2027 年 2 月 Steam Next Fest，独游发行计划被打乱；Yager 申请破产。",
+ "editors_pick": [
+  {
+   "section_id": "ai",
+   "item_index": 0,
+   "hook": "Shikhar 用 Fable 5.2+fal MCP 一天做出纯 WebGL2 像素银河城，无引擎无贴图"
+  },
+  {
+   "section_id": "indie",
+   "item_index": 0,
+   "hook": "《JUNKERS》：可炸毁几乎一切的 4 人合作拾荒恐怖游戏——499赞"
+  }
+ ],
+ "digest": [
+  {
+   "id": "ai",
+   "text": "Shikhar 用 Fable 5.2+fal MCP 一天做出纯 WebGL2 像素银河城，无引擎无贴图\nAI coding 9 个月的《Slotbound》发售一周卖 20 万份、营收约 130 万美元\nVercel CEO：Gemini 正快速蚕食 Anthropic、OpenAI 在 AI Gateway 的花费份额"
+  },
+  {
+   "id": "industry",
+   "text": "Valve 取消 2027 年 2 月 Steam Next Fest，称提交量过大、审核积压\n《特殊行动：一线生机》开发商 Yager 申请破产，约 80 名员工受影响\n《战争黎明4》高级版抢先体验峰值 42,992，创系列 Steam 首发纪录\nGTA6 发售周占据 PS5/Xbox 总游玩时长约 40%"
+  },
+  {
+   "id": "indie",
+   "text": "《JUNKERS》：可炸毁几乎一切的 4 人合作拾荒恐怖游戏——499赞\n《THE CITADEL》：致敬 EVE 的炮艇 MMO，零重力太空战——2211赞\n《啦嗒铛 RATATAN》全球销量突破 20 万份"
+  },
+  {
+   "id": "tools",
+   "text": "Unity Spark 浏览器内做游戏，12 月 2 日开启封闭测试\nEpic 开源 Lore Desktop 与 Epic 设计系统 EDS，并推出 VSCode 插件"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "title": "AI科技热点",
+   "title_en": "AI & TECH",
+   "color": "#a78bfa",
+   "items": [
+    {
+     "idx": "AI科技热点 01",
+     "source": "Shikhar · 个人开发者",
+     "tags": [
+      "AI编程",
+      "游戏引擎",
+      "WebGL2"
+     ],
+     "title": "一日成型的像素银河城：Fable 5.2 + fal MCP，无引擎无贴图纯程序化",
+     "en_title": "I made a pixel metroidvania using Fable 5.2 and fal MCP in a day.",
+     "full_text": "I made a pixel metroidvania using Fable 5.2 and fal MCP in a day.\n\nRuns in the browser. No game engine. No libraries. No sprites.\n\nEverything is procedural and rendered natively as pixels in real time using WebGL2.\n\nThis is the best time to be an indie dev. https://t.co/pa3ejl1h9r",
+     "author": "xikhar",
+     "date": "2026-12-02",
+     "likes": 4717,
+     "views": 499805,
+     "link": "https://x.com/xikhar/status/2127443467651747840",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2127442640232943616/img/e5Lv7HsbH-hR6AlQ.jpg",
+      "video_url": "https://x.com/xikhar/status/2127443467651747840/video/1"
+     },
+     "summary": "开发者 Shikhar 用 Fable 5.2 配合 fal MCP，在一天内做出一个可在浏览器运行的像素银河城（metroidvania）。全程不依赖游戏引擎、第三方库，甚至不使用现成精灵图，画面全部由 WebGL2 程序化实时绘制为像素。",
+     "analysis": "这条的价值不在“又一个大模型 demo”，而在于它把“引擎/资源/美术”三座大山一次性绕过去：程序化渲染让无美术团队也能出可玩原型。对从业者的启示是，AI 编程正在把独立开发的启动成本压到接近零，竞争会迅速从“能不能做出来”转向“玩法与审美差异”。",
+     "recommendation": "Shikhar 用 Fable 5.2+fal MCP 一天做出纯 WebGL2 像素银河城，无引擎无贴图",
+     "featured": true
+    },
+    {
+     "idx": "AI科技热点 02",
+     "source": "peko · 中文社区",
+     "tags": [
+      "AI游戏",
+      "Steam销量",
+      "访谈"
+     ],
+     "title": "AI coding 9 个月的《Slotbound》，发售一周 20 万份、营收约 130 万美元",
+     "en_title": "OptimaArch finished an indie game with AI coding in 9 months — 200k sales in first week",
+     "full_text": "我们团队昨天结束了Slotbound作者@OptimaArchGames 的访谈\n\n如果你不知道他是谁，我会告诉你OptimaArch用9个月的时间通过Ai coding的方式完成了一款独立游戏，据估算在steam发售1周之内完成了20万销量，至少130万美元销售额的壮举，可以说是目前Ai游戏创作领域最具代表性的创作者之一\n\n我们跟OptimaArch先生交谈了很多，后续会在我们的官方账号@ohmygameai发布访谈视频。如果你想了解Ai游戏这个目前可能是Ai创作界最大的杠杆赛道，这期访谈你一定不能错过",
+     "author": "peko1487584",
+     "date": "2026-12-02",
+     "likes": 16,
+     "views": 1177,
+     "link": "https://x.com/peko1487584/status/2127630188657922067",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYbcX7qbMAEIn7V.jpg"
+     },
+     "summary": "中文社区团队访谈了《Slotbound》作者 OptimaArch：他用约 9 个月时间、主要通过 AI coding 完成这款独立游戏，据估算 Steam 发售首周销量约 20 万份、销售额至少 130 万美元，被视为 AI 游戏创作领域最具代表性的案例之一。",
+     "analysis": "相比各种“AI 一天做出 demo”的展示，这条提供的是罕见的商业化硬数据：AI 辅助开发已经能跑到 20 万份量级。它证明 AI 不是噱头，而是能把小团队/个人的产能放大到可参与主流独游竞争的杠杆——但销量仍取决于玩法与发行，工具只解决了“做得出来”。",
+     "recommendation": "AI coding 9 个月的《Slotbound》发售一周卖 20 万份、营收约 130 万美元",
+     "featured": true
+    },
+    {
+     "idx": "AI科技热点 03",
+     "source": "Guillermo Rauch · Vercel CEO",
+     "tags": [
+      "AI市场",
+      "Gemini",
+      "模型竞争"
+     ],
+     "title": "Vercel CEO：Gemini 正快速蚕食 Anthropic 与 OpenAI 在 AI Gateway 的花费份额",
+     "en_title": "Gemini is aggressively eating into both Anthropic's and OpenAI's spend share on AI Gateway.",
+     "full_text": "What a turn of events. Gemini is aggressively eating into both Anthropic's and OpenAI's spend share on AI Gateway.\nhttps://t.co/IageCxLNgw",
+     "author": "rauchg",
+     "date": "2026-12-02",
+     "likes": 361,
+     "views": 18900,
+     "link": "https://x.com/rauchg/status/2127790057893601331",
+     "media": null,
+     "summary": "Vercel CEO Guillermo Rauch 观察到，在 Vercel AI Gateway 的真实花费份额中，Google Gemini 正在迅速抢占 Anthropic 与 OpenAI 的份额。这是来自基础设施侧的第一手用量数据，而非口头评价。",
+     "analysis": "AI Gateway 的花费份额是比榜单排名更“诚实”的指标，反映开发者用真金白银投票的结果。Gemini 的价格与上下文优势正在改变多模型路由的成本结构，对做 AI 功能的产品团队意味着选型应更动态、按任务路由，而非绑定单一供应商。",
+     "recommendation": "Vercel CEO：Gemini 正快速蚕食 Anthropic、OpenAI 在 AI Gateway 的花费份额"
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "游戏行业动态",
+   "title_en": "INDUSTRY",
+   "color": "#D7263D",
+   "items": [
+    {
+     "idx": "游戏行业 01",
+     "source": "Eurogamer · 多家报道",
+     "tags": [
+      "Valve",
+      "Steam",
+      "独游发行"
+     ],
+     "title": "Valve 取消 2027 年 2 月 Steam Next Fest：提交量过大、审核积压",
+     "en_title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions",
+     "full_text": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop\n\nhttps://t.co/6AkDy8s70q https://t.co/paYYk0c3Im",
+     "author": "eurogamer",
+     "date": "2026-12-02",
+     "likes": 15,
+     "views": 5030,
+     "link": "https://x.com/eurogamer/status/2127690358704476596",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYcSXkebQAAHg1d.jpg"
+     },
+     "summary": "Valve 宣布取消 2027 年 2 月的 Steam Next Fest，原因是游戏与 demo 提交量激增、导致全平台审核延迟。Valve 称正返工 Next Fest 机制、增加人手并推出新审核工具，目标赶在 6 月 Next Fest 前完成整改，但并未直接点名生成式 AI。多家媒体（Eurogamer、Polygon、Destructoid、Playgama）同步报道。",
+     "analysis": "这是当天最结构性的行业信号：AI 让内容供给端爆炸，平台的中介审核能力成了新瓶颈。Valve 宁可牺牲整届 Next Fest 也不愿在低质供给下维持规模，说明“被发现”的成本正在上升。对中小团队而言，围绕单一平台大促的发行策略风险变高，需要多元曝光与长线社区。",
+     "recommendation": "Valve 取消 2027 年 2 月 Steam Next Fest，称提交量过大、审核积压",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业 02",
+     "source": "Niche Gamer · 厂商动态",
+     "tags": [
+      "破产",
+      "Yager",
+      "工作室"
+     ],
+     "title": "《特殊行动：一线生机》开发商 Yager 申请破产，约 80 名员工受影响",
+     "en_title": "Spec Ops: The Line developer Yager files for insolvency",
+     "full_text": "Spec Ops: The Line developer Yager files for insolvency: https://t.co/HU3LVFCLVB https://t.co/vmY2P8a6Pr",
+     "author": "nichegamer",
+     "date": "2026-12-02",
+     "likes": 21,
+     "views": 1265,
+     "link": "https://x.com/nichegamer/status/2127786955542790195",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYdq9e9WMAA3i1d.jpg"
+     },
+     "summary": "柏林工作室 Yager Development 于 11 月 26 日向法院提交破产申请，夏洛滕堡地方法院任命律师 Christian Otto 为临时破产管理人。Yager 以 2012 年《特殊行动：一线生机》闻名，近年作品《The Cycle: Frontier》于 2023 年关服，腾讯 2020 年投资、2021 年成为大股东，工会报道其最近约有 80 名员工。",
+     "analysis": "老牌叙事射击工作室倒下，再次印证“靠单款口碑无法保证存活”——服务型项目失败后的现金流断档是致命伤。腾讯控股也没能扭转局面，说明资本注入不等于抗风险能力；对中小工作室，项目组合与现金储备管理比押注单款更重要。",
+     "recommendation": "《特殊行动：一线生机》开发商 Yager 申请破产，约 80 名员工受影响",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业 03",
+     "source": "Eurogamer · 市场数据",
+     "tags": [
+      "战争黎明4",
+      "RTS",
+      "Steam首发"
+     ],
+     "title": "《战争黎明4》高级版抢先体验峰值 42,992，创系列 Steam 首发纪录",
+     "en_title": "Warhammer 40,000: Dawn of War 4's advance access is already the RTS series' biggest Steam launch",
+     "full_text": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history\n\nhttps://t.co/WGfwlpnJ7Z https://t.co/TbIdesvoQT",
+     "author": "eurogamer",
+     "date": "2026-12-02",
+     "likes": 273,
+     "views": 12075,
+     "link": "https://x.com/eurogamer/status/2127733850415808874",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYc5uEQaoAArih8.jpg"
+     },
+     "summary": "《战锤40K：战争黎明4》标准版要到 12 月 3 日发售，但购买更贵 Commander Edition 的玩家已可提前游玩。据 SteamDB，抢先体验解锁后不到 24 小时峰值就达 42,992 人，已是系列史上最高（前作 DoW3 峰值 25,676，2025 年决定版 18,262）。目前 2,401 条评价为“特别好评”，本作首次由 King Art Games（《钢铁收割》）开发。",
+     "analysis": "在 RTS 被视为“式微品类”的当下，DoW4 的抢先体验数据提供了一个反向样本：成熟 IP + 慷慨内容 + 延后发售打磨，可以激活被低估的细分需求。高级版预售把现金流提前锁定，也降低了发售日风险，值得中小策略团队借鉴发行结构。",
+     "recommendation": "《战争黎明4》高级版抢先体验峰值 42,992，创系列 Steam 首发纪录",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业 04",
+     "source": "Eurogamer · 市场数据",
+     "tags": [
+      "GTA6",
+      "游玩时长",
+      "Rockstar"
+     ],
+     "title": "GTA6 发售周占据 PS5/Xbox 总游玩时长约 40%",
+     "en_title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
+     "full_text": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week\n\nhttps://t.co/IOfpdwRSTo https://t.co/0Cm1K5f998",
+     "author": "eurogamer",
+     "date": "2026-12-02",
+     "likes": 7,
+     "views": 3125,
+     "link": "https://x.com/eurogamer/status/2127759151040503877",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYdREW0aAAEsJlD.jpg"
+     },
+     "summary": "据报道，GTA6 在发售当周占据了 PS5 与 Xbox Series X/S 全部游玩时长的大约 40%。这一数字从“注意力分配”角度量化了单款超大作对平台生态的挤压效应。",
+     "analysis": "40% 的时长占比意味着同档期其他游戏几乎被“黑洞”吸走曝光与消费。对发行方，档期选择需要主动避开超级大作；对平台，头部集中度进一步上升，长尾作品的可见度被压缩。这种结构性挤压比单纯销量数字更能解释“大作当周，中小作品集体失声”。",
+     "recommendation": "GTA6 发售周占据 PS5/Xbox 总游玩时长约 40%"
+    }
+   ]
+  },
+  {
+   "id": "indie",
+   "title": "新游推文",
+   "title_en": "INDIE GAMES",
+   "color": "#E8B04B",
+   "items": [
+    {
+     "idx": "新游推文 01",
+     "source": "電ファミニコゲーマー · 新游公布",
+     "tags": [
+      "合作恐怖",
+      "破坏玩法",
+      "ROGUE GERBIL"
+     ],
+     "title": "《JUNKERS》：可炸毁几乎一切的 4 人合作拾荒恐怖游戏，ROGUE GERBIL STUDIO 开发",
+     "en_title": "“ほぼ何でも”壊せる「超破壊型」ゴミ集めホラーゲーム『JUNKERS』発表",
+     "full_text": "“ほぼ何でも”壊せる「超破壊型」ゴミ集めホラーゲーム『JUNKERS』発表。グレネードや火炎放射器で施設をぶっ壊せば、化け物だって怖くない\nhttps://t.co/7r3xECui0H\n\n燃やし、爆破し、破壊の限りを尽くしながら掃除機などでゴミ集め。チェンソーを振り回すウサギ頭の怪物や、デーモンコアのような敵も https://t.co/jYLHB2HXjr",
+     "author": "denfaminicogame",
+     "date": "2026-12-02",
+     "likes": 499,
+     "views": 77266,
+     "link": "https://x.com/denfaminicogame/status/2127758408380231931",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2127758361303408641/pu/img/Qup9ATabpGl8_zz7.jpg",
+      "video_url": "https://x.com/denfaminicogame/status/2127758408380231931/video/1"
+     },
+     "summary": "日本媒体電ファミ报道《JUNKERS》公布：一款“超破坏型”拾荒恐怖游戏，玩家可用手雷、火焰喷射器等几乎炸毁场景内一切设施，边烧边爆破边用吸尘器收集垃圾，同时躲避挥电锯的兔头怪物和“恶魔核心”式敌人。支持最多 4 人线上合作，在程序生成的建筑内探索。",
+     "analysis": "",
+     "recommendation": "《JUNKERS》：可炸毁几乎一切的 4 人合作拾荒恐怖游戏——499赞",
+     "featured": true,
+     "game_ref": "JUNKERS",
+     "enrichment": {
+      "game_name": "JUNKERS",
+      "genre": "动作 / 休闲 / 独立 / 合作恐怖",
+      "developer": "ROGUE GERBIL STUDIO（独立工作室）",
+      "platforms": [
+       "Steam",
+       "PC"
+      ],
+      "price": "未公布",
+      "release_date": null,
+      "steam_rating": "未发售",
+      "steam_url": "https://store.steampowered.com/app/5166210/JUNKERS/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166210/b809b8101bb88a815150e604e09c958d194ab5bd/header_schinese.jpg",
+      "youtube_video": null,
+      "description": "【核心玩法】《JUNKERS》是一款最多 4 人线上合作的“拆屋 + 拾荒”恐怖游戏。玩家进入程序生成的建筑，一边用吸尘器、推车收集垃圾，一边用武器和工具把挡路的一切炸开。区别于普通拾荒游戏，它的卖点是“几乎什么都能破坏”——手雷、火焰喷射器可以直接把设施轰塌，破坏本身就是推进手段与爽感来源。\n\n【恐怖与对抗】场景中潜伏着挥舞电锯的兔头怪物、以及“恶魔核心”般的强敌，破坏越激烈越可能引来更危险的追击，形成“越爽越危险”的张力。合作分工（一人搬运、一人清障、一人警戒）是核心策略层。\n\n【美术与氛围】以程序化生成的室内空间配合鲜明的怪物设计，整体走“黑色幽默恐怖”路线——破坏的爽快与怪物的压迫感形成反差，符合近年 co-op horror 的传播口味。\n\n【优势】破坏自由度极高，天然适合短视频传播；程序生成 + 4 人合作的复玩性强；怪物设计记忆点足。\n【不足】尚未发售，破坏与恐怖的平衡、性能与网络同步仍需验证；拾荒玩法若节奏拖沓容易无聊。\n\n【综合评价】一款把“可破坏”做到极致的合作恐怖新作，视觉与传播潜力突出，值得关注其演示与早期评价。",
+      "why_notable": "把“几乎全场景可破坏”做成合作恐怖核心，天然契合社媒传播，是近期公布的差异化新游",
+      "pcu": "暂未发售",
+      "current_players": null,
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "「4人合作拆屋拾荒」+「黑色幽默恐怖」，ROGUE GERBIL STUDIO 开发，Steam 即将推出"
+     }
+    },
+    {
+     "idx": "新游推文 02",
+     "source": "Phyzix Teacher · 个人开发",
+     "tags": [
+      "太空战斗",
+      "MMO",
+      "零重力"
+     ],
+     "title": "《THE CITADEL》：致敬 EVE 的炮艇 MMO，主打零重力太空战，独立开发中",
+     "en_title": "We're making THE CITADEL, a gunship MMO with zero-g combat.",
+     "full_text": "We're making THE CITADEL, a gunship MMO with zero-g combat. Inspired by EVE Online, Homeworld, and Freelancer.\n\nWhat game has the best space combat? https://t.co/aSoe8oZGgi",
+     "author": "PhyzixTeacher",
+     "date": "2026-12-02",
+     "likes": 2211,
+     "views": 66175,
+     "link": "https://x.com/PhyzixTeacher/status/2127457345844437187",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2127456946198589440/img/_VisehFcbOroF2ke.jpg",
+      "video_url": "https://x.com/PhyzixTeacher/status/2127457345844437187/video/1"
+     },
+     "summary": "开发者展示正在制作的《THE CITADEL》——一款炮艇题材 MMO，主打零重力太空战斗，灵感来自《EVE Online》《家园》（Homeworld）与《自由枪骑兵》（Freelancer）。推文以“哪款游戏的太空战斗最好”发问来征集社区意见，互动量颇高（2211 赞）。",
+     "analysis": "",
+     "recommendation": "《THE CITADEL》：致敬 EVE 的炮艇 MMO，零重力太空战——2211赞",
+     "game_ref": "THE CITADEL",
+     "enrichment": {
+      "game_name": "THE CITADEL",
+      "genre": "太空模拟 / MMO / 射击",
+      "developer": "独立开发（Phyzix Teacher）",
+      "platforms": [
+       "PC（开发中）"
+      ],
+      "price": "未公布",
+      "release_date": null,
+      "steam_rating": "未上线",
+      "steam_url": null,
+      "header_image": null,
+      "youtube_video": "https://x.com/PhyzixTeacher/status/2127457345844437187/video/1",
+      "description": "【核心玩法】《THE CITADEL》定位为“炮艇 MMO”，主打零重力（zero-g）太空战斗。玩家操控武装炮艇在无重力的三维空间中机动、瞄准与交火，强调战役级的太空战场氛围，而非近地缠斗。作者明确表示灵感来自《EVE Online》的经济与星系格局、《家园》的舰队战术、《自由枪骑兵》的开放太空探索。\n\n【对标与定位】它试图把 MEMO 的宏大感与街机化的炮艇操控结合起来——比 EVE 更“能直接爽打”，比纯飞行模拟更强调战术与多人协作。当前处于早期开发，作者以发布演示片段 + 社区问询的方式积累关注。\n\n【美术与氛围】从公开片段看以冷峻的太空场景与舰船对轰为主，追求接近硬核科幻的视觉基调。\n\n【优势】题材稀缺，零重力炮艇战斗有明显差异化；开发者善于用社区互动撬动曝光（本条 2211 赞）。\n【不足】MMO 体量与独立开发资源之间存在巨大落差；尚无发售窗口，网络架构与内容量是最大不确定项。\n\n【综合评价】一款野心很大的太空 MMO 早期项目，题材与战斗定位抓人，但目前仍需观察其可行性。",
+      "why_notable": "零重力炮艇 MMO 题材稀缺，开发者以高互动方式积累社区；对太空品类爱好者值得追踪",
+      "pcu": "暂未发售",
+      "current_players": null,
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "「零重力炮艇MMO」独立项目，对标 EVE/家园/自由枪骑兵，尚在早期开发"
+     }
+    },
+    {
+     "idx": "新游推文 03",
+     "source": "Niche Gamer · 销量里程碑",
+     "tags": [
+      "节奏动作",
+      "Roguelike",
+      "销量"
+     ],
+     "title": "《啦嗒铛 RATATAN》全球销量突破 20 万份，四人合作节奏 Roguelike",
+     "en_title": "RATATAN has sold over 200,000 copies worldwide!",
+     "full_text": "RATATAN has sold over 200,000 copies worldwide! https://t.co/WPGq6Cslip https://t.co/k7Ixq7m6Kh",
+     "author": "nichegamer",
+     "date": "2026-12-02",
+     "likes": 10,
+     "views": 1048,
+     "link": "https://x.com/nichegamer/status/2127776315671527888",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYdhSJgW0AAsyns.jpg"
+     },
+     "summary": "《啦嗒铛 RATATAN》（Patapon 精神续作）宣布全球销量突破 20 万份。游戏融合节奏与横轴动作，最多四人合作，登场角色超过 100 个，在动感 BGM 中与敌人乱斗。Steam 售价约 ¥88.5，已积累 2,775 条评价。",
+     "analysis": "",
+     "recommendation": "《啦嗒铛 RATATAN》全球销量突破 20 万份",
+     "game_ref": "RATATAN",
+     "enrichment": {
+      "game_name": "RATATAN",
+      "genre": "节奏动作 / Roguelike / 多人合作",
+      "developer": "TVT Co. Ltd. / Ratata Arts",
+      "platforms": [
+       "Steam",
+       "PC"
+      ],
+      "price": "¥88.50（Steam 国区）",
+      "release_date": "已发售 · 2026年10月14日",
+      "steam_rating": "2,775 条评价",
+      "steam_url": "https://store.steampowered.com/app/2949320/Ratatan/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/c9c9c3ca114d41226c6007e4ebf9c1f3256b4d78/header.jpg",
+      "youtube_video": null,
+      "description": "【核心玩法】《啦嗒铛》把节奏游戏与横轴动作、Roguelike 结合：玩家跟随 BGM 的节拍按键发出指令，指挥超过 100 个各具特性的角色在战场上冲锋乱斗，最多支持四人合作。节奏踩准与否直接影响输出与推进，是“音乐驱动战斗”的代表式设计，被广泛视作《Patapon》的精神续作。\n\n【美术与氛围】夸张的卡通角色群像搭配高密度战斗与动感配乐，整体气氛热烈、上手直观，适合多人同乐与直播。\n\n【Roguelike 结构】每局构筑与随机要素带来复玩性，配合不同的歌宝与武器组合形成多样流派。\n\n【优势】节奏 + 动作 + 多人合作的组合独特且耐玩；IP 话题性（Patapon 团队背书）带动认知；20 万份销量验证了市场接受度。\n【不足】节奏动作对操作与音乐敏感度要求高，硬核玩家可能觉得深度不足；单人体验弱于联机。\n\n【综合评价】一款定位清晰、口碑与销量双丰收的节奏动作独游，是 2026 年该品类的标杆之一。",
+      "why_notable": "Patapon 精神续作，四人节奏 Roguelike 卖出 20 万份，验证了细分品类的商业空间",
+      "pcu": "暂无官方数据",
+      "current_players": null,
+      "estimated_sales": "全球销量突破 20 万份",
+      "gi_summary": "「节奏动作」+「多人Roguelike」，TVT/Ratata Arts 开发，Steam 国区 ¥88.5"
+     }
+    },
+    {
+     "idx": "新游参考 01",
+     "unselected": true,
+     "source": "Danny Limanseta · 个人开发",
+     "tags": [
+      "城镇建造",
+      "高斯泼溅",
+      "浏览器"
+     ],
+     "title": "《Nestled》：用像素高斯泼溅技术做沙盒海滨小镇建造",
+     "en_title": "Nestled is a sandbox town builder made from 300+ unique designs.",
+     "full_text": "Build your own cosy island town. Nestled is a sandbox town builder, made from 300+ unique designs, with millions of combinations to create your own unique idlyic seaside town.\n\nThis game is inspired by @JungleSilicon's popular pixel art gaussian splat technique. When I first saw it, I knew I had to make a game around it, and a town builder sounds like a good fit.\n\nPlay it here (desktop browser recomended):\nhttps://t.co/Va5ySdqcBE",
+     "author": "DannyLimanseta",
+     "date": "2026-12-02",
+     "likes": 325,
+     "views": 12800,
+     "link": "https://x.com/DannyLimanseta/status/2127438434470072596",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2127436810209067009/img/vtzwpVOJ-jNe8PGE.jpg",
+      "video_url": "https://x.com/DannyLimanseta/status/2127438434470072596/video/1"
+     },
+     "summary": "开发者 Danny Limanseta 展示沙盒小镇建造游戏《Nestled》：由 300+ 独特设计组成，可组合出数百万种海滨小镇。灵感来自 JungleSilicon 流行的像素艺术高斯泼溅（gaussian splat）技术，可直接在桌面浏览器游玩。",
+     "recommendation": "《Nestled》：像素高斯泼溅做的沙盒海滨小镇建造，浏览器可玩——325赞"
+    },
+    {
+     "idx": "新游参考 02",
+     "unselected": true,
+     "source": "Rinaorc Studios · 工作室",
+     "tags": [
+      "沙盒",
+      "生存",
+      "移动端"
+     ],
+     "title": "《ZombieZ》：号称“2026 年的 Minecraft 长这样”的沙盒生存",
+     "en_title": "This is what Minecraft looks like in 2026.",
+     "full_text": "This is what Minecraft looks like in 2026 👀\n\nPlay ZombieZ now on this ip → https://t.co/dC8h7y8Vuj https://t.co/zTQaJAqGhp",
+     "author": "Rinaorc",
+     "date": "2026-12-02",
+     "likes": 108,
+     "views": 7829,
+     "link": "https://x.com/Rinaorc/status/2127703428025749552",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2127702836251099136/img/rNr76UXvBlp1J79b.jpg",
+      "video_url": "https://x.com/Rinaorc/status/2127703428025749552/video/1"
+     },
+     "summary": "Rinaorc Studios 发布《ZombieZ》，以“这就是 2026 年的 Minecraft 样子”为卖点，主打高画质沙盒生存，可用指定 IP 地址直接试玩。",
+     "recommendation": "《ZombieZ》：号称“2026 年的 Minecraft”的高画质沙盒生存——108赞"
+    },
+    {
+     "idx": "新游参考 03",
+     "unselected": true,
+     "source": "Niche Gamer · 新游曝光",
+     "tags": [
+      "生存模拟",
+      "太空",
+      "采矿"
+     ],
+     "title": "《No Asteroids》：抢在小行星撞地球前上去采矿的生存模拟",
+     "en_title": "No Asteroids is a survival sim where you mine an asteroid before it hits Earth!",
+     "full_text": "No Asteroids is a survival sim where you mine an asteroid before it hits Earth!\n\nhttps://t.co/paTRV7pMFT \n\nWhen the government bickers over who is paying, enterprising individuals head to the asteroid to save the planet and get rich~ https://t.co/7oJS7xYKHR",
+     "author": "nichegamer",
+     "date": "2026-12-02",
+     "likes": 28,
+     "views": 3886,
+     "link": "https://x.com/nichegamer/status/2127456041696715056",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2127456004736512000/pu/img/caZ_KxV8j7CAlpOu.jpg",
+      "video_url": "https://x.com/nichegamer/status/2127456041696715056/video/1"
+     },
+     "summary": "《No Asteroids》是一款生存模拟：政府为谁买单争论不休时，有胆识的人自行登上即将撞向地球的小行星采矿，既拯救地球又发家致富。",
+     "recommendation": "《No Asteroids》：小行星撞地球前上去采矿的生存模拟——28赞"
+    },
+    {
+     "idx": "新游参考 04",
+     "unselected": true,
+     "source": "Niche Gamer · 新游曝光",
+     "tags": [
+      "心理恐怖",
+      "小镇",
+      "叙事"
+     ],
+     "title": "《Lingering Shadow》：小镇背景心理恐怖游戏即将发售",
+     "en_title": "Small-town psychological horror Lingering Shadow launches soon.",
+     "full_text": "Small-town psychological horror Lingering Shadow launches soon: https://t.co/pGcKTSlKzf https://t.co/xf5icm5SmK",
+     "author": "nichegamer",
+     "date": "2026-12-02",
+     "likes": 48,
+     "views": 4599,
+     "link": "https://x.com/nichegamer/status/2127555169755803825",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYaYJvvXAAAbLbT.jpg"
+     },
+     "summary": "《Lingering Shadow》是一款以小镇为舞台的心理恐怖游戏，即将发售。",
+     "recommendation": "《Lingering Shadow》：小镇背景心理恐怖，即将发售——48赞"
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "开发工具",
+   "title_en": "DEV TOOLS",
+   "color": "#60a5fa",
+   "items": [
+    {
+     "idx": "开发工具 01",
+     "source": "Unity for Games · 官方",
+     "tags": [
+      "Unity",
+      "浏览器",
+      "低门槛"
+     ],
+     "title": "Unity Spark：在浏览器里做游戏，12 月 2 日开启封闭测试",
+     "en_title": "Unity Spark is a new way to make and share games right in your browser.",
+     "full_text": "Billions of people play games. Very few ever make one. We want to change that. \n\nUnity Spark is a new way to make and share games right in your browser, whatever your skill level.\n\nClosed beta starts Dec 2nd. \n\n🔗 Join the waitlist: https://t.co/hIPu8llBnn https://t.co/d4y7Lfs9JC",
+     "author": "unitygames",
+     "date": "2026-12-02",
+     "likes": 327,
+     "views": 29400,
+     "link": "https://x.com/unitygames/status/2127464900964348407",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2127464864314486784/pu/img/cioXJkRDI6mHJ5uP.jpg",
+      "video_url": "https://x.com/unitygames/status/2127464900964348407/video/1"
+     },
+     "summary": "Unity 官方发布 Unity Spark：一种在浏览器中直接制作并分享游戏的新方式，面向任何技能水平的用户，12 月 2 日开启封闭测试，可通过等待名单申请。",
+     "analysis": "Unity 亲自下场做“浏览器 + 低门槛”，等于承认“从玩家到创作者”的转化是下一个增长点，也正面迎战 Roblox、Astrocade 等 UGC 平台。对行业意味着引擎厂商开始争夺“零基础创作者”入口，专业引擎与傻瓜化工具之间的界线进一步模糊。",
+     "recommendation": "Unity Spark 浏览器内做游戏，12 月 2 日开启封闭测试",
+     "featured": true
+    },
+    {
+     "idx": "开发工具 02",
+     "source": "Unreal Engine · 官方",
+     "tags": [
+      "Epic",
+      "开源",
+      "工具链"
+     ],
+     "title": "Epic 开源 Lore Desktop 与设计系统 EDS，并推出 VSCode 插件",
+     "en_title": "We're open sourcing Lore Desktop, along with the Epic Design System (EDS).",
+     "full_text": "We're open sourcing Lore Desktop, along with the Epic Design System (EDS), as well as adding a new open source Lore plugin for Visual Studio Code.\n\n📁 Manage your Lore repositories on disk \n🖥️ Make your extensions to Lore Desktop look native\n📤 Out-of-the-box Interface for devs\n\nLearn more: https://t.co/qbDL45psd7",
+     "author": "UnrealEngine",
+     "date": "2026-12-02",
+     "likes": 281,
+     "views": 17670,
+     "link": "https://x.com/UnrealEngine/status/2127785589877686720",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYdpt4iaAAApclJ.jpg"
+     },
+     "summary": "Epic 宣布开源 Lore Desktop 与 Epic 设计系统（EDS），并为 Visual Studio Code 提供新的开源 Lore 插件：可在本地管理 Lore 仓库、让扩展外观原生化、为开发者提供开箱即用的界面。",
+     "analysis": "Epic 把内部工具链开源，是典型的“生态扩张”打法——降低接入门槛、吸引开发者自建扩展，同时围绕 Lore 建立标准。对技术团队，这意味着版本管理与编辑器工作流可以有更开放的选择，减少对单一闭源工具链的依赖。",
+     "recommendation": "Epic 开源 Lore Desktop 与 Epic 设计系统 EDS，并推出 VSCode 插件"
+    }
+   ]
+  }
+ ],
+ "daily_summary": "**AI 编程把独立开发门槛压到新低**\nShikhar 用 Fable 5.2+fal MCP 一天做出纯 WebGL2 像素银河城；AI coding 9 个月的《Slotbound》发售一周卖 20 万份、营收约 130 万美元——AI 辅助开发已跑到主流独游量级。\n\n**Valve 收紧独游入口**\nValve 取消 2027 年 2 月 Steam Next Fest，称提交量过大、审核积压；GTA6 发售周占据 PS5/Xbox 总游玩时长约 40%，头部挤压进一步加剧。\n\n**老牌工作室与新品类的两端**\n《特殊行动：一线生机》开发商 Yager 申请破产；《战争黎明4》高级版抢先体验峰值 42,992，创系列纪录。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
