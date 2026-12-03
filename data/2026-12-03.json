@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-03",
+  "meta": {
+    "raw_count": 296,
+    "filtered_count": 187,
+    "selected_count": 12,
+    "crawl_time": "2026-12-03 09:30"
+  },
+  "lede": "Lumine 2 成为首个通关完整 3A 的通用智能体；SteamOS 登顶游戏 Linux，Steam Frame 份额跃至 8.8%；《OUTLIER》与 KRAFTON 的 12 人战术竞技同日登场。",
+  "editors_pick": [
+    {
+      "section_id": "ai",
+      "item_index": 0,
+      "hook": "Lumine 2 首个通关完整 3A 的通用智能体——赛博朋克 2077 用时 23.7 小时"
+    },
+    {
+      "section_id": "indie",
+      "item_index": 0,
+      "hook": "《OUTLIER》：16 人后室躲猫猫，混进 160 人人群偷着犯傻——6392 赞"
+    }
+  ],
+  "digest": [
+    {
+      "id": "ai",
+      "text": "Lumine 2 首个通关完整 3A 的通用智能体——赛博朋克 2077 用时 23.7 小时\nawesome-design-md：把 Apple 等大厂设计规范做成 DESIGN.md 喂给 AI\n6 组大作用语把 AI 游戏手感从网页味拉到主机级"
+    },
+    {
+      "id": "industry",
+      "text": "Steam 硬件调查：SteamOS 成最热门游戏 Linux，Steam Frame 跃至 8.8%\n微软据报接近出售 Arkane Lyon，刀锋战士目标 2028 年\n《Food Devils》导演卖房发工资，工作室负债超 8 万美元\n日本开发者瞒着妻子借 2000 万日元做游戏，上线后销量惨淡"
+    },
+    {
+      "id": "indie",
+      "text": "《OUTLIER》：16 人后室躲猫猫，混进 160 人人群偷着犯傻——6392 赞\n《Project ZETA》：KRAFTON 的 12 人四队战术竞技，今日起限时试玩\n《Ironwing Valiant》：独立机甲动作 JRPG，新试玩加机甲与竞技场"
+    },
+    {
+      "id": "tools",
+      "text": "3 个累计近 3 万星的开源底层技术，3A 也在用\nHy3D 3.6+Blender MCP 生成 AAA 级角色并接入 Unity 战斗"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI科技热点",
+      "title_en": "AI & TECH",
+      "color": "#a78bfa",
+      "items": [
+        {
+          "idx": "AI科技热点 01",
+          "source": "Weihao Tan · AI 研究",
+          "tags": [
+            "游戏Agent",
+            "通用智能体",
+            "AAA"
+          ],
+          "title": "Lumine 2：首个能通关完整 3A 游戏的通用智能体，赛博朋克 2077 用时 23.7 小时",
+          "en_title": "Introducing Lumine 2: the first generalist agent to complete full-length AAA games.",
+          "full_text": "Introducing Lumine 2: the first generalist agent to complete full-length AAA games. \n\nPixels in, keyboard + mouse out, in real time.\n\n✅ Cyberpunk 2077 in 23.7h\n✅ Spider-Man 2 in ~23h\n✅ Phantom Liberty, never seen in training\n✅ WoW, Genshin &amp; more\n\n🔥👉 https://t.co/e3cy0R6ttj https://t.co/3gqSCJu9H2",
+          "author": "Weihao Tan",
+          "date": "2026-12-03",
+          "likes": 3807,
+          "views": 289971,
+          "link": "https://x.com/WeihaoTan64/status/2127980313880223900",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127979719404785664/img/GmWDJAM0wUXRc71B.jpg",
+            "video_url": "https://x.com/WeihaoTan64/status/2127980313880223900/video/1"
+          },
+          "summary": "团队发布 Lumine 2：一个“像素输入、键盘鼠标输出”的实时通用智能体，可完整通关《赛博朋克2077》（23.7 小时）、《漫威蜘蛛侠2》（约 23 小时）、训练中从未见过的《往日之影》，以及《魔兽世界》《原神》等长线游戏。",
+          "recommendation": "Lumine 2 首个通关完整 3A 的通用智能体——赛博朋克 2077 用时 23.7 小时",
+          "analysis": "价值不在“又一个 demo”，而在于实时“像素→键鼠”闭环能撑过数十小时的完整流程，说明长时记忆与目标分解在真实游戏里已经可用。对从业者的启示：QA/自动化测试、NPC 行为、玩家模拟的成本结构会最先被改写，游戏正成为通用 agent 的标准测试场。",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 02",
+          "source": "Leo · 开源项目",
+          "tags": [
+            "AI编程",
+            "设计规范",
+            "Prompt"
+          ],
+          "title": "awesome-design-md：把 Apple 等真实大厂的设计规范做成 DESIGN.md，直接喂给 AI",
+          "en_title": "真实大厂的 DESIGN.md",
+          "full_text": "真实大厂的 DESIGN.md https://t.co/cXuobkWRo5",
+          "author": "Leo",
+          "date": "2026-12-03",
+          "likes": 6614,
+          "views": 598121,
+          "link": "https://x.com/double_burger_2/status/2127968732035354991",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYgQR9saQAAUubg.jpg"
+          },
+          "summary": "开发者整理的开源项目，把 Apple 等大厂官网的设计语言拆解成 DESIGN.md：雾面铝白配色、全域唯一交互蓝 #0066CC、SF Pro Display 字体、标题收紧行距与大留白，并附上可直接喂给 AI 的“风格指令”。",
+          "recommendation": "把 Apple 等大厂设计规范做成 DESIGN.md 喂给 AI——6614 赞",
+          "analysis": "这类“设计 token 文档”正成为 AI 生成界面的中间层：把审美从形容词变成可执行参数，直接压掉 AI 产出网页的塑料感。对游戏团队同样适用——把 UI/HUD 规范写成 DESIGN.md，AI 才能稳定复现同一套视觉语言。"
+        },
+        {
+          "idx": "AI科技热点 03",
+          "source": "诺鸭船长3 · 开发者实操",
+          "tags": [
+            "AI做游戏",
+            "手感调优",
+            "术语"
+          ],
+          "title": "别对 AI 说“手感丝滑”：6 组大作用语把网页游戏手感拉到主机级",
+          "en_title": "❌别再对 AI 说把游戏打击感做爽一点、手感丝滑一点、更好玩一点，AI 根本听不懂",
+          "full_text": "❌别再对 AI 说把游戏打击感做爽一点、手感丝滑一点、更好玩一点，AI 根本听不懂\n\n直接把热门大作里的成熟术语丢给它！\n\n不管做动作、肉鸽、平台跳跃还是休闲小游戏，我把真正能让 AI 立刻听懂、把网页塑料味拉成大作手感的 6 块实战术语和大作思路全汇总在这，一条收藏直接点菜👇\n\n1 打击感怎么拉满（参考只狼、怪物猎人）\n别说打人更有劲，直接要求加分级顿帧（比如我做墨染无双时轻击 2 帧、重击 6帧、终结技配镜头微推）、受击闪白加方向击退、镜头微震和粒子碎块；\n\n音效上把命中音拆成低频肉感叠高频脆响，重击前半拍压低背景乐留白，瞬间就有拳拳到肉的分量\n\n2 操作怎么丝滑不僵硬（参考蔚蓝、空洞骑士）\n平台和动作游戏最怕手感发飘。直接让 AI补三样：\n土狼时间（走出平台边缘几帧内依然能起跳）、输入预存（落地或收招前几帧提前按键自动顺出，绝不吞键）、松键变速跳（短按小跳、长按高跳），再给移动加起步加速和转向惯性，手残也能玩出丝滑感\n\n3 怎么让人越玩越上头（参考吸血鬼幸存者、哈迪斯）\n爽感靠情绪阶梯推出来。直接给 AI下指令：\n连续拾取或连击配音高逐级上行的拾取音阶、高连击时背景鼓点加层加特效升级、刷怪按紧张堆压加升级清屏加短暂喘息的波浪节奏走，再套个局内三选一流派构筑，每局\n体验都不重样\n\n4 大厂最爱藏的暗箱偏袒机制（参考毁灭战士、马里奥卡丁车、生化危机 4）\n这招普通人最容易漏，但极度提好感。直接告诉 AI做三处偏袒：\n判定框偏向玩家（主角受击框比模型小一圈、武器攻击框比画面大一圈）、残血锁血保护（最后一点血条暗中更厚，频出丝血反杀）、动态难度调节（连死几次悄悄微调敌军强度，类似马里奥卡丁车落后更容易摸强道具）\n\n5 紧张感与节奏减法（参考荒野大镖客、英雄联盟）\n别用廉价全屏红屏，让 AI改成来袭方向的屏幕边缘渐亮提示，挨打瞬间背景乐低通闷半拍、低血量画面褪色加心跳声；做资源博弈可以借英雄联盟兰博红温做过热条，切武器借荒野大镖客做慢动作轮盘。\n\n同时写死不抢操控原则，升级和拾取用原地特效加角落小横幅（我做墨染无双砍掉冗余特写后，割草节奏立马顺了一倍）\n\n6 网页和手机端怎么稳帧不卡（所有 2D、3D 小游戏通用）\n别只说优化一下，直接给 AI列三条硬指标：\n把着色器编译、音视频解码和首次换装全挪到标题页分帧预热，消灭首次放技能卡顿；\n子弹、碎块和飘字全走对象池加实例化写死上限防掉帧；\n逻辑用固定步长模拟配渲染插值治高刷屏抖动，再加三档自动画质降级\n\n以后用 AI 做游戏，别再对着屏幕反复抽盲盒改手感了，上面这 6 块大作思路直接复制给 AI 当施工标准就行！🎮",
+          "author": "诺鸭船长3",
+          "date": "2026-12-03",
+          "likes": 1215,
+          "views": 59060,
+          "link": "https://x.com/noahduck283/status/2127948342420492335",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYf9cznb0AAjZgj.jpg"
+          },
+          "summary": "作者总结 6 组可直接复制给 AI 的“施工标准”：分级顿帧+受击闪白+镜头微震做打击感；土狼时间/输入预存/松键变速跳做操作手感；判定框偏袒/残血锁血/动态难度做暗箱好感机制；另附对象池、固定步长、分帧预热等稳帧指标。",
+          "recommendation": "6 组大作用语把 AI 游戏手感从网页味拉到主机级——1215 赞",
+          "analysis": "这条把“AI 做游戏”从玄学变成可交付的规格书：手感不是审美问题而是参数问题。对团队的直接价值是沉淀一套可复用的 prompt 规范，把资深策划的经验转成 AI 能执行的标准件。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "游戏行业动态",
+      "title_en": "INDUSTRY",
+      "color": "#D7263D",
+      "items": [
+        {
+          "idx": "游戏行业 01",
+          "source": "Digital Foundry · 数据",
+          "tags": [
+            "Steam",
+            "硬件调查",
+            "SteamOS"
+          ],
+          "title": "Steam 硬件调查：AMD 份额上升，SteamOS 成最热门游戏 Linux，Steam Frame 跃至 8.8%",
+          "en_title": "Steam Hardware Survey: AMD gains, SteamOS becomes most popular Linux for gaming, Steam Frame jumps to 8.8%",
+          "full_text": "Steam Hardware Survey: AMD gains, SteamOS becomes most popular Linux for gaming, Steam Frame jumps to 8.8% https://t.co/NVvF9UyUtb",
+          "author": "Digital Foundry",
+          "date": "2026-12-03",
+          "likes": 68,
+          "views": 10962,
+          "link": "https://x.com/digitalfoundry/status/2128072954806239566",
+          "media": null,
+          "summary": "最新 Steam 硬件调查显示：AMD 在处理器/显卡端份额继续上升；SteamOS 成为游戏用途最主流的 Linux 发行版；Valve 的 Steam Frame 头显份额一个月内跳升至 8.8%。",
+          "recommendation": "SteamOS 成最热门游戏 Linux，Steam Frame 份额跃至 8.8%",
+          "analysis": "SteamOS 登顶意味着 Valve 的“掌机 + Linux”路线已从实验变成事实标准，AMD 的 APU 与驱动优势被进一步锁定。对开发者而言，Linux/Proton 兼容不再是可选项；Steam Frame 的份额跳升也提示 VR 端需要重新评估投入优先级。",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业 02",
+          "source": "Niche Gamer · PC Gamer · 收购",
+          "tags": [
+            "微软",
+            "Arkane",
+            "工作室重组"
+          ],
+          "title": "微软据报接近出售 Arkane Lyon，《漫威刀锋战士》目标 2028 年发售",
+          "en_title": "Microsoft reportedly near Arkane Lyon sale as Marvel's Blade targets 2028 release",
+          "full_text": "Microsoft reportedly near Arkane Lyon sale as Marvel’s Blade targets 2028 release: https://t.co/NVGW5cTfiu https://t.co/95L5oSDBdn",
+          "author": "Niche Gamer",
+          "date": "2026-12-03",
+          "likes": 5,
+          "views": 980,
+          "link": "https://x.com/nichegamer/status/2128133697761161347",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYimUhqXkAAlDvw.jpg"
+          },
+          "summary": "多家媒体报道微软正接近把 Arkane Lyon 出售给买家，交易条件之一是让团队继续完成《漫威刀锋战士》，该作目标 2028 年发售；此前 Xbox 已关停或出售多家第一方工作室。",
+          "recommendation": "微软据报接近出售 Arkane Lyon，刀锋战士目标 2028 年",
+          "analysis": "“出售而非关停”，说明微软在降本之外开始把包袱转手换现金，同时保住在研 IP。对行业是又一个信号：大厂第一方阵容正在收缩，中型工作室的独立化与接盘交易会成为 2027 年的常态，从业者需要把“工作室归属变动”纳入职业风险管理。"
+        },
+        {
+          "idx": "游戏行业 03",
+          "source": "Niche Gamer · RPS · GameSpot · 独立开发现状",
+          "tags": [
+            "Steam审核",
+            "独立开发",
+            "债务"
+          ],
+          "title": "《Food Devils》导演卖房发工资：Steam 审核积压致上线延期，工作室负债超 8 万美元",
+          "en_title": "Food Devils director is selling his house to pay staff after difficult Steam launch",
+          "full_text": "Food Devils director is selling his house to pay staff after difficult Steam launch: https://t.co/oDqWhwe83A https://t.co/69yN9ZlzSf",
+          "author": "Niche Gamer",
+          "date": "2026-12-03",
+          "likes": 77,
+          "views": 2969,
+          "link": "https://x.com/nichegamer/status/2128127836854669721",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYig_XaWoAADjjF.jpg"
+          },
+          "summary": "《Food Devils》已于 11 月 24 日以抢先体验上线，但开发者称 Steam 审核积压导致发售延期，工作室因此背上超过 8 万美元债务，导演只能卖房支付员工薪水；GameSpot、RPS 等多家媒体跟进报道 Steam 审批流程问题。",
+          "recommendation": "《Food Devils》导演卖房发工资——Steam 审核积压致工作室负债超 8 万美元",
+          "analysis": "这是 Valve 收紧审核后第一个具名的受害者案例：延期不是“少赚”，而是直接转化为债务与个人资产抵押。对独立团队的现实提醒是，必须把平台审核周期当作发行风险建模、预留现金流缓冲，而不是按“过审即上线”排期。",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业 04",
+          "source": "れんか · 独立开发现状",
+          "tags": [
+            "独立开发",
+            "日本",
+            "销量"
+          ],
+          "title": "日本开发者离职后瞒着妻子借 2000 万日元做游戏，上线后评价人数过少、销量惨淡",
+          "en_title": "日本一退社後、開発途中に予算が足りなくて奥さんに内緒で銀行から2000万円借りて作ったというゲーム",
+          "full_text": "日本一退社後、開発途中に予算が足りなくて奥さんに内緒で銀行から2000万円借りて作ったというゲーム\n\n評価内容はともかく、そもそも評価している人が少なすぎるので売れ行きが・・・ https://t.co/MIRCRBPUVw",
+          "author": "れんか",
+          "date": "2026-12-03",
+          "likes": 533,
+          "views": 194361,
+          "link": "https://x.com/Renka_schedule/status/2128088567176114345",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYh8PAJa4AA1UCG.jpg"
+          },
+          "summary": "推主介绍一款由前日本一员工独立开发的游戏：开发中途预算不足，他瞒着妻子从银行借了 2000 万日元完成制作；游戏上线后评价人数极少，销量堪忧。",
+          "recommendation": "日本开发者瞒着妻子借 2000 万日元做游戏，上线后销量惨淡——533 赞",
+          "analysis": "与《Food Devils》形成互文：独游的最大风险已经从“做不出来”转移到“做出来没人看见”。发行、曝光与平台节奏的权重正在超过开发本身，这正是发行/营销岗位在独立团队里越来越前置的原因。"
+        }
+      ]
+    },
+    {
+      "id": "indie",
+      "title": "新游推文",
+      "title_en": "INDIE GAMES",
+      "color": "#E8B04B",
+      "items": [
+        {
+          "idx": "新游推文 01",
+          "source": "ファミ通 · 新游发售",
+          "tags": [
+            "后室",
+            "躲猫猫",
+            "多人派对"
+          ],
+          "title": "《OUTLIER》：最多 16 人后室躲猫猫，藏进 160 人人群里偷着犯傻，PEPPERTUNA 开发",
+          "en_title": "最大16人バックルームかくれんぼゲーム『OUTLIER』が本日発売",
+          "full_text": "最大16人バックルームかくれんぼゲーム『OUTLIER』が本日発売。強制的にふざけたくなる症状付きで立ち回る\nhttps://t.co/jSdIOPKG5Z\n\n最大160人の群衆に紛れながら、こっそり踊ったりしておふざけ衝動を解消。間に合わなかったら体が勝手に動く。監視員にバレたらアウト https://t.co/517GMDuUVC",
+          "author": "ファミ通.com",
+          "date": "2026-12-03",
+          "likes": 6392,
+          "views": 726621,
+          "link": "https://x.com/famitsu/status/2127961245085294640",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2127961114218733568/pu/img/IqRFwZwAHNICr4gj.jpg",
+            "video_url": "https://x.com/famitsu/status/2127961245085294640/video/1"
+          },
+          "summary": "日本媒体ファミ通报道《OUTLIER》12 月 1 日发售：最多 16 人同场的后室躲猫猫，玩家混进最多 160 名穿同款防护服的人群，偷偷跳舞释放“犯傻冲动”，没及时释放身体会不受控，被监管者发现即出局。",
+          "recommendation": "《OUTLIER》：16 人后室躲猫猫，混进 160 人人群偷着犯傻——6392 赞",
+          "game_ref": "OUTLIER",
+          "featured": true,
+          "enrichment": {
+            "game_name": "OUTLIER",
+            "genre": "动作 / 休闲 / 独立 / 多人派对",
+            "developer": "PEPPERTUNA（独立工作室）",
+            "platforms": [
+              "Steam",
+              "PC"
+            ],
+            "price": "¥17.36（原价 ¥28，-38%）",
+            "release_date": "已发售 · 2026年12月1日",
+            "steam_rating": "暂无评价数据（刚发售）",
+            "steam_url": "https://store.steampowered.com/app/5207980/OUTLIER/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/c50ef37cc1e9a35b026f4e7f659ef20cf8a6cd1b/header.jpg",
+            "youtube_video": null,
+            "description": "【核心玩法】《OUTLIER》是一款最多 16 人同场的“后室躲猫猫”。一局中人分饰两类角色：混在穿同款防护服人群里的玩家，和负责揪人的监管者。玩家要在最多 160 个 NPC 中伪装成普通一员，趁人不注意偷偷跳舞、做鬼脸来释放“犯傻冲动”；冲动没及时释放，身体会不受控地自己动起来，一旦被监管者识破就出局。\n\n【玩法差异】它的乐趣不来自追逐速度，而来自“憋笑”式的自我控制——在人群中精确选择犯规的时机与幅度，把常见的躲猫猫改造成社交表演。多人同场 + 大量 NPC 的设定，让伪装与误判都变得更有戏剧性。\n\n【美术与氛围】后室题材的工业化空旷场景 + 统一防护服，视觉上天然适合短视频传播；怪诞症状设定带来黑色幽默感。\n\n【优势】规则一句话说清、画面好传播；16 人混战 + 160 人群演，节目效果强；售价低（¥17 左右），拉新门槛小。\n【不足】玩法深度依赖社交氛围与朋友局，路人匹配体验待验证；重复度可能偏高；刚发售缺乏评价数据。\n\n【综合评价】一款把“后室 + 躲猫猫 + 憋笑”缝合得颇有传播力的派对新作，适合做直播间与短视频素材，长线留存取决于内容更新节奏。",
+            "why_notable": "把“憋着不能犯傻”的反向机制做成 16 人派对玩法，天然契合社媒与直播传播",
+            "pcu": "暂无公开数据（12 月 1 日刚发售）",
+            "current_players": null,
+            "estimated_sales": "暂无官方数据",
+            "gi_summary": "「16人后室躲猫猫」+「160人群演伪装」，PEPPERTUNA 独立开发，Steam 售价约 ¥17"
+          }
+        },
+        {
+          "idx": "新游推文 02",
+          "source": "モケケ · 新游公布",
+          "tags": [
+            "KRAFTON",
+            "战术竞技",
+            "多人"
+          ],
+          "title": "《Project ZETA》：KRAFTON 发行、Nirvanana 开发的 12 人四队战术竞技，今日起限时试玩",
+          "en_title": "PUBGのKRAFTON最新作「Project zeta」が明日から期間限定で遊べます",
+          "full_text": "PUBGのKRAFTON最新作\n「Project zeta」が明日から期間限定で遊べます🥳\n\nバトロワでも、MOBAでも、TPSでもない\n既存のジャンルにあてはまらない全く新しいゲームルールになります！\n\n・PS5でもサービス予定\n・3人×4チームの12人対戦\n・コントローラーでも快適に遊べる\n\n気になった方はsteamで検索！ https://t.co/srGWia9ADN",
+          "author": "モケケ",
+          "date": "2026-12-03",
+          "likes": 80,
+          "views": 8327,
+          "link": "https://x.com/mokeke_iron/status/2127963611238994130",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127962309800972288/img/nrWT-IjtX9tEy-L2.jpg",
+            "video_url": "https://x.com/mokeke_iron/status/2127963611238994130/video/1"
+          },
+          "summary": "KRAFTON 公布新作《Project ZETA》：既不是大逃杀也不是 MOBA/TPS，主打 3 人×4 队的 12 人对战，支持键鼠与手柄，PS5 也计划上线，12 月 3 日起限时开放试玩。",
+          "recommendation": "《Project ZETA》：KRAFTON 的 12 人四队战术竞技，今日起限时试玩",
+          "game_ref": "Project ZETA",
+          "featured": true,
+          "enrichment": {
+            "game_name": "Project ZETA",
+            "genre": "动作 / 冒险 / 策略 / 多团队战术竞技",
+            "developer": "Nirvanana（KRAFTON 发行）",
+            "platforms": [
+              "Steam",
+              "PC",
+              "PS5"
+            ],
+            "price": "未公布",
+            "release_date": null,
+            "steam_rating": "未发售",
+            "steam_url": "https://store.steampowered.com/app/2778110/Project_ZETA/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778110/a4220ac73a077238c115b423205c8bd34135e727/header.jpg",
+            "youtube_video": null,
+            "description": "【核心玩法】《Project ZETA》把“四支队伍同场”作为核心结构：3 人一队、共 4 队 12 人对抗。官方定位是“既不是传统英雄射击，也不是大逃杀或 MOBA”，强调预判、行动与战术博弈，选手在键鼠与手柄上都能获得精准操作，胜负回归技巧与决策。\n\n【玩法差异】相比大逃杀的“活到最后”，它更像多队并行的战术竞技：队伍需要在同一张地图上同时处理多个对手的博弈，英雄能力与战术选择缺一不可。3 人小队的编制也让个人操作与配合权重都更高。\n\n【平台与操作】首发覆盖 PC（Steam）+ 计划登陆 PS5，官方特别强调手柄体验，说明目标是把主机玩家纳入同一竞技池。\n\n【优势】KRAFTON 的发行与竞技运营经验；12 人四队的结构在品类里少见；跨键鼠/手柄的操作设计降低平台门槛。\n【不足】尚未发售，能否跳出“缝合感”待验证；多队战术竞技的匹配与平衡难度高；限时试玩后需要长期内容支撑。\n\n【综合评价】KRAFTON 在射击品类之外的一次结构性下注，四队 12 人的设计值得关注其试玩数据与后续运营节奏。",
+            "why_notable": "KRAFTON 罕见地跳出大逃杀框架，用“3人×4队”重做战术竞技结构",
+            "pcu": "暂未发售",
+            "current_players": null,
+            "estimated_sales": "暂无官方数据",
+            "gi_summary": "「3人×4队 12人对战」+「非大逃杀/MOBA 的新竞技结构」，KRAFTON 发行、Nirvanana 开发"
+          }
+        },
+        {
+          "idx": "新游推文 03",
+          "source": "Niche Gamer · 新游试玩",
+          "tags": [
+            "机甲",
+            "动作RPG",
+            "试玩"
+          ],
+          "title": "《Ironwing Valiant: Record of Astera》：独立机甲动作 JRPG，开启新一轮试玩",
+          "en_title": "Ironwing Valiant: Record of Astera is a promising indie mecha action RPG!",
+          "full_text": "Ironwing Valiant: Record of Astera is a promising indie mecha action RPG!\n\nhttps://t.co/esDEJzHP76 \n\nIronwing Valiant just launched an updated playtest with new mecha, new weapons, and new arena fights! https://t.co/5SDif1mrB5",
+          "author": "Niche Gamer",
+          "date": "2026-12-03",
+          "likes": 35,
+          "views": 1215,
+          "link": "https://x.com/nichegamer/status/2128139328819704269",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2128139303108726784/pu/img/pLfulpyiYawezJHU.jpg",
+            "video_url": "https://x.com/nichegamer/status/2128139328819704269/video/1"
+          },
+          "summary": "Niche Gamer 报道独立机甲动作 JRPG《Ironwing Valiant: Record of Astera》更新试玩版：新增机甲、武器与竞技场战斗，玩家扮演年轻机甲驾驶员 Reinhardt，在 Euridia 幻想世界穿梭村庄、要塞与工业战争废墟。",
+          "recommendation": "《Ironwing Valiant》：独立机甲动作 JRPG，新试玩加机甲与竞技场——35 赞",
+          "game_ref": "Ironwing Valiant: Record of Astera",
+          "enrichment": {
+            "game_name": "Ironwing Valiant: Record of Astera",
+            "genre": "动作 / 冒险 / 独立 / 机甲 JRPG",
+            "developer": "Tiger Team（独立团队）",
+            "platforms": [
+              "Steam",
+              "PC"
+            ],
+            "price": "未公布",
+            "release_date": null,
+            "steam_rating": "未发售",
+            "steam_url": "https://store.steampowered.com/app/3871670/Ironwing_Valiant_Record_of_Astera/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3871670/90576479ea19c2fe8836d5545bf3a8afb1c15620/header.jpg",
+            "youtube_video": null,
+            "description": "【核心玩法】《Ironwing Valiant: Record of Astera》是一款快节奏机甲动作 JRPG。玩家扮演年轻驾驶员 Reinhardt，驾驶机甲在 Euridia 幻想世界作战，穿越宁静村庄、森严要塞城市与被战争撕裂的工业中心。\n\n【玩法差异】它把 JRPG 的叙事推进与机甲动作的高速战斗结合：既有剧情驱动的探索，也强调机甲在战场上的机动与打击节奏。最新试玩版加入新机甲、新武器与新的竞技场战斗，说明团队在战斗内容上持续做加法。\n\n【美术与氛围】幻想世界 + 重工业机甲的混搭设定，是本作最容易形成记忆点的部分；要塞、工业废墟等场景给了机甲尺度感发挥空间。\n\n【优势】机甲动作 JRPG 是相对稀缺的细分；试玩持续更新，反馈闭环积极；世界观设定有辨识度。\n【不足】小团队作品，动作手感与内容量仍是最大变量；尚未定档，发售时间不确定。\n\n【综合评价】一款值得放进愿望单观察的机甲动作 JRPG，若战斗手感与内容量能跟上，有望吃到机甲题材的空档。",
+            "why_notable": "机甲动作 JRPG 属于稀缺细分，持续更新的试玩显示团队在认真打磨战斗",
+            "pcu": "暂未发售",
+            "current_players": null,
+            "estimated_sales": "暂无官方数据",
+            "gi_summary": "「机甲动作」套「JRPG 叙事」，Tiger Team 独立开发，Steam 即将推出"
+          }
+        },
+        {
+          "idx": "新游参考 01",
+          "source": "Niche Gamer · 新游公布",
+          "tags": [
+            "生存",
+            "养成",
+            "狼"
+          ],
+          "title": "《Family Time》：白天打工养家、夜里繁育狼崽的生存养成模拟",
+          "en_title": "Family Time is a survival / raising sim where you endlessly breed a wolf mama!",
+          "full_text": "Family Time is a survival / raising sim where you endlessly breed a wolf mama!\n\nhttps://t.co/mYm3RkBxGA \n\nProduce more wolf kids by breeding at night, toil away to provide for your growing pack during the day. Fail and the wolf mama will kill you~ https://t.co/PHSREBbUVQ",
+          "author": "Niche Gamer",
+          "date": "2026-12-03",
+          "likes": 209,
+          "views": 5687,
+          "link": "https://x.com/nichegamer/status/2127480479355953171",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2127480446732632064/pu/img/mgGggaeZN94iq-Tl.jpg",
+            "video_url": "https://x.com/nichegamer/status/2127480479355953171/video/1"
+          },
+          "summary": "Niche Gamer 介绍《Family Time》：生存 + 养成模拟，白天劳作供养狼群、夜里繁育更多狼崽，失败会被狼妈妈杀死，计划 2027 年第一季度登陆 Steam。",
+          "recommendation": "《Family Time》：白天养家夜里繁育狼崽，失败会被狼妈杀死——209 赞",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 02",
+          "source": "Niche Gamer · 新游公布",
+          "tags": [
+            "战术RPG",
+            "无网格",
+            "回合制"
+          ],
+          "title": "《Memoria Rhapsody》：取消网格的回合制战术 RPG",
+          "en_title": "Memoria Rhapsody is a new tactical RPG that blends gridless, turn-based battles",
+          "full_text": "Memoria Rhapsody is a new tactical RPG that blends gridless, turn-based battles: https://t.co/UEreWe666H https://t.co/FeR5SffgWL",
+          "author": "Niche Gamer",
+          "date": "2026-12-03",
+          "likes": 22,
+          "views": 1175,
+          "link": "https://x.com/nichegamer/status/2128145792326098948",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYixUgjWIAAUcM4.jpg"
+          },
+          "summary": "Niche Gamer 报道新作《Memoria Rhapsody》：把无网格（gridless）战斗与回合制战术结合，强调走位与技能释放的自由度。",
+          "recommendation": "《Memoria Rhapsody》：无网格回合制战术 RPG 公布——22 赞",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 03",
+          "source": "Niche Gamer · 新游公布",
+          "tags": [
+            "动作Roguelite",
+            "炼金",
+            "构筑"
+          ],
+          "title": "《Lumora: Mistbreakers》：炼金题材动作 Roguelite 公布",
+          "en_title": "Alchemy action roguelite game Lumora: Mistbreakers was announced",
+          "full_text": "Alchemy action roguelite game Lumora: Mistbreakers was announced: https://t.co/rekaxIcPJn https://t.co/yLxSOz95dm",
+          "author": "Niche Gamer",
+          "date": "2026-12-03",
+          "likes": 7,
+          "views": 860,
+          "link": "https://x.com/nichegamer/status/2128146895264493639",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYiyUsAW8AENxv2.jpg"
+          },
+          "summary": "Niche Gamer 报道动作 Roguelite 新作《Lumora: Mistbreakers》公布，主打炼金系统与随机构筑。",
+          "recommendation": "《Lumora: Mistbreakers》：炼金题材动作 Roguelite 公布——7 赞",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 04",
+          "source": "Niche Gamer · 新游公布",
+          "tags": [
+            "枪斗术",
+            "射击",
+            "2027"
+          ],
+          "title": "《Gentleman's Violence》：枪斗术（gun-fu）射击游戏，2027 年末发售",
+          "en_title": "Gun-fu shooter Gentleman’s Violence launches in late 2027",
+          "full_text": "Gun-fu shooter Gentleman’s Violence launches in late 2027: https://t.co/tVVJpZDGwI https://t.co/38wqb0l9iZ",
+          "author": "Niche Gamer",
+          "date": "2026-12-03",
+          "likes": 14,
+          "views": 937,
+          "link": "https://x.com/nichegamer/status/2128147199439626264",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2128147170847080448/pu/img/KLQtPon3P1731wKL.jpg",
+            "video_url": "https://x.com/nichegamer/status/2128147199439626264/video/1"
+          },
+          "summary": "Niche Gamer 报道枪斗术射击新作《Gentleman's Violence》将于 2027 年末推出，主打近战与射击结合的流畅连招。",
+          "recommendation": "《Gentleman's Violence》：枪斗术射击新作定档 2027 年末——14 赞",
+          "unselected": true
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "开发工具",
+      "title_en": "DEV TOOLS",
+      "color": "#60a5fa",
+      "items": [
+        {
+          "idx": "开发工具 01",
+          "source": "govin.eth · 开源工具",
+          "tags": [
+            "开源",
+            "物理引擎",
+            "寻路"
+          ],
+          "title": "3 个开源游戏底层技术：Jolt Physics、meshoptimizer、Recast Navigation，3A 也在用",
+          "en_title": "3A 游戏背后的核心开发技术，居然早就免费开源了",
+          "full_text": "卧槽！3A 游戏背后的核心开发技术，居然早就免费开源了！\n\n挖到了 3 个累计接近 3 万 Stars 的游戏开发项目，甚至连《死亡搁浅2》《地平线：西之绝境》都在使用其中的技术\n\n我越来越看好 2027 年 AI + 独立游戏开发这个赛道了！\n\n全部免费开源、允许商用，不需要购买会员，不需要充值积分\n\n搭配 Codex、Claude Code，就能辅助开发自己的 3D 游戏\n\n1、Jolt Physics（12.6K Stars）\n\n3A 游戏使用的高性能物理引擎，实现重力、碰撞、刚体模拟，给游戏打造真实的物理效果\n\nhttps://t.co/n3zr8Hl98P\n\n2、meshoptimizer（9K Stars）\n\n专门优化游戏 3D 模型，减少模型体积和渲染开销，让复杂游戏场景运行得更加流畅\n\nhttps://t.co/6w3hy2oLsE\n\n3、Recast Navigation（8K+ Stars）\n\n让游戏 NPC 实现自动寻路、躲避障碍、人群移动，Unity、Unreal、Godot 等主流游戏引擎都采用了相关技术\n\nhttps://t.co/6fMNROXCai\n\n物理引擎、模型优化、角色寻路，这些复杂的游戏底层技术，都已经有了成熟的免费开源方案\n\n再搭配 AI 编程工具和 Godot 游戏引擎，个人开发者也有机会做出自己的商业游戏\n\n当别人还在研究怎么用 AI 做网页时，你已经可以开始研究怎么用 AI 做游戏赚钱了",
+          "author": "govin.eth | G哥",
+          "date": "2026-12-03",
+          "likes": 189,
+          "views": 9233,
+          "link": "https://x.com/goan999999/status/2128046186124947497",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/tweet_video_thumb/HYhWr8RaUAADdkk.jpg",
+            "video_url": "https://x.com/goan999999/status/2128046186124947497/video/1"
+          },
+          "summary": "作者整理 3 个累计接近 3 万 Stars 的开源项目：Jolt Physics（高性能物理）、meshoptimizer（模型体积与渲染优化）、Recast Navigation（NPC 寻路），均免费可商用；《死亡搁浅2》《地平线：西之绝境》等 3A 使用相关技术，可搭配 Codex/Claude Code + Godot 使用。",
+          "recommendation": "3 个累计近 3 万星的开源底层技术，3A 也在用——189 赞",
+          "analysis": "3A 的“底层三件套”开源化，意味着个人开发者的技术短板被进一步抹平，真正稀缺的只剩设计与调优。对团队的启示是：不必再自研物理/寻路，把有限预算投到玩法与美术差异上。",
+          "featured": true
+        },
+        {
+          "idx": "开发工具 02",
+          "source": "Lucca Cerf · AI 3D 管线",
+          "tags": [
+            "腾讯混元3D",
+            "Blender MCP",
+            "Unity"
+          ],
+          "title": "Hy3D 3.6 → Blender MCP → Claude：一条龙生成 AAA 级角色并接入 Unity 战斗",
+          "en_title": "This is unreal. Hy3D 3.6 → Blender MCP → Claude",
+          "full_text": "This is unreal.\nHy3D 3.6 → Blender MCP → Claude\n\nTencent's new Hy3D 3.6 is a total game changer. The level of detail and polish is insane. This is AAA-quality character work.\n\nEach character came out at ~2M faces with 4K PBR textures, and held up through a full rig and animation pass.\n\nMeet the cast:\nCEIFA, an undead night elf\nVESPERA, an undead archer\nPRANTO, a banshee\n\nHere's how I built them:\n\n1. Generated the characters with Hy3D 3.6\n2. Used video models to create mocap animations for the moves I wanted, like Pranto's banshee possession\n3. Brought the videos and Hy3D 3.6 meshes into Blender with Blender MCP, built an environment to review the animations, and applied them to the characters\n4. Imported everything into Unity via MCP and set up an AI-driven battle\n\nWhich one would you pick for your game: CEIFA, VESPERA or PRANTO?",
+          "author": "Lucca Cerf",
+          "date": "2026-12-03",
+          "likes": 10,
+          "views": 213,
+          "link": "https://x.com/luccacerf/status/2128151578058047730",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128151372931477504/img/73UgC3p7RJkuBXHB.jpg",
+            "video_url": "https://x.com/luccacerf/status/2128151578058047730/video/1"
+          },
+          "summary": "作者用腾讯 Hy3D 3.6 生成约 200 万面、4K PBR 贴图的角色（亡灵夜精灵 CEIFA、亡灵弓手 VESPERA、女妖 PRANTO），再用视频模型制作动作捕捉，经 Blender MCP 绑定动画、导入 Unity 并通过 MCP 搭建 AI 驱动对战。",
+          "recommendation": "Hy3D 3.6+Blender MCP 生成 AAA 级角色并接入 Unity 战斗",
+          "analysis": "这条展示的是“生成式资产 → DCC → 引擎”的完整管线已经跑通，且每个环节都能由 agent 驱动。对 3D 团队而言，建模/绑定/动画的外包结构会被压缩，留下的是审美把控与工程整合能力。"
+        }
+      ]
+    }
+  ],
+  "daily_summary": "**AI 智能体开始通关完整 3A**\nLumine 2 以“像素输入、键鼠输出”的实时闭环，23.7 小时通关《赛博朋克2077》，并完成《漫威蜘蛛侠2》《往日之影》等作品——游戏正在成为通用 agent 的标准测试场。\n\n**Steam 生态的结构性位移**\nSteamOS 成为游戏用途最主流的 Linux，Steam Frame 份额一个月跳到 8.8%；另一边 Valve 审核积压持续发酵，《Food Devils》导演卖房发工资、工作室负债超 8 万美元。\n\n**新游两端：《OUTLIER》与 KRAFTON 的 12 人战术竞技**\n后室躲猫猫《OUTLIER》靠“憋着不能犯傻”的规则拿下 6392 赞；KRAFTON 新作《Project ZETA》用 3 人×4 队重做战术竞技，今日起限时试玩。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
