@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-04",
+  "meta": {
+    "raw_count": 297,
+    "filtered_count": 225,
+    "selected_count": 12,
+    "crawl_time": "2026-12-04 09:40"
+  },
+  "lede": "GTA 6 上线一周挤爆同行，COD 在 PS 的日活腰斩 56%；11 月 Steam 破万款新作却有 83% 峰值不足 10 人，Valve 取消明年 2 月新品节；TGA 前夕 Witcher 4 与 FromSoftware 机甲魂新作双双预热。",
+  "editors_pick": [
+    {
+      "section_id": "ai",
+      "item_index": 1,
+      "hook": "用 Claude 4 天做出的浏览器游戏，750k 次游玩、每天约 €120 收入"
+    },
+    {
+      "section_id": "indie",
+      "item_index": 0,
+      "hook": "Pickmos：32 人开放世界怪物收集生存，3 只 Pico 同场作战——386 万浏览"
+    }
+  ],
+  "digest": [
+    {
+      "id": "ai",
+      "text": "陈成拆解 AI 编程工作流：按场景混用多模型，用 herdr core 驱动 agent、只在决策点接管\n用 Claude 4 天做出的浏览器游戏，750k 次游玩、每天约 €120 收入\n零经验开发者用 AI 一年做 12 款游戏，单月 20 万游玩后转全职独立"
+    },
+    {
+      "id": "industry",
+      "text": "11 月 Steam 破万款新作 83% 峰值不足 10 人，Valve 取消明年 2 月新品节\nGTA 6 上线一周挤爆同行：COD 的 PS 日活腰斩 56%，全平台游戏日活 -38%\nTGA 倒计时：Witcher 4 放新内容，FromSoftware 据报公布机甲魂新作 Ghostlights\nXbox 终结同款游戏重复成就刷分，同步简化发布与送审流程"
+    },
+    {
+      "id": "indie",
+      "text": "Pickmos：32 人开放世界怪物收集生存，3 只 Pico 同场作战——386 万浏览\n鸣潮开发商 Kuro Games 首款多人动作游戏 Burn Nor Blaze 公布，突/盾/辅三人分工\n影之刃零发售后 S-Game 已投入新玩法内容，Steam 累计约 15.6 万评测"
+    },
+    {
+      "id": "tools",
+      "text": "Phaser 4：40.9k 星开源 2D 引擎，345KB 打包、自带 Claude Code/Codex skills\nUnity Spark 封闭测试：浏览器里描述即生成游戏，可邀好友共创——另设 50 万美元独立开发者资助"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI科技热点",
+      "title_en": "AI & TECH",
+      "color": "#a78bfa",
+      "items": [
+        {
+          "idx": "AI科技热点 01",
+          "source": "原创观点 · AI 工作流",
+          "tags": [
+            "AI Agent",
+            "工作流",
+            "模型选型"
+          ],
+          "title": "陈成：我如何与 Agent 协作——按场景混用模型，用 herdr core 驱动任务",
+          "en_title": "How I Work with Agents",
+          "full_text": "How I work with Agents\n\n纯手写一篇，讲讲当下我的 AI 编程和工作方法。\n\n模型和 agent 我基本啥都会用一些。模型用的比较多的是 opus 5.5、gemini 4 neon、qwen 4 和 dsf，以及 gpt 6.2 sol，出于速度和成本考虑，不同场景用不同的模型。code agent 也是，模型在哪就用啥，qodercli、claude code、codex 和 agy，完全不挑。\n\n不挑 code agent 的原因在于，目前已经相对比较少直接用 tui。按现在模型的能力和并发的任务数，大部分任务都不太需要关心过程，只要关心结果和中间需要人做决策的部分。所以中间态的文本、调用了啥工具、做了啥思考，都已经不那么重要。\n\nADE 工具我用的 Herdr app，但也很少直接开 Herdr app 查看，而是通过 herdr core 来驱动任务，慢是慢点，但比较稳。然后只在需要时才上 Herdr app 看一眼，或者在需要人为接管时，上 Herdr app 来接管。",
+          "author": "陈成",
+          "date": "2026-12-03",
+          "likes": 108,
+          "views": 8846,
+          "link": "https://x.com/chenchengpro/status/2128469422981750916",
+          "media": null,
+          "summary": "陈成自述当下的 AI 编程方法：按速度/成本混用 opus 5.5、gemini 4 neon、qwen 4、gpt 6.2 等模型，code agent 不挑工具（qodercli/claude code/codex/agy）；已较少直接看 TUI 过程，只关心结果与需要人决策的环节，用 Herdr app 的 herdr core 驱动任务、必要时再人工接管。",
+          "analysis": "对从业者的启示：AI 编程的瓶颈正从“选哪个模型/工具”转向“任务编排与结果验收”。把过程交给 agent、只在决策点介入，才是个体产能放大的关键；对单一模型/工具的绑定价值在下降。",
+          "recommendation": "陈成拆解 AI 编程工作流：按场景混用多模型，用 herdr core 驱动 agent、只在决策点接管",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 02",
+          "source": "独立开发 · AI 变现",
+          "tags": [
+            "Claude",
+            "浏览器游戏",
+            "独立开发"
+          ],
+          "title": "用 Claude 4 天做浏览器游戏：75 万次游玩、日入约 €120",
+          "en_title": "I built a browser game with Claude in 4 days. it now has 750k plays and makes ~€120 a day.",
+          "full_text": "I built a browser game with Claude in 4 days.\nit now has 750k plays and makes ~€120 a day.\n\nmy first 2 games made €100 combined. this is what I did differently, step by step https://t.co/VtzoPxjbL2",
+          "author": "Thomas Tschinkel",
+          "date": "2026-12-03",
+          "likes": 585,
+          "views": 54612,
+          "link": "https://x.com/Tschinkel_/status/2128384940475875800",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYmK0Z8W0AAwHX-.jpg"
+          },
+          "summary": "开发者 Thomas Tschinkel 称用 Claude 4 天做出的一款浏览器游戏已获约 75 万次游玩、日收入约 120 欧元；而他前两款游戏合计仅赚 100 欧元，他把差异归结为方法与流程。",
+          "analysis": "浏览器/网页小游戏正在成为 AI 编程最快的变现试验田：开发周期短、无版号与上架门槛、可快速用数据验证。关键不在“能不能做出来”，而在选题与迭代效率。",
+          "recommendation": "用 Claude 4 天做出的浏览器游戏，750k 次游玩、每天约 €120 收入",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 03",
+          "source": "行业观察 · AI 独立开发",
+          "tags": [
+            "AI 游戏",
+            "独立开发",
+            "浏览器游戏"
+          ],
+          "title": "前零经验开发者用 AI 一年做 12 款游戏，单月 20 万游玩后转全职独立",
+          "en_title": "1년 전까지 단 하나의 게임도 출시해 본 적 없던 사람이 AI를 줍고 1년 만에 게임 12개를 쓟아내더니 이번 달에만 20만 플레이를 찍고 전업 인디 개발자를 선언했습니다",
+          "full_text": "1년 전까지 단 하나의 게임도 출시해 본 적 없던 사람이 AI를 줍고 1년 만에 게임 12개를 쓟아내더니 이번 달에만 20만 플레이를 찍고 전업 인디 개발자를 선언했습니다\n\n완벽한 대작 하나를 몇 년씩 깎는 대신 AI로 B급 감성의 브라우저 게임을 빠르게 찍어 시장에 던지고 데이터로 반응 온 게임만 끝까지 밀어붙였기 때문입니다\n\n미국 인디 개발자 Nate(@_offmylawn)가 12월 1일 회사 계약을 끝내고 전업 독립을 선언하며 1년 치 성적표를 전부 공개했습니다\n\n파트너와 브라우저 탭에서 바닥부터 짤 첫 난투 게임 'Fister'를 Steam에 올렸더니 56,600명이 플레이했고 다음 날 재방문율 39%를 기록하며 4,000달러 이상 수익을 냈습니다",
+          "author": "AI Days",
+          "date": "2026-12-03",
+          "likes": 82,
+          "views": 9461,
+          "link": "https://x.com/s21walker/status/2128352758894154083",
+          "media": null,
+          "summary": "韩国账号 AI Days 梳理美国独立开发者 Nate（@_offmylawn）的案例：此前零游戏经验，用 AI 一年发布 12 款以上浏览器游戏，本月一个月就拿下约 20 万次游玩，并于 12 月 1 日宣布全职独立；首作 Fister 上线 Steam 有 5.66 万人游玩、次日留存 39%、收入 4000 美元以上。",
+          "analysis": "这是“AI + 小而快”打法的样本：不赌单款 3A，而是快速产出 B 级质感浏览器游戏、用数据筛出有反应的作品再加码。对独立团队的含义是试错成本被大幅压低，但同质化竞争也会更激烈。",
+          "recommendation": "零经验开发者用 AI 一年做 12 款游戏，单月 20 万游玩后转全职独立",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "游戏行业动态",
+      "title_en": "INDUSTRY",
+      "color": "#D7263D",
+      "items": [
+        {
+          "idx": "游戏行业 01",
+          "source": "行业观察 · Steam 生态",
+          "tags": [
+            "Steam",
+            "独立游戏",
+            "Vibe Coding"
+          ],
+          "title": "11 月 Steam 上架 5253 款新游，Valve 取消明年 2 月新品节：产能已超过审核速度",
+          "en_title": "Steam 单月上架 5253 款新游戏，每 8 分钟一款；Valve 取消明年 2 月新品节",
+          "full_text": "2026 年 11 月 Steam 单月上架 5253 款新游戏，相当于每 8 分钟就有一款新游戏发售。\n\nValve 前天刚被迫取消了明年 2 月的 Steam 新品节，看来 Vibe Coding 写游戏的速度，已经正式超过人工审核的速度了。。。。。\n https://t.co/Ve3dy4EkeZ",
+          "author": "Leo",
+          "date": "2026-12-03",
+          "likes": 21,
+          "views": 1948,
+          "link": "https://x.com/leo114119/status/2128284076989960602",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYjMyEcXwAAco2N.jpg"
+          },
+          "summary": "Leo 称 2026 年 11 月 Steam 单月上架约 5253 款新游戏，平均每 8 分钟一款；Valve 因审核积压取消了 2027 年 2 月的 Steam 新品节。另据 Alinea Analytics 统计，11 月 Steam 全部上架（含 demo/DLC）达 11,127 款，其中 83% 峰值同时在线不足 10 人；Valve 预计全年上架将达约 8 万款（2025 年约 4.7 万）。",
+          "analysis": "供给端被 Vibe Coding 彻底打开后，“被看见”比“做出来”更难。对发行与平台而言，筛选与曝光机制需重构；对开发者而言，首发窗口和差异化选题的决定性作用被进一步放大。",
+          "recommendation": "11 月 Steam 破万款新作 83% 峰值不足 10 人，Valve 取消明年 2 月新品节",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业 02",
+          "source": "市场分析 · 主机生态",
+          "tags": [
+            "GTA 6",
+            "Call of Duty",
+            "市场数据"
+          ],
+          "title": "GTA 6 上线一周挤爆同行：COD 的 PS 日活 -56%，全平台游戏日活 -38%",
+          "en_title": "Call Of Duty Lost 56 Percent Of PlayStation Players Due To GTA 6 Launch, Analyst Claims",
+          "full_text": "Call Of Duty Lost 56 Percent Of PlayStation Players Due To GTA 6 Launch, Analyst Claims https://t.co/PEgq2FCtUR https://t.co/wLqVpAUL9R",
+          "author": "TheGamer",
+          "date": "2026-12-03",
+          "likes": 2,
+          "views": 550,
+          "link": "https://x.com/thegamerwebsite/status/2128444205814997055",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYnAudlXwAAQBWO.jpg"
+          },
+          "summary": "Sensor Tower 估算，在 GTA 6 于 11 月 19 日发售后的 11 月 19—29 日，Call of Duty HQ 的日活在 PS 下滑 56%、Xbox 下滑 48%；Battlefield 6 下滑 57%，射击类整体 -43%，Cyberpunk 2077 的 PS 日活 -63%；PS 全平台其他游戏日活 -38%、Xbox -25%。同时 Circana 称 GTA 6 已是美国 2026 年实体游戏销量年冠，并超越《王国之泪》成为 2023 年以来最大实体首发。",
+          "analysis": "GTA 6 展示了头部 3A 对整条主机生态的“虹吸”能力——连 COD 这种月活巨兽都被腰斩。发行排期上的“躲 GTA”成为理性选择；而 Roblox、街机等轻量品类反而更抗冲击，说明玩家时间被大制作吸走时，低门槛娱乐更具韧性。",
+          "recommendation": "GTA 6 上线一周挤爆同行：COD 的 PS 日活腰斩 56%，全平台游戏日活 -38%",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业 03",
+          "source": "行业动态 · 展会前瞻",
+          "tags": [
+            "The Game Awards",
+            "Witcher 4",
+            "FromSoftware"
+          ],
+          "title": "TGA 倒计时：Witcher 4 确认放新内容，爆料 FromSoftware 将公布机甲魂新作",
+          "en_title": "The Witcher 4 Officially Set for Big Reveal at The Game Awards",
+          "full_text": "The Witcher 4 Officially Set for Big Reveal at The Game Awards https://t.co/HPJ0jIdKG2 https://t.co/hO6GVsGxkd",
+          "author": "Polygon",
+          "date": "2026-12-03",
+          "likes": 22,
+          "views": 3766,
+          "link": "https://x.com/Polygon/status/2128509607920234743",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYn8NYiWsAAJF_F.jpg"
+          },
+          "summary": "CDPR 确认 Witcher 4 将在 12 月 10 日的 The Game Awards 上放出新内容（游戏定档 2028 年，本届入围最受期待游戏）；据 TheGamer 引中文爆料人“龙崎棒棒糖”，FromSoftware 还将在 TGA 公布由《装甲核心 6》导演山村优主导的新 IP《Ghostlights》，被形容为“机甲 + 魂like”，Boss 规模超越以往作品。",
+          "analysis": "TGA 正从颁奖礼变成年度最大的“预告片战场”：厂商把重磅首曝集中到此，意味着年底到明年的产品节奏和市场预期都将被这一场重新锚定。对从业者，值得留意“魂like + 机甲”这类融合品类的抬头。",
+          "recommendation": "TGA 倒计时：Witcher 4 放新内容，FromSoftware 据报公布机甲魂新作 Ghostlights",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业 04",
+          "source": "平台政策 · 生态治理",
+          "tags": [
+            "Xbox",
+            "成就系统",
+            "平台政策"
+          ],
+          "title": "Xbox 终结同款游戏重复成就刷分，同步简化发布与送审流程",
+          "en_title": "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore",
+          "full_text": "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore\n\nhttps://t.co/x6awEGuGrv https://t.co/XPoElUoXO4",
+          "author": "Eurogamer",
+          "date": "2026-12-03",
+          "likes": 10,
+          "views": 3423,
+          "link": "https://x.com/eurogamer/status/2128457416484516210",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYnLsZIaEAAb4qF.jpg"
+          },
+          "summary": "微软宣布一系列 Xbox 平台改进（简化发布、与评测者/社区共享访问等开发者向功能），并明确将终结“成就堆叠”：同一款游戏跨多平台重复上架只能算一个 SKU、一套成就。Xbox CTO Scott Van Vliet 称“成就记录应当有意义”。这与索尼近期收紧 PS Store 低质“奖杯游戏”的政策方向一致。",
+          "analysis": "平台在供给爆炸后开始“清淤”：一边降低合规发布摩擦，一边打击靠多套成就刷分的低质多 SKU。对开发者的信号是，靠换皮/多平台重复上架套利的空间在收窄，产品本身必须提供差异化体验。",
+          "recommendation": "Xbox 终结同款游戏重复成就刷分，同步简化发布与送审流程",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "indie",
+      "title": "新游推文",
+      "title_en": "INDIE GAMES",
+      "color": "#E8B04B",
+      "items": [
+        {
+          "idx": "新游推文 01",
+          "source": "新游曝光 · 开放世界生存",
+          "tags": [
+            "开放世界",
+            "怪物收集",
+            "多人合作"
+          ],
+          "title": "Pickmos：PocketGame 开发的 32 人开放世界怪物收集生存，曾被指像宝可梦/帕鲁",
+          "en_title": "『ポケモン』『パルワ』に似すぎと言われたオープンワールドサバイバル『Pickmos / ピックモス』、\"差別化\"アピールの新映像発表",
+          "full_text": "『ポケモン』『パルワ』に似すぎと言われたオープンワールドサバイバル『Pickmos / ピックモス』、“差別化”アピールの新映像発表。「2種類の進化」「3体同時バトル」お披露目、“超ドデカボス”も出る https://t.co/fdkdNzQcKv\n\n最大32人マルチ対応、出会えるピコは100種類以上 https://t.co/2bMC3MgPhc",
+          "author": "AUTOMATON（オートマトン）",
+          "date": "2026-12-03",
+          "likes": 5005,
+          "views": 3860038,
+          "link": "https://x.com/AUTOMATONJapan/status/2128347280591974484",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYmUCPKa4AEBArJ.jpg"
+          },
+          "summary": "发行商 NETWORKGO 为 PocketGame 开发的《Pickmos（ピックモス）》放出新预告：舞台为无缝开放世界“キジ大陸”，以卡片捕捉 100 多种“皮可/Piko”，支持最多 32 人联机，涵盖战斗、探索、建造、农业；战斗最多同时召唤 3 只 Piko 指挥作战，部分 Piko 可在“武装进化”与“生物进化”两条路线中二选一，另有巨型世界 Boss。该作 2026 年 3 月以《PickMon》公布后被指与宝可梦、幻兽帕鲁过于相似，4 月改名并一度关停 Steam 页面，现以“差异化”重新包装。",
+          "recommendation": "Pickmos：32 人开放世界怪物收集生存，3 只 Pico 同场作战——386 万浏览",
+          "game_ref": "Pickmos",
+          "featured": true,
+          "enrichment": {
+            "game_name": "Pickmos（ピックモス）",
+            "genre": "开放世界 / 怪物收集 / 生存建造 / 多人合作",
+            "developer": "PocketGame（开发）· NETWORKGO（发行）",
+            "platforms": [
+              "PC（Steam）",
+              "PS",
+              "Xbox",
+              "Switch（未来）"
+            ],
+            "price": "未公布",
+            "release_date": null,
+            "steam_rating": "暂未发售",
+            "steam_url": "https://store.steampowered.com/app/4358270/Pickmos_%E3%83%94%E3%83%83%E3%82%AF%E3%83%A2%E3%82%B9/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358270/9defa9e5a8004d0301f891224f3a7b2d6665a391/header_schinese.jpg?t=1796269464",
+            "youtube_video": null,
+            "description": "【核心玩法】《Pickmos》是一款把“怪物收集 + 开放世界生存建造”缝合在一起的作品。玩家在无缝的“キジ大陸”上用卡片捕捉 100 多种“皮可/Piko”，带着它们战斗、探索、采集、建造与务农，同时推进剧情揭开大陆之谜。差异化点有二：战斗最多可同时召唤并指挥 3 只 Piko，按属性与技能组合打集火；部分 Piko 可在“武装进化”（装备重火力）与“生物进化”（全面重塑外形与能力）两条路线中二选一。世界中的巨型 Boss 需借助地形掩体与 3 只 Piko 的连携击破。\n\n【美术与操作】日式卡通渲染搭配鲜艳的怪物设计，支持第一/第三人称实时切换，兼顾射击瞄准与探索视角；骑乘 Piko、Piko 参与农活等细节强化了“伙伴感”。\n\n【对标定位】明显对标《宝可梦》《幻兽帕鲁》的收集养成基本盘，但用“3 只同场 + 双进化 + 32 人联机”做差异。该作 2026 年 3 月以《PickMon》公布后被指与两者过于相似，4 月改名并一度关停 Steam 页面，发行商称已“调整以确保无争议体验”，本次预告即主打差异化。\n\n【优势】32 人联机开放世界生存的规模在同类里少见；3 只 Piko 同场指挥带来更强的战棋式连携深度；双进化路线提供养成分叉。\n【不足】题材与美术仍难完全摆脱“像宝可梦/帕鲁”的第一印象；发售日、定价与实机稳定性尚未公布；改名前后的舆论包袱需要时间消解。\n\n【综合】若能把“3 只同场 + 双进化”的深度做扎实，并借 32 人联机做出社交传播点，有望在“宝可梦-like”红海里切出位置；但目前仍处预告阶段，需观察实机与上线表现。",
+            "why_notable": "在被指抄袭宝可梦/帕鲁后改名重塑，以“3 只 Pico 同场 + 双进化路线”强化差异，32 人联机开放世界生存赛道竞争加剧"
+          }
+        },
+        {
+          "idx": "新游推文 02",
+          "source": "新游曝光 · 多人动作",
+          "tags": [
+            "多人动作",
+            "幻想工业",
+            "Kuro Games"
+          ],
+          "title": "Burn Nor Blaze：鸣潮开发商 Kuro Games 首款多人动作游戏",
+          "en_title": "Wuthering Waves dev announces multiplayer action game Burn Nor Blaze",
+          "full_text": "Wuthering Waves devs announced Burn Nor Blaze, a stylish multiplayer action game!\n\nhttps://t.co/LsgfeX7CdL \n\nSet in a fantasy industrial world, Burn Nor Blaze pits fast-paced combat to multiplayer action with each character and encounter built around teamwork~ https://t.co/4oJ2BtYljU",
+          "author": "Niche Gamer",
+          "date": "2026-12-03",
+          "likes": 159,
+          "views": 4625,
+          "link": "https://x.com/nichegamer/status/2128329136888336507",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2128329076897173505/pu/img/eCaWiJ8x72y5kz5z.jpg",
+            "video_url": "https://x.com/nichegamer/status/2128329136888336507/video/1"
+          },
+          "summary": "《鸣潮》开发商 Kuro Games 公布首款自研多人动作游戏《Burn Nor Blaze》：玩家在充满张力的幻想工业世界中扮演拥有“Ignis”能力的角色，可化身不同“Ignitus”进行立体化战斗；多人部分按 Assault（突击）/Aegis（守护）/Support（支援）三角色分工设计，强调围攻、打断、治疗与团队连携。发售日与平台未定。",
+          "recommendation": "鸣潮开发商 Kuro Games 首款多人动作游戏 Burn Nor Blaze 公布，突/盾/辅三人分工",
+          "game_ref": "Burn Nor Blaze",
+          "featured": false,
+          "enrichment": {
+            "game_name": "Burn Nor Blaze",
+            "genre": "多人动作 / 幻想工业",
+            "developer": "Kuro Games（库洛游戏）",
+            "platforms": [
+              "未公布"
+            ],
+            "price": "未公布",
+            "release_date": null,
+            "steam_rating": "未上线",
+            "steam_url": null,
+            "header_image": null,
+            "youtube_video": null,
+            "description": "【核心玩法】《Burn Nor Blaze》是《鸣潮》开发商 Kuro Games 首款自研多人动作游戏。玩家在“魔法与机械交织”的幻想工业世界中行动，可化身不同的“Ignitus”，每位角色拥有独立的动作套组、技能连招、快速追击与强力大招，主打高冲击力与立体化战斗（可把战斗带入空中）。\n\n【多人分工】多人部分按 Assault（突击）/ Aegis（守护）/ Support（支援）三角色定位设计，强调围攻、打断、治疗与团队连携，角色不止负责输出，而是与战斗环境互动形成配合；首批实机演示展示了抓取敌人、打断攻击、治疗队友与团队连携技。\n\n【美术与世界观】动画风角色搭配风格化写实渲染，场景从雪原、废土工厂到华丽主城与爆炸战场，概念预告片交代了主角、赐予 Ignitus 力量的神明等设定。\n\n【对标定位】从《鸣潮》的开放世界动作转向“多人合作动作/刷宝”方向，角色分工与连携的设计思路接近团队副本型动作游戏。\n\n【优势】Kuro 在动作手感与角色演出上有积累；三角色分工 + 立体战斗 + 团队连携的组合有辨识度；幻想工业美术差异化明显。\n【不足】发售日与平台均未公布，实机信息有限；“多人动作 + 角色分工”赛道已有强势竞品，需靠手感与长线运营取胜。\n\n【综合】这是 Kuro 从单机向多人服务型产品延伸的关键一作，若能把动作深度与团队配合做扎实，有望承接《鸣潮》的用户基础，但目前仍属早期公布。",
+            "why_notable": "鸣潮之后转向多人动作，用角色分工 + 立体战斗切入合作刷宝赛道"
+          }
+        },
+        {
+          "idx": "新游推文 03",
+          "source": "新游动态 · 动作武侠",
+          "tags": [
+            "动作",
+            "武侠",
+            "S-Game"
+          ],
+          "title": "影之刃零：发售后 S-Game 已在开发新玩法内容",
+          "en_title": "After a successful launch, new gameplay content is already in underway at S-Game Studio for Phantom Blade Zero",
+          "full_text": "After a successful launch, new gameplay content is already in underway at S-Game Studio for Phantom Blade Zero 👏 https://t.co/MlT8MR9O9R",
+          "author": "GameSpot",
+          "date": "2026-12-03",
+          "likes": 65,
+          "views": 10248,
+          "link": "https://x.com/GameSpot/status/2128498517135998990",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYnyHu2XYAAyJnX.jpg"
+          },
+          "summary": "GameSpot 报道，虚幻 5 打造的暗黑武侠动作游戏《影之刃零》（Phantom Blade Zero，S-Game/灵游坊）发售取得成功后，工作室已着手开发新的玩法内容。Steam 页面显示其 2026 年 10 月 28 日发售、定价 ¥268，目前累计约 15.6 万条评测。",
+          "recommendation": "影之刃零发售后 S-Game 已投入新玩法内容，Steam 累计约 15.6 万评测",
+          "game_ref": "Phantom Blade Zero",
+          "featured": false,
+          "enrichment": {
+            "game_name": "Phantom Blade Zero（影之刃零）",
+            "genre": "动作 / 角色扮演 / 暗黑武侠",
+            "developer": "S-Game Studio（灵游坊）",
+            "platforms": [
+              "PC（Steam）",
+              "PS5"
+            ],
+            "price": "¥268",
+            "release_date": "已发售 · 2026年10月28日",
+            "steam_rating": "约 15.6 万条评测",
+            "steam_url": "https://store.steampowered.com/app/4115450/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/40b2044606b59e0cdd9fb89738895fea8a22067c/header_schinese.jpg?t=1793261976",
+            "youtube_video": null,
+            "description": "【核心玩法】《影之刃零（Phantom Blade Zero）》是灵游坊（S-Game）用虚幻 5 打造的暗黑武侠动作冒险游戏。玩家化身心脏遭受重创、仅余六十六天寿命的剑客，在刀光剑影与腥风血雨中逃亡，并追查笼罩整个武林的惊天阴谋；以高速、硬派的近战连招与 Boss 战为核心，强调“以命寻心、以身证道”的叙事基调。\n\n【美术与氛围】写实向暗黑武侠美术，刀剑、血迹与冷色调场景营造出肃杀气质，配合电影化运镜与凌厉的打击反馈。\n\n【市场表现】Steam 页面显示 2026 年 10 月 28 日发售、定价 ¥268，累计约 15.6 万条评测，发售后取得不错的市场与口碑表现；GameSpot 报道工作室已在开发新的玩法内容。\n\n【优势】国产武侠动作在动作手感与演出上达到国际水准；题材辨识度高；发售后即转入长线内容更新，利于维持热度。\n【不足】暗黑硬核动作门槛较高，受众相对垂直；长线内容能否持续供给仍需观察。\n\n【综合】作为国产暗黑武侠动作的代表作，它在发售后迅速转向内容运营，显示团队对长线化的决心；对关注“中国 3A 动作”的读者是重要观察样本。",
+            "why_notable": "国产暗黑武侠动作在 Steam 站稳后转向长线内容运营"
+          }
+        },
+        {
+          "idx": "新游参考 01",
+          "source": "新游曝光 · FPS",
+          "tags": [
+            "FPS",
+            "射击",
+            "独立"
+          ],
+          "title": "Tavar：像《迈阿密热线》的第一人称射击，可穿墙击杀",
+          "en_title": "This game is like Hotline Miami, but it's FPS, and you can shoot through walls!",
+          "full_text": "This game is like Hotline Miami, but it's FPS, and you can shoot through walls!\n\nName is Tavar https://t.co/GlwPHnobgJ",
+          "author": "IndieGamesLib",
+          "date": "2026-12-03",
+          "likes": 59,
+          "views": 2132,
+          "link": "https://x.com/IndieGamesLib/status/2128423970349125740",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128423328956182528/img/XiSMcpbNPgNivYob.jpg",
+            "video_url": "https://x.com/IndieGamesLib/status/2128423970349125740/video/1"
+          },
+          "summary": "IndieGamesLibrary 推荐《Tavar》：一款类似《迈阿密热线》的第一人称射击游戏，特色是子弹可以穿墙命中敌人，主打高速、硬派的清场节奏。",
+          "recommendation": "Tavar：像《迈阿密热线》的第一人称射击，子弹能穿墙击杀",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 02",
+          "source": "新游曝光 · 魂like",
+          "tags": [
+            "魂like",
+            "动作",
+            "Steam"
+          ],
+          "title": "ASTERCORD：FuRyu 的魂类新作，两天冲上 1 万 Steam 愿望单",
+          "en_title": "FuRyu soulslike game ASTERCORD tops 10,000 Steam wishlists in two days",
+          "full_text": "FuRyu soulslike game ASTERCORD tops 10,000 Steam wishlists in two days: https://t.co/5lSOPcSPYe https://t.co/r7ZQiooG7x",
+          "author": "Niche Gamer",
+          "date": "2026-12-03",
+          "likes": 15,
+          "views": 836,
+          "link": "https://x.com/nichegamer/status/2128515127024501080",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYoBOnIXAAAmfko.jpg"
+          },
+          "summary": "Niche Gamer 报道，FuRyu 的魂类动作新作《ASTERCORD》上线两天 Steam 愿望单突破 1 万，显示中小体量魂like仍有可观的预约热度。",
+          "recommendation": "ASTERCORD：FuRyu 魂类新作，两天拿下 1 万 Steam 愿望单",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 03",
+          "source": "新游曝光 · 末日生存",
+          "tags": [
+            "末日生存",
+            "程序生成",
+            "MMORPG"
+          ],
+          "title": "亡灵合众国：单人开发的末日生存网页 MMORPG，地图全程序化随机",
+          "en_title": "亡灵合众国",
+          "full_text": "卧槽，刚刷到 @apekshik 做的末日生存题材 MMORPG 的新游戏《亡灵合众国》，已经开发完了，网页版的哟，听他说准备上线。\n\n一个人进废弃商店搜刮的压迫感挺足，地图全是程序化随机生成的，每家店的布局、血迹和烧毁痕迹都不一样，推门前根本不知道里面藏着啥。\n\n但还没发售，大家能否推荐几款同类型的末日搜刮游戏呀 https://t.co/IDQ61o1s2C",
+          "author": "左海",
+          "date": "2026-12-02",
+          "likes": 116,
+          "views": 5149,
+          "link": "https://x.com/zuohai/status/2128277012439793910",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127794616468426752/img/4AuxK0P4Bp5JjPzm.jpg",
+            "video_url": "https://x.com/zuohai/status/2128277012439793910/video/1"
+          },
+          "summary": "左海介绍 @apekshik 开发的末日生存题材网页 MMORPG《亡灵合众国》：已开发完成、准备上线，地图全程序化随机生成，每家商店的布局、血迹与烧毁痕迹都不同，进店搜刮的压迫感是卖点。",
+          "recommendation": "亡灵合众国：单人开发的末日生存网页 MMO，地图全程序化随机",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 04",
+          "source": "新游曝光 · 手绘动画",
+          "tags": [
+            "手绘动画",
+            "动作",
+            "独立"
+          ],
+          "title": "Last Ditch Effort：一幕 232 帧全手绘，三个角色同场演出",
+          "en_title": "232 hand-drawn frames across all three characters in this scene.",
+          "full_text": "232 hand-drawn frames across all three characters in this scene. https://t.co/QnUnf6bExT",
+          "author": "Last Ditch Effort - Wishlist on Steam!",
+          "date": "2026-12-03",
+          "likes": 4875,
+          "views": 127234,
+          "link": "https://x.com/MoonwellGames/status/2128286540899946700",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2128286522365382656/pu/img/1PrSakWwmNL7XChL.jpg",
+            "video_url": "https://x.com/MoonwellGames/status/2128286540899946700/video/1"
+          },
+          "summary": "Moonwell Games 展示《Last Ditch Effort》中一个场景的动画工作量：三个角色合计 232 帧全手绘，强调 2D 手绘动作游戏在帧数上的投入与演出质感。",
+          "recommendation": "Last Ditch Effort：一幕三角色共 232 帧全手绘的动作演出",
+          "unselected": true
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "开发工具",
+      "title_en": "DEV TOOLS",
+      "color": "#60a5fa",
+      "items": [
+        {
+          "idx": "开发工具 01",
+          "source": "开发工具 · 开源引擎",
+          "tags": [
+            "Phaser",
+            "开源",
+            "AI 编程"
+          ],
+          "title": "Phaser 4：40.9k 星开源 2D 引擎，打包 345KB、单次渲染 100 万精灵，官方自带 Claude Code/Codex skills",
+          "en_title": "Phaser 4.2.1",
+          "full_text": "直接封神！\n\n40.9k Star 的开源 2D 游戏引擎进化到 Phaser 4，打包才 345 KB，能单次渲染 100 万精灵\n\n用全新 Phaser v4.2.1，浏览器秒开热重载，官方还自带整套 `skills/` 喂给 Claude Code / Codex\n\n想让 AI 1 分钟搭好 Phaser 4 环境并写出第一款带光影和爆炸粒子的小游戏？把这段话复制给 Claude Code / Codex：\n\n「请阅读 GitHub 仓库 https://t.co/lhaGO90BUz 的 README 与 skills/ 目录说明……用 Vite + TypeScript 帮我创建一个带 2D 实时光照（setLighting）、Bloom 发光弹幕、爆炸粒子特效和键盘移动射击的极简可玩 Demo」",
+          "author": "宋宋",
+          "date": "2026-12-03",
+          "likes": 196,
+          "views": 9910,
+          "link": "https://x.com/songsong/status/2128294268460728326",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128293910858575872/img/FRo0GH9-2iu4fXL4.jpg",
+            "video_url": "https://x.com/songsong/status/2128294268460728326/video/1"
+          },
+          "summary": "宋宋介绍 Phaser 4（v4.2.1）：这款 40.9k 星的开源 2D 游戏引擎打包仅约 345KB，官方称单次可渲染 100 万个精灵；浏览器秒开热重载，且仓库自带整套 `skills/` 可直接喂给 Claude Code / Codex，降低 AI 辅助开发 2D 游戏的门槛。",
+          "analysis": "引擎主动为 AI 编码工具提供“技能包”，是 2026 年工具链的新标配——把框架知识结构化喂给 agent，比让模型从零猜 API 更可靠。对独立团队，这等于把“从环境到可玩 demo”的启动成本压到接近零。",
+          "recommendation": "Phaser 4：40.9k 星开源 2D 引擎，345KB 打包、自带 Claude Code/Codex skills",
+          "featured": true
+        },
+        {
+          "idx": "开发工具 02",
+          "source": "开发工具 · AI 游戏创作",
+          "tags": [
+            "Unity",
+            "AI Agent",
+            "云端创作"
+          ],
+          "title": "Unity Spark 进入封闭测试：浏览器里用 AI 描述即生成游戏，可邀好友共创",
+          "en_title": "Unity Spark is a way to make the game you've always wanted to play and it's now in closed beta",
+          "full_text": "Unity Spark is a way to make the game you've always wanted to play and it's now in closed beta ✨\n\nDescribe your game, build with artist-created assets, iterate to make it better, and invite a friend to co-create - all right in your browser. https://t.co/cZC8FVpHXq",
+          "author": "Unity for Games",
+          "date": "2026-12-03",
+          "likes": 84,
+          "views": 5940,
+          "link": "https://x.com/unitygames/status/2128485504312136051",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2128485238170955776/pu/img/6kIP82NKJxfY_6pe.jpg",
+            "video_url": "https://x.com/unitygames/status/2128485504312136051/video/1"
+          },
+          "summary": "Unity 宣布云端 AI 创作工具 Unity Spark 进入封闭测试：用户在浏览器里描述想要的游戏，用艺术家创作的资产搭建、迭代，并可邀请好友共同创作；参与者反馈它能自动调用 Tripo 生成 3D 模型、设计玩法并自测发布。另据 Unity 官方转述，Unity 将向独立开发者提供 50 万美元资助。",
+          "analysis": "引擎大厂把“从想法到可玩”的链路搬到云端并交给 agent，直接冲击“会用引擎”这一门槛。对从业者，竞争焦点转向玩法设计、资产质量与社区分发；对平台，则是把创作者留在自家资产/运行时生态里的关键一役。",
+          "recommendation": "Unity Spark 封闭测试：浏览器里描述即生成游戏，可邀好友共创——另设 50 万美元独立开发者资助",
+          "featured": true
+        }
+      ]
+    }
+  ],
+  "daily_summary": "**GTA 6 的虹吸效应全面显现**\n上线首周 GTA 6 不仅成为美国 2026 年实体销冠（超越《王国之泪》成为 2023 年以来最大实体首发），Sensor Tower 还称其让 COD 在 PS 的日活下滑 56%、全平台其他游戏日活下滑 38%。\n\n**Steam 生态被 Vibe Coding 撑爆**\n11 月 Steam 上架 11,127 款新作（含 demo/DLC），83% 峰值不足 10 人同时在线；Valve 已取消 2027 年 2 月 Steam Next Fest，itch.io 立刻接盘办节但明确拒绝 AI slop。\n\n**TGA 进入倒计时**\n12 月 10 日的 TGA 上，CDPR 确认 Witcher 4 将放出新内容，爆料称 FromSoftware 还会公布机甲魂新作 Ghostlights。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
