@@ -1168,21 +1168,21 @@
    "id": "itch",
    "title": "itch.io 热游",
    "title_en": "ITCH.IO TRENDING",
-   "caption": "itch.io featured 官方热度排序 · 数值为评分(评分人数) · 数据来源 itch-monitor 每日快照（2026-12-04 数据，当日榜待 09:50 同步）",
-   "source_date": "2026-12-04",
-   "source_fetched_at": "2026-12-04T01:50:28Z",
+   "caption": "itch.io featured 官方热度排序 · 数值为评分(评分人数) · 数据来源 itch-monitor 每日快照",
+   "source_date": "2026-12-05",
+   "source_fetched_at": "2026-12-05T01:50:09Z",
    "items": [
     {
      "name": "The Wormchelor: A Dating Show for Worms",
      "sub": "Romance 5 wormchelors in this worm dating show simulator!",
      "thumb": "https://img.itch.zone/aW1nLzMyOTMzODkxLnBuZw==/315x250%23c/tGriCV.png",
-     "metric": "★5·43人",
+     "metric": "★4.9·61人",
      "link": "https://meiri.itch.io/the-wormchelor",
-     "fresh": true,
+     "fresh": false,
      "author": "Meiri",
      "genre": "Visual Novel",
      "price": "免费",
-     "rating_count": 43,
+     "rating_count": 61,
      "comments_total": 0,
      "platforms": "Windows/Linux/macOS/Android",
      "tags": [
@@ -1190,20 +1190,20 @@
       "cute",
       "dating-sim"
      ],
-     "mech": "按约会秀轮次与虫嘉宾互动、积累好感并淘汰，选择导向多结局",
-     "why": "把约会综艺的淘汰叙事套进荒诞虫恋，低成本验证非人/酷儿恋爱模拟的节目化包装"
+     "mech": "每轮与不同虫嘉宾约会并经营好感，选择决定关系走向并解锁多结局。",
+     "why": "把真人秀淘汰叙事塞进恋爱模拟，荒诞题材测试短篇多结局约会结构，是节目式恋爱玩法的早期信号。"
     },
     {
      "name": "Doki Doki Literature Club!",
      "sub": "Will you write the way into her heart?",
      "thumb": "https://img.itch.zone/aW1hZ2UvMTA2NTk5LzU4NjAxMi5naWY=/315x250%23c/ZFe38m.gif",
-     "metric": "★4.8·6693人",
+     "metric": "★4.8·6696人",
      "link": "https://teamsalvato.itch.io/ddlc",
      "fresh": false,
      "author": "Team SalvatoVerified Account",
      "genre": "Visual Novel",
      "price": "免费",
-     "rating_count": 6693,
+     "rating_count": 6696,
      "comments_total": 0,
      "platforms": "Windows/Linux/macOS",
      "tags": [
@@ -1211,8 +1211,44 @@
       "cute",
       "horror"
      ],
-     "mech": "写诗选词影响角色好感，借存档、重启等元操作触发异常剧情与分支",
-     "why": "用甜系视觉小说外壳包裹存档级元恐怖，预示叙事游戏把系统本身当惊吓源"
+     "mech": "写诗选择角色倾向推进日常，随后游戏篡改存档、界面与分支，迫使玩家直面元叙事规则。",
+     "why": "用视觉小说伪装成恋爱日常，靠篡改界面和存档打破第四墙，证明元叙事可以是核心玩法而非噱头。"
+    },
+    {
+     "name": "Escaped Chasm",
+     "sub": "​A small little RPGmaker game about a lonely girl with a connection to another world that she sees in her dreams.",
+     "thumb": "https://img.itch.zone/aW1nLzE4OTE4MDcucG5n/315x250%23c/8k3cTs.png",
+     "metric": "★4.6·1668人",
+     "link": "https://tuyoki.itch.io/escaped-chasm",
+     "fresh": false,
+     "author": "temmieVerified Account",
+     "genre": "Role Playing",
+     "price": "免费",
+     "rating_count": 1668,
+     "comments_total": 0,
+     "platforms": "Windows/macOS",
+     "tags": [],
+     "mech": "扮演孤独女孩在现实房间与梦中异界切换，靠环境互动和氛围事件推进，无传统战斗。",
+     "why": "短篇RPGMaker用梦境异界与低战斗探索承载情绪，显示氛围叙事实验更易形成作者辨识度。"
+    },
+    {
+     "name": "Dweller's Empty Path",
+     "sub": "A small RPGMaker game exploring the life of a lost being from another planet.",
+     "thumb": "https://img.itch.zone/aW1nLzMxNjcxODMucG5n/315x250%23c/AJvd%2Bq.png",
+     "metric": "★4.8·1038人",
+     "link": "https://tuyoki.itch.io/dwellers-empty-path",
+     "fresh": false,
+     "author": "temmieVerified Account",
+     "genre": "Role Playing",
+     "price": "免费",
+     "rating_count": 1038,
+     "comments_total": 0,
+     "platforms": "Windows/macOS",
+     "tags": [
+      "rpgmaker"
+     ],
+     "mech": "可随时返回床上结束当前夜并重试入睡，以短途探索和交谈选择构成非线性小循环。",
+     "why": "把回床睡觉设为随时可用的主动退出，让玩家自控短篇节奏，是可被借鉴的开放式结束条件实验。"
     },
     {
      "name": "Mindustry",
@@ -1232,46 +1268,29 @@
       "multiplayer",
       "sandbox"
      ],
-     "mech": "铺传送带建供应链为炮塔供弹，边扩产边布防抵御波次，形成采集制造防御循环",
-     "why": "工厂自动化与塔防双循环耦合，让产线效率直接变成防御火力，是品类融合信号"
+     "mech": "铺传送带搭建采矿、冶炼到弹药产线，用实时产出喂炮塔抵御波次并扩张基地。",
+     "why": "把工厂供应链直接做成塔防弹药来源，资源布局即时影响火力，预示自动化与塔防深度耦合。"
     },
     {
-     "name": "Escaped Chasm",
-     "sub": "​A small little RPGmaker game about a lonely girl with a connection to another world that she sees in her dreams.",
-     "thumb": "https://img.itch.zone/aW1nLzE4OTE4MDcucG5n/315x250%23c/8k3cTs.png",
-     "metric": "★4.6·1668人",
-     "link": "https://tuyoki.itch.io/escaped-chasm",
+     "name": "Juice Galaxy (formerly Juice World)",
+     "sub": "Floppy ragdoll rpg sandbox with physics-based combat",
+     "thumb": "https://img.itch.zone/aW1nLzEzNDIzMDA4LnBuZw==/315x250%23c/RdYM64.png",
+     "metric": "★4.8·1156人",
+     "link": "https://fishlicka.itch.io/juice-galaxy",
      "fresh": false,
-     "author": "temmieVerified Account",
+     "author": "fishlicka",
      "genre": "Role Playing",
-     "price": "免费",
-     "rating_count": 1668,
+     "price": "$5",
+     "rating_count": 1156,
      "comments_total": 0,
-     "platforms": "Windows/macOS",
-     "tags": [],
-     "mech": "在现实房间与梦境异界间切换探索，轻互动触发碎片化叙事和不安氛围",
-     "why": "以RPGMaker短篇承载梦境异界与情绪恐怖，观察个人作者用低成本工具做作者性叙事"
-    },
-    {
-     "name": "Night of the Nun... aka Nun Massacre",
-     "sub": "Say your PRAYERS!...  a VHS era, low poly slasher (ps1 style survival horror)",
-     "thumb": "https://img.itch.zone/aW1nLzE1NTkzMzguZ2lm/315x250%23c/WYJC7%2B.gif",
-     "metric": "★4.7·369人",
-     "link": "https://puppetcombo.itch.io/nun-massacre",
-     "fresh": false,
-     "author": "Puppet Combo",
-     "genre": "Survival",
-     "price": "$4.95",
-     "rating_count": 369,
-     "comments_total": 0,
-     "platforms": "Windows/macOS",
+     "platforms": "Windows/Linux/macOS",
      "tags": [
-      "survival",
-      "creepy",
-      "horror"
+      "3d",
+      "action-rpg",
+      "atmospheric"
      ],
-     "mech": "第一人称躲藏逃跑，避开修女追猎并找出口，靠声响与路线管理制造压力",
-     "why": "PS1低多边形与VHS质感强化追猎恐怖，证明复古视听本身可成为生存恐怖卖点"
+     "mech": "操控软体布娃娃飞行、挥武器砸击并喝果汁成长，物理碰撞同时承担移动与战斗。",
+     "why": "以布娃娃物理驱动移动与战斗，把不可控身体变成探索乐趣，指向物理闹剧式ARPG方向。"
     },
     {
      "name": "Tiny Logic",
@@ -1282,7 +1301,7 @@
      "fresh": false,
      "author": "Mazell",
      "genre": "Simulation",
-     "price": "$4.99",
+     "price": "$9.99",
      "rating_count": 30,
      "comments_total": 0,
      "platforms": "Windows/Linux/macOS",
@@ -1291,60 +1310,41 @@
       "circuits",
       "computer"
      ],
-     "mech": "从电池LED逐级搭晶体管、逻辑门到CPU，电路真实模拟并运行自写程序",
-     "why": "把真实电路模拟包装��超长工程目标，展示硬核学习游戏也能靠荒诞里程碑驱动"
+     "mech": "从电池和LED起步连线晶体管，搭建逻辑门直至CPU，逐层验证并运行真实程序。",
+     "why": "从晶体管逐级搭出能运行程序的计算机，把硬件工程变成可玩进程，抬高系统模拟的教育娱乐上限。"
     },
     {
-     "name": "Dweller's Empty Path",
-     "sub": "A small RPGMaker game exploring the life of a lost being from another planet.",
-     "thumb": "https://img.itch.zone/aW1nLzMxNjcxODMucG5n/315x250%23c/AJvd%2Bq.png",
-     "metric": "★4.8·1038人",
-     "link": "https://tuyoki.itch.io/dwellers-empty-path",
+     "name": "Night of the Nun... aka Nun Massacre",
+     "sub": "Say your PRAYERS!...  a VHS era, low poly slasher (ps1 style survival horror)",
+     "thumb": "https://img.itch.zone/aW1nLzE1NTkzMzguZ2lm/315x250%23c/WYJC7%2B.gif",
+     "metric": "★4.7·370人",
+     "link": "https://puppetcombo.itch.io/nun-massacre",
      "fresh": false,
-     "author": "temmieVerified Account",
-     "genre": "Role Playing",
-     "price": "免费",
-     "rating_count": 1038,
+     "author": "Puppet Combo",
+     "genre": "Survival",
+     "price": "$4.95",
+     "rating_count": 370,
      "comments_total": 0,
      "platforms": "Windows/macOS",
      "tags": [
-      "rpgmaker"
+      "survival",
+      "creepy",
+      "horror"
      ],
-     "mech": "散步探索触发对话与事件，玩家可随时回家睡觉收束流程，退出点塑造体验",
-     "why": "把“随时回床结束游戏”设为叙事选择，短篇实验用退出时机表达角色心理"
-    },
-    {
-     "name": "Sprout Valley",
-     "sub": "A simple casual game about harvesting and gathering resources",
-     "thumb": "https://img.itch.zone/aW1nLzEzNDY1NTU1LnBuZw==/315x250%23c/BR1ErW.png",
-     "metric": "★4.7·326人",
-     "link": "https://zefrost.itch.io/sprout-valley",
-     "fresh": false,
-     "author": "ZeFrost",
-     "genre": "Simulation",
-     "price": "$2.99",
-     "rating_count": 326,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS/Android",
-     "tags": [
-      "2d",
-      "cute",
-      "farming"
-     ],
-     "mech": "种植收获、地图采集资源，完成居民事件升级岛屿，循环扩张生产与装饰",
-     "why": "低压农场加猫咪主角的舒适模拟，适合观察itch休闲品类如何用轻叙事降低入门门槛"
+     "mech": "在寄宿学校与树林中躲避修女追杀，靠藏匿、逃跑和有限资源管理求生。",
+     "why": "PS1低模与VHS质感加固定路线追杀，低成本风格化恐怖仍能制造强压迫，复古生存恐怖值得关注。"
     },
     {
      "name": "ULTRAKILL Prelude",
      "sub": "A fast-paced ultraviolent old school FPS with Character Action influences.",
      "thumb": "https://img.itch.zone/aW1nLzI0NDUwMjAucG5n/315x250%23c/7%2BI8cQ.png",
-     "metric": "★4.9·1355人",
+     "metric": "★4.9·1357人",
      "link": "https://hakita.itch.io/ultrakill-prelude",
      "fresh": false,
      "author": "Hakita",
      "genre": "Action",
      "price": "免费",
-     "rating_count": 1355,
+     "rating_count": 1357,
      "comments_total": 0,
      "platforms": "Windows/Linux",
      "tags": [
@@ -1352,20 +1352,20 @@
       "fast-paced",
       "first-person"
      ],
-     "mech": "以移动、冲刺和多武器切换连续击杀，靠吸血维持资源并维持高评价。",
-     "why": "预示复古FPS与角色动作融合，用风格评级驱动高速连杀，影响后续血源射击设计。"
+     "mech": "以血为资源，靠高速位移、近战回血和武器切换维持连杀节奏。",
+     "why": "把角色动作的连招评级塞进复古FPS，预示高速移动射击与近战资源循环回潮。"
     },
     {
      "name": "Moss Moss",
      "sub": "Moss the world and find secrets (PICO-8).",
      "thumb": "https://img.itch.zone/aW1nLzI2MTExNDM4LmdpZg==/315x250%23c/aAQoz7.gif",
-     "metric": "★4.9·1700人",
+     "metric": "★4.9·1708人",
      "link": "https://noelcody.itch.io/moss-moss",
      "fresh": false,
      "author": "Noel Cody",
      "genre": "Platformer",
      "price": "免费",
-     "rating_count": 1700,
+     "rating_count": 1708,
      "comments_total": 0,
      "platforms": "",
      "tags": [
@@ -1373,37 +1373,20 @@
       "atmospheric",
       "exploration"
      ],
-     "mech": "跳跃/冲刺移动，让苔藓覆盖场景作为探索标记，借变化找隐藏秘密。",
-     "why": "把苔藓蔓延做成探索进度与秘密提示，示范PICO-8受限下的银河城信息压缩。"
-    },
-    {
-     "name": "Juice Galaxy (formerly Juice World)",
-     "sub": "Floppy ragdoll rpg sandbox with physics-based combat",
-     "thumb": "https://img.itch.zone/aW1nLzEzNDIzMDA4LnBuZw==/315x250%23c/RdYM64.png",
-     "metric": "",
-     "link": "https://fishlicka.itch.io/juice-galaxy",
-     "fresh": false,
-     "author": "fishlicka",
-     "genre": "Role Playing",
-     "price": "$5",
-     "rating_count": 0,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [],
-     "mech": "",
-     "why": ""
+     "mech": "跳跃与冲刺探索短小地图，铺苔改变场景以发现隐藏路径。",
+     "why": "在PICO-8限制下做类银河城探索，证明轻量原型可验证门锁与秘密反馈。"
     },
     {
      "name": "Behind the Broadcast: The Director's Cut",
      "sub": "What happens when an insecure screenwriter meets highly admired city's famous director?",
      "thumb": "https://img.itch.zone/aW1nLzI4NDk3Mzg1LnBuZw==/315x250%23c/p25G8n.png",
-     "metric": "★4.6·143人",
+     "metric": "★4.6·144人",
      "link": "https://eliscz.itch.io/behind-the-broadcast",
      "fresh": false,
      "author": "ElisCZ",
      "genre": "Visual Novel",
      "price": "免费",
-     "rating_count": 143,
+     "rating_count": 144,
      "comments_total": 0,
      "platforms": "Windows/Linux/macOS/Android",
      "tags": [
@@ -1411,20 +1394,20 @@
       "cute",
       "dating-sim"
      ],
-     "mech": "通过对话选项管理角色好感与关系走向，解锁不同浪漫分支和片场事件。",
-     "why": "同人AU视觉小说用前传和导演剪辑版做IP试水，显示粉丝叙事低成本原型化趋势。"
+     "mech": "通过剧本创作对话选择推进与导演关系，分支影响事业和恋情。",
+     "why": "把恋爱VN放进影视职场关系里，靠创作处境推进情感，细分叙事有信号价值。"
     },
     {
      "name": "Friday Night Funkin'",
      "sub": "The coolest rhythm game",
      "thumb": "https://img.itch.zone/aW1nLzQ1MjMxODcuZ2lm/315x250%23c/wGMbNL.gif",
-     "metric": "★4.7·12523人",
+     "metric": "★4.7·12524人",
      "link": "https://ninja-muffin24.itch.io/funkin",
      "fresh": false,
      "author": "ninjamuffin99Verified Account",
      "genre": "Rhythm",
      "price": "免费",
-     "rating_count": 12523,
+     "rating_count": 12524,
      "comments_total": 0,
      "platforms": "Windows/Linux/macOS",
      "tags": [
@@ -1432,8 +1415,46 @@
       "2d",
       "no-ai"
      ],
-     "mech": "跟随音乐按方向键匹配音符，与对手轮流对唱，失误掉血、连击取胜。",
-     "why": "把节奏对打与角色叙事、模组生态结合，预示UGC驱动的音乐游戏爆发。"
+     "mech": "跟箭头节拍按键与对手轮流对唱，命中表现决定攻防和剧情推进。",
+     "why": "把音游判定包装成对唱攻防，角色冲突驱动曲目，利于短平快社区传播。"
+    },
+    {
+     "name": "Sprout Valley",
+     "sub": "A simple casual game about harvesting and gathering resources",
+     "thumb": "https://img.itch.zone/aW1nLzEzNDY1NTU1LnBuZw==/315x250%23c/BR1ErW.png",
+     "metric": "",
+     "link": "https://zefrost.itch.io/sprout-valley",
+     "fresh": false,
+     "author": "ZeFrost",
+     "genre": "Simulation",
+     "price": "$2.99",
+     "rating_count": 0,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS/Android",
+     "tags": [],
+     "mech": "",
+     "why": ""
+    },
+    {
+     "name": "Dragonsweeper",
+     "sub": "A roguelike minesweeper adventure",
+     "thumb": "https://img.itch.zone/aW1nLzE5MzgwNzUyLnBuZw==/315x250%23c/tDlKwM.png",
+     "metric": "★4.9·2244人",
+     "link": "https://danielben.itch.io/dragonsweeper",
+     "fresh": false,
+     "author": "Daniel Benmergui",
+     "genre": "Puzzle",
+     "price": "免费",
+     "rating_count": 2244,
+     "comments_total": 0,
+     "platforms": "",
+     "tags": [
+      "minesweeper",
+      "roguelike",
+      "no-ai"
+     ],
+     "mech": "读图鉴推断安全格，以扫雷式开格、升级和路线选择逐���推进。",
+     "why": "用怪物图鉴替代数字猜雷，把扫雷推理改造成可成长的肉鸽风险决策。"
     },
     {
      "name": "Solitomb",
@@ -1453,170 +1474,8 @@
       "deck-building",
       "dungeon-crawler"
      ],
-     "mech": "把怪物牌按规则叠放成连锁，利用位置与组合清怪并推进地牢。",
-     "why": "把纸牌接龙式叠牌规则嫁接到肉鸽地牢，探索空间排序即战斗的轻量策略。"
-    },
-    {
-     "name": "Grim Fandango Remastered",
-     "sub": "Meet Manny Calavera, travel agent at the Department of Death.",
-     "thumb": "https://img.itch.zone/aW1hZ2UvNjMwNjAvNjUwOTczLnBuZw==/315x250%23c/VeDtpE.png",
-     "metric": "★4.9·46人",
-     "link": "https://doublefine.itch.io/grim-fandango-remastered",
-     "fresh": false,
-     "author": "Double Fine ProductionsVerified Account",
-     "genre": "Adventure",
-     "price": "$14.99",
-     "rating_count": 46,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "3d",
-      "point-and-click"
-     ],
-     "mech": "切换场景、收集组合道具并与亡灵NPC对话，靠对话树和物品链解谜。",
-     "why": "固定镜头3D点选冒险的叙事密度与道具谜题仍是品类参考，重制版显示经典玩法可再发行。"
-    },
-    {
-     "name": "Psychonauts",
-     "sub": "A Psychic Odyssey Through the Minds of Misfits, Monsters, and Madmen.",
-     "thumb": "https://img.itch.zone/aW1hZ2UvNjMwNTUvNjUxMDA4LnBuZw==/315x250%23c/Qafm7G.png",
-     "metric": "★4.8·61人",
-     "link": "https://doublefine.itch.io/psychonauts",
-     "fresh": false,
-     "author": "Double Fine ProductionsVerified Account",
-     "genre": "Platformer",
-     "price": "$9.99",
-     "rating_count": 61,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "action-adventure"
-     ],
-     "mech": "用念力、浮空等超能力解谜与战斗，收集道具解锁脑内新区域。",
-     "why": "将心理世界主题化为关卡机制，示范叙事、能力解锁与平台探索的深度绑定。"
-    },
-    {
-     "name": "WitchWay",
-     "sub": "A cute adventure full of puzzles!",
-     "thumb": "https://img.itch.zone/aW1nLzE4NjIyMDUuZ2lm/315x250%23c/t5ZSBd.gif",
-     "metric": "★4.6·545人",
-     "link": "https://gleeson.itch.io/witchway",
-     "fresh": false,
-     "author": "gleesonVerified Account",
-     "genre": "Platformer",
-     "price": "$8",
-     "rating_count": 545,
-     "comments_total": 0,
-     "platforms": "Windows",
-     "tags": [
-      "cute",
-      "difficult",
-      "metroidvania"
-     ],
-     "mech": "围绕找回魔杖获得能力，组合跳跃与法术解谜，救兔子并走出水井。",
-     "why": "短流程银河城把能力解锁压缩为密集谜题，适合观察小团队如何做门槛教学。"
-    },
-    {
-     "name": "Dragonsweeper",
-     "sub": "A roguelike minesweeper adventure",
-     "thumb": "https://img.itch.zone/aW1nLzE5MzgwNzUyLnBuZw==/315x250%23c/tDlKwM.png",
-     "metric": "★4.9·2243人",
-     "link": "https://danielben.itch.io/dragonsweeper",
-     "fresh": false,
-     "author": "Daniel Benmergui",
-     "genre": "Puzzle",
-     "price": "免费",
-     "rating_count": 2243,
-     "comments_total": 0,
-     "platforms": "",
-     "tags": [
-      "minesweeper",
-      "roguelike",
-      "no-ai"
-     ],
-     "mech": "以扫雷数字为线索查怪物图鉴，判断危险格并规划探索路线。",
-     "why": "把扫雷推理与肉鸽冒险缝合，提示解谜品类向可重复、信息驱动冒险演化。"
-    },
-    {
-     "name": "Brütal Legend",
-     "sub": "Brütal Legend is an action-adventure that marries visceral action combat with open-world freedom.",
-     "thumb": "https://img.itch.zone/aW1hZ2UvNjMwNTgvNjQ1Nzc1LnBuZw==/315x250%23c/Pg2D5v.png",
-     "metric": "★4.7·247人",
-     "link": "https://doublefine.itch.io/brutal-legend",
-     "fresh": false,
-     "author": "Double Fine ProductionsVerified Account",
-     "genre": "Action",
-     "price": "$14.99",
-     "rating_count": 247,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "music",
-      "real-time-strategy"
-     ],
-     "mech": "第三人称近战与驾驶探索，战斗时转入摇滚军团实时指挥。",
-     "why": "用重金属叙事包装开放世界动作与RTS军团战，跨类型控制切换是早期混合品类样本。"
-    },
-    {
-     "name": "Death Crown — itch.io edition",
-     "sub": "Death Crown is a minimalistic RTS in 1bit style, where you will be Death sheself.",
-     "thumb": "https://img.itch.zone/aW1nLzI0MzUwMDMuZ2lm/315x250%23c/BesWyX.gif",
-     "metric": "★4.5·53人",
-     "link": "https://co5monaut.itch.io/death-crown",
-     "fresh": false,
-     "author": "CO5MONAUT",
-     "genre": "Strategy",
-     "price": "$9.99",
-     "rating_count": 53,
-     "comments_total": 0,
-     "platforms": "Windows",
-     "tags": [
-      "1-bit",
-      "atmospheric",
-      "gamepad"
-     ],
-     "mech": "以极简基地和兵线推演代替微操，实时调度亡灵军团拆防线。",
-     "why": "把RTS压成1bit极简读图与兵线决策，指向轻量化、低操作门槛RTS。"
-    },
-    {
-     "name": "Celeste",
-     "sub": "Brave hundreds of hand-crafted challenges as you help Madeline survive her journey to the top of Celeste Mountain!",
-     "thumb": "https://img.itch.zone/aW1hZ2UvMjE2OTk2LzEwMjQyNTUucG5n/315x250%23c/BFXDdz.png",
-     "metric": "★4.9·2712人",
-     "link": "https://maddymakesgamesinc.itch.io/celeste",
-     "fresh": false,
-     "author": "Maddy Makes GamesVerified Account",
-     "genre": "Platformer",
-     "price": "$19.99",
-     "rating_count": 2712,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "celeste",
-      "fna",
-      "miniboss"
-     ],
-     "mech": "在单屏手工关卡中反复试错通关，解锁B面高难变体并推进叙事。",
-     "why": "把高难平台拆成即死即重试的单屏房间，叙事与难度同步，影响硬核平台设计。"
-    },
-    {
-     "name": "Helltaker",
-     "sub": "Sharply dressed demon girls.",
-     "thumb": "https://img.itch.zone/aW1nLzU5MTQxMTQucG5n/315x250%23c/Ku%2FqBv.png",
-     "metric": "★4.8·1147人",
-     "link": "https://vanripper.itch.io/helltaker",
-     "fresh": false,
-     "author": "vanripper",
-     "genre": "Puzzle",
-     "price": "免费",
-     "rating_count": 1147,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "sharply-dressed-demon-girls"
-     ],
-     "mech": "在短关卡中规划移动与推箱，救出恶魔女孩并编入队伍。",
-     "why": "用短关卡、角色收集和可跳过解谜降低门槛，靠角色魅力驱动传播。"
+     "mech": "将怪物牌按接龙规则堆叠，制造连锁消除并管理地牢探索资源。",
+     "why": "把纸牌接龙的空间排序与地牢肉鸽结合，用怪物牌连锁提示卡牌玩法新方向。"
     },
     {
      "name": "Fears to Fathom - Home Alone",
@@ -1636,29 +1495,108 @@
       "atmospheric",
       "creepy"
      ],
-     "mech": "扮演独自在家的少年，在有限互动中识别异常并撑过夜晚。",
-     "why": "用幸存者口述包装日常家庭入侵恐怖，短篇单元剧利于低成本连载。"
+     "mech": "在独居夜晚完成日常互动并察觉异常，靠躲藏与逃生选择决定存活。",
+     "why": "短篇幸存者叙事加日常家庭入侵，用生活细节制造可验证恐怖，适合分集原型。"
     },
     {
-     "name": "Batty Zabella",
-     "sub": "A horror point-and-click game made with 30% nostalgia, and 70% sass.",
-     "thumb": "https://img.itch.zone/aW1nLzEwMzI0OTAyLmpwZw==/315x250%23c/GOUNny.jpg",
-     "metric": "★4.6·87人",
-     "link": "https://icecoldblood.itch.io/batty-zabella",
+     "name": "Celeste",
+     "sub": "Brave hundreds of hand-crafted challenges as you help Madeline survive her journey to the top of Celeste Mountain!",
+     "thumb": "https://img.itch.zone/aW1hZ2UvMjE2OTk2LzEwMjQyNTUucG5n/315x250%23c/BFXDdz.png",
+     "metric": "★4.9·2712人",
+     "link": "https://maddymakesgamesinc.itch.io/celeste",
      "fresh": false,
-     "author": "Ice.Cold.Blood",
-     "genre": "Adventure",
-     "price": "$6.66",
-     "rating_count": 87,
+     "author": "Maddy Makes GamesVerified Account",
+     "genre": "Platformer",
+     "price": "$19.99",
+     "rating_count": 2712,
      "comments_total": 0,
-     "platforms": "",
+     "platforms": "Windows/Linux/macOS",
      "tags": [
-      "batty",
-      "comedy",
-      "gameboy"
+      "celeste",
+      "fna",
+      "miniboss"
      ],
-     "mech": "在复古点选界面中切换物品与地图，解谜驱鬼并救家人。",
-     "why": "把Game Boy机能限制当美学，用点击冒险加恐怖喜剧塑造角色IP。"
+     "mech": "冲刺、攀爬与房间即时重置构成试错循环，B面延伸高阶路线。",
+     "why": "把高难度房间挑战与心理叙事绑定，证明硬核平台跳跃也能承载情感主题。"
+    },
+    {
+     "name": "Psychonauts",
+     "sub": "A Psychic Odyssey Through the Minds of Misfits, Monsters, and Madmen.",
+     "thumb": "https://img.itch.zone/aW1hZ2UvNjMwNTUvNjUxMDA4LnBuZw==/315x250%23c/Qafm7G.png",
+     "metric": "★4.8·61人",
+     "link": "https://doublefine.itch.io/psychonauts",
+     "fresh": false,
+     "author": "Double Fine ProductionsVerified Account",
+     "genre": "Platformer",
+     "price": "$9.99",
+     "rating_count": 61,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [
+      "action-adventure"
+     ],
+     "mech": "用念力等超能力解谜战斗，进入不同角色脑内关卡，以平台跳跃和收集推进。",
+     "why": "把角色内心做成可玩关卡，心理叙事与平台动作融合，是心理空间关卡化的早期样本。"
+    },
+    {
+     "name": "Helltaker",
+     "sub": "Sharply dressed demon girls.",
+     "thumb": "https://img.itch.zone/aW1nLzU5MTQxMTQucG5n/315x250%23c/Ku%2FqBv.png",
+     "metric": "★4.8·1147人",
+     "link": "https://vanripper.itch.io/helltaker",
+     "fresh": false,
+     "author": "vanripper",
+     "genre": "Puzzle",
+     "price": "免费",
+     "rating_count": 1147,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [
+      "sharply-dressed-demon-girls"
+     ],
+     "mech": "网格推箱限步解谜，把石块推到指定格；通关解锁角色对话，可跳过谜题。",
+     "why": "将高难度推箱子与角色收集奖励绑定，允许跳过降低门槛，预示短机制加强角色驱动传播。"
+    },
+    {
+     "name": "Grim Fandango Remastered",
+     "sub": "Meet Manny Calavera, travel agent at the Department of Death.",
+     "thumb": "https://img.itch.zone/aW1hZ2UvNjMwNjAvNjUwOTczLnBuZw==/315x250%23c/VeDtpE.png",
+     "metric": "★4.9·46人",
+     "link": "https://doublefine.itch.io/grim-fandango-remastered",
+     "fresh": false,
+     "author": "Double Fine ProductionsVerified Account",
+     "genre": "Adventure",
+     "price": "$14.99",
+     "rating_count": 46,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [
+      "3d",
+      "point-and-click"
+     ],
+     "mech": "在场景点选调查、对话套取信息，组合道具解开官僚流程谜题，按四年章节推进。",
+     "why": "把死后官僚体系做成冒险谜题网络，证明叙事驱动解谜可承载复杂世界观。"
+    },
+    {
+     "name": "Burn the Midnight Oil",
+     "sub": "A supernatural neon-noir romance game about monsters, love, and other horrors.",
+     "thumb": "https://img.itch.zone/aW1nLzIxNTk4NjU1LnBuZw==/315x250%23c/a1ilVu.png",
+     "metric": "★4.8·473人",
+     "link": "https://teamfoxglove.itch.io/burn-the-midnight-oil",
+     "fresh": false,
+     "author": "Foxglove Games",
+     "genre": "Visual Novel",
+     "price": "免费",
+     "rating_count": 473,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [
+      "amare",
+      "dating-sim",
+      "detective"
+     ],
+     "mech": "读案卷与对话选调查选项，在恋爱对象间做信任或诱惑抉择，线索与关系值解锁分支。",
+     "why": "把恋爱养成与侦探调查并置，用双主角和怪物身份让关系选择影响案件叙事。"
     },
     {
      "name": "A Dance of Fire and Ice",
@@ -1678,134 +1616,29 @@
       "adofai",
       "arcade"
      ],
-     "mech": "按节奏点击切换双星绕行方向，沿蜿蜒轨道保持平衡不脱轨。",
-     "why": "单键双星轨道把节奏判定转成路径角度约束，催生编辑器与社区谱面生态。"
+     "mech": "单键控制双星绕转，按音乐节拍点击让它们沿蜿蜒轨道不脱轨，失误即断连。",
+     "why": "单键双星轨道把节奏判定转成空间路径读谱，是低操作��槛、高读谱深度的信号。"
     },
     {
-     "name": "Hypnospace Outlaw",
-     "sub": "Alternate reality internet simulator set in 1999!",
-     "thumb": "https://img.itch.zone/aW1nLzE5MzE4NzUucG5n/315x250%23c/TMuazr.png",
-     "metric": "★4.9·211人",
-     "link": "https://jay-tholen.itch.io/hypnospace-outlaw",
-     "fresh": false,
-     "author": "Jay TholenVerified Account",
-     "genre": "",
-     "price": "$19.99",
-     "rating_count": 211,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "2d",
-      "alternate-history",
-      "hacking"
-     ],
-     "mech": "在仿1999系统中浏览网页、举报违规，并用站内线索推进剧情。",
-     "why": "用伪OS与伪互联网承载审核叙事，预示界面即玩法、网络考古式叙事。"
-    },
-    {
-     "name": "Macbat 64",
-     "sub": "Macbat 64 is a 3D Platformer and 4:3 loveletter to the late 90s.",
-     "thumb": "https://img.itch.zone/aW1hZ2UvMjk4NzIvMjQ2MzI4LmdpZg==/315x250%23c/X%2F0QT0.gif",
-     "metric": "★4.5·215人",
-     "link": "https://siactro.itch.io/macbat64",
-     "fresh": false,
-     "author": "Siactro",
-     "genre": "Platformer",
-     "price": "$1.99",
-     "rating_count": 215,
-     "comments_total": 0,
-     "platforms": "Windows",
-     "tags": [
-      "3d",
-      "3d-platformer",
-      "3dplatformer"
-     ],
-     "mech": "在低多边形3D关卡里跳跃收集、解谜，通关后解锁额外奖励关。",
-     "why": "以4:3低多边形复刻N64平台手感，体现复古3D平台在独立圈的再流行。"
-    },
-    {
-     "name": "Burn the Midnight Oil",
-     "sub": "A supernatural neon-noir romance game about monsters, love, and other horrors.",
-     "thumb": "https://img.itch.zone/aW1nLzIxNTk4NjU1LnBuZw==/315x250%23c/a1ilVu.png",
-     "metric": "★4.8·472人",
-     "link": "https://teamfoxglove.itch.io/burn-the-midnight-oil",
-     "fresh": false,
-     "author": "Foxglove Games",
-     "genre": "Visual Novel",
-     "price": "免费",
-     "rating_count": 472,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "amare",
-      "dating-sim",
-      "detective"
-     ],
-     "mech": "扮演吸血鬼侦探或地狱犬警探查案，在对话选择中调查谋杀并平衡恋爱与暗面。",
-     "why": "把恋爱选择嵌入超自然刑侦，让亲密关系与案件真相互为线索。"
-    },
-    {
-     "name": "Prerolled",
-     "sub": "Make crazy money selling silly dice in your cozy shop!!",
-     "thumb": "https://img.itch.zone/aW1nLzMxOTkzNjkwLnBuZw==/315x250%23c/Omx1qa.png",
-     "metric": "★4.8·751人",
-     "link": "https://red-sauce.itch.io/prerolled",
-     "fresh": false,
-     "author": "Jack | Red Sauce Games",
-     "genre": "Strategy",
-     "price": "$11.99",
-     "rating_count": 751,
-     "comments_total": 0,
-     "platforms": "Windows/Linux",
-     "tags": [
-      "casual",
-      "combos",
-      "cozy"
-     ],
-     "mech": "把骰子放入盒中按相邻面触发组合，贴纸改面、升级提价卖货付租。",
-     "why": "骰面邻接组合把DBG从牌序扩展到盒内布局，并叠加经营议价。"
-    },
-    {
-     "name": "Paper Lily - Chapter 1",
-     "sub": "A slightly larger unconventional horror RPG in which there is always another way!",
-     "thumb": "https://img.itch.zone/aW1nLzE0ODAwNzU4LnBuZw==/315x250%23c/WjK12q.png",
-     "metric": "★4.9·1152人",
-     "link": "https://leef6010.itch.io/paper-lily-chapter-1",
-     "fresh": false,
-     "author": "Leef 6010Verified Account",
-     "genre": "Role Playing",
-     "price": "免费",
-     "rating_count": 1152,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "2d",
-      "anime",
-      "cute"
-     ],
-     "mech": "在RPGMaker式场景中组合道具与场景互动，为每个谜题寻找替代解法。",
-     "why": "把多解设计从对话推进到谜题层，预示恐怖RPG用系统自由替代单线惊吓。"
-    },
-    {
-     "name": "SYNTAXIA",
-     "sub": "A cozy horror game about bending reality.",
-     "thumb": "https://img.itch.zone/aW1nLzI4MjExOTA0LmdpZg==/315x250%23c/%2BZUoeN.gif",
-     "metric": "★4.7·284人",
-     "link": "https://spelkollektivet.itch.io/syntaxia",
-     "fresh": false,
-     "author": "Spelkollektivet",
+     "name": "Swordbird Song: The Iron Owl Tower",
+     "sub": "Follow the Bird Hero entering the lair of the Iron Owls in this short Action RPG game for Gameboy.",
+     "thumb": "https://img.itch.zone/aW1nLzE2MzgxNjcxLnBuZw==/315x250%23c/ezmhtw.png",
+     "metric": "★4.5·111人",
+     "link": "https://freinicke.itch.io/swordbird",
+     "fresh": true,
+     "author": "freinicke",
      "genre": "Adventure",
      "price": "免费",
-     "rating_count": 284,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
+     "rating_count": 111,
+     "comments_total": 99,
+     "platforms": "",
      "tags": [
-      "interactive-fiction",
-      "atmospheric",
-      "cozy"
+      "2d",
+      "action-rpg",
+      "gameboy"
      ],
-     "mech": "在笔记本电脑中改写描述现实的词句，用新文本改变场景与谜题条件。",
-     "why": "把文本编辑变成世界规则修改器，预示语言/写作即玩法的解谜方向。"
+     "mech": "俯视角探索岛屿，挥剑战斗与解锁路径，进入铁猫头鹰塔逐层击败Boss。",
+     "why": "用GB Studio在Game Boy限制内做短篇塞尔达式ARPG，展现复古工具化与小体量高完成度趋势。"
     },
     {
      "name": "an average day at the cat cafe",
@@ -1825,121 +1658,82 @@
       "cats",
       "characters"
      ],
-     "mech": "按顾客订单调配饮品并递送，随天数推进触发夜间异常事件与结局。",
-     "why": "用咖啡店日常服务承载异常顾客与轻恐怖，显示cozy与怪谈混合的短篇实验。"
+     "mech": "按顾客订单调配饮品并服务，天数推进解锁奇怪来客；维持营业到夜晚触发异常事件。",
+     "why": "温馨咖啡店经营叠加夜间怪异顾客，用日常循环制造轻恐怖反差，预示cozy加异常混合类型。"
     },
     {
-     "name": "Dank Tomb",
-     "sub": "Solve puzzles in dimly lit corridors and uncover the story of an ancient king gone mad.",
-     "thumb": "https://img.itch.zone/aW1hZ2UvMTQwOTY3Lzc0NjIyOS5naWY=/315x250%23c/l9fexM.gif",
-     "metric": "★4.7·325人",
-     "link": "https://krajzeg.itch.io/dank-tomb",
+     "name": "SYNTAXIA",
+     "sub": "A cozy horror game about bending reality.",
+     "thumb": "https://img.itch.zone/aW1nLzI4MjExOTA0LmdpZg==/315x250%23c/%2BZUoeN.gif",
+     "metric": "★4.7·285人",
+     "link": "https://spelkollektivet.itch.io/syntaxia",
      "fresh": false,
-     "author": "Jakub Wasilewski",
+     "author": "Spelkollektivet",
      "genre": "Adventure",
      "price": "免费",
-     "rating_count": 325,
-     "comments_total": 0,
-     "platforms": "",
-     "tags": [
-      "2d",
-      "action-adventure",
-      "atmospheric"
-     ],
-     "mech": "在相连房间探索、解环境谜题收集七尊金像，逐步解锁区域与叙事。",
-     "why": "在PICO-8限制下做密实解谜型类银河城，显示复古工具也是玩法原型试验场。"
-    },
-    {
-     "name": "Die in the Dungeon CLASSIC",
-     "sub": "A turn-based, deck-building roguelite focused on dice combinations!",
-     "thumb": "https://img.itch.zone/aW1nLzk5NjE2MTYuZ2lm/315x250%23c/vItMN%2F.gif",
-     "metric": "★4.7·2788人",
-     "link": "https://alarts.itch.io/die-in-the-dungeon",
-     "fresh": false,
-     "author": "Alarts",
-     "genre": "Card Game",
-     "price": "免费",
-     "rating_count": 2788,
+     "rating_count": 285,
      "comments_total": 0,
      "platforms": "Windows/Linux/macOS",
      "tags": [
-      "card-game",
-      "cute",
-      "deck-building"
+      "interactive-fiction",
+      "atmospheric",
+      "cozy"
      ],
-     "mech": "回合制中把骰子当卡牌放入槽位，组合点数触发攻击/防御，核心钩子是骰面随机与构筑可控的博弈。",
-     "why": "骰子替代卡牌做牌组构筑，随机性从抽牌转向骰面组合，是“骰子肉鸽”品类信号。"
+     "mech": "在笔记本中替换描述现实的词句，改变场景属性与路径，用语言实验逃出复合体。",
+     "why": "把文字改写作为核心解谜动词，让语言本身成为关卡规则，预示文字编辑即玩法实验方向。"
     },
     {
-     "name": "First Kiss at a Spooky Soiree",
-     "sub": "a light halloween-themed romance story",
-     "thumb": "https://img.itch.zone/aW1hZ2UvOTIwMDIvNDM2NTQ2LmdpZg==/315x250%23c/4T%2F3ZI.gif",
-     "metric": "★4.7·1141人",
-     "link": "https://nomnomnami.itch.io/first-kiss-at-a-spooky-soiree",
+     "name": "Prerolled",
+     "sub": "Make crazy money selling silly dice in your cozy shop!!",
+     "thumb": "https://img.itch.zone/aW1nLzMxOTkzNjkwLnBuZw==/315x250%23c/Omx1qa.png",
+     "metric": "★4.8·753人",
+     "link": "https://red-sauce.itch.io/prerolled",
      "fresh": false,
-     "author": "NomnomNami",
-     "genre": "Visual Novel",
-     "price": "免费",
-     "rating_count": 1141,
+     "author": "Jack | Red Sauce Games",
+     "genre": "Strategy",
+     "price": "$11.99",
+     "rating_count": 753,
+     "comments_total": 0,
+     "platforms": "Windows/Linux",
+     "tags": [
+      "casual",
+      "combos",
+      "cozy"
+     ],
+     "mech": "在盒内摆放骰子，按位置触发组合，贴纸改面并加价售卖交租。",
+     "why": "把骰子当空间拼图而非随机数，预示骰子构筑从概率转向位置组合。"
+    },
+    {
+     "name": "Brütal Legend",
+     "sub": "Brütal Legend is an action-adventure that marries visceral action combat with open-world freedom.",
+     "thumb": "https://img.itch.zone/aW1hZ2UvNjMwNTgvNjQ1Nzc1LnBuZw==/315x250%23c/Pg2D5v.png",
+     "metric": "★4.7·247人",
+     "link": "https://doublefine.itch.io/brutal-legend",
+     "fresh": false,
+     "author": "Double Fine ProductionsVerified Account",
+     "genre": "Action",
+     "price": "$14.99",
+     "rating_count": 247,
      "comments_total": 0,
      "platforms": "Windows/Linux/macOS",
      "tags": [
-      "anime",
-      "cute",
-      "fantasy"
+      "music",
+      "real-time-strategy"
      ],
-     "mech": "玩家在派对中选对话与亲吻对象，8名角色导向10结局，钩子是用短流程探索不同关系线。",
-     "why": "万圣百合恋爱短篇以多角色多结局鼓励重玩，显示Jam型视觉小说用关系分支做内容密度的早期样本。"
-    },
-    {
-     "name": "The Librarian",
-     "sub": "Something is wrong in the Library!",
-     "thumb": "https://img.itch.zone/aW1hZ2UvMjI4Mzk3LzExNTM4ODQucG5n/315x250%23c/CRJWvJ.png",
-     "metric": "★4.6·652人",
-     "link": "https://octavinavarro.itch.io/the-librarian",
-     "fresh": false,
-     "author": "Octavi Navarro",
-     "genre": "Adventure",
-     "price": "$3.99",
-     "rating_count": 652,
-     "comments_total": 0,
-     "platforms": "Windows",
-     "tags": [
-      "2d",
-      "8-bit",
-      "atmospheric"
-     ],
-     "mech": "横向探索图书馆，与幽灵生物互动解谜推进叙事，钩子是场景异变承载情绪而非难度。",
-     "why": "30分钟诗意冒险用超现实图书馆叙事驱动探索，示范短篇情感体验可成独立冒险差异化卖点。"
-    },
-    {
-     "name": "Family",
-     "sub": "A detective game of musical genealogy",
-     "thumb": "https://img.itch.zone/aW1nLzM4ODMwODgucG5n/315x250%23c/YbFmv0.png",
-     "metric": "",
-     "link": "https://owlskip-games.itch.io/family",
-     "fresh": false,
-     "author": "Owlskip Games",
-     "genre": "Puzzle",
-     "price": "免费",
-     "rating_count": 0,
-     "comments_total": 0,
-     "platforms": "Windows",
-     "tags": [],
-     "mech": "",
-     "why": ""
+     "mech": "驾驶探索与近战砍杀之外，切换舞台战指挥部队对抗恶魔军团。",
+     "why": "将开放世界动作与RTS舞台战缝合，金属题材直接参与系统语境。"
     },
     {
      "name": "Universe Sandbox",
      "sub": "Create & destroy on an unimaginable scale",
      "thumb": "https://img.itch.zone/aW1nLzMyNzM5ODcwLnBuZw==/315x250%23c/Ipp%2FLg.png",
-     "metric": "★4.8·25人",
+     "metric": "★4.8·26人",
      "link": "https://giantarmy.itch.io/universe-sandbox",
      "fresh": false,
      "author": "Giant Army",
      "genre": "Simulation",
      "price": "$29.99",
-     "rating_count": 25,
+     "rating_count": 26,
      "comments_total": 0,
      "platforms": "Windows/Linux/macOS",
      "tags": [
@@ -1947,255 +1741,29 @@
       "casual",
       "destruction"
      ],
-     "mech": "实时调节天体质量、速度与轨道，观察引力连锁碰撞和气候演化，钩子是可逆因果沙盒。",
-     "why": "把N体引力、气候与碰撞做成可调参沙盒，是科学模拟即玩法的科普/破坏解压跨界信号。"
+     "mech": "调节引力、碰撞与气候参数，实时观察天体轨道和生态连锁变化。",
+     "why": "把N体引力与碰撞气候做成可玩沙盒，硬核物理靠可视反馈降低门槛。"
     },
     {
-     "name": "Super Hexagon",
-     "sub": "A minimal action game by Terry Cavanagh, with music by Chipzel.",
-     "thumb": "https://img.itch.zone/aW1hZ2UvMjk2NTUvMTI0OTMwLnBuZw==/315x250%23c/S8xFxd.png",
-     "metric": "★4.6·386人",
-     "link": "https://terrycavanagh.itch.io/super-hexagon",
+     "name": "Family",
+     "sub": "A detective game of musical genealogy",
+     "thumb": "https://img.itch.zone/aW1nLzM4ODMwODgucG5n/315x250%23c/YbFmv0.png",
+     "metric": "★4.8·406人",
+     "link": "https://owlskip-games.itch.io/family",
      "fresh": false,
-     "author": "Terry CavanaghVerified Account",
-     "genre": "Action",
-     "price": "$2.99",
-     "rating_count": 386,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/Android",
-     "tags": [],
-     "mech": "单键旋转六边形躲避收缩墙，速度随音乐递增，钩子是用肌肉记忆对抗极短循环。",
-     "why": "极简几何加同步音乐把失败学习压缩到秒级，预示���重复低门槛硬核节奏仍有传播力。"
-    },
-    {
-     "name": "Sally Face",
-     "sub": "A Dark Mystery is Unfolding...",
-     "thumb": "https://img.itch.zone/aW1nLzQ5NjE0OTkucG5n/315x250%23c/D1LQTx.png",
-     "metric": "★4.8·405人",
-     "link": "https://portablemoose.itch.io/sallyface",
-     "fresh": false,
-     "author": "Portable Moose",
-     "genre": "Adventure",
-     "price": "$2.99",
-     "rating_count": 405,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "cartoon",
-      "dark-humor",
-      "hand-drawn"
-     ],
-     "mech": "调查场景物品与对话推进分集剧情，穿插小游戏和选择揭示往事，钩子是碎片叙事拼图。",
-     "why": "分章节混合点击解谜、横版探索与阴郁叙事，显示怪诞美术可支撑长线悬疑独立IP。"
-    },
-    {
-     "name": "Hidden Folks",
-     "sub": "A hand-drawn, interactive searching game",
-     "thumb": "https://img.itch.zone/aW1nLzE2NTYzNjQucG5n/315x250%23c/PNHQuD.png",
-     "metric": "★4.7·687人",
-     "link": "https://adriaan.itch.io/hidden-folks",
-     "fresh": false,
-     "author": "Adriaan de JonghVerified Account",
-     "genre": "",
-     "price": "$11.99",
-     "rating_count": 687,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "2d",
-      "black-and-white",
-      "casual"
-     ],
-     "mech": "在可展开、开合的手绘场景里点找目标，点击提示并解锁新区，钩子是环境反馈。",
-     "why": "手绘黑白微缩景观把找物变成可交互世界，预示寻找类从静态图转向可触碰场景。"
-    },
-    {
-     "name": "Sort the Court!",
-     "sub": "Give your decree in simple yes or no answers, and help the kingdom grow!",
-     "thumb": "https://img.itch.zone/aW1hZ2UvNDczNjcvMjA1ODcxLnBuZw==/315x250%23c/NsZPxC.png",
-     "metric": "★4.7·11193人",
-     "link": "https://graebor.itch.io/sort-the-court",
-     "fresh": false,
-     "author": "Graeme Borland",
-     "genre": "Simulation",
+     "author": "Owlskip Games",
+     "genre": "Puzzle",
      "price": "免费",
-     "rating_count": 11193,
-     "comments_total": 0,
-     "platforms": "Windows/Linux",
-     "tags": [
-      "cute",
-      "ludum-dare-34"
-     ],
-     "mech": "每回合对臣民请求选Yes/No，立即改变金币人口民心，钩子是短期取舍累积国运。",
-     "why": "把治国简化为连续二元决策，用资源反馈与荒诞事件制造短会话成瘾，是Yes/No抉择模拟的轻量范式。"
-    },
-    {
-     "name": "Death Flush",
-     "sub": "Will this trip to the bathroom be your last?",
-     "thumb": "https://img.itch.zone/aW1nLzQxNjM4NjIucG5n/315x250%23c/99uM7j.png",
-     "metric": "★4.5·418人",
-     "link": "https://impostersyndrome.itch.io/death-flush",
-     "fresh": false,
-     "author": "Impostersyndrome",
-     "genre": "Survival",
-     "price": "免费",
-     "rating_count": 418,
+     "rating_count": 406,
      "comments_total": 0,
      "platforms": "Windows",
      "tags": [
-      "survival",
-      "3d",
-      "comedy"
+      "indie",
+      "music",
+      "music-production"
      ],
-     "mech": "第一人称在厕所空间解谜探索，靠线索、音效与荒诞叙事推进，规避传说中的杀手。",
-     "why": "短时长恐怖原型把日常如厕变成荒诞恐惧，验证日常微恐怖与PS1风格结合的传播力。"
-    },
-    {
-     "name": "Depth of Extinction",
-     "sub": "Explore a flooded world in this tactical RPG",
-     "thumb": "https://img.itch.zone/aW1nLzMyODA2ODYzLnBuZw==/315x250%23c/yhdLPA.png",
-     "metric": "★4.3·122人",
-     "link": "https://hofstudios.itch.io/doe",
-     "fresh": false,
-     "author": "HOF Studios",
-     "genre": "Role Playing",
-     "price": "$14.99",
-     "rating_count": 122,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "2d",
-      "pixel-art",
-      "retro"
-     ],
-     "mech": "回合制掩体小队探索海域，平民会交谈反应并卷入交火，玩家须在保护与火力间取舍。",
-     "why": "战术RPG加入可误伤平民，把掩体战斗推向目标与道德管理，预示小队战术更重环境互动。"
-    },
-    {
-     "name": "Back Home for Christmas",
-     "sub": "A cozy Christmas adventure game about a young penguin who needs help finding his way back home.",
-     "thumb": "https://img.itch.zone/aW1nLzQ4NTE2NjYucG5n/315x250%23c/eluWmx.png",
-     "metric": "★4.9·107人",
-     "link": "https://illuminegames.itch.io/back-home-for-christmas",
-     "fresh": false,
-     "author": "Ørjan Lopez",
-     "genre": "Adventure",
-     "price": "免费",
-     "rating_count": 107,
-     "comments_total": 0,
-     "platforms": "Windows",
-     "tags": [
-      "atmospheric",
-      "christmas",
-      "cute"
-     ],
-     "mech": "跟随企鹅归家，通过与角色对话获取指引、探索环境推进章节，音景随剧情无缝变化。",
-     "why": "高完成度无战斗节日叙事，用配音与动态音景做情感体验，显示cozy短篇可作为家庭向原型试验。"
-    },
-    {
-     "name": "Alisa | Demo",
-     "sub": "classic retro late-90s horror themed action adventure",
-     "thumb": "https://img.itch.zone/aW1nLzUwNjEzNDAucG5n/315x250%23c/L6Bev6.png",
-     "metric": "★4.6·211人",
-     "link": "https://caspercroes.itch.io/alisa-demo",
-     "fresh": false,
-     "author": "Casper Croes",
-     "genre": "Adventure",
-     "price": "免费",
-     "rating_count": 211,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "3d",
-      "90s",
-      "female-protagonist"
-     ],
-     "mech": "第三人称探索维多利亚宅邸，解谜开路并对抗人偶，核心是有限资源下的生存恐怖循环。",
-     "why": "PSX低多边形配1920s奇幻，示范复古生存恐怖动作化，证明风格化Demo能孵化商业完整版。"
-    },
-    {
-     "name": "Stellar Fury",
-     "sub": "An danmaku style shoot 'em up with gritty 90s PC pixel art. The first DOSmaku",
-     "thumb": "https://img.itch.zone/aW1nLzIzMDI5MTczLnBuZw==/315x250%23c/cpB3PI.png",
-     "metric": "★4.9·11人",
-     "link": "https://figamesllc.itch.io/stellar-fury",
-     "fresh": false,
-     "author": "fiGames",
-     "genre": "Shooter",
-     "price": "$15",
-     "rating_count": 11,
-     "comments_total": 0,
-     "platforms": "Windows",
-     "tags": [
-      "2d",
-      "arcade",
-      "bullet-hell"
-     ],
-     "mech": "纵版弹幕射击，2种机体挑战8关300余敌人，靠走位与火力规划进行分数攻击。",
-     "why": "把DOS PC像素美学嫁接到弹幕射击，以复古平台拟真制造视觉差异，给垂直品类提供风格化信号。"
-    },
-    {
-     "name": "Oceanwork",
-     "sub": "A short PS1 styled survival game",
-     "thumb": "https://img.itch.zone/aW1nLzU3OTMyMjMucG5n/315x250%23c/fB%2BfHm.png",
-     "metric": "★4.5·344人",
-     "link": "https://warrrkus.itch.io/oceanwork",
-     "fresh": false,
-     "author": "Warkus",
-     "genre": "Survival",
-     "price": "免费",
-     "rating_count": 344,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "survival",
-      "3d",
-      "horror"
-     ],
-     "mech": "下潜越深采集越稀有资源，返回售卖升级装备再下潜，深度同时放大收益与威胁。",
-     "why": "将深海下潜与资源风险回报压缩为短周期循环，展示Jam原型向可扩展生存恐怖演化的路径。"
-    },
-    {
-     "name": "REDO!",
-     "sub": "Dark Sci-fi Metroidvania",
-     "thumb": "https://img.itch.zone/aW1hZ2UvMjU0MDAwLzEyMjI3MjQuZ2lm/315x250%23c/j6IiCq.gif",
-     "metric": "★4.5·42人",
-     "link": "https://redo99.itch.io/redo",
-     "fresh": false,
-     "author": "Redo!",
-     "genre": "Action",
-     "price": "$9.99",
-     "rating_count": 42,
-     "comments_total": 0,
-     "platforms": "Windows",
-     "tags": [
-      "2d",
-      "action-adventure",
-      "atmospheric"
-     ],
-     "mech": "",
-     "why": ""
-    },
-    {
-     "name": "Kitsune Tails",
-     "sub": "Jump, and dash across a land inspired by Japanese mythology and untangle the love triangle between three young women.",
-     "thumb": "https://img.itch.zone/aW1nLzE3MTY3NTY2LnBuZw==/315x250%23c/7ih98a.png",
-     "metric": "★4.8·44人",
-     "link": "https://eniko.itch.io/kitsunetails",
-     "fresh": false,
-     "author": "EnikoVerified Account",
-     "genre": "Platformer",
-     "price": "$19.99",
-     "rating_count": 44,
-     "comments_total": 0,
-     "platforms": "Windows/Linux",
-     "tags": [
-      "2d",
-      "cute",
-      "fantasy"
-     ],
-     "mech": "平台跳跃解锁狐灵能力推进关卡，节点穿插约会与对话，能力成长服务三段关系线。",
-     "why": "把平台能力解锁与恋爱三角关系绑定，显示机制驱动的LGBTQ+情感叙事在复古平台品类可行。"
+     "mech": "听曲目与人物线索，推断血缘师承关系，拼出音乐家族真相。",
+     "why": "以音乐家谱系充当推理证据，预示音频关系图谱可驱动短篇叙事解谜。"
     },
     {
      "name": "Alpine",
@@ -2215,46 +1783,197 @@
       "ludum-dare",
       "ludum-dare-59"
      ],
-     "mech": "攀爬雪山平台，在房屋间拉接或剪断光纤、放置连接器，恢复网络并与居民对话。",
-     "why": "把网络连通实体化为平台解谜目标，用连线规则撑关卡，预示轻叙事加系统解谜的Jam趋势。"
+     "mech": "攀山途中拾取连接器，在房屋间拉切光缆连通网络并与居民对话。",
+     "why": "把平台跳跃转为光缆拓扑修复，提示基础设施维修可成为解谜核心。"
     },
     {
-     "name": "Long Live The Queen",
-     "sub": "Rule the world or die trying",
-     "thumb": "https://img.itch.zone/aW1hZ2UvMjQ0NjUzLzExNjg0NzkucG5n/315x250%23c/DMMiK8.png",
-     "metric": "★4.7·129人",
-     "link": "https://hanakogames.itch.io/long-live-the-queen",
+     "name": "Dank Tomb",
+     "sub": "Solve puzzles in dimly lit corridors and uncover the story of an ancient king gone mad.",
+     "thumb": "https://img.itch.zone/aW1hZ2UvMTQwOTY3Lzc0NjIyOS5naWY=/315x250%23c/l9fexM.gif",
+     "metric": "★4.7·328人",
+     "link": "https://krajzeg.itch.io/dank-tomb",
      "fresh": false,
-     "author": "Hanako GamesVerified Account",
-     "genre": "Role Playing",
-     "price": "$10",
-     "rating_count": 129,
+     "author": "Jakub Wasilewski",
+     "genre": "Adventure",
+     "price": "免费",
+     "rating_count": 328,
+     "comments_total": 0,
+     "platforms": "",
+     "tags": [
+      "2d",
+      "action-adventure",
+      "atmospheric"
+     ],
+     "mech": "探索昏��走廊解环境谜题，收集七尊金像并拼出疯王往事。",
+     "why": "在PICO-8限制下塞入类银河城探索与碎片叙事，验证小体量高密度谜题。"
+    },
+    {
+     "name": "Die in the Dungeon CLASSIC",
+     "sub": "A turn-based, deck-building roguelite focused on dice combinations!",
+     "thumb": "https://img.itch.zone/aW1nLzk5NjE2MTYuZ2lm/315x250%23c/vItMN%2F.gif",
+     "metric": "★4.7·2789人",
+     "link": "https://alarts.itch.io/die-in-the-dungeon",
+     "fresh": false,
+     "author": "Alarts",
+     "genre": "Card Game",
+     "price": "免费",
+     "rating_count": 2789,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [
+      "card-game",
+      "cute",
+      "deck-building"
+     ],
+     "mech": "把骰子放入有限槽位，按点数与面效果组合攻防，回合间构筑骰组。",
+     "why": "用骰子替代卡牌做构筑，预示牌组玩法向骰面与槽位组合迁移。"
+    },
+    {
+     "name": "Stellar Fury",
+     "sub": "An danmaku style shoot 'em up with gritty 90s PC pixel art. The first DOSmaku",
+     "thumb": "https://img.itch.zone/aW1nLzIzMDI5MTczLnBuZw==/315x250%23c/cpB3PI.png",
+     "metric": "★4.9·11人",
+     "link": "https://figamesllc.itch.io/stellar-fury",
+     "fresh": false,
+     "author": "fiGames",
+     "genre": "Shooter",
+     "price": "$15",
+     "rating_count": 11,
+     "comments_total": 0,
+     "platforms": "Windows",
+     "tags": [
+      "2d",
+      "arcade",
+      "bullet-hell"
+     ],
+     "mech": "选双机体之一，在八关弹幕中走位射击清敌，以高分挑战为目标。",
+     "why": "用DOS像素美学重包装弹幕STG，说明复古细分风格仍是低成本差异化入口。"
+    },
+    {
+     "name": "First Kiss at a Spooky Soiree",
+     "sub": "a light halloween-themed romance story",
+     "thumb": "https://img.itch.zone/aW1hZ2UvOTIwMDIvNDM2NTQ2LmdpZg==/315x250%23c/4T%2F3ZI.gif",
+     "metric": "★4.7·1141人",
+     "link": "https://nomnomnami.itch.io/first-kiss-at-a-spooky-soiree",
+     "fresh": false,
+     "author": "NomnomNami",
+     "genre": "Visual Novel",
+     "price": "免费",
+     "rating_count": 1141,
      "comments_total": 0,
      "platforms": "Windows/Linux/macOS",
      "tags": [
       "anime",
-      "female-protagonist",
-      "life-simulation"
+      "cute",
+      "fantasy"
      ],
-     "mech": "每日选课提升属性，按事件阈值判定成败，错误培养直接死亡并重开",
-     "why": "把限时育成与致命事件判定结合，是数值规划型叙事和可重玩悲剧的早期样本"
+     "mech": "围绕8名可亲吻角色做对话选择，10个结局按亲吻对象与选项分叉，重玩解锁不同恋情。",
+     "why": "多角色多结局亲吻分支把短篇恋爱VN做成可收集路线，预示轻量LGBT恋爱叙事靠分支密度提升重玩。"
     },
     {
-     "name": "Combo Pool",
-     "sub": "A game about colliding and merging balls",
-     "thumb": "https://img.itch.zone/aW1hZ2UvNzUxNTIvMzUyNTEwLmdpZg==/315x250%23c/EPNw%2Fr.gif",
-     "metric": "",
-     "link": "https://nusan.itch.io/combo-pool",
+     "name": "Paper Lily - Chapter 1",
+     "sub": "A slightly larger unconventional horror RPG in which there is always another way!",
+     "thumb": "https://img.itch.zone/aW1nLzE0ODAwNzU4LnBuZw==/315x250%23c/WjK12q.png",
+     "metric": "★4.9·1153人",
+     "link": "https://leef6010.itch.io/paper-lily-chapter-1",
      "fresh": false,
-     "author": "NuSan",
-     "genre": "Puzzle",
+     "author": "Leef 6010Verified Account",
+     "genre": "Role Playing",
      "price": "免费",
-     "rating_count": 0,
+     "rating_count": 1153,
      "comments_total": 0,
-     "platforms": "Windows/Linux/macOS/Android",
-     "tags": [],
-     "mech": "",
-     "why": ""
+     "platforms": "Windows/Linux/macOS",
+     "tags": [
+      "2d",
+      "anime",
+      "cute"
+     ],
+     "mech": "探索隐藏世界时，每个谜题可用多种方式解决，玩家需观察道具与环境组合出替代解法。",
+     "why": "每个谜题提供多解，把恐怖RPG从线性解谜推向系统性路径设计，是叙事RPG重可玩性信号。"
+    },
+    {
+     "name": "Death Crown — itch.io edition",
+     "sub": "Death Crown is a minimalistic RTS in 1bit style, where you will be Death sheself.",
+     "thumb": "https://img.itch.zone/aW1nLzI0MzUwMDMuZ2lm/315x250%23c/BesWyX.gif",
+     "metric": "★4.5·54人",
+     "link": "https://co5monaut.itch.io/death-crown",
+     "fresh": false,
+     "author": "CO5MONAUT",
+     "genre": "Strategy",
+     "price": "$9.99",
+     "rating_count": 54,
+     "comments_total": 0,
+     "platforms": "Windows",
+     "tags": [
+      "1-bit",
+      "atmospheric",
+      "gamepad"
+     ],
+     "mech": "以极简节点地图建造兵营与防御塔，持续产兵沿路线推进，靠资源点与兵线调度压垮人类王国。",
+     "why": "1bit极简RTS把资源、兵种与路径压缩成高辨识度读图博弈，预示轻量RTS靠视觉约束降门槛。"
+    },
+    {
+     "name": "WitchWay",
+     "sub": "A cute adventure full of puzzles!",
+     "thumb": "https://img.itch.zone/aW1nLzE4NjIyMDUuZ2lm/315x250%23c/t5ZSBd.gif",
+     "metric": "★4.6·545人",
+     "link": "https://gleeson.itch.io/witchway",
+     "fresh": false,
+     "author": "gleesonVerified Account",
+     "genre": "Platformer",
+     "price": "$8",
+     "rating_count": 545,
+     "comments_total": 0,
+     "platforms": "Windows",
+     "tags": [
+      "cute",
+      "difficult",
+      "metroidvania"
+     ],
+     "mech": "找魔杖、救兔子并逃出井，以平台跳跃配合魔法能力切换解开房间机关，核心是能力门槛与回溯。",
+     "why": "把银河城能力解锁嵌入紧凑解谜平台，短流程高密度机关，预示小团队靠谜题-能力耦合做探索。"
+    },
+    {
+     "name": "Alisa | Demo",
+     "sub": "classic retro late-90s horror themed action adventure",
+     "thumb": "https://img.itch.zone/aW1nLzUwNjEzNDAucG5n/315x250%23c/L6Bev6.png",
+     "metric": "★4.6·211人",
+     "link": "https://caspercroes.itch.io/alisa-demo",
+     "fresh": false,
+     "author": "Casper Croes",
+     "genre": "Adventure",
+     "price": "免费",
+     "rating_count": 211,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [
+      "3d",
+      "90s",
+      "female-protagonist"
+     ],
+     "mech": "扮演特工在洋馆中探索、解谜并对抗玩偶敌人，以有限资源管理推动生存与逃脱。",
+     "why": "PSX低模动作冒险复刻90年代生存恐怖，提示复古恐怖正从滤镜风格转向完整资源与战斗系统。"
+    },
+    {
+     "name": "Back Home for Christmas",
+     "sub": "A cozy Christmas adventure game about a young penguin who needs help finding his way back home.",
+     "thumb": "https://img.itch.zone/aW1nLzQ4NTE2NjYucG5n/315x250%23c/eluWmx.png",
+     "metric": "★4.9·107人",
+     "link": "https://illuminegames.itch.io/back-home-for-christmas",
+     "fresh": false,
+     "author": "Ørjan Lopez",
+     "genre": "Adventure",
+     "price": "免费",
+     "rating_count": 107,
+     "comments_total": 0,
+     "platforms": "Windows",
+     "tags": [
+      "atmospheric",
+      "christmas",
+      "cute"
+     ],
+     "mech": "扮演走失企鹅在小镇探索，通过与性格各异的角色对话获取帮助，沿叙事节点推进回家。",
+     "why": "全语音圣诞叙事靠低压力探索与角色互动营造合家欢，预示治愈短篇以演出和季节情绪取胜。"
     },
     {
      "name": "Goodboy Galaxy DEMO",
@@ -2274,25 +1993,8 @@
       "2d",
       "dogs"
      ],
-     "mech": "横版探索中切换瞄准与蓄力武器，解锁能力后回溯打开新路线",
-     "why": "以现代银河城设计复刻GBA规格，验证复古掌机可作为独立游戏正式发行平台"
-    },
-    {
-     "name": "Night in the Woods",
-     "sub": "At the end of everything, hold onto anything.",
-     "thumb": "https://img.itch.zone/aW1hZ2UvOTM2NjQvNDM4OTk3LnBuZw==/315x250%23c/bY3lZb.png",
-     "metric": "★4.8·2830人",
-     "link": "https://finji.itch.io/night-in-the-woods",
-     "fresh": false,
-     "author": "FinjiVerified Account",
-     "genre": "Adventure",
-     "price": "$19.99",
-     "rating_count": 2830,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [],
-     "mech": "白天与旧友闲逛对话、玩小游戏，夜间推进小镇异象主线",
-     "why": "用日常闲逛和朋友圈对话承载小镇恐怖，预示叙事冒险向生活化情绪与关系密度转向"
+     "mech": "扮演狗主角在星球探索平台跳跃，瞄准蓄力射击解锁能力并开拓新路径，核心是能力门槛回溯。",
+     "why": "GBA原生新作叠加现代银河城探索，验证老掌机作为独立玩法载体的复兴，复古硬件正成新分发场景。"
     },
     {
      "name": "Rulehouse",
@@ -2312,165 +2014,100 @@
       "chess",
       "comedy"
      ],
-     "mech": "每关重写棋子走法与胜负条件，玩家靠试错和预移动解残局",
-     "why": "把象棋规则当作可替换关卡变量，是规则解谜和每关一机制设计的清晰信号"
+     "mech": "以兵为主角，在15个关卡中每关改写移动或吃子规则，玩家需重学规则并利用新约束过关。",
+     "why": "每关重写棋子规则，把国际象棋变成规则解谜而非策略对弈，预示规则破坏作为轻量解谜核心钩子。"
     },
     {
-     "name": "Slipways Classic",
-     "sub": "Build a vast interstellar empire in 30 minutes flat.",
-     "thumb": "https://img.itch.zone/aW1hZ2UvMjM2ODQ1LzExMjY3MjUuZ2lm/315x250%23c/7VHXlO.gif",
-     "metric": "★4.6·465人",
-     "link": "https://krajzeg.itch.io/slipways",
+     "name": "Sort the Court!",
+     "sub": "Give your decree in simple yes or no answers, and help the kingdom grow!",
+     "thumb": "https://img.itch.zone/aW1hZ2UvNDczNjcvMjA1ODcxLnBuZw==/315x250%23c/NsZPxC.png",
+     "metric": "",
+     "link": "https://graebor.itch.io/sort-the-court",
      "fresh": false,
-     "author": "Jakub Wasilewski",
-     "genre": "Strategy",
+     "author": "Graeme Borland",
+     "genre": "Simulation",
      "price": "免费",
-     "rating_count": 465,
+     "rating_count": 0,
      "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "4x",
-      "economy",
-      "mouse-only"
-     ],
-     "mech": "用航线连接星球，匹配产出与需求，在时限内滚出经济链",
-     "why": "将4X的探索扩张压成30分钟纯经济链，预示短局、无战斗的规划型策略方向"
+     "platforms": "Windows/Linux",
+     "tags": [],
+     "mech": "",
+     "why": ""
     },
     {
-     "name": "Butterfly Soup",
-     "sub": "Gay girls playing baseball and falling in love",
-     "thumb": "https://img.itch.zone/aW1hZ2UvMTQzODk5LzgzMTY0OC5wbmc=/315x250%23c/Q6ST2A.png",
-     "metric": "★4.9·4297人",
-     "link": "https://brianna-lei.itch.io/butterfly-soup",
+     "name": "Macbat 64",
+     "sub": "Macbat 64 is a 3D Platformer and 4:3 loveletter to the late 90s.",
+     "thumb": "https://img.itch.zone/aW1hZ2UvMjk4NzIvMjQ2MzI4LmdpZg==/315x250%23c/X%2F0QT0.gif",
+     "metric": "★4.5·215人",
+     "link": "https://siactro.itch.io/macbat64",
      "fresh": false,
-     "author": "Brianna LeiVerified Account",
-     "genre": "Visual Novel",
-     "price": "免费",
-     "rating_count": 4297,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "interactive-fiction",
-      "2d",
-      "anime"
-     ],
-     "mech": "以对话阅读推进青春群像，棒球训练与比赛作为章节事件和关系催化剂",
-     "why": "以棒球日常和少数群体青春喜剧建立强共鸣，预示生活流短篇VN的口碑传播力"
-    },
-    {
-     "name": "Idlecraft",
-     "sub": "A cozy Voxel-themed idle incremental. Hover to mine, upgrade, repeat.",
-     "thumb": "https://img.itch.zone/aW1nLzMyMDQyNDQ0LnBuZw==/315x250%23c/HCiism.png",
-     "metric": "★3.8·105人",
-     "link": "https://nearlydonegames.itch.io/idlecraft",
-     "fresh": false,
-     "author": "Nearly Done Games",
-     "genre": "Action",
-     "price": "免费",
-     "rating_count": 105,
+     "author": "Siactro",
+     "genre": "Platformer",
+     "price": "$1.99",
+     "rating_count": 215,
      "comments_total": 0,
      "platforms": "Windows",
      "tags": [
-      "clicker",
-      "cozy",
-      "crafting"
+      "3d",
+      "3d-platformer",
+      "3dplatformer"
      ],
-     "mech": "光标悬停持续破坏方块，耗尽饥饿结算资源，夜战僵尸后用技能树变强",
-     "why": "将悬停采矿与昼夜僵尸防御结合，预示放置类用阶段性威胁制造回访钩子"
+     "mech": "低模3D空间跳跃解谜，通关与收集解锁隐藏关卡，核心是路线规划与操作精度。",
+     "why": "复古N64低模平台跳跃的小体量复刻，验证精准操作与箱庭关卡密度仍是怀旧品类原型核心。"
     },
     {
-     "name": "Dungeonbound",
-     "sub": "An incremental roguelite dungeon crawler, where you craft items, defeat various enemies and dungeons",
-     "thumb": "https://img.itch.zone/aW1nLzI5NzkzNzM5LnBuZw==/315x250%23c/Y%2F%2BaiT.png",
-     "metric": "★4.5·52人",
-     "link": "https://louidev.itch.io/dungeonbound",
+     "name": "Sally Face",
+     "sub": "A Dark Mystery is Unfolding...",
+     "thumb": "https://img.itch.zone/aW1nLzQ5NjE0OTkucG5n/315x250%23c/D1LQTx.png",
+     "metric": "★4.8·405人",
+     "link": "https://portablemoose.itch.io/sallyface",
      "fresh": false,
-     "author": "louidev",
+     "author": "Portable Moose",
      "genre": "Adventure",
-     "price": "$15",
-     "rating_count": 52,
+     "price": "$2.99",
+     "rating_count": 405,
      "comments_total": 0,
-     "platforms": "Windows",
+     "platforms": "Windows/Linux/macOS",
      "tags": [
-      "dungeon-crawler",
-      "endless",
+      "cartoon",
+      "dark-humor",
       "hand-drawn"
      ],
-     "mech": "地牢战斗产出材料，合成装备提升属性，反复挑战更深层",
-     "why": "把地牢探索、装备制作和挂机成长叠加，预示增量roguelite的长期养成与自动化"
+     "mech": "横版场景探索并点击互动，逐章调查公寓凶案，用环境线索和分段悬念驱动推进。",
+     "why": "章节式叙事冒险把点击解谜、横版探索和黑暗手绘绑定，是叙事驱动独立原型的早期信号。"
     },
     {
-     "name": "EVERYTHING IS GOING TO BE OK",
-     "sub": "EVERYTHING IS GOING TO BE OK is a nihilistic horror comedy zine-game about life",
-     "thumb": "https://img.itch.zone/aW1hZ2UvMTE2MTU4LzY5NzAzMy5naWY=/315x250%23c/vJuFla.gif",
-     "metric": "★4.8·543人",
-     "link": "https://alienmelon.itch.io/everything-is-going-to-be-ok",
+     "name": "Combo Pool",
+     "sub": "A game about colliding and merging balls",
+     "thumb": "https://img.itch.zone/aW1hZ2UvNzUxNTIvMzUyNTEwLmdpZg==/315x250%23c/EPNw%2Fr.gif",
+     "metric": "★4.7·668人",
+     "link": "https://nusan.itch.io/combo-pool",
      "fresh": false,
-     "author": "alienmelon",
-     "genre": "",
+     "author": "NuSan",
+     "genre": "Puzzle",
      "price": "免费",
-     "rating_count": 543,
-     "comments_total": 0,
-     "platforms": "Windows/macOS",
-     "tags": [
-      "alienmelon",
-      "altgame",
-      "artgame"
-     ],
-     "mech": "在仿桌面迷宫中点击进入诗、微游戏与坏页面，靠错位交互串联碎片化叙事。",
-     "why": "把故障桌面、诗歌和微游戏拼成情绪叙事，预示“杂志游戏”与界面故障作为表达手法的实验方向。"
-    },
-    {
-     "name": "Of The World",
-     "sub": "",
-     "thumb": "https://img.itch.zone/aW1nLzI5NzA1OTMzLnBuZw==/315x250%23c/sw9tvI.png",
-     "metric": "★4.8·104人",
-     "link": "https://tuyoki.itch.io/of-the-world",
-     "fresh": false,
-     "author": "temmieVerified Account",
-     "genre": "",
-     "price": "免费",
-     "rating_count": 104,
-     "comments_total": 0,
-     "platforms": "",
-     "tags": [
-      "no-ai"
-     ],
-     "mech": "以前作世界观为前置，在浏览器中探索剧情；刷新会重置音乐同步与存档。",
-     "why": "免费网页短作延续统一世界观，显示作者可用系列短篇低成本累积叙事资产。"
-    },
-    {
-     "name": "Ambermoon.net",
-     "sub": "Remake of the Amiga RPG classic Ambermoon",
-     "thumb": "https://img.itch.zone/aW1nLzcwMTcwMzEucG5n/315x250%23c/iNvtkI.png",
-     "metric": "★4.8·74人",
-     "link": "https://pyrdacor.itch.io/ambermoon",
-     "fresh": false,
-     "author": "Pyrdacor",
-     "genre": "Role Playing",
-     "price": "免费",
-     "rating_count": 74,
+     "rating_count": 668,
      "comments_total": 0,
      "platforms": "Windows/Linux/macOS/Android",
      "tags": [
       "2d",
-      "3d",
-      "atmospheric"
+      "8-bit",
+      "arcade"
      ],
-     "mech": "探索岛屿与双月、招募角色并战斗解谜，核心循环与原版Ambermoon完全一致。",
-     "why": "以现代跨平台重写保留原版复杂RPG规则，提示经典机制可经工程重构低成本复活。"
+     "mech": "发射彩球互撞，同色接触合并升级；场上球数消耗生命，归零后须清球自救。",
+     "why": "把台球碰撞与同色合并升级结合，用物理接触驱动消除，预示轻量物理合成玩法。"
     },
     {
      "name": "[FULL] DECOGEAR DIMENSIONS",
      "sub": "",
      "thumb": "https://img.itch.zone/aW1nLzMxODkzNDY3LnBuZw==/315x250%23c/NaDEGx.png",
-     "metric": "★4.7·40人",
+     "metric": "★4.7·41人",
      "link": "https://boghog.itch.io/decogear",
      "fresh": false,
      "author": "boghog",
      "genre": "Action",
      "price": "$11.99",
-     "rating_count": 40,
+     "rating_count": 41,
      "comments_total": 0,
      "platforms": "Windows",
      "tags": [
@@ -2478,8 +2115,88 @@
       "arcade",
       "beat-em-up"
      ],
-     "mech": "横版推进、连续击打敌人并处理手柄输入，以关卡清版和战斗手感为钩子。",
-     "why": "用Web demo验证清版动作手感与手柄适配，显示小团队以短切片收集动作反馈。"
+     "mech": "2D横版清版战斗，连续击倒敌人推进关卡，以街机短局和连击维持节奏压力。",
+     "why": "清版动作以短平快原型验证连段、敌人配置与街机节奏，观察其现代手柄手感调校。"
+    },
+    {
+     "name": "Death Flush",
+     "sub": "Will this trip to the bathroom be your last?",
+     "thumb": "https://img.itch.zone/aW1nLzQxNjM4NjIucG5n/315x250%23c/99uM7j.png",
+     "metric": "★4.5·418人",
+     "link": "https://impostersyndrome.itch.io/death-flush",
+     "fresh": false,
+     "author": "Impostersyndrome",
+     "genre": "Survival",
+     "price": "免费",
+     "rating_count": 418,
+     "comments_total": 0,
+     "platforms": "Windows",
+     "tags": [
+      "survival",
+      "3d",
+      "comedy"
+     ],
+     "mech": "第一人称探索浴室与住宅，解谜触发恐怖事件，用短流程和荒诞情境维持恐惧。",
+     "why": "把如厕恐惧做成20分钟复古恐怖短篇，荒诞日常题材加PS1低模，是差异化恐怖原型信号。"
+    },
+    {
+     "name": "Hypnospace Outlaw",
+     "sub": "Alternate reality internet simulator set in 1999!",
+     "thumb": "https://img.itch.zone/aW1nLzE5MzE4NzUucG5n/315x250%23c/TMuazr.png",
+     "metric": "★4.9·212人",
+     "link": "https://jay-tholen.itch.io/hypnospace-outlaw",
+     "fresh": false,
+     "author": "Jay TholenVerified Account",
+     "genre": "",
+     "price": "$19.99",
+     "rating_count": 212,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [
+      "2d",
+      "alternate-history",
+      "hacking"
+     ],
+     "mech": "在仿1999年OS中浏览虚构网页，搜索并举报违规内容推进案件，钩子是信息检索与规则执行。",
+     "why": "用假OS和假互联网承载巡查执法，把界面浏览变成核心玩法，预示虚构网络考古与系统叙事。"
+    },
+    {
+     "name": "Night in the Woods",
+     "sub": "At the end of everything, hold onto anything.",
+     "thumb": "https://img.itch.zone/aW1hZ2UvOTM2NjQvNDM4OTk3LnBuZw==/315x250%23c/bY3lZb.png",
+     "metric": "★4.8·2830人",
+     "link": "https://finji.itch.io/night-in-the-woods",
+     "fresh": false,
+     "author": "FinjiVerified Account",
+     "genre": "Adventure",
+     "price": "$19.99",
+     "rating_count": 2830,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [],
+     "mech": "横版探索小镇并与居民对话，小游戏推进日常，夜间线索逐步拼出失踪与邪教谜团。",
+     "why": "角色驱动叙事把日常社交、小镇衰败与神秘恐怖并置，证明非战斗探索也能承载成熟主题。"
+    },
+    {
+     "name": "Idlecraft",
+     "sub": "A cozy Voxel-themed idle incremental. Hover to mine, upgrade, repeat.",
+     "thumb": "https://img.itch.zone/aW1nLzMyMDQyNDQ0LnBuZw==/315x250%23c/HCiism.png",
+     "metric": "★3.9·106人",
+     "link": "https://nearlydonegames.itch.io/idlecraft",
+     "fresh": false,
+     "author": "Nearly Done Games",
+     "genre": "Action",
+     "price": "免费",
+     "rating_count": 106,
+     "comments_total": 0,
+     "platforms": "Windows",
+     "tags": [
+      "clicker",
+      "cozy",
+      "crafting"
+     ],
+     "mech": "光标悬停持续采矿，白天攒资源、夜晚僵尸来袭，用升级和技能树形成滚雪球。",
+     "why": "把Minecraft式挖矿合成塞进悬停即攻击的放置循环，测试点击器与昼夜生存压力的结合。"
     },
     {
      "name": "Samorost 1",
@@ -2499,8 +2216,151 @@
       "atmospheric",
       "cute"
      ],
-     "mech": "点击场景元素触发连锁机关，以无文字视觉反馈解谜���推进短篇旅程。",
-     "why": "重制无文字点击解谜经典，提示超现实生态场景与短流程环境叙事仍是冒险原型富矿。"
+     "mech": "点击静态手绘场景中的可互动点，连锁触发环境机关推进，弱化物品栏。",
+     "why": "早期点击式环境叙事原型；重制说明低交互、高氛围的短冒险仍可被复用。"
+    },
+    {
+     "name": "Oceanwork",
+     "sub": "A short PS1 styled survival game",
+     "thumb": "https://img.itch.zone/aW1nLzU3OTMyMjMucG5n/315x250%23c/fB%2BfHm.png",
+     "metric": "★4.5·344人",
+     "link": "https://warrrkus.itch.io/oceanwork",
+     "fresh": false,
+     "author": "Warkus",
+     "genre": "Survival",
+     "price": "免费",
+     "rating_count": 344,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [
+      "survival",
+      "3d",
+      "horror"
+     ],
+     "mech": "下潜采矿→返店卖资源升级装备→再下更深，氧气与怪物构成赌注。",
+     "why": "单轴风险曲线：越深收益越高、威胁越强，把生存恐怖压缩为可快速验证的短循环。"
+    },
+    {
+     "name": "Sleigh the Spire 🎄🎁",
+     "sub": "A Christmas-themed deckbuilder",
+     "thumb": "https://img.itch.zone/aW1nLzMxNjUwNTU2LnBuZw==/315x250%23c/eSYoZF.png",
+     "metric": "★4.7·137人",
+     "link": "https://featurekreep.itch.io/sleigh-the-spire",
+     "fresh": false,
+     "author": "FeatureKreep",
+     "genre": "Card Game",
+     "price": "免费",
+     "rating_count": 137,
+     "comments_total": 0,
+     "platforms": "",
+     "tags": [
+      "card-game",
+      "christmas",
+      "cozy"
+     ],
+     "mech": "卡牌战斗胜利后向NPC发礼物，礼物反哺卡组资源，形成战斗、赠礼、构筑循环。",
+     "why": "在尖塔框架上叠加战后赠礼资源层，示范Deckbuilder如何用主题约束改造循环。"
+    },
+    {
+     "name": "Dungeonbound",
+     "sub": "An incremental roguelite dungeon crawler, where you craft items, defeat various enemies and dungeons",
+     "thumb": "https://img.itch.zone/aW1nLzI5NzkzNzM5LnBuZw==/315x250%23c/Y%2F%2BaiT.png",
+     "metric": "★4.5·52人",
+     "link": "https://louidev.itch.io/dungeonbound",
+     "fresh": false,
+     "author": "louidev",
+     "genre": "Adventure",
+     "price": "$15",
+     "rating_count": 52,
+     "comments_total": 0,
+     "platforms": "Windows",
+     "tags": [
+      "dungeon-crawler",
+      "endless",
+      "hand-drawn"
+     ],
+     "mech": "自动战斗推层产资源，资源合成装备并解锁更深层，层数即进度货币。",
+     "why": "放置增量与roguelite地牢结合，探索离线成长与主动刷层的混合留存模型。"
+    },
+    {
+     "name": "Batty Zabella",
+     "sub": "A horror point-and-click game made with 30% nostalgia, and 70% sass.",
+     "thumb": "https://img.itch.zone/aW1nLzEwMzI0OTAyLmpwZw==/315x250%23c/GOUNny.jpg",
+     "metric": "★4.6·87人",
+     "link": "https://icecoldblood.itch.io/batty-zabella",
+     "fresh": false,
+     "author": "Ice.Cold.Blood",
+     "genre": "Adventure",
+     "price": "$6.66",
+     "rating_count": 87,
+     "comments_total": 0,
+     "platforms": "",
+     "tags": [
+      "batty",
+      "comedy",
+      "gameboy"
+     ],
+     "mech": "点选场景热点解谜，切换物品栏与地图，在有限房间往返推进剧情。",
+     "why": "用Game Boy色板与分辨率限制反推叙事节奏，是低成本孵化角色IP的样本。"
+    },
+    {
+     "name": "EVERYTHING IS GOING TO BE OK",
+     "sub": "EVERYTHING IS GOING TO BE OK is a nihilistic horror comedy zine-game about life",
+     "thumb": "https://img.itch.zone/aW1hZ2UvMTE2MTU4LzY5NzAzMy5naWY=/315x250%23c/vJuFla.gif",
+     "metric": "★4.8·543人",
+     "link": "https://alienmelon.itch.io/everything-is-going-to-be-ok",
+     "fresh": false,
+     "author": "alienmelon",
+     "genre": "",
+     "price": "免费",
+     "rating_count": 543,
+     "comments_total": 0,
+     "platforms": "Windows/macOS",
+     "tags": [
+      "alienmelon",
+      "altgame",
+      "artgame"
+     ],
+     "mech": "在桌面迷宫中点击散落图标进入微型场景，无统一规则，靠交互触发诗句片段。",
+     "why": "伪桌面碎片空间承载个人叙事，提示用不连贯小游戏拼贴情绪而非系统。"
+    },
+    {
+     "name": "Hidden Folks",
+     "sub": "A hand-drawn, interactive searching game",
+     "thumb": "https://img.itch.zone/aW1nLzE2NTYzNjQucG5n/315x250%23c/PNHQuD.png",
+     "metric": "★4.7·687人",
+     "link": "https://adriaan.itch.io/hidden-folks",
+     "fresh": false,
+     "author": "Adriaan de JonghVerified Account",
+     "genre": "",
+     "price": "$11.99",
+     "rating_count": 687,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [
+      "2d",
+      "black-and-white",
+      "casual"
+     ],
+     "mech": "按目标条提示点击画面，拉拽开关等互动改变场景，找出隐藏角色解锁区域。",
+     "why": "把寻找类做成可操作环境，证明隐藏物品品类靠交互反馈而非静态找图。"
+    },
+    {
+     "name": "Super Hexagon",
+     "sub": "A minimal action game by Terry Cavanagh, with music by Chipzel.",
+     "thumb": "https://img.itch.zone/aW1hZ2UvMjk2NTUvMTI0OTMwLnBuZw==/315x250%23c/S8xFxd.png",
+     "metric": "★4.6·386人",
+     "link": "https://terrycavanagh.itch.io/super-hexagon",
+     "fresh": false,
+     "author": "Terry CavanaghVerified Account",
+     "genre": "Action",
+     "price": "$2.99",
+     "rating_count": 386,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/Android",
+     "tags": [],
+     "mech": "单键左右旋转轨道躲避收缩墙壁，节奏持续加速，存活时长即分数。",
+     "why": "极简规则配合音乐节拍的高难循环，是失败即学习的手感教科书，低资产高复玩。"
     },
     {
      "name": "Charm Studies",
@@ -2520,50 +2380,69 @@
       "female-protagonist",
       "lgbt"
      ],
-     "mech": "用数织拼图解锁魔法课程对话，失误不惩罚，故事与角色关系随解谜推进。",
-     "why": "数织与视觉小说融合，且解谜失败不锁剧情，预示低压力叙事解谜混合品类。"
+     "mech": "完成数织网格推进女巫课堂剧情，解谜结果只影响节奏，形成叙事与逻辑填充交替循环。",
+     "why": "把数织解谜嵌入视觉小说叙事，失败不阻断剧情，提示轻量玩法融合与低压力叙事设计。"
     },
     {
-     "name": "CELESTE Classic",
-     "sub": "Climb a mountain",
-     "thumb": "https://img.itch.zone/aW1hZ2UvMzEzMTgvMTMzNjQyLmdpZg==/315x250%23c/Do0hJe.gif",
-     "metric": "★4.7·1013人",
-     "link": "https://maddymakesgamesinc.itch.io/celesteclassic",
+     "name": "Of The World",
+     "sub": "",
+     "thumb": "https://img.itch.zone/aW1nLzI5NzA1OTMzLnBuZw==/315x250%23c/sw9tvI.png",
+     "metric": "★4.7·112人",
+     "link": "https://tuyoki.itch.io/of-the-world",
      "fresh": false,
-     "author": "Maddy Makes GamesVerified Account",
-     "genre": "Platformer",
+     "author": "temmieVerified Account",
+     "genre": "",
      "price": "免费",
-     "rating_count": 1013,
+     "rating_count": 112,
      "comments_total": 0,
      "platforms": "",
      "tags": [
-      "2d",
-      "gdq",
-      "hardcore"
+      "no-ai"
      ],
-     "mech": "控制角色跳跃冲刺攀爬单屏高难关，死亡即时重试，以路线优化和速通为核心。",
-     "why": "四天PICO-8原型成长为完整爆款，证明高难精准平台机制可在极简约束中验证。"
+     "mech": "以浏览器短篇串联前作世界观，靠场景演出触发叙事，版本更新会重置存档。",
+     "why": "值得看个人作者如何用免费短篇连载同一世界观，把前作记忆转化为新作入口与粉丝留存。"
     },
     {
-     "name": "Little Misfortune Demo",
-     "sub": "Welcome to my game...",
-     "thumb": "https://img.itch.zone/aW1nLzIwMTY5OTAucG5n/315x250%23c/2TjosK.png",
-     "metric": "★4.9·198人",
-     "link": "https://killmondaygames.itch.io/little-misfortune",
+     "name": "Butterfly Soup",
+     "sub": "Gay girls playing baseball and falling in love",
+     "thumb": "https://img.itch.zone/aW1hZ2UvMTQzODk5LzgzMTY0OC5wbmc=/315x250%23c/Q6ST2A.png",
+     "metric": "★4.9·4298人",
+     "link": "https://brianna-lei.itch.io/butterfly-soup",
      "fresh": false,
-     "author": "Killmonday Games",
-     "genre": "Adventure",
+     "author": "Brianna LeiVerified Account",
+     "genre": "Visual Novel",
      "price": "免费",
-     "rating_count": 198,
+     "rating_count": 4298,
      "comments_total": 0,
      "platforms": "Windows/Linux/macOS",
      "tags": [
       "interactive-fiction",
       "2d",
-      "creepycute"
+      "anime"
      ],
-     "mech": "跟随旁白探索场景、对话并做选择，选择影响后果，推进黑色童话调查。",
-     "why": "可爱童趣包装黑暗叙事，选择后果与旁白引导，展示叙事冒险demo靠角色魅力传播。"
+     "mech": "通过章节化对话推进群像关系，棒球作为组织场景与情感纽带，而非复杂运动系统。",
+     "why": "用轻喜剧日常和群像写作把酷儿青春叙事做成高共鸣免费VN，是题材与角色驱动传播的信号。"
+    },
+    {
+     "name": "Lockpicks-11",
+     "sub": "A door-picking, lock-picking puzzler",
+     "thumb": "https://img.itch.zone/aW1nLzIwNjYzNTE1LmdpZg==/315x250%23c/t2coA7.gif",
+     "metric": "★4.7·433人",
+     "link": "https://digitarium.itch.io/lockpicks-11",
+     "fresh": false,
+     "author": "digitarium",
+     "genre": "Puzzle",
+     "price": "免费",
+     "rating_count": 433,
+     "comments_total": 0,
+     "platforms": "",
+     "tags": [
+      "2d",
+      "ludum-dare",
+      "ludum-dare-57"
+     ],
+     "mech": "用鼠标拆解门锁机关，依据反馈逐层开门深入，在限制下取宝并脱出。",
+     "why": "把“门”做成关卡结构而非障碍，围绕开锁单一动词深挖空间谜题，适合小体量原型参考。"
     },
     {
      "name": "Terra - A Terraria Demake",
@@ -2583,74 +2462,195 @@
       "demake",
       "exploration"
      ],
-     "mech": "以256x128瓦片地图串联探索采集与Boss推进，用扩展内存撑起沙盒循环。",
-     "why": "在PICO-8限制下压缩大地图、多生态与Boss流程，示范复古平台的内容重构。"
+     "mech": "在小地图中挖掘建造、探索生态并挑战Boss，循环是采集资源强化装备后推进。",
+     "why": "用PICO-8扩展内存压缩沙盒探索切片，证明复古平台也能承载大地图、生态与Boss循环。"
     },
     {
-     "name": "Kitsune Zero",
-     "sub": "Flirt with a cute boy and save the world in this retro classic platformer!",
-     "thumb": "https://img.itch.zone/aW1nLzk3NDAyNTIucG5n/315x250%23c/cAhuB%2B.png",
-     "metric": "★4.6·31人",
-     "link": "https://eniko.itch.io/kitsunezero",
+     "name": "[JAM EDITION] SNAILSHOCK GRAND SUPREME TOURNAMENT",
+     "sub": "Do you have what it takes?",
+     "thumb": "https://img.itch.zone/aW1nLzMxMTI4NjIxLmdpZg==/315x250%23c/rM4OZ5.gif",
+     "metric": "★4.8·131人",
+     "link": "https://oroshibu.itch.io/snailshock-grand-supreme",
+     "fresh": true,
+     "author": "Oroshibu",
+     "genre": "Sports",
+     "price": "免费",
+     "rating_count": 131,
+     "comments_total": 87,
+     "platforms": "Windows/Linux",
+     "tags": [
+      "arcade",
+      "billiards",
+      "casual"
+     ],
+     "mech": "瞄准弹射球体得分，每回合打出卡牌改变物理或场地，与多名对手轮替对战。",
+     "why": "在台球/高尔夫弹射基底上叠加卡牌与扭曲棋盘，展示轻规则运动加变数卡牌的原型方向。"
+    },
+    {
+     "name": "Little Misfortune Demo",
+     "sub": "Welcome to my game...",
+     "thumb": "https://img.itch.zone/aW1nLzIwMTY5OTAucG5n/315x250%23c/2TjosK.png",
+     "metric": "★4.9·198人",
+     "link": "https://killmondaygames.itch.io/little-misfortune",
      "fresh": false,
-     "author": "EnikoVerified Account",
+     "author": "Killmonday Games",
+     "genre": "Adventure",
+     "price": "免费",
+     "rating_count": 198,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [
+      "interactive-fiction",
+      "2d",
+      "creepycute"
+     ],
+     "mech": "点击探索场景并与角色物件互动，在关键节点做选择，后果随剧情展开。",
+     "why": "将可爱童趣与黑暗叙事并置，用旁白和选择后果操控情绪，是强角色驱动的叙事冒险样本。"
+    },
+    {
+     "name": "CELESTE Classic",
+     "sub": "Climb a mountain",
+     "thumb": "https://img.itch.zone/aW1hZ2UvMzEzMTgvMTMzNjQyLmdpZg==/315x250%23c/Do0hJe.gif",
+     "metric": "★4.7·1013人",
+     "link": "https://maddymakesgamesinc.itch.io/celesteclassic",
+     "fresh": false,
+     "author": "Maddy Makes GamesVerified Account",
      "genre": "Platformer",
-     "price": "$4.99",
-     "rating_count": 31,
+     "price": "免费",
+     "rating_count": 1013,
+     "comments_total": 0,
+     "platforms": "",
+     "tags": [
+      "2d",
+      "gdq",
+      "hardcore"
+     ],
+     "mech": "用方向键与跳跃冲刺在单屏关卡反复试错登顶，死亡快速重开形成速跑循环。",
+     "why": "四天原型的硬核精确平台后来长成商业名作，值得观察核心手感与关卡节奏的可扩展性。"
+    },
+    {
+     "name": "Ambermoon.net",
+     "sub": "Remake of the Amiga RPG classic Ambermoon",
+     "thumb": "https://img.itch.zone/aW1nLzcwMTcwMzEucG5n/315x250%23c/iNvtkI.png",
+     "metric": "★4.8·74人",
+     "link": "https://pyrdacor.itch.io/ambermoon",
+     "fresh": false,
+     "author": "Pyrdacor",
+     "genre": "Role Playing",
+     "price": "免费",
+     "rating_count": 74,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS/Android",
+     "tags": [
+      "2d",
+      "3d",
+      "atmospheric"
+     ],
+     "mech": "在群岛与双月间探索、回合战斗并培养队伍，机制忠实原作。",
+     "why": "把完整老派RPG机制移植到多平台，验证复古开放世界在当代设备的重制工程。"
+    },
+    {
+     "name": "Long Live The Queen",
+     "sub": "Rule the world or die trying",
+     "thumb": "https://img.itch.zone/aW1hZ2UvMjQ0NjUzLzExNjg0NzkucG5n/315x250%23c/DMMiK8.png",
+     "metric": "★4.7·129人",
+     "link": "https://hanakogames.itch.io/long-live-the-queen",
+     "fresh": false,
+     "author": "Hanako GamesVerified Account",
+     "genre": "Role Playing",
+     "price": "$10",
+     "rating_count": 129,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [
+      "anime",
+      "female-protagonist",
+      "life-simulation"
+     ],
+     "mech": "每周排课提升属性，用属性检定解锁事件；关键检定失败会直接致死。",
+     "why": "用养成数值驱动叙事分支与死亡结局，把视觉小说选择变成可计算的角色培养策略。"
+    },
+    {
+     "name": "Scarlet Hollow",
+     "sub": "Horror-mystery with sharp writing, impactful choices, and hand-drawn art from Ignatz-winning cartoonist Abby Howard.",
+     "thumb": "https://img.itch.zone/aW1nLzI1NTY5NDk0LnBuZw==/315x250%23c/mxoe1P.png",
+     "metric": "",
+     "link": "https://blacktabbygames.itch.io/scarlet-hollow",
+     "fresh": false,
+     "author": "Black Tabby Games",
+     "genre": "Visual Novel",
+     "price": "$29.99",
+     "rating_count": 0,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [],
+     "mech": "",
+     "why": ""
+    },
+    {
+     "name": "10 Minutes Till Dawn",
+     "sub": "Roguelite broken build simulator. Shoot down hordes of monsters to stay alive for 10 minutes.",
+     "thumb": "https://img.itch.zone/aW1nLzg3MTU5NzMucG5n/315x250%23c/svl%2Fnp.png",
+     "metric": "★4.8·757人",
+     "link": "https://flanne.itch.io/10-minutes-till-dawn",
+     "fresh": false,
+     "author": "flanne",
+     "genre": "Action",
+     "price": "免费",
+     "rating_count": 757,
+     "comments_total": 0,
+     "platforms": "",
+     "tags": [
+      "survival",
+      "action-rpg",
+      "anime"
+     ],
+     "mech": "移动射击清怪，升级选词条叠乘形成极端构筑，坚持十分钟即胜。",
+     "why": "把Roguelite构筑滚雪球压缩进十分钟单局，强化高密度升级与破build快感。"
+    },
+    {
+     "name": "SPLOOB",
+     "sub": "Falling squishy blob game.",
+     "thumb": "https://img.itch.zone/aW1nLzMwMzQyNTU4LnBuZw==/315x250%23c/5LtxSH.png",
+     "metric": "★4.6·228人",
+     "link": "https://mors-games.itch.io/sploob",
+     "fresh": false,
+     "author": "mors",
+     "genre": "Puzzle",
+     "price": "免费",
+     "rating_count": 228,
+     "comments_total": 0,
+     "platforms": "Windows/Linux/macOS",
+     "tags": [
+      "arcade",
+      "falling-block-jam",
+      "falling-blocks"
+     ],
+     "mech": "投下软胶细胞，凑满同色整行触发消除；物理形变改变堆叠与连锁。",
+     "why": "下落块消除叠加软体物理，提示益智品类可用形变与不稳定堆叠制造新决策。"
+    },
+    {
+     "name": "Depth of Extinction",
+     "sub": "Explore a flooded world in this tactical RPG",
+     "thumb": "https://img.itch.zone/aW1nLzMyODA2ODYzLnBuZw==/315x250%23c/yhdLPA.png",
+     "metric": "★4.3·122人",
+     "link": "https://hofstudios.itch.io/doe",
+     "fresh": false,
+     "author": "HOF Studios",
+     "genre": "Role Playing",
+     "price": "$14.99",
+     "rating_count": 122,
      "comments_total": 0,
      "platforms": "Windows/Linux/macOS",
      "tags": [
       "2d",
-      "anime",
-      "cute"
+      "pixel-art",
+      "retro"
      ],
-     "mech": "跑跳踩怪收集素材破咒，靠变大、火球、无敌等限时强化改变关卡解法。",
-     "why": "恋爱调情与平台跳跃并置，轻叙事关系可成为复古动作关卡的驱动而非外挂VN。"
-    },
-    {
-     "name": "Dicey Dungeons",
-     "sub": "Fighting against fortune would be a lot easier if you weren't a walking dice.",
-     "thumb": "https://img.itch.zone/aW1nLzE3NTgwMzkuanBn/315x250%23c/ma7Ubr.jpg",
-     "metric": "★4.8·711人",
-     "link": "https://terrycavanagh.itch.io/dicey-dungeons",
-     "fresh": false,
-     "author": "Terry CavanaghVerified Account",
-     "genre": "",
-     "price": "$14.99",
-     "rating_count": 711,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "deck-building",
-      "dice",
-      "roguelike"
-     ],
-     "mech": "用骰子点数触发装备技能，在随机结果与牌组构筑间规划每回合行动。",
-     "why": "把骰子随机性做成可构筑资源，预示骰子+牌组肉鸽的策略化融合。"
-    },
-    {
-     "name": "A Date with Death 2: REMNANTS",
-     "sub": "Train, chat, and flirt your way through the Underworld in this romantic story-driven chatsim.",
-     "thumb": "https://img.itch.zone/aW1nLzI2Njk1NDMxLmdpZg==/315x250%23c/Gseu7h.gif",
-     "metric": "★4.9·809人",
-     "link": "https://twoandahalfstudios.itch.io/a-date-with-death-2-remnants",
-     "fresh": false,
-     "author": "Two and a Half StudiosVerified Account",
-     "genre": "Visual Novel",
-     "price": "免费",
-     "rating_count": 809,
-     "comments_total": 0,
-     "platforms": "Windows/Linux/macOS",
-     "tags": [
-      "a-date-with-death",
-      "amare",
-      "dating-sim"
-     ],
-     "mech": "两周内与队友聊天、训练、探索基地，调情选择分支导向好坏结局。",
-     "why": "聊天模拟叠加基地探索与多结局，显示恋爱模拟正向日程化、空间化轻玩法扩展。"
+     "mech": "小队回合制掩体射击，围绕舰船、平民和增援目标管理站位与火力。",
+     "why": "战术RPG引入舰船Boss、平民误伤与增援变量，用场景规则拉开小体量策略差异。"
     }
-   ],
-   "stale_from": "2026-12-04"
+   ]
   }
  ],
  "watch": {
@@ -6887,5 +6887,5 @@
   }
  },
  "hero_bg": "https://bigwalk.panicfiles.com/BigWalk_Screenshot_May25_03.png",
- "picks_generated_from": "b2dc554901b3a597fae4e8359370a90a3d020e873501cb6350cfa3fa6f206951"
+ "picks_generated_from": "889901ec4ee80aa12ce24fd885dd2cb390eab07fb74048bd659c660f02c576c7"
 }
