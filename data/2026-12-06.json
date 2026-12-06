@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-06",
+  "meta": {
+    "raw_count": 229,
+    "filtered_count": 173,
+    "selected_count": 17,
+    "crawl_time": "2026-12-06 10:00"
+  },
+  "lede": "「黑箱之外」拆解 Fable 5.2+fal 的 AI 游戏生产管线，代码管精确、AI 管创造；韩国单人开发合作恐怖 Emissary Zero 从 50 wishlist、临上线被拒审逆袭到半年 15 万份。",
+  "editors_pick": [
+    {
+      "section_id": "ai",
+      "item_index": 0,
+      "hook": "用 Fable 5.2+fal 搭 AI 游戏生产线：代码管精确、AI 管创造——塔防全流程拆解"
+    },
+    {
+      "section_id": "indie",
+      "item_index": 0,
+      "hook": "韩国单人开发合作恐怖：上线前只 50 wishlist、还被 Steam 拒审，半年卖出 15 万份"
+    }
+  ],
+  "digest": [
+    {
+      "id": "ai",
+      "text": "黑箱之外拆解 Fable 5.2+fal 的 AI 游戏生产线\n《十字军之王 3》总监承认最新 DLC 用 AI 写事件\nSonnet 5.6「廉价档」两小时产出乐高风游戏"
+    },
+    {
+      "id": "industry",
+      "text": "Riot 新作 Project G/FLX 首曝：3v3 足球+火箭联盟玩法\n《GTA 6》首发周吃掉 PS5/Xbox 约 40% 游玩时长\nPC 玩家等不到 GTA6 转投《荒野大镖客 2》，创历史最高同时在线\n《战争黎明 4》抢先体验成系列最大 Steam 首发，峰值约 7.1 万"
+    },
+    {
+      "id": "indie",
+      "text": "Emissary Zero：50 wishlist、被拒审，半年卖出 15 万份\nDice Ark：零基础靠 AI 3,300 小时，独做 900+ 卡牌\nspellwreck：Smash 式法师大乱斗，网页即刻开玩\nThousand Hells：四人下地狱劫掠，RPS 年度最有魅力叙事"
+    },
+    {
+      "id": "tools",
+      "text": "pixelcore：把像素画风封成 Skill，WebGL2 零依赖生成像素游戏"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI科技热点",
+      "title_en": "AI & TECH",
+      "color": "#a78bfa",
+      "items": [
+        {
+          "idx": "AI科技热点 01",
+          "source": "黑箱之外 · AI创作",
+          "tags": [
+            "AI管线",
+            "游戏开发",
+            "工作流"
+          ],
+          "title": "AI 搭一条游戏生产线：Fable 5.2 + fal 做塔防《The Last Lantern》的完整技术思路",
+          "en_title": "这可能是目前 AI 制作游戏最值得借鉴的一条技术路线。不是让 AI 直接生成一款游戏，而是让 AI 搭建一条游戏生产线。",
+          "full_text": "这可能是目前 AI 制作游戏最值得借鉴的一条技术路线。\n\n不是让 AI 直接生成一款游戏，而是让 AI 搭建一条游戏生产线。\n\n开发者 Kevin Ngo 分享了如何利用 Fable 5.2 和 fal 制作塔防游戏《The Last Lantern》的完整技术思路：\n\n• 编写一份类似导演创作说明的 Prompt，定义游戏需求。\n\n• 让 Coding Agent 编写 Python 脚本，调度不同的 AI 模型。\n\n• 使用 GPT Image 2.6 生成美术资产，SAM 3 分割素材。\n\n• 将概念图作为统一视觉参考，保持游戏美术风格一致。\n\n• 先用代码规划地图路径和防御塔位置，再生成地图美术。\n\n• 生成角色设定图，通过脚部锚点修正动画帧的位置漂移。\n\n• 使用 ElevenLabs 生成背景音乐和音效。\n\n这套方案最值得学习的地方，是没有把所有问题都交给生成式 AI，而是将程序化控制与 AI 内容生成结合起来。\n\n代码负责精确性，AI 负责创造力，Agent 负责协调整个生产流程。\n\n未来独立游戏开发者之间的差距，可能越来越取决于谁能搭建更成熟的 AI 游戏生产管线，而不是谁更会写 Prompt。\n\n https://t.co/PnEK0i8JGQ",
+          "author": "黑箱之外",
+          "date": "2026-12-05",
+          "likes": 135,
+          "views": 8249,
+          "link": "https://x.com/BeyondTheBoxCN/status/2129055662655103051",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128625936576999424/img/tGfwzT0cs7JKJ1n2.jpg",
+            "video_url": "https://x.com/BeyondTheBoxCN/status/2129055662655103051/video/1"
+          },
+          "summary": "「黑箱之外」拆解开发者 Kevin Ngo 用 Fable 5.2 与 fal 制作塔防游戏《The Last Lantern》的流程：先写一份导演式 Prompt 定义需求，让 Coding Agent 写 Python 脚本调度不同 AI 模型；用 GPT Image 2.6 生成美术、SAM 3 分割素材、ElevenLabs 配音效，并用概念图统一视觉风格；还先用代码规划地图路径与防御塔位置、再生成地图美术，并用脚部锚点修正动画帧漂移。",
+          "analysis": "关键不在于「一个 Prompt 出游戏」，而在于把程序化控制与生成式 AI 组合成可复用的生产线：代码负责精确性、AI 负责创造力、Agent 负责协调。对中小团队，竞争壁垒正从「会不会用 AI」转向「谁的 AI 生产管线更成熟」。",
+          "recommendation": "用 Fable 5.2+fal 搭一条游戏生产线：代码管精确、AI 管创造，塔防全流程拆解",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 02",
+          "source": "PC Gamer · 行业",
+          "tags": [
+            "AI写作",
+            "3A",
+            "争议"
+          ],
+          "title": "《十字军之王 3》总监承认：最新 DLC 的文本事件用了 AI 写",
+          "en_title": "Crusader Kings 3 game director admits to using AI for writing events in its latest DLC",
+          "full_text": "Crusader Kings 3 game director admits to using AI for writing events in its latest DLC https://t.co/gvxieKe75B",
+          "author": "PC Gamer",
+          "date": "2026-12-05",
+          "likes": 87,
+          "views": 18426,
+          "link": "https://x.com/pcgamer/status/2129195334731710520",
+          "media": null,
+          "summary": "据 PC Gamer 报道，《十字军之王 3》游戏总监承认在最新 DLC 的事件文本写作中使用了 AI。这是主流 PC 大厂中少见的、由开发负责人公开坦承在正式内容里使用生成式 AI 写文本的案例。",
+          "analysis": "大型策略游戏的事件文本体量巨大、套路化程度高，是 AI 写作最先落地的场景；但「用 AI 写」直接触及玩家对原创性与署名的敏感区。真正的议题不是能不能用，而是如何披露、如何保留人工审校与质量把关。",
+          "recommendation": "《十字军之王 3》总监承认最新 DLC 用 AI 写事件文本——主流 3A 里少见的公开承认"
+        },
+        {
+          "idx": "AI科技热点 03",
+          "source": "开发者 Binkg · AI",
+          "tags": [
+            "AI生成",
+            "模型对比",
+            "demo"
+          ],
+          "title": "Anthropic 的 Sonnet 5.6「廉价档」两小时做出乐高风游戏：全代码生成、无外部素材",
+          "en_title": "This is Anthropic's CHEAP model. Sonnet 5.6 built this Lego-inspired game in 2 hours and it looks like it came from a damn game studio.",
+          "full_text": "This is Anthropic's CHEAP model. Sonnet 5.6 built this Lego-inspired game in 2 hours and it looks like it came from a damn game studio. Everything is code generated, no external assets, just a web app, and it clears Fable 5.2 and every other model by miles. Now imagine Opus 5.6. Then their internal models.",
+          "author": "Binkg",
+          "date": "2026-12-05",
+          "likes": 466,
+          "views": 24351,
+          "link": "https://x.com/dummerspast39/status/2129006343876976969",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129005396413034496/img/Ve0Uu2bqOI-vtiKo.jpg",
+            "video_url": "https://x.com/dummerspast39/status/2129006343876976969/video/1"
+          },
+          "summary": "开发者晒出用 Anthropic 的「廉价档」模型 Sonnet 5.6，两小时内做出一款乐高风格游戏：全部由代码生成、不依赖任何外部美术素材，是纯网页应用。作者称其在同类任务上明显强于 Fable 5.2 等模型。",
+          "analysis": "连「廉价档」模型都能两小时产出完整可玩 demo，意味着 AI 辅助原型的边际成本继续下探，快速验证玩法概念的门槛几乎归零。但演示级 demo 与可上线产品之间的鸿沟，仍在美术统一性、性能与长线内容。",
+          "recommendation": "Sonnet 5.6「廉价档」两小时产出乐高风游戏，纯代码生成、零外部素材"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "游戏行业动态",
+      "title_en": "INDUSTRY",
+      "color": "#D7263D",
+      "items": [
+        {
+          "idx": "游戏行业 01",
+          "source": "League of Legends Leaks · 大厂新游",
+          "tags": [
+            "Riot",
+            "3v3足球",
+            "泄露曝光"
+          ],
+          "title": "Riot 新作 Project G / FLX 首曝：3v3 足球 + 火箭联盟式玩法，全新 IP、PC/主机",
+          "en_title": "First look at Project G / FLX, the new 3v3 football game Riot Games is working on.",
+          "full_text": "First look at Project G / FLX, the new 3v3 football game Riot Games is working on ‼️\n\nIt's based on a brand-new IP, featuring Rocket League-style gameplay, human characters with abilities, and a variety of maps. It's expected to launch on PC and consoles. https://t.co/ySqXS4zOuG",
+          "author": "League of Legends Leaks & News",
+          "date": "2026-12-05",
+          "likes": 1859,
+          "views": 137071,
+          "link": "https://x.com/LeagueOfLeaks/status/2129233208277692655",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129223254384807936/img/Fm1RqOTxjCDFdktE.jpg",
+            "video_url": "https://x.com/LeagueOfLeaks/status/2129233208277692655/video/1"
+          },
+          "summary": "泄露实机显示，Riot Games 在研新作 Project G（代号 FLX）是一款 3v3 足球游戏，基于全新 IP、采用《火箭联盟》式的对抗玩法，角色带技能、含多张地图，预计登陆 PC 与主机。画面最早由 SargeOP_ 等账号放出。",
+          "analysis": "Riot 从 MOBA、FPS、格斗、卡牌一路扩品类，这次押注「足球 + 竞技动作」，本质是把《火箭联盟》验证过的观赏性与电竞赛道，叠加自家 IP 与运营能力。若成，将补上 Riot 在体育竞技品类的空白，也会抬高这一赛道的门槛。",
+          "recommendation": "Riot 新作 Project G/FLX 首曝：3v3 足球+火箭联盟玩法，全新 IP、PC/主机在研",
+          "featured": true,
+          "game_ref": "Project G"
+        },
+        {
+          "idx": "游戏行业 02",
+          "source": "Eurogamer · 行业",
+          "tags": [
+            "GTA6",
+            "市场数据",
+            "主机"
+          ],
+          "title": "《GTA 6》首发周吃掉 PS5/Xbox 约 40% 的全部游玩时长",
+          "en_title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week.",
+          "full_text": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week. https://t.co/VJznhSZGrM https://t.co/6plcTyI58F",
+          "author": "Eurogamer",
+          "date": "2026-12-05",
+          "likes": 17,
+          "views": 2161,
+          "link": "https://x.com/eurogamer/status/2129252211293032546",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYyfmjDWwAE7pV0.jpg"
+          },
+          "summary": "据 Eurogamer 报道，《GTA 6》在发售当周占到了 PS5 与 Xbox Series X/S 全部游玩时长的约 40%。这意味着那一周里，近一半的主机游戏时间都集中在单款作品上。",
+          "analysis": "单款作品吞掉平台四成游玩时长，是极端的「赢家通吃」信号——它对同期其他游戏的曝光与销量形成挤压，也解释了众多厂商为何刻意避开 GTA6 档期。对平台与发行方，这种量级的作品既是流量引擎，也是排期黑洞。",
+          "recommendation": "《GTA 6》首发周占 PS5/Xbox 全部游玩时长约 40%——单作吃下平台四成时间",
+          "featured": true,
+          "game_ref": "Grand Theft Auto VI"
+        },
+        {
+          "idx": "游戏行业 03",
+          "source": "Eurogamer · 行业",
+          "tags": [
+            "RDR2",
+            "Steam",
+            "溢出效应"
+          ],
+          "title": "等不到《GTA 6》的 PC 玩家涌向《荒野大镖客 2》，把它推上历史最高同时在线",
+          "en_title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever.",
+          "full_text": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever. https://t.co/Wakd5QJXJR https://t.co/Di1aLbsosS",
+          "author": "Eurogamer",
+          "date": "2026-12-05",
+          "likes": 59,
+          "views": 7131,
+          "link": "https://x.com/eurogamer/status/2129101217359888836",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYwWRhsWgAAqcRS.jpg"
+          },
+          "summary": "Eurogamer 报道，由于《GTA 6》未登陆 PC，等不及的 PC 玩家转而涌入《荒野大镖客 2》，把这款 2019 年的作品推上了其 Steam 历史最高同时在线（当日 Steam 榜单显示其 24h 峰值约 9.7 万）。",
+          "analysis": "GTA6 的主机独占在 PC 端制造了巨大的「需求真空」，被同门老作品接住——这是 Rockstar 品牌惯性与内容长尾的叠加。它说明头部 IP 的溢出能重新激活长尾库存，也给了其他厂商一个「档期套利」的现成案例。",
+          "recommendation": "PC 玩家等不到 GTA6 转投《荒野大镖客 2》，把它推上 Steam 历史最高同时在线",
+          "game_ref": "Red Dead Redemption 2"
+        },
+        {
+          "idx": "游戏行业 04",
+          "source": "Eurogamer · 行业",
+          "tags": [
+            "RTS",
+            "Warhammer",
+            "Steam首发"
+          ],
+          "title": "《战争黎明 4》抢先体验即成系列史上最大 Steam 首发，峰值约 7.1 万",
+          "en_title": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history.",
+          "full_text": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history. https://t.co/FCQMVzZ8bv https://t.co/0zoQ0W0qp1",
+          "author": "Eurogamer",
+          "date": "2026-12-05",
+          "likes": 30,
+          "views": 3044,
+          "link": "https://x.com/eurogamer/status/2129237111878402382",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYyR3pMXkAEVFdB.jpg"
+          },
+          "summary": "Eurogamer 报道，《战锤 40K：战争黎明 4》的抢先体验人气爆棚，已成为该 RTS 系列史上规模最大的 Steam 首发（当日 Steam 榜单显示其 24h 峰值约 7.1 万）。",
+          "analysis": "即时战略常被视为「老品类」，但战争黎明 4 用抢先体验证明：扎实的 IP 加上现代化的 RTS 设计仍有强需求。对品类是难得的正向信号——老玩法并非没有市场，问题往往出在供给与体验迭代。",
+          "recommendation": "《战争黎明 4》抢先体验成系列史上最大 Steam 首发，峰值约 7.1 万",
+          "featured": true,
+          "game_ref": "Warhammer 40,000: Dawn of War IV"
+        }
+      ]
+    },
+    {
+      "id": "indie",
+      "title": "新游推文",
+      "title_en": "INDIE GAMES",
+      "color": "#E8B04B",
+      "items": [
+        {
+          "idx": "新游推文 01",
+          "source": "AI Days · 独立游戏",
+          "tags": [
+            "合作恐怖",
+            "个人开发",
+            "逆袭"
+          ],
+          "title": "Emissary Zero：韩国个人开发者开商店只攒到 50 wishlist、临上线被拒审，半年却卖出 15 万份",
+          "en_title": "통장에 남은 저축이 바닥나기 직전 마지막 승부수를 던졌는데 처음 두 달간 위시리스트가 고작 50개였던 1인 개발자가 있습니다",
+          "full_text": "통장에 남은 저축이 바닥나기 직전 마지막 승부수를 던졌는데 처음 두 달간 위시리스트가 고작 50개였던 1인 개발자가 있습니다\n\n심지어 출시 3주 전에는 스팀 심사에서 거절까지 당했지만 6개월 만에 15만 장을 팔아치운 역전 실화입니다\n\n1인 개발자 Rone Vine은 이전 게임 개발이 너무 길어졌던 경험을 교훈 삼아 이번에는 1년 안에 끝내기로 마음먹고 프리랜서 일까지 그만뒀습니다\n\n2025년 봄까지 버틸 최소한의 생활비만 남은 상태에서 2025년 3월 출시를 못 박고 배수진을 친 것입니다\n\n이 게임은 1명부터 4명까지 함께 우주복을 입고 깜깜한 밤 폐허를 탐험하며 기괴한 괴물을 피해 임무를 완수하고 달을 찾아 탈출하는 협동 호러 Emissary Zero입니다\n\n하지만 현실은 냉혹했습니다\n스팀 상점 페이지를 열고 두 달 동안 모인 위시리스트는 고작 50건이었고 10월에 낸 데모도 빡빡한 일정 탓에 완성도가 아쉬웠습니다\n\n거기다 출시 3주 전에는 캐릭터 저작권 문제 우려로 스팀에서 출시 거절(리젝) 통보까지 날아들었습니다\n발등에 불이 떨어진 그는 스팀 측과 밤새 소통하며 문제를 해결해 출시 딱 이틀 전에 간신히 승인을 받아냈습니다\n스토리 대사는 출시 3일 전 번역은 이틀 전에야 끝낸 아슬아슬한 일정이었습니다\n\n그런데 12월 어느 날 브라질 스트리머가 이 데모를 플레이한 영상이 틱톡에서 좋아요 7만 개를 넘기며 모든 흐름이 뒤집혔습니다\n한때 50건에 머물던 위시리스트가 순식간에 20만 건까지 치솟았고 출시 직후 최적화 불만으로 복합적이었던 평점도 1주일 만에 엔진 업데이트로 고쳐 87% 매우 긍정적(현재 스팀 리뷰 1,262개)으로 끌어올렸습니다\n\n솔직히 출시 3주 전에 거절당하고 이틀 전에 승인받았을 때 심장이 얼마나 쿵쾅거렸을지 상상만 해도 아찔하네요\n\n완벽한 타이밍이나 거대한 예산보다 중요한 건 통장이 비기 전에 일단 부딪혀서 끝까지 고쳐 나가는 뚝심인 것 같습니다\n\nhttps://t.co/u0Ftnk7ATI",
+          "author": "AI Days",
+          "date": "2026-12-05",
+          "likes": 33,
+          "views": 2249,
+          "link": "https://x.com/s21walker/status/2129083555871416422",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129083520232685568/img/l9A8BGpv75WesTAo.jpg",
+            "video_url": "https://x.com/s21walker/status/2129083555871416422/video/1"
+          },
+          "summary": "韩国个人开发者 Rone Vine 的 1-4 人合作恐怖游戏《Emissary Zero》：玩家穿宇航服在漆黑废墟中探索、躲避怪物、完成任务并找到月球逃生。开商店两个月只攒到 50 个 wishlist，发售前 3 周还被 Steam 以版权疑虑拒审，最终半年卖出约 15 万份。",
+          "analysis": "",
+          "recommendation": "韩国单人开发合作恐怖：上线前只 50 wishlist、还被拒审，半年卖出 15 万份",
+          "featured": true,
+          "game_ref": "Emissary Zero",
+          "enrichment": {
+            "game_name": "Emissary Zero",
+            "genre": "合作恐怖 / 冒险",
+            "developer": "Rone Vine（韩国个人开发者）",
+            "platforms": [
+              "Steam",
+              "Windows"
+            ],
+            "price": "¥16.20",
+            "release_date": "已发售 · 2025年3月28日",
+            "steam_rating": "约 2,811 条评价",
+            "steam_url": "https://store.steampowered.com/app/3176060/Emissary_Zero/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3176060/24364d74d56334dcb9b93031603a4ba107ecf0d7/header.jpg?t=1774701242",
+            "youtube_video": null,
+            "description": "一款 1-4 人合作恐怖游戏：玩家穿上宇航服，在漆黑的废墟建筑中探索，躲避克苏鲁式怪物、完成目标任务，最终找到「月球」并活着逃离。\n\n【核心玩法】小团队协作 + 黑暗探索。四名玩家分头搜刮物资、互相报点、在怪物追击下解谜推进，死亡与失散都会放大紧张感。\n\n【氛围】低照度、强压迫的科幻废墟，靠视野限制与音效制造持续的不安，而非廉价的跳跃惊吓。\n\n【开发故事】韩国个人开发者 Rone Vine 把开发周期硬压在一年内，甚至辞掉自由职业工作孤注一掷。开商店两个月只攒到 50 个 wishlist，发售前 3 周还被 Steam 以角色版权疑虑拒审，一度濒临放弃。\n\n【优势】合作恐怖的价格/内容比极高（¥16.2）；氛围扎实、适合朋友联机；单人开发做到数百条好评。\n【不足】受个人产能所限，内容体量与长期更新有限；画面为小体量制作。\n\n【综合评价】近 3,000 条评价、半年约 15 万份的成绩，是「小体量合作恐怖 + 极低定价 + 逆袭叙事」的典型样本，对个人开发者极具参考价值。",
+            "why_notable": "上线前只 50 wishlist、还被 Steam 拒审，最终半年卖出约 15 万份的个人开发逆袭",
+            "pcu": null,
+            "current_players": null,
+            "estimated_sales": "约 15 万份（开发者自述 / 媒体报道）",
+            "gi_summary": "「1-4 人合作恐怖」套「黑暗废墟找月亮逃生」，Rone Vine 个人开发，Steam 售价 ¥16.2"
+          }
+        },
+        {
+          "idx": "新游推文 02",
+          "source": "AI Days · 独立游戏",
+          "tags": [
+            "AI辅助开发",
+            "卡牌Roguelite",
+            "个人开发"
+          ],
+          "title": "Dice Ark：日本失业开发者零基础靠 AI 熬 3,300 小时，独自做出 900+ 卡牌的竞技桌游",
+          "en_title": "지난해 갑자기 직장을 잃은 한 일본인이 유니티도 코딩도 전혀 모르는 상태에서 AI만 붙잡고 11개월을 버텼습니다",
+          "full_text": "지난해 갑자기 직장을 잃은 한 일본인이 유니티도 코딩도 전혀 모르는 상태에서 AI만 붙잡고 11개월을 버텼습니다\n\n무려 3,300시간을 쏟아부어 마침내 스팀에 자기 게임을 올렸는데 방금 전 믿기 힘든 소식이 올라왔습니다\n\n주인공은 @Konoyo_Wowari 라는 일본 1인 개발자입니다\n\n실직 직후 일생일대의 승부수로 평생 꿈이던 게임 제작에 뛰어들면서 스튜디오 이름도 '내일 쓸 돈은 남겨두지 않는 스튜디오'라고 지었습니다\n\n클로드와 코덱스 같은 AI와 씨름한 시간만 11개월 동안 3,300시간입니다\n그렇게 11월 26일 스팀에 출시한 게임이 바로 'Dice Ark'입니다\n\n주사위 눈을 카드에 배치해 친구들과 자산을 쟁탈하는 1~4인용 덱 빌딩 로그라이트 RPG 보드게임인데 혼자서 직업 18종에 카드만 900종 넘게 채워 넣었습니다\n\n출시 전 위시리스트는 845건이었습니다\n보통 출시하고 나면 구매자들이 빠지면서 위시리스트 숫자가 줄어드는데 정반대 일이 벌어졌습니다\n\n출시 후 진행 불가 버그를 밤새워 고치는 모습을 지켜본 유저들 입소문을 타더니 방금 전 위시리스트가 2,000건을 넘어섰습니다\n\n고정 트윗에 올라온 개발 회고 영상도 5.5만 뷰를 넘겼고 정가 11.99달러(약 1만 6,800원)에서 지금 40% 할인해 7.19달러(약 1만 원)에 올라와 있습니다\n\n기술도 경력도 없던 사람이 절박함 하나로 AI와 매일 싸우며 3,300시간을 견뎌낸 끝에 결국 자기 이름의 게임을 세상에 내놨다는 사실이 참 묵직하게 다가오네요\n\nDice Ark 스팀 페이지\nhttps://t.co/0B5Fvv9w56\n\n개발자 X (@Konoyo_Wowari)\nhttps://t.co/xGtVZxf6k2",
+          "author": "AI Days",
+          "date": "2026-12-04",
+          "likes": 126,
+          "views": 16016,
+          "link": "https://x.com/s21walker/status/2128884129953612249",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128884040803790848/img/8f7_18I4FIym2rZl.jpg",
+            "video_url": "https://x.com/s21walker/status/2128884129953612249/video/1"
+          },
+          "summary": "日本个人开发者 Konoyo_Wowari 在失业后完全不会 Unity 和编程，仅靠 Claude、Codex 等 AI 苦撑 11 个月、约 3,300 小时，于 11 月 26 日在 Steam 推出《Dice Ark》——一款把骰子点数分配到卡牌、与好友争夺资产的 1-4 人牌组构筑 Roguelite 竞技桌游，含 18 种职业、900+ 卡牌。上线前 wishlist 仅 845 个。",
+          "analysis": "",
+          "recommendation": "零基础靠 AI 熬 3,300 小时，日本失业开发者独做 900+ 卡牌的 Dice Ark",
+          "featured": true,
+          "game_ref": "Dice Ark",
+          "enrichment": {
+            "game_name": "Dice Ark",
+            "genre": "牌组构筑 Roguelite / 竞技桌游 RPG",
+            "developer": "Yoigoshi Studio（日本个人开发者 Konoyo_Wowari）",
+            "platforms": [
+              "Steam",
+              "Windows"
+            ],
+            "price": "¥28.80",
+            "release_date": "已发售 · 2026年11月26日",
+            "steam_rating": "抢先体验 · 暂无足够评价",
+            "steam_url": "https://store.steampowered.com/app/4465120/Dice_Ark/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4465120/74cf6ea75f080a7bd53a41f2e909338c14c81010/header.jpg?t=1796051349",
+            "youtube_video": null,
+            "description": "一款 1-4 人的牌组构筑 Roguelite × 竞技桌游 RPG：探索迷宫「方舟」，与好友展开资产争夺。\n\n【核心玩法】把骰子点数分配给卡牌来发动效果，触发王牌「FATE」逆转战局；支持单人、本地与在线游玩，最终总资产最多的探索者获胜。\n\n【内容量】全 18 种职业、900 张以上卡牌，全部由一名开发者填充。\n\n【开发故事】日本开发者 Konoyo_Wowari 去年突遭失业，完全不会 Unity 和编程，仅靠 Claude、Codex 等 AI 苦撑 11 个月、约 3,300 小时，于 11 月 26 日在 Steam 抢先体验上线；工作室名直译是「不为明天留钱的 Studio」。上线前 wishlist 仅 845 个。\n\n【优势】骰子分配 + 卡牌构筑 + 桌游竞技的组合少见，重玩性高；单人可玩、也可联机；价格低。\n【不足】抢先体验阶段，平衡与内容仍在打磨；AI 辅助开发的观感在部分玩家中存在争议。\n\n【综合评价】这是「零基础 + AI 工具链 + 一年死线」把个人产能放大到工业级内容量的直接样本，也是观察 AI 辅助开发真实产出的窗口。",
+            "why_notable": "零 Unity/编程基础，靠 Claude、Codex 熬 3,300 小时，独自做完 900+ 卡牌",
+            "pcu": null,
+            "current_players": null,
+            "estimated_sales": "暂无官方数据（上线前 wishlist 845）",
+            "gi_summary": "「骰子分配 + 卡牌构筑」套「1-4 人竞技桌游」，AI 辅助个人开发，Steam 售价 ¥28.8"
+          }
+        },
+        {
+          "idx": "新游推文 03",
+          "source": "开发者 jacob · 独立游戏",
+          "tags": [
+            "平台格斗",
+            "派对游戏",
+            "网页"
+          ],
+          "title": "spellwreck：把 Smash 做成法师大乱斗，技能还会把周围小镇一起轰塌",
+          "en_title": "i made a game for you. spellwreck. it's smash, but you're a wizard and your battles destroy the town around you",
+          "full_text": "i made a game for you.\n\nspellwreck. it's smash, but you're a wizard and your battles destroy the town around you\n\npick a wizard and then wreck your friends playable right now (link below) https://t.co/FUWhlm2fCR",
+          "author": "jacob",
+          "date": "2026-12-04",
+          "likes": 2886,
+          "views": 123054,
+          "link": "https://x.com/jsnnsa/status/2128690372402610518",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128690247164932096/img/tiOeKxkQdUmJ1QPW.jpg",
+            "video_url": "https://x.com/jsnnsa/status/2128690372402610518/video/1"
+          },
+          "summary": "开发者 jacob 发布《spellwreck》：一款类 Smash 的平台格斗，但玩家扮演法师，战斗会把周围的小镇场景一并摧毁。选好法师即可立刻在浏览器里和朋友对战，作者附上了当即可玩的链接。",
+          "analysis": "",
+          "recommendation": "把 Smash 做成法师大乱斗：技能会把周围小镇一起轰塌，网页即刻开玩",
+          "game_ref": "spellwreck",
+          "enrichment": {
+            "game_name": "spellwreck",
+            "genre": "平台格斗 / 派对乱斗",
+            "developer": "jacob（个人开发者）",
+            "platforms": [
+              "浏览器（网页试玩）"
+            ],
+            "price": "免费（网页）",
+            "release_date": "可立即游玩（网页版）",
+            "steam_rating": "暂无 Steam 页面",
+            "steam_url": null,
+            "header_image": null,
+            "youtube_video": null,
+            "description": "一款类 Smash 的平台格斗派对游戏，但玩家扮演的是法师：技能不仅打人，还会把战斗周围的小镇场景一起轰塌。\n\n【核心玩法】选好法师后即可和朋友对战，招式带有强破坏与场景互动，鼓励用环境与技能组合制造混乱。\n\n【形态】无需下载，直接在浏览器里即刻开玩，作者在推文中直接放出可玩链接。\n\n【优势】上手门槛极低、题材反差有趣（法师版大乱斗）、破坏反馈爽快；作为个人作品完成度亮眼。\n【不足】网页试玩版内容与深度有限，长期平衡与联网体验待观察。\n\n【综合评价】把「Smash 式乱斗」和「法术破坏场景」结合、再做成即点即玩，是很适合社媒传播的独立小体量玩法原型。",
+            "why_notable": "把 Smash 变成法师大乱斗，技能会摧毁周围小镇，网页即刻开玩",
+            "pcu": null,
+            "current_players": null,
+            "estimated_sales": "暂无数据（网页免费试玩）",
+            "gi_summary": "「Smash 式平台格斗」套「法师法术 + 场景破坏」，jacob 个人开发，网页免费"
+          }
+        },
+        {
+          "idx": "新游推文 04",
+          "source": "Rock Paper Shotgun · 独立游戏",
+          "tags": [
+            "战术叙事",
+            "RPG",
+            "媒体推荐"
+          ],
+          "title": "Thousand Hells：A Sharp 的四人下地狱劫掠战术叙事，RPS 评为年度最有魅力",
+          "en_title": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists",
+          "full_text": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists https://t.co/HSMzinZWMI",
+          "author": "Rock Paper Shotgun",
+          "date": "2026-12-05",
+          "likes": 2,
+          "views": 2597,
+          "link": "https://x.com/rockpapershot/status/2129184796614013055",
+          "media": null,
+          "summary": "RPS 撰文称《Thousand Hells: The Underworld Heists》是「今年最有魅力的叙事者，反转源源不绝」。游戏是四人小队深入地狱各层、在战术化叙事遭遇中完成劫掠的 RPG（Steam ¥93，2026 年 9 月发售）。",
+          "analysis": "",
+          "recommendation": "四人组队下地狱劫掠，反转不断的战术叙事——RPS 年度最有魅力叙事",
+          "game_ref": "Thousand Hells: The Underworld Heists",
+          "enrichment": {
+            "game_name": "Thousand Hells: The Underworld Heists",
+            "genre": "战术叙事 RPG / 策略",
+            "developer": "A Sharp",
+            "platforms": [
+              "Steam",
+              "Windows",
+              "macOS"
+            ],
+            "price": "¥93.00",
+            "release_date": "已发售 · 2026年9月8日",
+            "steam_rating": "约 133 条评价",
+            "steam_url": "https://store.steampowered.com/app/3794210/Thousand_Hells_The_Underworld_Heists/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3794210/2c88b06a07c616203b2846f8094a686b306097cd/header.jpg?t=1791380691",
+            "youtube_video": null,
+            "description": "一款四人小队深入地狱各层、完成劫掠任务的战术叙事 RPG。\n\n【核心玩法】招募队伍、选择路线，逐个下探地狱的各个「圈」；在战术化的叙事遭遇中，用四名英雄的能力组合应对试炼，战斗与剧情抉择交织。\n\n【叙事】RPS 称其为「今年最有魅力的叙事者，反转源源不绝」，文本与角色是主要卖点。\n\n【风格】暗黑奇幻 + 劫掠题材，配合回合/战术式遭遇设计，强调策略取舍而非纯数值碾压。\n\n【优势】叙事密度高、反转多；战术叙事遭遇有辨识度；双平台（Win/Mac）。\n【不足】体量偏小众、知名度低（评价样本仅百级）；节奏偏重叙事，动作爽感有限。\n\n【综合评价】适合喜欢「好故事 + 战术遭遇」的玩家，也是媒体口碑明显高于热度的典型小而美作品。",
+            "why_notable": "RPS 评为年度最有魅力的叙事，四人下地狱劫掠、反转不断",
+            "pcu": null,
+            "current_players": null,
+            "estimated_sales": "暂无官方数据",
+            "gi_summary": "「战术叙事 RPG」套「四人下地狱劫掠」，A Sharp 开发，Steam 售价 ¥93"
+          }
+        },
+        {
+          "idx": "新游参考 01",
+          "source": "Niche Gamer · 新游",
+          "tags": [
+            "西部",
+            "Roguelike",
+            "射击"
+          ],
+          "title": "Erosion：西部题材 Roguelike 射击，时间线会随每次死亡重塑",
+          "en_title": "Wild West roguelike shooter Erosion launches in spring of 2027",
+          "full_text": "Wild West roguelike shooter Erosion launches in spring of 2027: https://t.co/QFA40M35y2 https://t.co/xD9Xd8dEfO",
+          "author": "Niche Gamer",
+          "date": "2026-12-05",
+          "likes": 16,
+          "views": 4536,
+          "link": "https://x.com/nichegamer/status/2129019427890803006",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2129019377563430912/pu/img/Dzqo-yMyXXJOu2gM.jpg",
+            "video_url": "https://x.com/nichegamer/status/2129019427890803006/video/1"
+          },
+          "summary": "Niche Gamer 报道西部题材 Roguelike 射击《Erosion》（噬时荒野 Erosion）将于 2027 年春季发售。设定中女儿被绑架、每死一次就失去十年，开放世界里你的每个行动都会改写时间线，可收集 100+ 武器与技能、破坏体素地牢。",
+          "analysis": "",
+          "recommendation": "西部 Roguelike 射击 Erosion：每死一次失去十年，2027 春发售",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 02",
+          "source": "Niche Gamer · 新游",
+          "tags": [
+            "文字RPG",
+            "抉择",
+            "剧情"
+          ],
+          "title": "Roadless：Roadwarden 开发者新作，一款以抉择与代价为核心的文字 RPG",
+          "en_title": "Roadwarden developer announces party-based fantasy RPG Roadless",
+          "full_text": "Roadwarden developer announces party-based fantasy RPG Roadless: https://t.co/PqSj7V0qOG https://t.co/INpam7xYED",
+          "author": "Niche Gamer",
+          "date": "2026-12-05",
+          "likes": 9,
+          "views": 1551,
+          "link": "https://x.com/nichegamer/status/2129016955877179872",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYvJo5TW8AAe1yD.jpg"
+          },
+          "summary": "《Roadwarden》开发者 Moral Anxiety Studio 公布新作《Roadless》，一款以选择、后果与妥协为核心的文字向角色扮演游戏，舞台设在名为 Ravenous Hills 的地区，预计 2028 年推出。",
+          "analysis": "",
+          "recommendation": "《Roadwarden》团队新作 Roadless：文字 RPG，只讲抉择与代价",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 03",
+          "source": "Niche Gamer · 新游",
+          "tags": [
+            "派对游戏",
+            "多人",
+            "搞怪"
+          ],
+          "title": "Pecking Order：蠕虫 vs 飞鸟的 16 人派对游戏",
+          "en_title": "Pecking Order is a worms vs. birds party game for up to 16 players!",
+          "full_text": "Pecking Order is a worms vs. birds party game for up to 16 players!\n\nhttps://t.co/BAJwF208Q9 \n\nPlay as worms or birds in match up to 16 players where the worms have to work together to power generators and call their mothership.. or get eaten by those birds~ https://t.co/tRfSABe1qf",
+          "author": "Niche Gamer",
+          "date": "2026-12-05",
+          "likes": 10,
+          "views": 2143,
+          "link": "https://x.com/nichegamer/status/2129016876906725761",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2129016835123101696/pu/img/AC4qNOsC7ky6Z4xO.jpg",
+            "video_url": "https://x.com/nichegamer/status/2129016876906725761/video/1"
+          },
+          "summary": "《Pecking Order》是一款最多 16 人的蠕虫对飞鸟派对游戏：玩家分属两方，蠕虫要合作给发电机供电、呼叫母舰，否则就会被鸟吃掉。",
+          "analysis": "",
+          "recommendation": "16 人蠕虫大战飞鸟：合作供电呼叫母舰，否则被鸟吃掉",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 04",
+          "source": "Niche Gamer · 新游",
+          "tags": [
+            "生存",
+            "火车",
+            "末世"
+          ],
+          "title": "Railborn：以列车为据点的生存游戏，2027 春推出",
+          "en_title": "Train survival game Railborn launches in spring 2027",
+          "full_text": "Train survival game Railborn launches in spring 2027: https://t.co/G0DgJP80qw https://t.co/hn7COMAtZc",
+          "author": "Niche Gamer",
+          "date": "2026-12-05",
+          "likes": 3,
+          "views": 1250,
+          "link": "https://x.com/nichegamer/status/2129209819714257322",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYx5DC_WQAAwOmf.jpg"
+          },
+          "summary": "《Railborn》是一款以列车为核心的生存游戏，玩家依托火车在末世中求存，计划 2027 年春季推出。",
+          "analysis": "",
+          "recommendation": "把火车当移动基地的生存游戏 Railborn，2027 春推出",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 05",
+          "source": "Niche Gamer · 新游",
+          "tags": [
+            "语音操作",
+            "搞怪",
+            "模拟"
+          ],
+          "title": "Teach My Little Sister How To Drive：用语音指挥妹妹开车，看她实时翻车",
+          "en_title": "Teach My Little Sister How To Drive launches in January 2027!",
+          "full_text": "Teach My Little Sister How To Drive launches in January 2027!\n\nhttps://t.co/54n9vY1cGB \n\nTry to teach your sister how to drive with voice commands and deal with the chaos on the road. Watch her react in real time and probably fail along the way~ https://t.co/Pb5WVm2JUK",
+          "author": "Niche Gamer",
+          "date": "2026-12-05",
+          "likes": 15,
+          "views": 1308,
+          "link": "https://x.com/nichegamer/status/2129228056438992975",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2129228019428429824/pu/img/3DAVZR5JTJ4obBFh.jpg",
+            "video_url": "https://x.com/nichegamer/status/2129228056438992975/video/1"
+          },
+          "summary": "《Teach My Little Sister How To Drive》让玩家通过语音指令教妹妹开车，实时看她手忙脚乱地应对路上的混乱、大概率翻车，计划 2027 年 1 月推出。",
+          "analysis": "",
+          "recommendation": "用语音教妹妹开车，看她实时把车开翻——2027 年 1 月",
+          "unselected": true
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "开发工具",
+      "title_en": "DEV TOOLS",
+      "color": "#60a5fa",
+      "items": [
+        {
+          "idx": "开发工具 01",
+          "source": "开发者 Shikhar · 开源工具",
+          "tags": [
+            "开源",
+            "像素",
+            "WebGL"
+          ],
+          "title": "pixelcore：把像素画风做成一个 Skill，纯 WebGL2 零依赖在浏览器生成像素动画与游戏",
+          "en_title": "I turned my pixel game style into a skill. Use it to build live pixel animations and games in the browser. Plain WebGL2 shaders, zero dependencies.",
+          "full_text": "I turned my pixel game style into a skill\n\nUse it to build live pixel animations and games in the browser\n\nPlain WebGL2 shaders, zero dependencies\n\nnpx skills add xikhar/pixelcore https://t.co/9SEEfvvo18",
+          "author": "Shikhar",
+          "date": "2026-12-04",
+          "likes": 1774,
+          "views": 117276,
+          "link": "https://x.com/xikhar/status/2128659387103445054",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128659171314978816/img/gB2pVS8c-VXvJv1A.jpg",
+            "video_url": "https://x.com/xikhar/status/2128659387103445054/video/1"
+          },
+          "summary": "开发者 Shikhar 把自研的像素游戏画风封装成一个可安装的 Skill（`npx skills add xikhar/pixelcore`）：用纯 WebGL2 着色器、零依赖，在浏览器里生成实时的像素动画与可玩小游戏，MIT 许可、无需额外 npm 包。",
+          "analysis": "把「一套画风」沉淀为可分发的 Skill，是 AI 编程时代的新复用单位——它比组件库更直接地面向 Agent，让生成式工具能稳定产出统一风格的素材。对独立开发者，这类零依赖、可脚本化的资产工具能明显压缩原型期的美术成本。",
+          "recommendation": "把像素画风封成 Skill：纯 WebGL2 零依赖，浏览器实时生成像素动画与游戏"
+        }
+      ]
+    }
+  ],
+  "daily_summary": "**AI 生产管线成焦点**\n「黑箱之外」拆解 Fable 5.2 + fal 搭游戏生产线的做法：导演式 Prompt 定需求、Coding Agent 写 Python 调度模型、GPT Image 2.6 出美术、SAM 3 切素材、ElevenLabs 配音效，代码先规划关卡再生成美术。同日《十字军之王 3》总监承认最新 DLC 用 AI 写事件，Sonnet 5.6「廉价档」两小时做出乐高风游戏。\n\n**GTA6 的赢家通吃与溢出**\n《GTA 6》首发周占 PS5/Xbox 全部游玩时长约 40%；等不到 PC 版的玩家涌向《荒野大镖客 2》，把它推上历史最高同时在线。《战争黎明 4》抢先体验成系列最大 Steam 首发。Riot 新作 Project G/FLX 首曝，是 3v3 足球 + 火箭联盟式玩法。\n\n**两个个人开发者的逆袭**\n韩国 Rone Vine 的合作恐怖《Emissary Zero》上线前只 50 wishlist、还被 Steam 拒审，半年卖出 15 万份；日本失业开发者零基础靠 AI 熬 3,300 小时，独做 900+ 卡牌的《Dice Ark》。另有 Smash 式法师乱斗 spellwreck、RPS 力荐的 Thousand Hells。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
