@@ -1,0 +1,541 @@
+{
+ "date": "2026-12-07",
+ "meta": {
+  "raw_count": 201,
+  "filtered_count": 158,
+  "selected_count": 16,
+  "crawl_time": "2026-12-07 09:30"
+ },
+ "lede": "Steam 史上首次 11 月营收同比下滑，GTA 6 把高消费 PC 玩家拉去了主机；一人开发的 Sledding Game 靠 1.5 年 devlog 攒 60 万粉，5 天卖出 10 万份。",
+ "editors_pick": [
+  {
+   "section_id": "ai",
+   "item_index": 0,
+   "hook": "把性能目标说得夸张些，Neon 反而直捣底层瓶颈——两个项目实测提速"
+  },
+  {
+   "section_id": "indie",
+   "item_index": 0,
+   "hook": "一人开发雪橇 hangout 游戏，5 天卖 10 万份——1.5 年 devlog 攒 60 万粉"
+  }
+ ],
+ "digest": [
+  {
+   "id": "ai",
+   "text": "Neon 性能优化：目标越夸张，模型越会直捣底层瓶颈\nVercel 单版本 2 万核心测试/3 万次验证，Agent 落 PR 更快\n让 Neon 全库 review 半成品游戏：7 维度报告 + 4 阶段改进"
+  },
+  {
+   "id": "industry",
+   "text": "Steam 首次 11 月营收同比下滑 2.7%，GTA 6 抽走 PC 高消费玩家\nHalo 交给 Activision 后，微软收购零作品工作室 Methodical 接手\nPUBG 之父工作室 8 月已破产，Artemis 仅完成 30%\nValve 取消 2 月 Steam Next Fest，itch.io 顶上办节"
+  },
+  {
+   "id": "indie",
+   "text": "Sledding Game：一人开发 5 天卖 10 万份，devlog 攒 60 万粉\nSkarven：半条命搬到丹麦乡下，撬棍换战锤的叙事 FPS\nTOKUGI ARENA：自建 VRM 模型上场对战，12/10 体验版"
+  },
+  {
+   "id": "tools",
+   "text": "1 帧冲击帧：着色器+粒子程序化生成动漫打击特效"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "title": "AI科技热点",
+   "title_en": "AI & TECH",
+   "color": "#a78bfa",
+   "items": [
+    {
+     "idx": "AI科技热点 01",
+     "source": "X · 开发者实测",
+     "tags": [
+      "AI编程",
+      "提示词工程",
+      "性能优化"
+     ],
+     "title": "KC 实测 Neon 性能优化：目标给得越夸张，模型反而直捣底层瓶颈",
+     "en_title": "咱就是说，让 Neon 优化性能必须有点不切实际的幻想，@poteto 简直是提示词工程大师。",
+     "full_text": "咱就是说，让 Neon 优化性能必须有点不切实际的幻想，@poteto 简直是提示词工程大师。\n\n照着她这套思路拿手头两个项目试了一轮，实测数据直接看图。平时如果只让模型帮忙优化一下性能，它大多只在原来的写法上小修小补。但把目标给得夸张一点，它反而会去找真正的瓶颈，直接改底层实现。 https://t.co/TdPZEt54ZK",
+     "author": "KC",
+     "date": "2026-12-06",
+     "likes": 348,
+     "views": 56209,
+     "link": "https://x.com/ScarletKc/status/2129416401027027365",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HY00Um9bsAAGsk2.png"
+     },
+     "summary": "开发者 KC 借鉴 @poteto 的思路，在 Neon 上对两个手头项目做性能优化：常规只让模型「优化一下性能」时，它往往只在原写法上小修小补；把目标设定得夸张之后，模型转而寻找真正的瓶颈、直接改底层实现，实测数据见附图。",
+     "analysis": "对 AI 辅助开发的关键提醒：模型输出的上限很大程度取决于目标函数写得多狠。把「优化一下」换成「必须做到不切实际的速度」，会改变模型的搜索策略——从局部微调转向重构底层。团队可把这套「夸张目标」当作性能类任务的默认提示词模板。",
+     "recommendation": "把性能目标说得夸张些，Neon 反而直捣底层瓶颈——两个项目实测提速",
+     "featured": true
+    },
+    {
+     "idx": "AI科技热点 02",
+     "source": "X · 基础设施",
+     "tags": [
+      "AI Agent",
+      "测试",
+      "工程"
+     ],
+     "title": "Vercel 单个版本跑约 3 万次验证，2 万核心测试让 Agent 更快落 PR",
+     "en_title": "has passed 20,000 core tests, out of ~30,000 total verifications for each release.",
+     "full_text": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK",
+     "author": "Guillermo Rauch",
+     "date": "2026-12-06",
+     "likes": 395,
+     "views": 31705,
+     "link": "https://x.com/rauchg/status/2129406860239520128",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HY0qyiObwAAyZwu.png"
+     },
+     "summary": "Vercel CEO Guillermo Rauch 表示，其项目在每个发布版本上要跑约 3 万次验证，其中核心测试已突破 2 万个。他把验证闭环视为可复利的投资：验证越强，Agent 落 PR 越快、产品质量越高。",
+     "analysis": "AI Agent 真正进生产的分水岭不是「能不能写」，而是「敢不敢合」。把测试/验证做到 3 万次量级，本质是在为 Agent 铺一条低风险的高速公路：闭环越密，人审负担越低、合并速度越快。这比单纯换更强的模型更能决定团队产能。",
+     "recommendation": "Vercel 单版本 2 万核心测试/3 万次验证：验证闭环越强，Agent 落 PR 越快"
+    },
+    {
+     "idx": "AI科技热点 03",
+     "source": "X · 开发者实测",
+     "tags": [
+      "AI编程",
+      "代码审查",
+      "工作流"
+     ],
+     "title": "Viking 让 Neon 全库 review 半成品游戏：7 维度报告 + 4 阶段改进计划",
+     "en_title": "今天我让 Neon 接手，我就让它对代码库全方位的 review，从架构到玩法平衡到蒙特卡洛实测再到 bug hunt 再到技术债务。",
+     "full_text": "最近看到很多关于 100x 优化的提示词，我之前做了一个半成品游戏，可玩性挺高，优化了挺久，但是奇奇怪怪的 bug 太多了，主模型是 grok 4.7 做的。今天我让 Neon 接手，我就让它对代码库全方位的 review，从架构到玩法平衡到蒙特卡洛实测再到 bug hunt 再到技术债务。\n\n它帮我出了一份几千字的报告，包含7个维度方方面面，4个大 phrase 的改进计划，而且它的browser测试极快，成功的实机跑了好几轮，然后又改进蒙特卡洛测试，而且说的这些问题没有任何的废话，都是直击要点。\n\n真的太强了，快去让 neon 去 review 你之前的项目吧，不需要任何 fancy 的 prompt，它会给你的项目带来质的飞跃。",
+     "author": "Viking",
+     "date": "2026-12-06",
+     "likes": 35,
+     "views": 5930,
+     "link": "https://x.com/vikingmute/status/2129566276976771167",
+     "media": null,
+     "summary": "开发者 Viking 把自己用 grok 4.7 做的半成品游戏交给 Neon 做全库 review，覆盖架构、玩法平衡、蒙特卡洛实测、bug 排查与技术债五个方向。Neon 产出了数千字、7 个维度的报告和 4 个阶段的改进计划，浏览器实测跑通多轮，并进一步改进了蒙特卡洛测试。",
+     "analysis": "「全库 review」正在成为继「写代码」之后 AI 编程的高价值场景：它一次性把架构、平衡、测试、技术债串起来，输出的是可执行的分阶段计划。对中小团队而言，这相当于用极低成本做了一次外部技术尽调，尤其适合接手历史项目或上线前体检。",
+     "recommendation": "Neon 全库 review 半成品游戏：7 维度数千字报告 + 4 阶段改进，实机跑了几轮"
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "游戏行业动态",
+   "title_en": "INDUSTRY",
+   "color": "#D7263D",
+   "items": [
+    {
+     "idx": "游戏行业 01",
+     "source": "Eurogamer · 行业",
+     "tags": [
+      "Steam",
+      "营收",
+      "GTA 6"
+     ],
+     "title": "Steam 首次出现 11 月营收同比下滑：约 15.9 亿美元，GTA 6 抽走 PC 高消费玩家",
+     "en_title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame.",
+     "full_text": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame. https://t.co/U8F7P8lI1y https://t.co/0Mx10bUjMC",
+     "author": "Eurogamer",
+     "date": "2026-12-05",
+     "likes": 97,
+     "views": 16888,
+     "link": "https://x.com/eurogamer/status/2129312609451028600",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HYzWiMdWkAA6a1o.jpg"
+     },
+     "summary": "Alinea Analytics 统计，Steam 2026 年 11 月营收约 15.9 亿美元，同比 2025 年 11 月的 16.3 亿美元下滑 2.7%（约 4000 万美元），为 Valve 史上首次 11 月同比下滑（2024 年 +14%、2025 年 +7%）。原因是 GTA 6 把大量高消费 PC 玩家拉向主机。Steam 年内已入账 198.6 亿美元，接近 2025 全年 199.3 亿。",
+     "analysis": "一次结构性提醒：单款超级大作足以改变平台侧的收入曲线。GTA 6 尚未登陆 PC，却已让 Steam 损失一个「必然增长」的月份，等 PC 版上线后大概率反向回补。配套数据更值得警惕——PC Gamer 指出 83% 的新 Steam 游戏首发同时在线不到 10 人，发现性危机与 AI slop 叠加，中小团队的可曝光窗口在收窄。",
+     "recommendation": "Steam 首次 11 月营收同比下滑 2.7%：GTA 6 把高消费 PC 玩家拉去了主机",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业 02",
+     "source": "Eurogamer · 行业",
+     "tags": [
+      "微软",
+      "Halo",
+      "重组"
+     ],
+     "title": "Halo 交给 Activision 后，微软收购零作品工作室 Methodical 接手下一部 Halo",
+     "en_title": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+     "full_text": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game https://t.co/W38UhSWqTU https://t.co/0mBTJEDFxh",
+     "author": "Eurogamer",
+     "date": "2026-12-06",
+     "likes": 31,
+     "views": 4489,
+     "link": "https://x.com/eurogamer/status/2129569301275238512",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HY2__mPXYAAAh4Z.jpg"
+     },
+     "summary": "微软把 Halo 系列交给 Activision 后，又收购了 2022 年成立、尚无作品问世的 Methodical Games 来开发下一部 Halo。工作室负责人 Francesco Gigliotti 曾任《使命召唤》系列首席软件工程师，后效力 Respawn（Apex）与 Epic。此前 Halo Studios 在 Xbox CEO Asha Sharma 的重组中被降为支援组，整个 Xbox 将裁员 3200 人。项目据 Variety 报道仍处极早期。",
+     "analysis": "这是 Xbox「重置」的完整样本：老牌第一方工作室被降级、IP 外包给 Activision、再买一支「履历漂亮但零交付」的新队来接盘。对行业的信号是——大厂正用「买团队 + 外包 IP」替代自建长周期工作室，既压成本也压风险，但代价是系列连续性与人才积累被反复打断。",
+     "recommendation": "Halo 交给 Activision 后，微软收购零作品工作室 Methodical 接手下一部",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业 03",
+     "source": "PC Gamer · 行业",
+     "tags": [
+      "破产",
+      "独立工作室",
+      "融资"
+     ],
+     "title": "PUBG 之父的 PlayerUnknown Productions 8 月已破产：25 人团队，Artemis 仅完成 30%",
+     "en_title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
+     "full_text": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August https://t.co/XjtPSollgR",
+     "author": "PC Gamer",
+     "date": "2026-12-04",
+     "likes": 225,
+     "views": 64690,
+     "link": "https://x.com/pcgamer/status/2128976646141309303",
+     "media": null,
+     "summary": "荷兰政府破产文件（经 Kotaku 挖掘）显示，Brendan Greene 2021 年创办的 PlayerUnknown Productions 已于 8 月 18 日宣告破产，且此前「业务实际上已停止」。工作室自 2025 年初起寻找融资无果，破产时 25 名员工、约 20 名合同工，野心项目 Artemis（行星级实时生成世界）估计仅完成约 30%。Prologue: Go Wayback 与 Preface 仍免费留在 Steam。",
+     "analysis": "一个残酷的对照：做出过 7000 万销量级产品的制作人，离开大厂后同样会死在融资周期里。行星级世界这类「技术愿景先于商业模式」的项目，在资本收紧期几乎没有容错空间。对独立团队的现实启示是——先用可验证的小体量产品换现金流，再谈平台级野心。",
+     "recommendation": "PUBG 之父工作室 8 月已破产：25 人团队，行星级世界 Artemis 仅完成 30%",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业 04",
+     "source": "Eurogamer · 平台",
+     "tags": [
+      "Valve",
+      "Steam Next Fest",
+      "itch.io"
+     ],
+     "title": "Valve 取消 2027 年 2 月 Steam Next Fest，itch.io 顶上自办二月游戏节",
+     "en_title": "As Valve cancels February Steam Next Fest, Itch.io rushes to plug the gap and announces a February games festival of its own",
+     "full_text": "As Valve cancels February Steam Next Fest, https://t.co/2dyLsdmbUW rushes to plug the gap and announces a February games festival of its own. https://t.co/CzSC3A3D5Z https://t.co/RDwfzTvJCr",
+     "author": "Eurogamer",
+     "date": "2026-12-06",
+     "likes": 6,
+     "views": 4117,
+     "link": "https://x.com/eurogamer/status/2129388105861865595",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HY0bMsRWgAATr7f.png"
+     },
+     "summary": "Valve 宣布取消 2027 年 2 月的 Steam Next Fest，理由是提交量过大、需要时间改进发现性机制。itch.io 随即宣布 2027 年 2 月自办游戏节，聚焦新作与 1.0/资料片等「实质更新」，首页接管造势，投稿截至 2 月 15 日。itch 明确要求 AI 披露，并写死「不接受批量生成的 AI slop 页面」，垃圾提交会被移除、刷屏者封号。",
+     "analysis": "Next Fest 是大量独游全年最重要的曝光节点，取消直接打乱一批团队的发行档期；itch.io 接盘既是机会也是信号——「策展 + AI 披露」正在成为平台差异化卖点。对开发者而言，营销节奏不能再单押一个官方节日，需提前准备备选渠道与自建流量。",
+     "recommendation": "Valve 取消 2 月 Steam Next Fest，itch.io 顶上办节并禁「批量 AI slop 页」"
+    }
+   ]
+  },
+  {
+   "id": "indie",
+   "title": "新游推文",
+   "title_en": "INDIE GAMES",
+   "color": "#E8B04B",
+   "items": [
+    {
+     "idx": "新游推文 01",
+     "source": "AI Days · 独立游戏",
+     "tags": [
+      "休闲",
+      "多人",
+      "个人开发"
+     ],
+     "title": "Sledding Game：一人开发、5 天卖 10 万份，靠 1.5 年 devlog 攒出 60 万粉丝",
+     "en_title": "태어나서 처음 만든 게임으로 출시 5일 만에 10만 장을 팔아 치우고 스팀 평가 97% 압도적으로 긍정적을 찍은 1인 개발자가 있습니다",
+     "full_text": "태어나서 처음 만든 게임으로 출시 5일 만에 10만 장을 팔아 치우고 스팀 평가 97% 압도적으로 긍정적을 찍은 1인 개발자가 있습니다\n\n눈밭에서 친구들과 썰매 타고 수다 떠는 아기자기한 스팀 게임 Sledding Game을 만든 맥스의 이야기입니다\n\n그의 무기 역시 대단한 마케팅 예산이 아니었습니다\n\n게임을 만드는 1년 반 동안 이틀에 한 번꼴로 인스타그램과 틱톡에 짧은 개발 일지 영상을 묵묵히 올렸을 뿐입니다\n\n어설픈 프로토타입부터 눈사람을 만들고 눈싸움을 하는 장면까지 솔직하게 공유하다 보니 인스타그램 팔로워가 60만 명 넘게 모였습니다\n\n게임 구조도 거창한 경쟁 대신 친구들과 눈 덮인 산에서 썰매를 타고 근접 음성 채팅으로 떠들며 노는 순수한 재미에 집중했습니다\n\n그렇게 지난 4월 30일 스팀 앞서 해보기로 문을 열자마자 기다렸던 팬들이 한꺼번에 몰려들었습니다\n\n출시 단 5일 만에 10만 장 판매를 돌파했고 올해 12월 기준 추정 누적 매출도 약 57만 8,000달러(약 8억 1,000만 원) 선을 넘어섰습니다\n\n개발자 맥스는 생애 첫 게임만으로 전업 개발자의 길을 계속 걸을 수 있게 돼 믿기지 않는다며 벅찬 소감을 남겼습니다\n\n화려한 그래픽이나 거대한 자본이 없어도 1년 반 동안 꾸준히 과정을 보여 준 진심이 10만 명의 지갑을 연 셈입니다\n\n스팀 상점 https://t.co/ppQYdyGedH",
+     "author": "AI Days",
+     "date": "2026-12-06",
+     "likes": 8,
+     "views": 461,
+     "link": "https://x.com/s21walker/status/2129581748942143715",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2129581713743568896/img/VmDv2TTQg87nQ_-1.jpg",
+      "video_url": "https://x.com/s21walker/status/2129581748942143715/video/1"
+     },
+     "summary": "《Sledding Game》是开发者 Max 的第一款游戏：朋友一起在雪山滑雪、用近距语音闲聊的轻松多人沙盒。他用 1 年半时间每两天发一条开发日志，在 Instagram 攒到 60 万粉丝；4 月 30 日抢先体验上线后 5 天卖出约 10 万份，12 月估累计营收约 57.8 万美元。",
+     "analysis": "",
+     "recommendation": "一人开发雪橇 hangout 游戏，5 天卖 10 万份——1.5 年 devlog 攒 60 万粉",
+     "enrichment": {
+      "game_name": "Sledding Game",
+      "genre": "休闲 / 多人 / 物理沙盒",
+      "developer": "Max（The Sledding Corporation，个人开发）",
+      "platforms": [
+       "Steam",
+       "Windows"
+      ],
+      "price": "¥33",
+      "release_date": "已发售 · 2026年4月30日（抢先体验）",
+      "steam_rating": "96% 好评（3,063 条英文评价；近 30 天 98% / 801 条）",
+      "steam_url": "https://store.steampowered.com/app/3438850/Sledding_Game/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438850/header.jpg?t=1794348404",
+      "youtube_video": null,
+      "description": "一款主打「和朋友滑雪闲聊」的多人雪橇沙盒：玩家化身可定制的动物角色，在雪山上滑行、搭跳台、比拼技巧，也可以只是坐在长椅上聊天。\n\n【核心玩法】近距语音 + 布娃娃物理。碰撞越惨烈越好笑，雪橇、坡道、雪球战、雪人、冰壶、小屋烤棉花糖等小游戏填充节奏，支持公开/私人房间。\n\n【美术与氛围】低多边形卡通雪景，配色明亮治愈，核心是 chill hangout 而非竞技。\n\n【市场表现】2026 年 4 月 30 日抢先体验上线，首 5 天卖出约 10 万份；英文评价 96% 好评（3,063 条），近 30 天 98%（801 条）；2026 年 12 月估累计营收约 57.8 万美元。\n\n【增长机制】开发者 Max 用 1 年半、每两天一条 devlog 在 Instagram/TikTok 持续曝光，攒到 60 万粉丝，用「真诚记录过程」替代营销预算。\n\n【优势】情绪价值强、联机门槛低、二创传播性好；【不足】内容体量偏轻、玩法深度有限，属典型「社交玩具」而非长线养成。\n\n【综合评价】个人开发把「陪伴感 + 过程传播」做到位的样本，验证了 devlog 本身就是可规模化的获客渠道。",
+      "why_notable": "个人开发首作 5 天卖 10 万份，靠 1.5 年高频 devlog 攒出 60 万粉丝替代营销预算",
+      "pcu": null,
+      "current_players": null,
+      "estimated_sales": "首 5 天约 10 万份；2026 年 12 月估累计营收约 $57.8 万",
+      "gi_summary": "「多人雪橇 hangout」套「动物角色 + 近距语音」，Max 个人开发，Steam 售价 ¥33"
+     },
+     "featured": true,
+     "game_ref": "Sledding Game"
+    },
+    {
+     "idx": "新游推文 02",
+     "source": "Indie Game Joe · 新游",
+     "tags": [
+      "叙事FPS",
+      "黑暗",
+      "独立"
+     ],
+     "title": "Skarven：把《半条命》搬到丹麦乡下、撬棍换成战锤的叙事 FPS",
+     "en_title": "What if Half-Life was set in the Danish countryside and you had a warhammer instead of a crowbar?",
+     "full_text": "What if Half-Life was set in the Danish countryside and you had a warhammer instead of a crowbar?\n\n- A disaster 15 years ago changed the land\n- Fight botanical abominations and a fanatical cult\n- Story-based adventure\n\nThe game is Skarven. https://t.co/obYG9Wgv11",
+     "author": "Indie Game Joe",
+     "date": "2026-12-05",
+     "likes": 667,
+     "views": 17460,
+     "link": "https://x.com/IndieGameJoe/status/2129347296693244135",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2129339638334550016/img/azJc0hzfQ1IYz92_.jpg",
+      "video_url": "https://x.com/IndieGameJoe/status/2129347296693244135/video/1"
+     },
+     "summary": "《Skarven》是一款叙事向第一人称动作游戏：15 年前的一场灾难扭曲了丹麦乡村，玩家手持战锤对抗植物类畸变体与狂热军事教派。官方定位是「生与死、深 lore、厚氛围、锐利手感」的古典叙事 FPS。",
+     "analysis": "",
+     "recommendation": "《半条命》搬到丹麦乡下、撬棍换战锤——植物怪物与狂热教派的叙事 FPS",
+     "enrichment": {
+      "game_name": "Skarven",
+      "genre": "第一人称 / 动作 / 叙事",
+      "developer": "Mygind Mathorne（独立开发）",
+      "platforms": [
+       "Steam",
+       "Windows",
+       "Linux"
+      ],
+      "price": "未公布",
+      "release_date": null,
+      "steam_rating": "未发售",
+      "steam_url": "https://store.steampowered.com/app/3309550/Skarven/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3309550/6807da826d3950e089e6603e5a1dfc82d4659939/header.jpg?t=1796382361",
+      "youtube_video": null,
+      "description": "一款把《半条命》式叙事 FPS 搬到丹麦乡下的独立作品：15 年前的一场灾难扭曲了这片土地，玩家手持战锤而非撬棍，在荒芜田野与诡异植被间推进剧情。\n\n【核心玩法】第一人称探索 + 近战战斗。敌人是「植物类畸变体」与狂热军事教派，强调走位、时机与资源管理，节奏偏古典 FPS。\n\n【世界观】深色、失真版的丹麦乡村，休耕的田野长出「陌生生命」。官方强调深 lore、厚氛围与锐利手感，用环境叙事铺陈灾难前史。\n\n【美术与定位】低饱和写实乡村 + 生物畸变，气质上对标《半条命》的孤立感与《潜行者》的压抑。\n\n【优势】题材差异化极强，「半条命在丹麦乡下」一句就足够抓人；【不足】仍处 Coming Soon、发售日未定，体量与完成度有待验证。\n\n【综合评价】小团队用「熟悉框架 + 陌生场景」做差异化的典型，适合关注叙事 FPS 与北欧独立团队的读者。",
+      "why_notable": "用「半条命 + 丹麦乡下 + 战锤」的组合做出极强题材钩子的叙事 FPS",
+      "pcu": "暂未发售",
+      "current_players": null,
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "「古典叙事 FPS」套「丹麦乡下生物畸变」，独立开发，Steam 发售日待定"
+     },
+     "featured": true,
+     "game_ref": "Skarven"
+    },
+    {
+     "idx": "新游推文 03",
+     "source": "X · 独立开发",
+     "tags": [
+      "VRM",
+      "对战",
+      "体验版"
+     ],
+     "title": "TOKUGI ARENA：用自己的 VRM 模型上场对战的「特技」竞技，12/10 免费体验版",
+     "en_title": "『TOKUGI ARENA』は、「特技」でエネルギーを溜めて戦う対戦ゲームです。自分のVRMモデルで遊べます！",
+     "full_text": "【体験版配信日決定】\n🎮 Steam無料体験版　12/10（木）20時〜\n⚔️ 第1回オンライン対戦解放　12/12（土）20〜23時\n『TOKUGI ARENA』は、「特技」でエネルギーを溜めて戦う対戦ゲームです。自分のVRMモデルで遊べます！\nシングルプレイは10日から遊べます！\nhttps://t.co/fz8dEWCPSW https://t.co/yC0iyLF3Fn",
+     "author": "みずみず@ゲーム開発",
+     "date": "2026-12-06",
+     "likes": 1523,
+     "views": 139409,
+     "link": "https://x.com/tokugi_arena/status/2129531309076652316",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2129522951431278592/img/gAIMf6A7GMFFmBkV.jpg",
+      "video_url": "https://x.com/tokugi_arena/status/2129531309076652316/video/1"
+     },
+     "summary": "《TOKUGI ARENA》是一款团队动作对战游戏：通过「特技」环节积攒能量，再把能量投入飞刀、弹幕与护盾。最大特色是可直接导入自己的 VRM 虚拟形象上场。Steam 免费体验版 12 月 10 日 20 点开放，单人模式同步上线，12 月 12 日 20–23 点首次开放线上对战。",
+     "analysis": "",
+     "recommendation": "用自建 VRM 模型上场对战的「特技」竞技，12/10 免费体验版开测",
+     "enrichment": {
+      "game_name": "TOKUGI ARENA",
+      "genre": "团队动作 / 对战",
+      "developer": "みずみず（个人开发）",
+      "platforms": [
+       "Steam",
+       "Windows"
+      ],
+      "price": "未公布（2027 年 3 月发售）",
+      "release_date": "2027年3月",
+      "steam_rating": "未发售",
+      "steam_url": "https://store.steampowered.com/app/5261210/TOKUGI_ARENA/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261210/b18f4d5eca59c10cbf238cbf1d45473f643f00c5/header.jpg?t=1796591590",
+      "youtube_video": null,
+      "description": "一款把「解题」做成战斗资源的团队动作对战游戏：靠打字、解诘将棋等挑战积攒能量，再把能量换成飞刀、弹幕与护盾。\n\n【核心玩法】能量经济 + 团队对抗。玩家在「特技」环节完成小挑战充能，随后投入战斗；支持单人练习、单人挑战、Score Attack 与 CPU 对战。\n\n【特色】可直接导入自己的 VRM 虚拟形象上场，把「Vtuber 自己的模型」变成可玩角色，社交与二创属性强。\n\n【节奏安排】2026 年 12 月 10 日开放 Steam 免费体验版与单人模式，12 月 12 日 20:00–23:00 首次开放线上对战，正式版定档 2027 年 3 月。\n\n【优势】用 VRM 打通「虚拟形象—游戏角色」，对 V 圈用户吸引力明确；把反应与知识混合的玩法差异化高。\n\n【不足】核心循环偏小众，能量来源（打字/诘将棋）对非日本用户存在理解门槛。\n\n【综合评价】个人开发者把「Vtuber 生态」接进对战游戏的尝试，值得关注其体验版的数据反馈。",
+      "why_notable": "把 VRM 虚拟形象直接变成对战角色，切入 Vtuber 生态的差异化动作游戏",
+      "pcu": "暂未发售",
+      "current_players": null,
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "「团队动作对战」套「打字/诘将棋充能 + VRM 形象」，个人开发，2027 年 3 月发售"
+     },
+     "game_ref": "TOKUGI ARENA"
+    },
+    {
+     "idx": "新游参考 01",
+     "source": "X · 独立开发",
+     "tags": [
+      "恐怖",
+      "房屋",
+      "黑色幽默"
+     ],
+     "title": "GHOSTPUNCH：你的房子闹鬼，但房租真的很便宜",
+     "en_title": "making a game where your house is haunted but the rent is low",
+     "full_text": "making a game where your house is haunted but the rent is low 💔💔 https://t.co/XBaAF0p3B5",
+     "author": "Rat in a Bag | Making GHOSTPUNCH",
+     "date": "2026-12-05",
+     "likes": 2659,
+     "views": 51922,
+     "link": "https://x.com/GhostpunchGame/status/2129244333660594360",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2129244304946171904/img/BgADQ3iD_toU--Dx.jpg",
+      "video_url": "https://x.com/GhostpunchGame/status/2129244333660594360/video/1"
+     },
+     "summary": "独立团队 Rat in a Bag 公布游戏《GHOSTPUNCH》，核心设定是「房子闹鬼，但房租很低」，用低房租的现实焦虑包装恐怖题材，靠反差感制造记忆点。",
+     "analysis": "",
+     "recommendation": "房子闹鬼但房租便宜——用现实焦虑包装恐怖的反差设定",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 02",
+     "source": "X · 独立开发",
+     "tags": [
+      "3D平台跳跃",
+      "个人开发",
+      "求关注"
+     ],
+     "title": "Guillem Tenza：一款希望被更多 3D 平台跳跃玩家看到的独立小游戏",
+     "en_title": "If only more 3D platformer fans could stumble upon my little game",
+     "full_text": "If only more 3D platformer fans could stumble upon my little game ❤️ https://t.co/gD103Tl5j0",
+     "author": "Guillem Tenza",
+     "date": "2026-12-05",
+     "likes": 1252,
+     "views": 61989,
+     "link": "https://x.com/GtzaStudio/status/2129314114027844072",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2129291690070429697/img/FT7_0Gzobmcd6MWv.jpg",
+      "video_url": "https://x.com/GtzaStudio/status/2129314114027844072/video/1"
+     },
+     "summary": "开发者 Guillem Tenza（Gtza Studio）发布自己的 3D 平台跳跃小游戏片段，坦言只希望更多平台跳跃爱好者能刷到这部作品。推文以玩法视频为主，未给出游戏正式名称。",
+     "analysis": "",
+     "recommendation": "独立开发者求扩散：一款 3D 平台跳跃小游戏",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 03",
+     "source": "X · 独立开发",
+     "tags": [
+      "物理",
+      "破坏",
+      "韩国"
+     ],
+     "title": "WhoSmashedMyCar：韩国个人开发者演示撬棍玩法",
+     "en_title": "이번에는 빠루 사용법을 보여드리겠습니다.",
+     "full_text": "이번에는 빠루 사용법을 보여드리겠습니다. 솔직히 영상 올리기가 두렵긴한데(또 카피 당할까봐🫠)  홍보해야죠. \n스팀 상점페이지는 조만간 올리겠습니다!\n#indiedev #gamedev #WhoSmashedMyCar https://t.co/hjTZ2t5NLw",
+     "author": "Dco",
+     "date": "2026-12-06",
+     "likes": 100,
+     "views": 6913,
+     "link": "https://x.com/D_c_o_ooo/status/2129377288135557617",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2129375452473249793/img/92nceSEcu7k85Beq.jpg",
+      "video_url": "https://x.com/D_c_o_ooo/status/2129377288135557617/video/1"
+     },
+     "summary": "韩国个人开发者 Dco 展示新作《WhoSmashedMyCar》中的撬棍使用方式，并透露 Steam 商店页即将上线；开发者坦言担心视频被抄袭但仍选择公开宣传。",
+     "analysis": "",
+     "recommendation": "韩国个人开发新作演示撬棍玩法，Steam 页即将上线",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 04",
+     "source": "Niche Gamer · 新游",
+     "tags": [
+      "生存",
+      "建造",
+      "FPS"
+     ],
+     "title": "Frostrail：开着蒸汽火车穿越腐化冻土的恶魔生存建造 FPS",
+     "en_title": "Demon survival crafting FPS Frostrail launches in January 2027!",
+     "full_text": "Demon survival crafting FPS Frostrail launches in January 2027!\n\nhttps://t.co/cWKpPINrRg \n\nExplore, scavenge, craft and fight to endure a frozen, corrupted world. Operate and upgrade your steam-powered train through an unforgiving wasteland~ https://t.co/hubwjHGaDN",
+     "author": "Niche Gamer",
+     "date": "2026-12-06",
+     "likes": 4,
+     "views": 654,
+     "link": "https://x.com/nichegamer/status/2129617573679354092",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2129617525218459648/pu/img/zRtthSCMwOw87Z-Y.jpg",
+      "video_url": "https://x.com/nichegamer/status/2129617573679354092/video/1"
+     },
+     "summary": "Niche Gamer 报道恶魔生存建造 FPS《Frostrail》将于 2027 年 1 月上线。玩家在冰封腐化的废土中探索、搜刮、建造与战斗，驾驶并升级蒸汽动力列车穿越恶劣环境。",
+     "analysis": "",
+     "recommendation": "蒸汽火车 + 恶魔生存建造：Frostrail 定档 2027 年 1 月",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 05",
+     "source": "Niche Gamer · 新游",
+     "tags": [
+      "合作",
+      "恐怖",
+      "逃脱"
+     ],
+     "title": "Dead Ride：合作 friendslop 恐怖逃脱游戏公布",
+     "en_title": "Co-op friendslop horror escape game Dead Ride was announced!",
+     "full_text": "Co-op friendslop horror escape game Dead Ride was announced! https://t.co/LlZ2O9r3lM https://t.co/xvKdIbXLBR",
+     "author": "Niche Gamer",
+     "date": "2026-12-05",
+     "likes": 14,
+     "views": 3273,
+     "link": "https://x.com/nichegamer/status/2129230709860515842",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2129230662888574976/pu/img/OlcSoL0PYP2TrFA2.jpg",
+      "video_url": "https://x.com/nichegamer/status/2129230709860515842/video/1"
+     },
+     "summary": "Niche Gamer 报道合作恐怖逃脱游戏《Dead Ride》正式公布，主打「friendslop」式的朋友联机混乱体验，具体平台与发售日尚未公布。",
+     "analysis": "",
+     "recommendation": "合作 friendslop 恐怖逃脱：Dead Ride 公布",
+     "unselected": true
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "开发工具",
+   "title_en": "DEV TOOLS",
+   "color": "#60a5fa",
+   "items": [
+    {
+     "idx": "开发工具 01",
+     "source": "X · 游戏开发",
+     "tags": [
+      "VFX",
+      "Unity",
+      "打击感"
+     ],
+     "title": "1 帧拉满打击感：用着色器+粒子做纯程序化动漫风冲击帧",
+     "en_title": "@namutree_04 用「着色器 + 粒子系统」做了个纯程序化的动漫风冲击帧（Impact Frame）——完全不用手绘，直接从命中点实时触发。",
+     "full_text": "动作游戏的打击感怎么拉满？有时候根本不用堆复杂特效，1 帧就够了 💥\n\n@namutree_04 用「着色器 + 粒子系统」做了个纯程序化的动漫风冲击帧（Impact Frame）——完全不用手绘，直接从命中点实时触发。\n\n省美术工作量不说，每次受击的位置和角度都能动态贴合，做动作或肉鸽游戏的，这个思路太实用了。\n\n具体原理和引擎实操拆解放下面评论区了👇\n#游戏开发 #独立游戏 #VFX #Unity3D https://t.co/vtQDuRmjEE",
+     "author": "观心 | Bird🕊️",
+     "date": "2026-12-06",
+     "likes": 262,
+     "views": 11452,
+     "link": "https://x.com/8x8x8_x/status/2129508646383980989",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2129197090580340736/img/qy6hkf142tMq3mS7.jpg",
+      "video_url": "https://x.com/8x8x8_x/status/2129508646383980989/video/1"
+     },
+     "summary": "开发者 @namutree_04 用「着色器 + 粒子系统」实现纯程序化的动漫风冲击帧（Impact Frame）：完全不手绘，直接由命中点在实时触发。省美术工作量的同时，每次受击的位置与角度都能动态贴合，适合动作与肉鸽类项目。",
+     "analysis": "打击感的「1 帧」往往比长特效更有效。把 Impact Frame 做成程序化系统后，它从「一次性美术资源」变成「可参数化的手感资产」：不同武器、不同受击部位都能自动适配，小团队也能做出接近手绘番剧的顿挫感。",
+     "recommendation": "不画一张图，1 帧冲击帧：着色器+粒子在命中点实时生成动漫打击特效",
+     "featured": true
+    }
+   ]
+  }
+ ],
+ "daily_summary": "**Steam 生态首次踩下刹车**\nSteam 2026 年 11 月营收约 15.9 亿美元、同比下滑 2.7%，是 Valve 史上首次 11 月同比下跌，Alinea 归因于 GTA 6 把高消费 PC 玩家拉向主机；同期 83% 的新 Steam 游戏首发同时在线不到 10 人。Valve 已取消 2027 年 2 月 Steam Next Fest，itch.io 随即接盘自办二月游戏节，并明确拒绝「批量 AI slop 页」。\n\n**大厂重组的两端**\n微软把 Halo 交给 Activision 后，又收购 2022 年成立、尚无作品的 Methodical Games 操刀下一部；另一边，PUBG 之父 Brendan Greene 的 PlayerUnknown Productions 早在 8 月 18 日已破产，25 人团队、行星级世界 Artemis 仅完成约 30%。\n\n**AI 从「能生成」转向「用得好」**\nKOL 实测显示，给 Neon 设定夸张的性能目标反而逼它改底层瓶颈；让 Neon 全库 review 半成品游戏能拿到 7 维度数千字报告；Vercel 用单版本约 3 万次验证让 Agent 更快落 PR。独游侧，一人开发的 Sledding Game 靠 1.5 年高频 devlog 攒粉、5 天卖出 10 万份，Skarven 用「半条命+丹麦乡下」的题材钩子抢眼。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
