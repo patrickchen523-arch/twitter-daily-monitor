@@ -124,7 +124,8 @@
       const hmDelta=v=>v==null?'<span class="hm-d na">环比暂无数据</span>':`<span class="hm-d ${v>=0?'up':'down'}"><i>环比</i><b>${v>=0?'+':''}${v}%</b></span>`;
       const hmBlock=(label,val,delta)=>val==null?'':`<div class="hm"><div class="hm-top"><small>${label}</small><b>${fmtAbs(val)}</b></div>${hmDelta(delta)}</div>`;
       const heroCards=cards.slice(0,4);
-      /* 仅 3 张卡时挂 n3：首卡通栏，右下不留空 */
+      /* 仅 1 或 3 张卡时挂 n1 / n3：首卡通栏，右侧/右下不留空 */
+      $('#anomalyGrid').classList.toggle('n1',heroCards.length===1);
       $('#anomalyGrid').classList.toggle('n3',heroCards.length===3);
       $('#anomalyGrid').innerHTML=heroCards.map(({item:x,intel:i})=>{
         const arch0=typeof REPORT_ARCHIVE!=='undefined'?REPORT_ARCHIVE[state.period]?.[x.id]:null,ai0=arch0?analysisItemsFor(arch0,i):[];let etype=ai0[0]?.category||analysisCategory((i.event||'')+' '+(i.conclusion||''))||{key:'gameplay',label:'玩法/内容',icon:'▣'};if(x.id==='rock')etype={key:'activation',label:'活跃任务',icon:'☑'};const artSrc=i.art?(CORE_REFERENCE_IMAGES[i.art]||i.art):null;const art=artSrc?`<img src="${artSrc}" alt="${esc(META[x.id].name+' '+i.event+'活动画面')}">`:`<div class="p-fallback" style="background:${META[x.id].color}">${logo(x.id)}</div>`;
