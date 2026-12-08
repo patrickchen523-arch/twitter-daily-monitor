@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-08",
+  "meta": {
+    "raw_count": 211,
+    "filtered_count": 157,
+    "selected_count": 12,
+    "crawl_time": "2026-12-08 09:45"
+  },
+  "lede": "Sonnet 5.6 三小时做出乐高海盗开放世界，资产全部由代码生成；Godot 单人开发的《Defilade》靠一条 4 分钟视频攒下 30 万愿望单。\nSteam 首次出现 11 月营收同比下滑，被指 GTA 6 拉走高消费玩家。",
+  "editors_pick": [
+    {
+      "section_id": "ai",
+      "item_index": 0,
+      "hook": "Sonnet 5.6 三小时做出乐高海盗开放世界，资产全由代码生成——41 万浏览"
+    },
+    {
+      "section_id": "indie",
+      "item_index": 0,
+      "hook": "Godot 独游《Defilade》：一条 4 分钟视频换来 30 万愿望单，12 月 15 日独自 EA"
+    },
+    {
+      "section_id": "industry",
+      "item_index": 0,
+      "hook": "Steam 11 月营收同比降 2.7%，被指 GTA 6 拉走高消费玩家"
+    }
+  ],
+  "digest": [
+    {
+      "id": "ai",
+      "text": "Sonnet 5.6 三小时做出可航行的乐高海盗开放世界，资产全由代码生成\nMiniMax M4 把《我独自升级》逆向改造成类幸存者原型\nLevie：企业 AI 的大机会在落地层，把 AI 从聊天框变成自动化系统"
+    },
+    {
+      "id": "industry",
+      "text": "Steam 首次出现 11 月营收同比下滑，被指 GTA 6 分流\nEpic 老板顶着 AI 争议加码 Fortnite，在线人数创新高\nCK3 总监用 AI 写事件被批“未达质量线”，承诺圣诞前重写\nPS5 新机全面缺货，索尼改卖官方翻新机预售"
+    },
+    {
+      "id": "indie",
+      "text": "Godot 独游《Defilade》：一条 4 分钟视频换来 30 万愿望单，拒绝发行商\n《Amiko Legends》：宝可梦式收服 × 塔科夫式撤离\nGodot 派对游戏《UNFIT》：40+ 致命挑战 2–8 人互坑"
+    },
+    {
+      "id": "tools",
+      "text": "Unreal MCP 接入 UEFN：AI Agent 可建设备、改 Verse、实机调试\n开源 3D 抽卡 UI 组件库：6 个 WebGL2 组件 + 78 个拟音，MIT 可商用"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI科技热点",
+      "title_en": "AI & TECH",
+      "color": "#a78bfa",
+      "items": [
+        {
+          "idx": "AI科技热点 01",
+          "source": "X · AI 游戏开发",
+          "tags": [
+            "AI 编程",
+            "浏览器游戏",
+            "程序化生成"
+          ],
+          "title": "Sonnet 5.6 三小时造出可航行的乐高海盗开放世界",
+          "en_title": "Sonnet 5.6 built an open-world LEGO pirate game in 3 hours.",
+          "full_text": "Sonnet 5.6 built an open-world LEGO pirate game in 3 hours.\n\nYou can sail ships and explore islands. It runs entirely in the browser, with every asset generated from code.\n\n22 minutes of unedited gameplay: https://t.co/bnYaCc5TIz",
+          "author": "Binkg",
+          "date": "2026-12-06",
+          "likes": 3692,
+          "views": 412927,
+          "link": "https://x.com/dummerspast39/status/2129534835030982904",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129532481242079235/img/Nlj15WKq-ohWOcmf.jpg",
+            "video_url": "https://x.com/dummerspast39/status/2129534835030982904/video/1"
+          },
+          "summary": "开发者 Binkg 让 Sonnet 5.6 在 3 小时内做出一款乐高海盗题材开放世界：可以驾船、探索岛屿，全部在浏览器里运行，所有素材由代码生成。作者同步放出 22 分钟无剪辑实机录像。",
+          "recommendation": "Sonnet 5.6 三小时做出乐高海盗开放世界，资产全由代码生成——41 万浏览",
+          "analysis": "意义不在“AI 会写游戏”，而在“资产全部由代码生成 + 浏览器即开即玩”——省掉了美术管线和下载门槛。对小型团队，这正在把原型验证成本压到接近零，真正的瓶颈会从“做不做得出来”转向“玩法值不值得做”。",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 02",
+          "source": "X · AI 工具",
+          "tags": [
+            "AI 模型",
+            "游戏改编",
+            "原型开发"
+          ],
+          "title": "MiniMax M4 把《我独自升级》逆向改造成类幸存者玩法",
+          "en_title": "MiniMax M4 just gave me a reason to drop Claude.",
+          "full_text": "MiniMax M4 just gave me a reason to drop Claude.\n\nI asked it to reverse-engineer Solo Leveling into a survivors-like. The result goes way harder than I expected.\n\nAnthropic can keep its anti-consumer bullshit. I found my replacement. https://t.co/RVyPryTidC",
+          "author": "Aymane",
+          "date": "2026-12-06",
+          "likes": 498,
+          "views": 29352,
+          "link": "https://x.com/GamefxAI/status/2129723359076520201",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129722166337839104/img/2amMUOqXNQ8S5Rop.jpg",
+            "video_url": "https://x.com/GamefxAI/status/2129723359076520201/video/1"
+          },
+          "summary": "Aymane 让 MiniMax M4 把漫画《我独自升级》改编成类《吸血鬼幸存者》的玩法原型，效果超出预期，并称因此考虑弃用 Claude、批评 Anthropic 的政策“反消费者”。",
+          "recommendation": "MiniMax M4 把《我独自升级》改造成类幸存者原型，作者称效果超预期",
+          "analysis": "模型竞争已从“谁写得对”转向“谁能一次吃下整包设定并产出可玩原型”。对游戏团队，IP 改编的前期验证可以交给单一模型完成；但作者的强情绪表达也提醒，选型别被单条演示带节奏，仍要看长任务稳定性与成本。"
+        },
+        {
+          "idx": "AI科技热点 03",
+          "source": "X · AI 行业观察",
+          "tags": [
+            "企业 AI",
+            "AI Agent",
+            "组织变革"
+          ],
+          "title": "Aaron Levie：AI 真正的大机会在“落地层”，不是聊天框",
+          "en_title": "Such a huge opportunity in the implementation layer of AI right now.",
+          "full_text": "Such a huge opportunity in the implementation layer of AI right now. \n\nAlmost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly progressing updates that keep coming. \n\nMost organizations are still stuck in thinking about AI as a tool you chat with, instead of a system that helps automate work for you. The difference in how you implement these two approaches is massive. One is about end users self adopting the tech to improve their personal productivity, the other is about reimagining the underlying business outcome.\n\nFew companies are filled with talent that can drive the fusion of technology and process. It’s a rare skill, and even if you have it, often your view of the tech is what’s out of date and falls behind. Tons of opportunity for the FDEs and firms that can actually help enterprises rewire their organizations to the full benefit of AI. And it’s not a one time thing. \n\nOne of the challenges with the rate of AI progress is that you have to regularly go back and try the thing that didn’t work before to see if it now works, and you have to constantly re-implement the thing that was working to get far more output from it. \n\nIn every other form of technology the updates are relatively slow and far more linear in most cases making it much easier to keep track of. This is hard enough for individuals to keep up, and often even harder for large enterprises. This is why there’s so much opportunity.",
+          "author": "Aaron Levie",
+          "date": "2026-12-07",
+          "likes": 1439,
+          "views": 125853,
+          "link": "https://x.com/levie/status/2129770794431746428",
+          "media": null,
+          "summary": "Box CEO Aaron Levie 认为，几乎所有企业都需要有人帮它们部署 AI Agent、重构工作流，并持续跟上模型更新；多数组织仍把 AI 当聊天工具，而非自动化系统。他指出能打通“技术×流程”的人才稀缺，且 AI 迭代快到必须反复重试旧方案。",
+          "recommendation": "Levie：企业 AI 的大机会在落地层，把 AI 从聊天框变成自动化系统",
+          "analysis": "对游戏公司同样成立：AI 的价值不在给策划多一个聊天窗口，而在重写关卡生产、QA、本地化这些流程。Levie 强调的“定期回头重试以前失败的方案”正是很多团队缺的动作——半年前不行的工作流，可能这季度就通了。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "游戏行业动态",
+      "title_en": "INDUSTRY",
+      "color": "#D7263D",
+      "items": [
+        {
+          "idx": "游戏行业 01",
+          "source": "Eurogamer · 市场数据",
+          "tags": [
+            "Steam",
+            "GTA 6",
+            "平台营收"
+          ],
+          "title": "Steam 首次出现 11 月营收同比下滑，被指 GTA 6 分流",
+          "en_title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame.",
+          "full_text": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame. https://t.co/U8F7P8lI1y https://t.co/0Mx10bUjMC",
+          "author": "Eurogamer",
+          "date": "2026-12-05",
+          "likes": 114,
+          "views": 27612,
+          "link": "https://x.com/eurogamer/status/2129312609451028600",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HYzWiMdWkAA6a1o.jpg"
+          },
+          "summary": "Alinea Analytics 估算 Steam 11 月营收约 15.9 亿美元，同比降 2.7%（约 4000 万美元），为其史上首次 11 月同比下滑；同期 GTA 6 卖出约 5700 万份、拉走大量高消费主机玩家。Steam 年内累计 198.6 亿美元，已接近 2025 全年。另因 “vibe-coded” AI 游戏泛滥，Valve 取消了 2027 年 2 月的 Steam Next Fest。",
+          "recommendation": "Steam 11 月营收同比降 2.7% 至 15.9 亿美元，被指 GTA 6 拉走高消费玩家",
+          "analysis": "一个 3A 独占就能把 PC 平台大盘拉下水，说明“内容在哪、钱就在哪”仍是铁律。另一面，Steam 年内仍将创新高；更值得关注的是 Valve 因 AI 生成游戏积压而停办 Next Fest——平台侧的质量闸门，正在成为独立团队曝光的新变量。",
+          "featured": true,
+          "game_ref": "Grand Theft Auto VI"
+        },
+        {
+          "idx": "游戏行业 02",
+          "source": "GameSpot · 行业争议",
+          "tags": [
+            "Epic",
+            "生成式 AI",
+            "Fortnite"
+          ],
+          "title": "Epic 老板顶着争议加码 Fortnite 生成式 AI，在线人数创新高",
+          "en_title": "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers",
+          "full_text": "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers dlvr.​it/TWd42h https://t.co/plX5xjWk5P",
+          "author": "GameSpot",
+          "date": "2026-12-07",
+          "likes": 9,
+          "views": 8993,
+          "link": "https://x.com/GameSpot/status/2129961284477337982",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HY8kgGKbgAALaiv.jpg"
+          },
+          "summary": "在玩家对 Fortnite 使用生成式 AI 的批评升温之际，Epic Games CEO Tim Sweeney 仍明确表示会继续用 AI，同时游戏在线人数创下新纪录。",
+          "recommendation": "Epic 顶着 AI 争议继续加码 Fortnite，Sweeney 称不回头且在线创新高",
+          "analysis": "这是“AI 争议”与“商业成绩”第一次被摆在同一句话里：玩家嘴上反对，数据上照玩。对厂商的启示是，AI 不会因为舆论回撤，真正要补的是披露透明度与内容质量把关——喊得最响的往往不是流失的那批人。",
+          "featured": true,
+          "game_ref": "Fortnite"
+        },
+        {
+          "idx": "游戏行业 03",
+          "source": "Eurogamer · 行业争议",
+          "tags": [
+            "生成式 AI",
+            "Paradox",
+            "内容质量"
+          ],
+          "title": "《十字军之王 3》总监承认用 AI 写事件文本：未达质量线，圣诞前重写",
+          "en_title": "Crusader Kings 3 game director admits he used AI to help write new scenes that 'did not meet our quality standards'",
+          "full_text": "Crusader Kings 3's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase. https://t.co/WlbX55fgah https://t.co/f0F5kW3MW9",
+          "author": "Eurogamer",
+          "date": "2026-12-07",
+          "likes": 11,
+          "views": 1994,
+          "link": "https://x.com/eurogamer/status/2129976764130640283",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HY8ylAaXUAARi0S.jpg"
+          },
+          "summary": "CK3 的 Silk and Silver 更新中部分事件文本由游戏总监 Alexander Oltner 用 AI 辅助构思与润色，引发玩家反弹。他承认这批文本“不该以当前状态上线”，将由其他设计师在圣诞前全部重写，今后所有内容需多人复核；工作室同时明确“每一份内容都必须有人负责”，但引擎代码与修 bug 仍会用 AI。",
+          "recommendation": "CK3 总监用 AI 写事件被批“未达质量线”，承诺圣诞前全部重写",
+          "analysis": "这是目前最诚实的一起 AI 事故复盘：问题不只在用了 AI，更在总监一人签字绕过了复核。可迁移的经验是——把“AI 辅助”写进流程不难，难的是保证每段 AI 参与的内容都有第二双眼睛，且责任人可追溯。",
+          "featured": true,
+          "game_ref": "Crusader Kings III"
+        },
+        {
+          "idx": "游戏行业 04",
+          "source": "Eurogamer · 硬件市场",
+          "tags": [
+            "PS5",
+            "硬件短缺",
+            "AI 数据中心"
+          ],
+          "title": "PS5 新机全面缺货，索尼开始预售“官方翻新机”",
+          "en_title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
+          "full_text": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles\n\nhttps://t.co/MDqDeK1Hc0 https://t.co/Ty2acb1S2o",
+          "author": "Eurogamer",
+          "date": "2026-12-07",
+          "likes": 15,
+          "views": 4925,
+          "link": "https://x.com/eurogamer/status/2129903594770227320",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HY7urSVbAAAq2z0.jpg"
+          },
+          "summary": "索尼官方商店新 PS5 全部显示“暂无货”，转而预售翻新机：数字版+红色手柄 499 美元、光驱版+黑色手柄 549 美元，12 月 18 日发货。缺货主因是 AI 公司大量抢占内存与存储，分析机构预计短缺将持续到 2028 年，并可能把下代主机价格推到 1800 美元以上。",
+          "recommendation": "PS5 新机全球缺货，索尼改卖翻新机预售，AI 抢内存致短缺或延续到 2028",
+          "analysis": "游戏主机的成本结构正在被 AI 数据中心改写——这不是短期缺货，而是“算力挤占消费电子产能”的结构性变化。对做跨平台发行的团队，硬件装机量增长会比预期更慢，PC 与云游戏的权重相应上升。"
+        }
+      ]
+    },
+    {
+      "id": "indie",
+      "title": "新游推文",
+      "title_en": "INDIE GAMES",
+      "color": "#E8B04B",
+      "items": [
+        {
+          "idx": "新游推文 01",
+          "source": "X · 独立开发",
+          "tags": [
+            "RTS",
+            "Godot",
+            "愿望单"
+          ],
+          "title": "RBGames 独立开发：一条 4 分钟视频攒下 30 万愿望单，拒绝发行商 12 月 15 日 EA",
+          "en_title": "유튜브에 올린 4분짜리 테스트 영상 하나로 스팀 찜 30만 건을 모으고 퍼블리셔 계약까지 거절한 1인 개발자가 있습니다",
+          "full_text": "유튜브에 올린 4분짜리 테스트 영상 하나로 스팀 찜 30만 건을 모으고 퍼블리셔 계약까지 거절한 1인 개발자가 있습니다\n\n고도 엔진(Godot) 혼자 다뤄 현대전 실시간 전략 게임 'Defilade'를 만들고 있는 RBGames 이야기입니다\n\n이 게임은 탱크나 보병을 네모 박스로 묶어 우르르 돌격시키는 기존 RTS와 결이 완전히 다릅니다\n\n병사 한 명 한 명이 실제 전장처럼 스스로 생각하고 움직입니다\n\n담장을 뛰어넘고 건물 모퉁이에 몸을 숨기며 포격이 날아오면 알아서 엎드려 대피하는 모습에 전략 게임 팬들이 단번에 열광했습니다\n\n출발은 거창한 마케팅이 아니었습니다\n\n올해 8월 9일 조용히 개발하던 프리알파 4분짜리 영상을 유튜브와 레딧 전략 게임 게시판에 올린 게 전부였습니다\n\n반응은 예상 밖이었습니다\n\n9월 말 스팀 상점 페이지를 열자마자 단 17시간 만에 위시리스트 1만 2,000건이 찍혔습니다\n\n일주일 만에 7만 건을 넘기더니 2주 차에 10만 건 그리고 10월 말에는 20만 건을 돌파했습니다\n\n12월 1일 공개 데모를 열기 직전에는 대형 퍼블리셔 마케팅 없이 무려 30만 위시리스트를 달성했습니다\n\n당연히 대형 퍼블리셔들의 러브콜도 쏟아졌습니다\n\n하지만 계약을 맺으면 출시일이 내년 4월로 밀리고 게임 방향에 대한 통제권도 나눠 가져야 했습니다\n\nRBGames는 결국 11월 7일 퍼블리셔 제안을 모두 거절하고 오는 12월 15일 혼자 힘으로 얼리 액세스 출시를 밀어붙이기로 결정했습니다\n\n거대한 홍보 예산 대신 병사의 엄폐 동작 하나에 집착해 만든 4분 영상이 30만 명의 대기열을 만들어 냈습니다\n\nhttps://t.co/yoyfX7E2wc",
+          "author": "AI Days",
+          "date": "2026-12-07",
+          "likes": 6278,
+          "views": 422225,
+          "link": "https://x.com/s21walker/status/2129828270686470154",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129828167632502784/img/Eg-rkX2E7OKWvy5f.jpg",
+            "video_url": "https://x.com/s21walker/status/2129828270686470154/video/1"
+          },
+          "summary": "韩国独立开发者 RBGames 独自用 Godot 开发现代战争 RTS《Defilade》：士兵不再被框成一坨冲锋，而是单兵自主思考——翻墙、贴墙角掩护、遇炮击自动卧倒。8 月 9 日他把一段 4 分钟 pre-alpha 视频发到 YouTube 与 Reddit；9 月底 Steam 页面上线 17 小时愿望单破 1.2 万，一周 7 万、两周 10 万、10 月底 20 万，12 月 1 日开放 Demo 前已破 30 万。他拒绝了所有发行商（签约会把发售推到明年 4 月并让出发行主导权），定于 12 月 15 日独自抢先体验上线。",
+          "recommendation": "Godot 独游《Defilade》：一条 4 分钟视频换来 30 万愿望单，12 月 15 日独自 EA",
+          "featured": true,
+          "game_ref": "Defilade",
+          "enrichment": {
+            "game_name": "Defilade",
+            "genre": "即时战略 / 现代战争 / 抢先体验",
+            "developer": "RBGames（个人开发者）",
+            "platforms": [
+              "Steam",
+              "macOS"
+            ],
+            "price": "未公布",
+            "release_date": "2026年12月15日",
+            "steam_rating": "未发售",
+            "steam_url": "https://store.steampowered.com/app/5246700/Defilade/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg",
+            "youtube_video": null,
+            "description": "【核心玩法】把传统 RTS 的“框一堆兵硬冲”换成“单兵智能”：每个士兵会自己判断掩体、翻越低墙、在炮击落点前卧倒，玩家更多是在下达方向与火力优先级。三阵营（西方、东方、叛军）覆盖壕沟战、城市巷战与沙漠平原，支持单人战役与多人/合作。【美术与氛围】写实现代战争，血迹、伤员与被俘审讯都保留，整体偏硬核军事模拟而非爽快割草。【对标定位】介于《战争游戏》与《兄弟连》式战术之间，用“会思考的小兵”替代传统 RTS 的数值堆叠。【优势】单兵 AI 是真正的差异化卖点，4 分钟视频就能讲清；Demo 已于 12 月 1 日开放，验证门槛低。【不足】硬核军事题材受众较窄，EA 阶段内容量待验证；个人开发者的长期更新与性能优化风险偏高。【综合评价】2026 年最能说明“一条好视频胜过一笔营销预算”的独立 RTS 样本，12 月 15 日抢先体验值得围观。",
+            "why_notable": "一条聚焦“士兵卧倒掩护”细节的 4 分钟视频把愿望单做到 30 万，也让开发者有底气拒绝发行商",
+            "pcu": "暂未发售（Demo 开放前愿望单破 30 万）",
+            "current_players": "—",
+            "estimated_sales": "暂无官方数据",
+            "gi_summary": "「单兵智能 RTS」套「现代战争」新瓶，个人开发者用 Godot 独力完成，12 月 15 日抢先体验"
+          }
+        },
+        {
+          "idx": "新游推文 02",
+          "source": "X · 新游曝光",
+          "tags": [
+            "回合制 RPG",
+            "撤离玩法",
+            "怪物收服"
+          ],
+          "title": "Aurory 新作《Amiko Legends》：把宝可梦式收服塞进塔科夫式撤离",
+          "en_title": "「ポケモン × タルコフ」？？？",
+          "full_text": "「ポケモン × タルコフ」？？？\nえげつない時間溶かしゲーになりそう。\n\n野生のモンスターを仲間にして戦うターン制の脱出RPG。持ち帰れなかったら全部パー。レアな子を捕まえた瞬間から、帰り道ずっと手汗止まらなそう。奥に行くか引き返すか、これ心臓に悪すぎる。\n『Amiko Legends』 https://t.co/0uSjQrW5px",
+          "author": "スチまと / STEAMおすすめゲーム新作など紹介🎮 Steam",
+          "date": "2026-12-07",
+          "likes": 3965,
+          "views": 324716,
+          "link": "https://x.com/stmatomato/status/2129772383854850490",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129737462448844800/img/XE5LV-2LfJ7bWSTp.jpg",
+            "video_url": "https://x.com/stmatomato/status/2129772383854850490/video/1"
+          },
+          "summary": "《Amiko Legends》是一款“收服怪物 + 撤离”的回合制 RPG：把野生怪物收为伙伴并肩战斗，深入未知世界越远收益越高，但只有成功撤离带出来的才算归你，失败则全部清空。开发商为 Aurory，Steam 页面已上线、发售日未定。",
+          "recommendation": "《Amiko Legends》：宝可梦式收服 × 塔科夫式撤离，带不回来就全归零",
+          "featured": true,
+          "game_ref": "Amiko Legends",
+          "enrichment": {
+            "game_name": "Amiko Legends",
+            "genre": "回合制 RPG / 怪物收服 / 撤离",
+            "developer": "Aurory",
+            "platforms": [
+              "Steam"
+            ],
+            "price": "未公布",
+            "release_date": null,
+            "steam_rating": "未发售",
+            "steam_url": "https://store.steampowered.com/app/4245930/Amiko_Legends/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245930/43aa4ce8bc6856c16d76b32c2ad86dbb20c6641f/header.jpg",
+            "youtube_video": null,
+            "description": "【核心玩法】把宝可梦式收服与塔科夫式撤离焊在一起：野外生物 Amiko 可收为伙伴，每个个体有独立性格、天赋与星级，组队后进入未知世界探索。越往深处稀有怪与资源越多，但只有活着撤离带出的才归你，一旦失败全部清空。【循环张力】“再往前一点还是现在撤”构成核心决策，抓到稀有个体的瞬间也是风险最高的时刻；世界中的 Amiko 种群与生态会随玩家行为变化。【美术与氛围】明快动漫卡通风格，与硬核撤离机制形成反差，降低新手门槛。【对标定位】《幻兽帕鲁》的收服爽感叠加《逃离塔科夫》的得失焦虑，回合制战斗进一步降低操作门槛。【优势】题材组合新鲜，天然适合直播与短视频传播；官网与 Demo 已验证可玩性。【不足】发售日与定价均未公布，长线内容量未知；回合制与撤离节奏能否长期成立仍待验证。【综合评价】“Pokémon × Tarkov”这个一句话定位本身就具备传播力，是目前最值得加愿望单的题材缝合新作之一。",
+            "why_notable": "“宝可梦 × 塔科夫”一句话定位 + 撤离失败清零的强张力，日本 KOL 推文 32 万浏览",
+            "pcu": "暂未发售",
+            "current_players": "—",
+            "estimated_sales": "暂无官方数据",
+            "gi_summary": "「回合制收服」套「撤离射击」新瓶，Aurory 开发，Steam 页面已上线、发售待定"
+          }
+        },
+        {
+          "idx": "新游推文 03",
+          "source": "X · 独立开发",
+          "tags": [
+            "派对游戏",
+            "多人互坑",
+            "Godot"
+          ],
+          "title": "wyrz/am. 用 Godot 做的互坑派对游戏《UNFIT》：40+ 致命挑战 2–8 人",
+          "en_title": "Party game where you sabotage your friends in deadly trials",
+          "full_text": "Party game where you sabotage your friends in deadly trials\n\nUNFIT\n\n- 2-6 players, up to 8 in teams\n- 40+ deadly random trials\n- Push, steal & sabotage\n- Deadly traps, monsters & hazards\n- Compete for points to reach the final\n- Pistol duel between the top two players\n- Mini-games & activities in the lobby\n- Customize your clone\n- Built-in voice chat & gamepad support\n- Add bots if you're short on players\n\nDemo ↓",
+          "author": "Aerial",
+          "date": "2026-12-06",
+          "likes": 539,
+          "views": 59383,
+          "link": "https://x.com/AerialZer0/status/2129655320909918670",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129654439422160896/img/AyREm40FCoBGVfPt.jpg",
+            "video_url": "https://x.com/AerialZer0/status/2129655320909918670/video/1"
+          },
+          "summary": "《UNFIT》是 2–6 人（团队模式最多 8 人）的互坑派对游戏：40+ 个随机致命挑战，推人进红圈、抢最后一个防毒面具、把快爆炸的样品塞给朋友；死了不淘汰，前两名进手枪决斗。含双人合作模式、内置语音与手柄支持，用 Godot 开发，已有 Demo。",
+          "recommendation": "Godot 派对游戏《UNFIT》：40+ 致命挑战，抢最后一个防毒面具比抢朋友还狠",
+          "game_ref": "UNFIT",
+          "enrichment": {
+            "game_name": "UNFIT",
+            "genre": "派对 / 多人 / 动作",
+            "developer": "wyrz, am.（w/a team 发行）",
+            "platforms": [
+              "Steam"
+            ],
+            "price": "未公布",
+            "release_date": null,
+            "steam_rating": "未发售（已有 Demo）",
+            "steam_url": "https://store.steampowered.com/app/5402540/UNFIT/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402540/da77216d87dabbbe533fdaeb076563e33cd4d487/header.jpg",
+            "youtube_video": null,
+            "description": "【核心玩法】2–6 人（团队模式最多 8 人）的互坑派对：每局由 40+ 个致命小挑战随机串起——把旁边的人推进红圈让铁块砸下、抢永远少一个的防毒面具、把快爆炸的样品塞给朋友、红灯亮起必须定住否则被塔上狙击。死亡不淘汰只扣分，前两名进手枪决斗决出唯一赢家。【团队模式】两人一队：一人开车一人开枪、司机只看得到路而领航员只看得到地图、黑暗中靠语音指挥队友。【大厅与社交】掰手腕、拳击、棋类、街机、撸猫、换装，等人时也不无聊；内置语音、人机补位、手柄支持，覆盖 31 种语言。【技术】用 Godot 引擎开发，Demo 已开放。【优势】规则一句话就懂，天然适合主播联动；互坑设计制造高强度社交笑点；多语言与语音门槛低。【不足】派对品类竞争激烈，需持续更新挑战维持热度；冷启动依赖主播与好友拉新。【综合评价】把“朋友即最大敌人”做成系统，是 2026 年完成度较高的小体量派对游戏，Demo 可直接验证手感。",
+            "why_notable": "40+ 致命挑战 + 双人合作模式，用 Godot 做到 31 语言与内置语音，Demo 已开放",
+            "pcu": "暂未发售",
+            "current_players": "—",
+            "estimated_sales": "暂无官方数据",
+            "gi_summary": "「互坑派对」套「工厂克隆人」新瓶，wyrz/am. 用 Godot 开发，已有 Demo"
+          }
+        },
+        {
+          "idx": "新游参考 01",
+          "source": "Niche Gamer · 新游曝光",
+          "tags": [
+            "生存制作",
+            "怪物收服",
+            "动漫风"
+          ],
+          "title": "《Wild Wild Eden》新预告：动漫风生存制作 + 怪物收服",
+          "en_title": "Anime survival/crafting/monster-taming game Wild Wild Eden got a new trailer",
+          "full_text": "Anime survival/crafting/monster-taming game Wild Wild Eden got a new trailer: https://t.co/7F6CFHUJu8 https://t.co/GOlqJSDby3",
+          "author": "Niche Gamer",
+          "date": "2026-12-06",
+          "likes": 174,
+          "views": 9757,
+          "link": "https://x.com/nichegamer/status/2129626641064145398",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2129626595300081665/pu/img/GuUdKpgTaoXT_Nqc.jpg",
+            "video_url": "https://x.com/nichegamer/status/2129626641064145398/video/1"
+          },
+          "summary": "动漫风格的生存/制作/怪物收服游戏《Wild Wild Eden》放出新预告，Steam 页面已存在（中文名《野性伊甸：幻兽世界》）。",
+          "recommendation": "《Wild Wild Eden》新预告：动漫风生存建造 + 幻兽收服",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 02",
+          "source": "X · 独立开发",
+          "tags": [
+            "独立游戏",
+            "叙事",
+            "韩国"
+          ],
+          "title": "《来我的生日会吧！》Steam 愿望单破 2 万，定档 2027 年 1 月 29 日",
+          "en_title": "Come to my party!가 스팀 위시리스트 2만을 달성했습니다!",
+          "full_text": "Come to my party!가 스팀 위시리스트 2만을 달성했습니다!\n\n어느새 2만 명이나 되는 분들이 \n지민이의 생일 파티를 기다려 주신다니 아직도 실감이 나지 않고 벅찹니다.🥲\n\n보내주신 큰 응원과 기다림이 헛되지 않도록, \n2027년 1월 29일 정식 출시까지 마지막까지 마음을 다해 준비하겠습니다.\n\n진심으로 감사드립니다!🙇\n\n#Cometomyparty #컴투마이파티 #인디게임",
+          "author": "윤심상 simsang yoon",
+          "date": "2026-12-07",
+          "likes": 91,
+          "views": 3022,
+          "link": "https://x.com/simsangy8n/status/2129755861761614219",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HY5pcsgboAETmDC.png"
+          },
+          "summary": "韩国独立开发者 simsang yoon 公布，《来我的生日会吧！》(Come to My Party!) 的 Steam 愿望单突破 2 万，游戏将于 2027 年 1 月 29 日正式发售。",
+          "recommendation": "韩国独游《来我的生日会吧！》愿望单破 2 万，定档 2027-01-29",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 03",
+          "source": "Niche Gamer · 新游曝光",
+          "tags": [
+            "抗战题材",
+            "剧情",
+            "国产"
+          ],
+          "title": "《Fourteen Years of Flames》：抗战题材新作完整公开",
+          "en_title": "WW2 China resistance game Fourteen Years of Flames gets full revealed",
+          "full_text": "WW2 China resistance game Fourteen Years of Flames gets full revealed: https://t.co/U40l6l8lEg https://t.co/0u3lA872Vx",
+          "author": "Niche Gamer",
+          "date": "2026-12-07",
+          "likes": 11,
+          "views": 1100,
+          "link": "https://x.com/nichegamer/status/2129956789412155577",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HY8gabFXcAAaCc_.jpg"
+          },
+          "summary": "Niche Gamer 报道，以中国抗战为题材的《Fourteen Years of Flames》完整公开。",
+          "recommendation": "抗战题材新游《Fourteen Years of Flames》完整公开",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 04",
+          "source": "X · 独立开发",
+          "tags": [
+            "格斗",
+            "换装演出",
+            "独立游戏"
+          ],
+          "title": "《MIGHTREYA》：换装魔法少女 × 格斗，开发者称今年增长最快作品",
+          "en_title": "Costume Change: Magical Pretty Fighter Style.",
+          "full_text": "#今年も残りわずかなので今年一番伸びた作品を貼る\nCostume Change: Magical Pretty Fighter Style. https://t.co/EZD2BO3Meh",
+          "author": "Wishlist MIGHTREYA on Steam",
+          "date": "2026-12-06",
+          "likes": 2478,
+          "views": 61782,
+          "link": "https://x.com/WZN__K/status/2129703842199880020",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129703405539254272/img/SWAA7bBFsYfOxIi0.jpg",
+            "video_url": "https://x.com/WZN__K/status/2129703842199880020/video/1"
+          },
+          "summary": "开发者 WZN 借“今年增长最快的作品”话题展示《MIGHTREYA》的换装演出：魔法少女式华丽格斗风格，Steam 商店可加愿望单。",
+          "recommendation": "《MIGHTREYA》换装魔法少女格斗，开发者称今年涨得最猛",
+          "unselected": true
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "开发工具",
+      "title_en": "DEV TOOLS",
+      "color": "#60a5fa",
+      "items": [
+        {
+          "idx": "开发工具 01",
+          "source": "Unreal Engine · 官方",
+          "tags": [
+            "UEFN",
+            "MCP",
+            "AI Agent"
+          ],
+          "title": "Unreal MCP 工作流下放 UEFN：用 AI Agent 建器件、改 Verse、进实机调试",
+          "en_title": "The Unreal MCP workflows that you may be familiar with in Unreal Engine are also available in UEFN to help you learn even faster.",
+          "full_text": "The Unreal MCP workflows that you may be familiar with in Unreal Engine are also available in UEFN to help you learn even faster.\n\n 👤 Use preferred agents with the MCP client list\n 🔁 Create Devices, edit Verse Code & Scene Graph\n 🐛 Debug inside live play sessions\n\nLearn more: https://t.co/eCzPftNpvj",
+          "author": "Unreal Engine",
+          "date": "2026-12-07",
+          "likes": 35,
+          "views": 4078,
+          "link": "https://x.com/UnrealEngine/status/2129984708838895641",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129984312166744064/img/F6nIpHd6cMLXx3FJ.jpg",
+            "video_url": "https://x.com/UnrealEngine/status/2129984708838895641/video/1"
+          },
+          "summary": "Epic 宣布，Unreal Engine 里的 MCP 工作流同样接入 UEFN：可用自选 AI Agent 通过 MCP 客户端列表创建器件（Devices）、编辑 Verse 代码与场景图（Scene Graph），并在实机游玩会话中调试。",
+          "recommendation": "Unreal MCP 接入 UEFN：AI Agent 可建设备、改 Verse、实机调试",
+          "analysis": "官方把“AI Agent 直接操作引擎”做成标准接口，意味着 UGC 与《堡垒之夜》创作者的内容生产效率会再提一档；对工具链团队，MCP 正从实验特性变成引擎默认能力，值得尽早对齐。",
+          "featured": true
+        },
+        {
+          "idx": "开发工具 02",
+          "source": "X · 开源工具",
+          "tags": [
+            "开源",
+            "抽卡 UI",
+            "WebGL"
+          ],
+          "title": "开源 3D 抽卡 UI 组件库：6 个 WebGL2 组件 + 全息贴纸 + 78 个拟音",
+          "en_title": "做抽卡游戏的朋友，可以收藏一下这套刚刚开源的 3D 抽卡 UI 组件库！",
+          "full_text": "做抽卡游戏的朋友，可以收藏一下这套刚刚开源的 3D 抽卡 UI 组件库！\n\n• 6 个可交互的 WebGL2 组件\n• 50 张支持 180° 翻转的全息模切贴纸\n• 78 个专业拟音音效\n• 原生 Web Components，无需构建\n• MIT 开源协议，支持商用\n\n在线演示及 GitHub 项目地址见原帖回复区 👇 https://t.co/aSAYnXtIMv",
+          "author": "Sonic的奇思妙想",
+          "date": "2026-12-07",
+          "likes": 163,
+          "views": 8523,
+          "link": "https://x.com/sonic0828/status/2129833788754780350",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129717984709029890/img/FlIJBXyG1x3tFwSB.jpg",
+            "video_url": "https://x.com/sonic0828/status/2129833788754780350/video/1"
+          },
+          "summary": "一套刚开源的 3D 抽卡 UI 组件库：6 个可交互 WebGL2 组件、50 张支持 180° 翻转的全息模切贴纸、78 个专业拟音音效；原生 Web Components 无需构建，MIT 协议可商用，附在线演示与 GitHub 地址。",
+          "recommendation": "开源 3D 抽卡 UI 组件库：6 个 WebGL2 组件 + 78 个拟音，MIT 可商用",
+          "analysis": "抽卡演出的“手感”长期靠美术+前端硬做，这套组件把开箱演出拆成可复用积木，能明显压低抽卡类项目的 UI 制作成本；MIT 可商用也适合直接进生产管线。"
+        }
+      ]
+    }
+  ],
+  "daily_summary": "**AI 把原型成本压到接近零**\nSonnet 5.6 用三小时做出可在浏览器运行的乐高海盗开放世界，资产全部由代码生成；MiniMax M4 则把《我独自升级》一次性改造成类幸存者原型，模型竞争正从“写得对”转向“能否一次交出可玩版本”。\n\n**平台与硬件同时被 AI 改写**\nSteam 首次出现 11 月营收同比下滑，被指 GTA 6 拉走高消费玩家，同时 Valve 因 AI 生成游戏积压停办 2027 年 2 月的 Steam Next Fest；PS5 新机全球缺货、索尼改卖翻新机，主因是 AI 数据中心抢占内存产能，短缺或延续到 2028 年。\n\n**AI 落地的最真实一课**\n《十字军之王 3》总监承认用 AI 写的事件文本“未达质量线”，承诺圣诞前全部重写，并确立“每一份内容都必须有人负责”；Epic 则顶着争议继续在 Fortnite 加码生成式 AI，在线人数反而创新高。\n\n**独立开发者的传播样本**\n单人用 Godot 开发的《Defilade》靠一条 4 分钟视频攒下 30 万愿望单并拒绝发行商；《Amiko Legends》用“宝可梦 × 塔科夫”一句话定位拿下 32 万浏览。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
