@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-09",
+  "meta": {
+    "raw_count": 247,
+    "filtered_count": 198,
+    "selected_count": 12,
+    "crawl_time": "2026-12-09 09:35"
+  },
+  "lede": "Astra 6.3 Max 一句 prompt 生成 three.js 雷暴场景；《Fart Together》4 人靠放屁驾驶橡皮艇，16 人团队竞速。\n《雷曼》新作被挖出反 AI 隐藏留言；前暴雪高管工作室《Arkheron》上线 35 天关服。",
+  "editors_pick": [
+    {
+      "section_id": "ai",
+      "item_index": 0,
+      "hook": "Astra 6.3 Max 一句 prompt 生成 three.js 雷暴场景——17 万浏览"
+    },
+    {
+      "section_id": "indie",
+      "item_index": 0,
+      "hook": "4 人共乘橡皮艇靠放屁转向，16 人团队竞速——256 万浏览"
+    },
+    {
+      "section_id": "industry",
+      "item_index": 0,
+      "hook": "《雷曼》新作藏开发者留言：训练再多 AI，也达不到同样的爱与灵魂"
+    }
+  ],
+  "digest": [
+    {
+      "id": "ai",
+      "text": "Astra 6.3 Max 一句 prompt 生成 three.js 雷暴场景，闪电与雨声一次到位\n《杀戮尖塔 2》AI 试玩：把稀缺强化喂给废卡再弃掉，引发设计哲学讨论\nfal + Fable 5.2 + Gemini 4 Neon 做出动漫射击游戏，作者放出完整拆解"
+    },
+    {
+      "id": "industry",
+      "text": "《雷曼》新作藏开发者反 AI 留言，育碧未回应\n前暴雪高管工作室 Bonfire 解散，《Arkheron》上线 35 天关服\n《Ananta》定档 1 月 15 日登陆 PS5，首曝武术系统\nASGC：2022 年以来 203 家工作室关闭，累计抹掉 2200 年历史"
+    },
+    {
+      "id": "indie",
+      "text": "《Fart Together》：4 人共乘橡皮艇靠放屁转向，16 人团队竞速\n《How Many Dudes》10 个月做成，3 个月卖 30 万份\n《HOMELESS ARC》：个人开发 3 个月，刚交完上架费，目标 1 万份"
+    },
+    {
+      "id": "tools",
+      "text": "sprite-stacking：四张正交像素图叠出可旋转体素，MIT 开源\nGame Release Guard：开源防拆包自查，附五大引擎避坑清单"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI科技热点",
+      "title_en": "AI & TECH",
+      "color": "#a78bfa",
+      "items": [
+        {
+          "idx": "AI科技热点 01",
+          "source": "X · AI 能力展示",
+          "tags": [
+            "AI 编程",
+            "three.js",
+            "实时渲染"
+          ],
+          "title": "Astra 6.3 Max 一句 prompt 生成 three.js 雷暴场景：闪电、雨声与独木舟",
+          "en_title": "Astra 6.3 Max: \"In threeJS, make a quick game demo scene... an extremely realistic thunderstorm with lightning, and ambient sound effects of a canoe boat in the middle of a storm.\"",
+          "full_text": "Astra 6.3 Max:\n\n\"In threeJS, make a quick game demo scene: (I trust your taste), an extremely realistic thunderstorm with lightning, and ambient sound effects of a canoe boat in the middle of a storm. He falls out into the water. I don't want it to be playable.\" https://t.co/i2SuRX1JVu",
+          "author": "Rami",
+          "date": "2026-12-07",
+          "likes": 1350,
+          "views": 170769,
+          "link": "https://x.com/ramijayd/status/2129750101849673916",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129749728778723328/img/NFH2rLibdJ3u2kzM.jpg",
+            "video_url": "https://x.com/ramijayd/status/2129750101849673916/video/1"
+          },
+          "summary": "Rami 用 Astra 6.3 Max 以一段自然语言 prompt 生成 three.js 场景：写实的雷暴与闪电、暴风雨中独木舟的环境音，并明确要求「我不要它可玩」。",
+          "analysis": "上一代 AI 演示还在比谁生成的 demo 能玩，这一代开始比「氛围片」——光影、声音、镜头调度的完成度。对开发者的实际意义是：概念场景验证的成本趋近于零，审美与描述能力成了新的瓶颈。",
+          "recommendation": "Astra 6.3 Max 一句 prompt 生成 three.js 雷暴场景——17 万浏览",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 02",
+          "source": "X · AI 与游戏设计",
+          "tags": [
+            "AI 试玩",
+            "卡牌构筑",
+            "设计哲学"
+          ],
+          "title": "《杀戮尖塔 2》AI 试玩引争议：把稀缺强化喂给废卡，然后直接丢掉",
+          "en_title": "슬더스2 AI플레이 논란 — AI는 구린 '수비'카드에 귀한 강화를 쓴 것도 모자라서, 과감하게 버려버림",
+          "full_text": "슬더스2 AI플레이 논란 봤는데, 굉장히 철학적인 결론이라 꽤 충격적.\n\n슬더스는 덱을 강화하며 진행하는 게임인데,\n덱 압축이 중요하고 카드 강화 기회는 후반까지 계속 쓸 카드에 써서 초반 기본 카드는 보통 버림.\n근데 AI는 구린 '수비'카드에 귀한 강화를 쓴 것도 모자라서, 과감하게 버려버림. https://t.co/DdX2Sd2G5H",
+          "author": "WonSoRang in GameDev 원소랑❄🎮",
+          "date": "2026-12-08",
+          "likes": 1196,
+          "views": 423166,
+          "link": "https://x.com/WonSoRang/status/2130216776944542145",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HZAMzaZacAAk2kq.png"
+          },
+          "summary": "韩国开发者 WonSoRang 讨论《杀戮尖塔 2》的 AI 试玩表现：AI 把稀缺的强化机会用在糟糕的「防御」卡上，随后又毫不犹豫地弃掉——和人类「每张牌都是资产」的直觉完全相反。",
+          "analysis": "这不是 AI 玩得差，而是价值模型不同：AI 只为终局胜率负责，不对单张卡的情感、沉没成本和构筑叙事负责。做 AI 陪玩、自动平衡或 AI QA 的团队，需要显式补一层「人类偏好」的目标函数。",
+          "recommendation": "StS2 的 AI 把珍贵强化喂给废卡再直接弃掉——它只为胜率负责，不为牌负责"
+        },
+        {
+          "idx": "AI科技热点 03",
+          "source": "X · AI 工作流",
+          "tags": [
+            "AI 游戏制作",
+            "技术拆解",
+            "多模型协作"
+          ],
+          "title": "Kevin Ngo 拆解动漫射击游戏管线：fal + Claude Fable 5.2 + Gemini 4 Neon",
+          "en_title": "I made a technical breakdown on how I used fal, Claude Fable 5.2, and Gemini 4 Neon to build my anime shooter game",
+          "full_text": "I made a technical breakdown on how I used fal, Claude Fable 5.2, and Gemini 4 Neon to build my anime shooter game https://t.co/YjQQCw3SBc",
+          "author": "Kevin Ngo",
+          "date": "2026-12-07",
+          "likes": 1723,
+          "views": 100774,
+          "link": "https://x.com/kevin_t_ngo/status/2130000845865697423",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2130000698939232256/img/fYBdOTRfSjJgj5LA.jpg",
+            "video_url": "https://x.com/kevin_t_ngo/status/2130000845865697423/video/1"
+          },
+          "summary": "Kevin Ngo 发布技术拆解，讲他如何用 fal、Claude Fable 5.2 与 Gemini 4 Neon 三套工具完成一款动漫风射击游戏，并附上实机演示。",
+          "analysis": "值得注意的是分工：生成侧、代码侧、多模态侧各用一个模型，而不是押注单一「全能模型」。这条管线正在变成小团队的标准配置——真正的门槛从「会不会写」转向「会不会编排」。",
+          "recommendation": "fal + Fable 5.2 + Gemini 4 Neon 做动漫射击，作者放出技术拆解"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "游戏行业动态",
+      "title_en": "INDUSTRY",
+      "color": "#D7263D",
+      "items": [
+        {
+          "idx": "游戏行业 01",
+          "source": "X · 行业争议（AUTOMATON / PC Gamer / Polygon / Eurogamer 报道）",
+          "tags": [
+            "育碧",
+            "生成式 AI",
+            "劳资关系"
+          ],
+          "title": "《雷曼》新作藏开发者留言：『训练再多 AI，也达不到同样的爱与灵魂』",
+          "en_title": "Un código secreto en Rayman Legends Retold revela un audio oculto contra la IA",
+          "full_text": "Un código secreto en Rayman Legends Retold revela un audio oculto contra la IA:\n\n💬 «Sin desarrolladores, no hay juegos. Entrenen toda la IA que quieran, pero nunca alcanzará el mismo nivel de amor, alma y pasión». https://t.co/QM4JxUy30q",
+          "author": "Cartoons On The Moon",
+          "date": "2026-12-08",
+          "likes": 34632,
+          "views": 420268,
+          "link": "https://x.com/CartoonsOTMoon/status/2130108109330747448",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HY-p6ELWsAALu_E.jpg"
+          },
+          "summary": "玩家 Got4n 发现，在《雷曼：传奇 重述》中开启菜单朗读、于暂停菜单输入一串方向键指令，会播放一段面向育碧的隐藏音频：先质问公司把开发者当成「数字还是棋子」，再批评推进 AI 与取消远程办公，最后称「我们再也不会和你站在一起」。AUTOMATON、PC Gamer、Polygon、Eurogamer 均已跟进，育碧尚未回应。",
+          "analysis": "彩蛋从「玩家福利」变成了「劳资抗议通道」，说明生成式 AI 与返岗政策已是大厂内部最尖锐的矛盾。对国内团队的提示很直接：AI 提效的政治成本最终会写进产品，沟通比禁令重要。",
+          "recommendation": "《雷曼》新作藏反 AI 彩蛋：『训练再多 AI，也达不到同样的爱与灵魂』——3.4 万赞",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业 02",
+          "source": "GameSpot · 工作室关闭（Niche Gamer / RPS 同步报道）",
+          "tags": [
+            "工作室关闭",
+            "抢先体验",
+            "PVP"
+          ],
+          "title": "前暴雪高管新作《Arkheron》上线 35 天即关服，Bonfire Studios 同步解散",
+          "en_title": "Former Blizzard Executive's New Game Arkheron Is Shutting Down After Just 35 Days",
+          "full_text": "Former Blizzard Executive’s New Game Arkheron Is Shutting Down After Just 35 Days dlvr.​it/TWdq15 https://t.co/Dale3YETlP",
+          "author": "GameSpot",
+          "date": "2026-12-08",
+          "likes": 7,
+          "views": 7592,
+          "link": "https://x.com/GameSpot/status/2130332958422929554",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HZB2iVra8AAG9LJ.jpg"
+          },
+          "summary": "Bonfire Studios 宣布 12 月 31 日关闭《Arkheron》并解散工作室：游戏 11 月 27 日全球抢先体验，Steam 峰值仅 616 人、此后日活约 180–200，官方称「玩家规模与收入远不足以支撑团队」。Supporter Edition 全额退款，12 月 31 日前通过 Friend Pass 免费开放全部模式，12 月 9 日还会推送最后一次内容更新（两名新 Eternal、全部外观免费）。",
+          "analysis": "又一个「明星团队 + 新品类」败给获客成本的案例。官方自陈「我们做游戏远强于做营销」——在供给过剩的 2026 年，EA 前的愿望单与社区验证，比团队履历更能决定生死。",
+          "recommendation": "Bonfire 解散：《Arkheron》上线 35 天关服，Steam 峰值仅 616 人",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业 03",
+          "source": "PlayStation · 新游节点",
+          "tags": [
+            "开放世界",
+            "都市 RPG",
+            "PS5"
+          ],
+          "title": "网易 Naked Rain《Ananta》定档 1 月 15 日登陆 PS5，新预告展示武术系统",
+          "en_title": "Ananta launches on PS5 January 15. New trailer reveals the urban open-world RPG's martial arts system, city activities, multi-character missions, and more",
+          "full_text": "Ananta launches on PS5 January 15.\n\nNew trailer reveals the urban open-world RPG’s martial arts system, city activities, multi-character missions, and more https://t.co/RaIJpTLOPX https://t.co/63I5Ys0eLm",
+          "author": "PlayStation",
+          "date": "2026-12-08",
+          "likes": 9484,
+          "views": 1315216,
+          "link": "https://x.com/PlayStation/status/2130120595593703563",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2130120560680280064/img/ow5qEOot5pubKB7k.jpg",
+            "video_url": "https://x.com/PlayStation/status/2130120595593703563/video/1"
+          },
+          "summary": "PlayStation 官宣都市开放世界 RPG《Ananta》将于 1 月 15 日登陆 PS5。新预告首次集中展示武术战斗系统、城市日常活动与多角色任务；GameSpot 同日放出解读，称预告里塞满了功夫、兔女郎与「可疑的职业选择」。",
+          "analysis": "都市题材 + 武术的动作表达，是二次元开放世界在「战斗手感」上的又一次加码。PS5 先行也说明主机口碑仍是这类产品的第一战场，PC 与移动端大概率随后跟进。",
+          "recommendation": "《Ananta》1 月 15 日登陆 PS5：新预告首曝武术系统与都市活动——131 万浏览",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业 04",
+          "source": "Niche Gamer · 行业数据",
+          "tags": [
+            "工作室关闭",
+            "行业数据",
+            "裁员"
+          ],
+          "title": "ASGC 统计：2022 年以来 203 家工作室关闭，累计抹掉 2200 年团队历史",
+          "en_title": "More than 200 game studios have closed since 2022",
+          "full_text": "More than 200 game studios have closed since 2022: https://t.co/RxBkmLCitA https://t.co/pVjOmTUykY",
+          "author": "Niche Gamer",
+          "date": "2026-12-08",
+          "likes": 16,
+          "views": 1329,
+          "link": "https://x.com/nichegamer/status/2130301404392698040",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HZBZ1pGWMAAyvbs.jpg"
+          },
+          "summary": "Amir Satvat 的 ASGC 报告显示，2022–2026 年共有 203 家游戏工作室关闭（2017–2021 为 54 家）：北美与欧洲占 89%，美国 33%、加拿大 12%、亚洲约 10%。被关工作室平均运营 11 年、58 人（中位数 9 年、45 人），超三分之一在关闭前已被收购；Satvat 估算这些关闭共抹掉 2200 多年工作室历史。",
+          "analysis": "「新公司明天就能注册，十年的经验和 50 人的团队不能。」这组数据对国内同样成立：中小团队真正的资产是默契与积累，而不是某个 IP 或某条管线。",
+          "recommendation": "2022 年以来 203 家工作室关闭：平均运营 11 年、58 人，累计 2200 年历史被抹掉"
+        }
+      ]
+    },
+    {
+      "id": "indie",
+      "title": "新游推文",
+      "title_en": "INDIE GAMES",
+      "color": "#E8B04B",
+      "items": [
+        {
+          "idx": "新游推文 01",
+          "source": "X · 新游曝光",
+          "tags": [
+            "派对游戏",
+            "合作",
+            "物理"
+          ],
+          "title": "土耳其团队 GamesMrkt 的《Fart Together》：2–4 人共乘橡皮艇，靠放屁转向",
+          "en_title": "【新作】オナラ協力型の高難易度ゲーム『Fart Together』本日リリース。最大16人でライバルチームとのバトルも可能。",
+          "full_text": "【新作】オナラ協力型の高難易度ゲーム\n『Fart Together』\n\n本日リリース。\nフレンドとオナラをこき合い障害物コースの\nクリアを目指すオンラインパーティーゲーム。\n\n最大16人でライバルチームとのバトルも可能。\nみんなの息とオナラを合わせる新作タイトル。 https://t.co/hpygDWFQSz",
+          "author": "ごだか",
+          "date": "2026-12-07",
+          "likes": 10449,
+          "views": 2564230,
+          "link": "https://x.com/G_Godaka/status/2130059811211636905",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2130056023541157888/pu/img/bKuF0f1kG5rCYhWS.jpg",
+            "video_url": "https://x.com/G_Godaka/status/2130059811211636905/video/1"
+          },
+          "summary": "《Fart Together》12 月 7 日在 Steam 发售，¥19（首发 -15%）。2–4 人共乘橡皮艇，用放屁的反作用力控制方向；团队竞速最多 16 人同场，单机可分屏 2–4 人，完全支持手柄与 Steam Deck。",
+          "analysis": "",
+          "recommendation": "《Fart Together》：4 人共乘橡皮艇靠放屁转向，16 人团队竞速——256 万浏览",
+          "featured": true,
+          "enrichment": {
+            "game_name": "Fart Together",
+            "genre": "派对 / 合作 / 物理竞速",
+            "developer": "GamesMrkt（土耳其独立团队）",
+            "platforms": [
+              "Steam（Windows / macOS）",
+              "Steam Deck"
+            ],
+            "price": "¥19（首发 -15% 至 ¥16.15）",
+            "release_date": "已发售 · 2026年12月7日",
+            "steam_rating": "刚发售，评价数不足",
+            "steam_url": "https://store.steampowered.com/app/5117550/Fart_Together/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/c66187f3c4e60f8b6337bac7a0e35fe4a53c57a0/header.jpg",
+            "youtube_video": null,
+            "pcu": null,
+            "current_players": null,
+            "estimated_sales": "暂无官方数据",
+            "gi_summary": "「物理合作闯关」套「放屁驱动的橡皮艇」新瓶，土耳其团队 GamesMrkt 开发，Steam ¥19",
+            "description": "【核心玩法】2–4 人共乘一艘橡皮艇，唯一的动力来源是「放屁」产生的反作用力：方向、力度、时机都要同步，一个没憋准的屁就可能让全队集体落水。\n\n【模式结构】经典模式 2–4 人协作闯关；团队竞速支持 2–4 艘艇、最多 16 人同场；单台设备可分屏 2–4 人，适合客厅同乐。气量耗尽还会留下一个不太友好的「小惊喜」。\n\n【美术与氛围】低多边形卡通造型，角色、帽子、眼镜乃至屁的颜色都能自定义，走的是《人类一败涂地》《Pico Park》那一路的搞怪合家欢。\n\n【上手与配套】完全支持手柄与 Steam Deck，提供难度选项、排行榜、语音/文字聊天与可选的自动镜头跟随。\n\n【优势】把「同步放屁」提炼成一套一句话就能讲清的物理规则，天然适配直播与短视频；¥19 的定价把拉人成本压到最低。\n\n【不足】刚发售，关卡量与长期留存仍待观察；单人几乎无体验价值，非常依赖朋友在线。\n\n【综合】典型的小体量高传播派对游戏：规则极简，笑点全部由队友制造。",
+            "why_notable": "一句话就能讲清规则的物理派对游戏——256 万浏览证明「可被短视频解释」本身就是一种发行能力"
+          }
+        },
+        {
+          "idx": "新游推文 02",
+          "source": "X · 独立开发复盘",
+          "tags": [
+            "自走棋",
+            "Roguelike",
+            "销量数据"
+          ],
+          "title": "Butterscotch Shenanigans 的《How Many Dudes》：10 个月做成的梗游戏，3 个月卖 30 万份",
+          "en_title": "14년 개발 공식을 버리고 10개월 만에 만든 게임이 50시간 만에 10만 장, 3개월 만에 30만 장을 팔았다",
+          "full_text": "5년 동안 공들인 야심작이 기대에 못 미친 뒤 14년 개발 공식을 전부 버리고 10개월 만에 만든 게임이 출시 50시간 만에 10만 장 3개월 만에 30만 장을 팔아치웠습니다\n\n미국 3형제 인디 스튜디오 Butterscotch Shenanigans가 올해 7월 30일 스팀에 내놓은 덱빌딩 오토배틀러 How Many Dudes: 몇 놈 필요함? 이야기입니다\n\n고릴라 한 마리를 이기려면 평범한 사람 몇 명이 필요할까 아기 1,000명이나 말만한 오리랑 붙으면 어떨까 하는 인터넷 밈을 그대로 옮겨 각종 잡놈들을 모으고 시너지를 짜서 괴짜 군단과 싸우는 로그라이크 게임입니다\n\n① 5년 대작의 번아웃과 백지화\n2025년 4월 5년이나 매달린 대작 Crashlands 2를 냈지만 기존 팬층 밖으로 크게 번지지 못했습니다 14년 차 스튜디오는 큰 스토리와 방대한 월드를 만드는 방식으로는 소규모 팀이 살아남기 어렵다고 판단했고 개발 기간 6~10개월 이내에 설명 없이 1초 만에 웃음이 터지는 밈 컨셉으로 방향을 꺾었습니다\n\n② 감이 아니라 데이터로 뜯어고친 구조\nGMTK 게임잼에서 프로토타입을 검증한 뒤 이들은 스팀 백엔드 장르 데이터부터 팠습니다 오토배틀러 단독 태그의 낮은 수익 한계를 확인하고 Balatro처럼 전략과 로그라이크 그리고 캐주얼 감성을 엮어 리플레이성을 극대화했습니다 유튜브 쇼츠 누적 1,600만 뷰와 무료 데모 50만 다운로드가 쌓이며 출시 위시리스트만 307,000개를 모았습니다\n\n③ 출시 50시간 만에 스튜디오 역대 기록 경신\n정가 14.99달러(국내 16,000원)로 출시한 첫 24시간 동안 64,575장이 팔렸고 50시간 만에 10만 장을 넘기며 스팀 글로벌 톱10에 올랐습니다 첫 주 173,000장을 찍은 데 이어 출시 석 달 만인 10월 말 누적 30만 장을 돌파했고 스팀 리뷰 91% 매우 긍정적을 지키고 있습니다 5년 걸린 대작보다 10개월 만에 가볍게 밈으로 출발한 작품이 스튜디오 역사상 가장 큰 성공을 안겨 준 것입니다\n\n스팀 상점 — How Many Dudes: 몇 놈 필요함? (16,000원)\nhttps://t.co/W9wfZvPK2w",
+          "author": "AI Days",
+          "date": "2026-12-08",
+          "likes": 92,
+          "views": 6544,
+          "link": "https://x.com/s21walker/status/2130185194498109825",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2130185158519300096/img/7gU8Q53IktbJ9KZ-.jpg",
+            "video_url": "https://x.com/s21walker/status/2130185194498109825/video/1"
+          },
+          "summary": "美国三兄弟工作室 Butterscotch Shenanigans 在 2025 年 4 月的五年大作《Crashlands 2》未破圈后，砍掉原有公式，用 10 个月做出梗驱动的自走棋《How Many Dudes》：首 24 小时 64,575 份、50 小时破 10 万、首周 17.3 万、10 月底破 30 万，Steam 91% 好评。",
+          "analysis": "",
+          "recommendation": "《How Many Dudes》3 个月卖 30 万份：砍掉 5 年大作，10 个月用梗重做",
+          "featured": true,
+          "enrichment": {
+            "game_name": "How Many Dudes（多少兄弟？）",
+            "genre": "Roguelike 构筑 / 自走棋 / 策略",
+            "developer": "Butterscotch Shenanigans（美国三兄弟工作室）",
+            "platforms": [
+              "Steam（Windows）"
+            ],
+            "price": "¥54",
+            "release_date": "已发售 · 2026年7月30日",
+            "steam_rating": "91% 好评（4,344 条评价）",
+            "steam_url": "https://store.steampowered.com/app/3934270/How_Many_Dudes/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3934270/4109803407c1f5e78c3a3d721478a7db0b10422e/header_schinese.jpg",
+            "youtube_video": null,
+            "pcu": null,
+            "current_players": null,
+            "estimated_sales": "约 30 万份（截至 2026 年 10 月底）",
+            "gi_summary": "「兄弟军团构筑」套「互联网梗」新瓶，三兄弟工作室 10 个月做完，Steam ¥54、91% 好评",
+            "description": "【核心玩法】Roguelike 兄弟构筑 + 自走棋：招募 42 种「兄弟」，分属不死族、社畜、战士、奇幻、科幻、动作六大家族，靠遗物与饰品叠出离谱协同——受击爆炸的丧尸、漫天手里剑的忍者、用套索把队友拉出险境的牛仔。\n\n【结构设计】超 85 万种阵容组合，输出/坦克/指挥分工明确；三个难度各自追加专属敌人与 BOSS，另有「每日兄弟」「合奏模式」延长寿命。\n\n【为什么成立】它把「打败一只大猩猩需要几个普通人」这类互联网梗，直接翻译成一道可算的数值题：1 秒看懂，笑点即卖点。\n\n【数据表现】首 24 小时卖出 64,575 份，50 小时破 10 万，首周 17.3 万，10 月底破 30 万；Steam 91% 好评、4,344 条评价；上市前愿望单 30.7 万，Shorts 累计 1,600 万播放、免费 Demo 50 万下载。\n\n【团队背景】Butterscotch Shenanigans 做了 14 年游戏，2025 年 4 月的五年大作《Crashlands 2》没能破圈后，砍掉原有公式，转向 6–10 个月周期的梗驱动产品。\n\n【综合评价】2026 年「小团队靠结构而非体量翻盘」的样本：先用梗验证传播，再用后台品类数据选结构。",
+            "why_notable": "14 年老团队放弃 5 年大作公式，10 个月做出的梗游戏 3 个月卖 30 万份，超过此前所有作品"
+          }
+        },
+        {
+          "idx": "新游推文 03",
+          "source": "X · 独立开发",
+          "tags": [
+            "独立开发",
+            "个人作品",
+            "Steam"
+          ],
+          "title": "法国开发者 madrane：做了 3 个月、刚交完 Steam 上架费，《HOMELESS ARC》目标 1 万份",
+          "en_title": "Ça fait 3 mois je bosse sur mon jeu j'viens tout juste de payer les frais Steam pour pouvoir le publier... on vise les 10 000 vente minimum",
+          "full_text": "Ça fait 3 mois je bosse sur mon jeu j’viens tout juste de payer les frais Steam pour pouvoir le publier j’suis vraiment confiant on vise les 10 000 vente minimum inshallah 🙏 https://t.co/9epYYr9wSZ",
+          "author": "madrane | HOMELESS ARC",
+          "date": "2026-12-07",
+          "likes": 5954,
+          "views": 958610,
+          "link": "https://x.com/_madrane/status/2130042246175272963",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HY9uIcGWkAEVHCo.jpg"
+          },
+          "summary": "法国独立开发者 madrane 发文：独自开发 3 个月，刚刚支付 Steam 上架费拿到发行资格，对作品很有信心，公开目标是「最少 1 万份销量」。配图为《HOMELESS ARC》游戏画面，推文获得 95.8 万浏览、5,954 赞。",
+          "analysis": "",
+          "recommendation": "法国开发者 3 个月做完《HOMELESS ARC》，刚交完上架费目标 1 万份",
+          "enrichment": {
+            "game_name": "HOMELESS ARC",
+            "genre": "推文未披露",
+            "developer": "madrane（个人开发者）",
+            "platforms": [
+              "Steam"
+            ],
+            "price": "未公布",
+            "release_date": null,
+            "steam_rating": null,
+            "steam_url": null,
+            "header_image": null,
+            "youtube_video": null,
+            "pcu": null,
+            "current_players": null,
+            "estimated_sales": null,
+            "gi_summary": "法国个人开发者耗时 3 个月完成、刚付完 Steam 上架费的独立新作",
+            "description": "开发者自述：独自做了 3 个月，刚刚支付 Steam 上架费取得发行资格，对成绩有信心，公开目标是最少卖出 1 万份。配图为游戏内画面。\n\n推文未披露玩法、价格与发售档期，暂未找到可核实的商店页面，以下不作推断。可参考的价值在于它记录了一个典型节点：个人开发者跨过「付款上架」这道门槛时的真实心态与预期管理。",
+            "why_notable": "96 万浏览的独立开发日志——把「交完上架费、目标 1 万份」这种真实节点摊开给同行看"
+          }
+        },
+        {
+          "idx": "新游参考 01",
+          "source": "X · 独立开发",
+          "tags": [
+            "独立游戏",
+            "发行",
+            "媒体关系"
+          ],
+          "title": "日本开发者《海の魚、ぜんぶ釣る》发售当天：电ファミ、ファミ通、AUTOMATON 都没登",
+          "en_title": "今日Steamで新作『海の魚、ぜんぶ釣る』を発売して、プレスリリースを送ったんですが、電ファミ・ファミ通・AUTOMATONなど主要メディアには掲載されませんでした",
+          "full_text": "今日Steamで新作『海の魚、ぜんぶ釣る』を発売して、プレスリリースを送ったんですが、電ファミ・ファミ通・AUTOMATONなど主要メディアには掲載されませんでした。\nストアページ公開時は載せてくれたのに、今回はダメでした。何かミスっちゃったのかな？詳しい方、アドバイスもらえると嬉しいです。 https://t.co/FPzd8v0qr0",
+          "author": "増田コージ@ふにゃもらけ開発者",
+          "date": "2026-12-08",
+          "likes": 935,
+          "views": 184675,
+          "link": "https://x.com/funyamora/status/2130245430902718647",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2130245005830938624/img/rBNmxXwD_aQ5s8Jv.jpg",
+            "video_url": "https://x.com/funyamora/status/2130245430902718647/video/1"
+          },
+          "summary": "开发者増田コージ（ふにゃもらけ）称，新作《海の魚、ぜんぶ釣る》当天在 Steam 发售并发送了新闻稿，但电ファミ、ファミ通、AUTOMATON 等主要媒体均未刊登；「当初商店页公开时他们还写过，这次没有」，公开向同行请教原因。",
+          "analysis": "",
+          "recommendation": "日本独游发售当天三大媒体集体沉默，开发者公开求诊断——18 万浏览",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 02",
+          "source": "X · 独立开发",
+          "tags": [
+            "放置玩法",
+            "浏览器游戏",
+            "巴西"
+          ],
+          "title": "巴西独立新作 Poke Bar Hero：把《Task Bar Hero》换成宝可梦，浏览器直接玩",
+          "en_title": "TASK BAR HERO, MAS DE POKÉMON?? — O jogo está bem completo e lançou faz nem 2 dias",
+          "full_text": "TASK BAR HERO, MAS DE POKÉMON?? \n\nEu não cheguei a viciar no Task Bar Hero original, mas o Poke Bar Hero me pegou demais...\n\nAqui você vai passar pelas rotas e ginásios, capturar novos Pokémon para o time, liberar talentos, chocar ovos e até mesmo colecionar cartas 🃏\n\nO jogo está bem completo e lançou faz nem 2 dias, quem chegar agora ainda consegue ser competitivo!\n\nE mais uma coisa que muita gente gosta: Tem RMT liberado e automatizado no PIX! Dá pra comprar e vender Pokémons e itens no mesmo estilo do pokeidle io 💵\n\nPra quem quiser jogar, é grátis e nem precisa instalar nada, roda direto no navegador, PC ou Mobile \n\nBora apoiar esse jogo indie brasileiro 🇧🇷\n\nLink ⬇️⬇️",
+          "author": "7Keys",
+          "date": "2026-12-07",
+          "likes": 200,
+          "views": 19513,
+          "link": "https://x.com/Its7Keys/status/2130006882693591085",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2130006043354628096/img/SCtr4i9_o3oMIFz9.jpg",
+            "video_url": "https://x.com/Its7Keys/status/2130006882693591085/video/1"
+          },
+          "summary": "巴西开发者做的 Poke Bar Hero 上线不到 2 天：走道馆路线、抓宝可梦组队、解锁天赋、孵蛋、集卡，免费、无需安装，PC 与移动端浏览器直接开玩；作者还特意提到站内 RMT（道具/宝可梦买卖）已自动化接入 PIX 支付。",
+          "analysis": "",
+          "recommendation": "Poke Bar Hero：Task Bar Hero 换宝可梦，浏览器免费玩，RMT 走 PIX",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 03",
+          "source": "Niche Gamer · 新游曝光",
+          "tags": [
+            "科幻 RPG",
+            "小队制",
+            "定档"
+          ],
+          "title": "小队制科幻 RPG《Starfinder: Afterlight》下月发售",
+          "en_title": "Sci-fi party-based RPG Starfinder: Afterlight launches next month",
+          "full_text": "Sci-fi party-based RPG Starfinder: Afterlight launches next month: https://t.co/ho73sXkMqx https://t.co/5awcFPi9VH",
+          "author": "Niche Gamer",
+          "date": "2026-12-08",
+          "likes": 8,
+          "views": 1284,
+          "link": "https://x.com/nichegamer/status/2130295941575979050",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HZBU3q5X0AAlcxO.jpg"
+          },
+          "summary": "Niche Gamer 报道，基于 Starfinder 桌游规则的科幻小队制 RPG《Starfinder: Afterlight》将于下月发售，并放出新截图。",
+          "analysis": "",
+          "recommendation": "小队制科幻 RPG《Starfinder: Afterlight》定档下月",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 04",
+          "source": "Niche Gamer · 新游曝光",
+          "tags": [
+            "Roguelike",
+            "卡牌构筑",
+            "新作公布"
+          ],
+          "title": "Roguelike 卡牌构筑新作《Thief: Reign of Ash》公布",
+          "en_title": "Roguelike deckbuilder Thief: Reign of Ash was announced!",
+          "full_text": "Roguelike deckbuilder Thief: Reign of Ash was announced! https://t.co/ZRMGCUasW2 https://t.co/PAaLLskQ0Z",
+          "author": "Niche Gamer",
+          "date": "2026-12-08",
+          "likes": 7,
+          "views": 1001,
+          "link": "https://x.com/nichegamer/status/2130308962264195565",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HZBgtk8WIAEAIXc.jpg"
+          },
+          "summary": "Niche Gamer 报道，Roguelike 卡牌构筑新作《Thief: Reign of Ash》正式公布，并放出首张主视觉。",
+          "analysis": "",
+          "recommendation": "Roguelike 卡牌构筑新作《Thief: Reign of Ash》公布",
+          "unselected": true
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "开发工具",
+      "title_en": "DEV TOOLS",
+      "color": "#60a5fa",
+      "items": [
+        {
+          "idx": "开发工具 01",
+          "source": "GitHub · 开源工具",
+          "tags": [
+            "像素美术",
+            "Agent Skill",
+            "开源"
+          ],
+          "title": "sprite-stacking：四张正交像素图叠成可旋转体素模型，1,700 星的 Agent Skill",
+          "en_title": "danielwh2/sprite-stacking — 1,700 star, MIT, Claude Code / Codex / Cursor / OpenCode / Gemini CLI / Pi 都能接",
+          "full_text": "确认！四张像素平面图叠起来，能转着看的立体像素模型就出来了。\n\ndanielwh2/sprite-stacking 是个 agent skill，1,700 star，MIT 协议，2026-11-28 更新，Claude Code、Codex、Cursor、OpenCode、Gemini CLI、Pi 都能接。\n\n🔹 输入：顶、侧、正、背四个正交视角，排成一行。 🔹 原理：四个视角都盖到的体素才保留，切成横条，逐层旋转、压扁、抬高 1 像素。 \n🔹 装法：npx skills add danielwh2/sprite-stacking，加 -g 装到所有项目。 \n🔹 参数：--slices 控层数，15–20 粗颗粒，32–48 细；--normals 出法线贴图，--emissive 自动抠发光区。 🔹 用途：能转的像素车、游戏里的假 3D 像素树，都可以直接生成。\n\n链接： https://t.co/QkYSITjJMb\n\n你手上的像素素材，是画一张平面图，还是已经拆成可叠的切片？",
+          "author": "贾斯泊Jasper",
+          "date": "2026-12-08",
+          "likes": 352,
+          "views": 16522,
+          "link": "https://x.com/JasperDai999/status/2130089979565244608",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129921993919303680/img/RBzf_KJY4I81Bepx.jpg",
+            "video_url": "https://x.com/JasperDai999/status/2130089979565244608/video/1"
+          },
+          "summary": "贾斯泊介绍 danielwh2/sprite-stacking：输入顶、侧、正、背四个正交视角并排的像素图，只保留四视角都覆盖的体素，切成横条后逐层旋转、压扁、抬高 1 像素，得到可旋转的立体像素模型。npx skills add 安装，--slices 控层数（15–20 粗 / 32–48 细），--normals 出法线贴图，--emissive 自动抠发光区。",
+          "analysis": "把「画一张平面图」和「做可叠切片」之间的工序自动化，正好卡在 2D 美术转伪 3D 的最痛环节。对像素风团队，这意味着载具、树木、道具可以批量产出可旋转版本。",
+          "recommendation": "sprite-stacking：四张像素图叠出可旋转伪 3D 体素，MIT 开源",
+          "featured": true
+        },
+        {
+          "idx": "开发工具 02",
+          "source": "X · 开源工具",
+          "tags": [
+            "防拆包",
+            "上线自查",
+            "引擎适配"
+          ],
+          "title": "Game Release Guard：7–8MB 离线单文件，实测 +0.17% 体积挡住一键解包",
+          "en_title": "强推一个刚开源的游戏防拆包/上线前自查工具 Game Release Guard (grg)",
+          "full_text": "强推一个刚开源的游戏防拆包/上线前自查工具 Game Release Guard (grg)：\n\n7-8MB 离线单文件，不污染游戏目录\n\n实测 +0.17% 体积挡住 2.83ms 一键解包\n\n附带 Unity / Godot / Cocos / UE5 / GM 五大引擎防泄露避坑指南\n\n独立开发者发 Steam / 放 Demo 前建议都跑一遍！",
+          "author": "Yarry",
+          "date": "2026-12-08",
+          "likes": 21,
+          "views": 1157,
+          "link": "https://x.com/aiiii498/status/2130309335838523694",
+          "media": null,
+          "summary": "开源工具 Game Release Guard（grg）：7–8MB 离线单文件，不污染游戏目录，实测只增加 0.17% 体积，就挡住了 2.83ms 级别的自动化拆包；附带 Unity / Godot / Cocos / UE5 / GameMaker 五大引擎的防泄露避坑指南，作者建议发 Steam 或放 Demo 前都跑一遍。",
+          "analysis": "拆包门槛低到「一键」，防守方却长期缺少同等级的工具。这类上线前自查如果能进 CI，价值不在绝对安全，而在把「裸奔发版」这个常见失误变成可拦截的流程节点。",
+          "recommendation": "开源防拆包工具 Game Release Guard：+0.17% 体积挡一键解包"
+        }
+      ]
+    }
+  ],
+  "daily_summary": "**AI 从「能跑」走向「有品味」**\nAstra 6.3 Max 用一句 prompt 生成写实雷暴的 three.js 场景，还明确要求「不要可玩」；《杀戮尖塔 2》的 AI 试玩则暴露出它只为胜率负责、不为单张卡负责的价值模型。前者是能力上限，后者是偏好缺口。\n\n**大厂的两面：彩蛋抗议与 35 天关服**\n《雷曼：传奇 重述》里被挖出开发者对「推进 AI、取消远程办公」的隐藏抗议，3.4 万赞；同一天，前暴雪高管创办的 Bonfire Studios 因《Arkheron》EA 失败宣布解散，Steam 峰值仅 616 人。ASGC 的统计给出更冷的背景：2022 年以来已有 203 家工作室关闭。\n\n**小团队的机会仍在「结构」而非「体量」**\n《Fart Together》把「同步放屁」做成一套可读的物理规则，256 万浏览；《How Many Dudes》用 10 个月把互联网梗做成 30 万份销量。共同点是：一句话讲得清，笑点或爽点即时兑现。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
