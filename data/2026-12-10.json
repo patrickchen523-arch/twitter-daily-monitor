@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-10",
+  "meta": {
+    "raw_count": 200,
+    "filtered_count": 185,
+    "selected_count": 13,
+    "crawl_time": "2026-12-10"
+  },
+  "lede": "斯坦福&Roblox用AI把关卡测试提速1.4万倍；沙特PIF拟把EA并入Savvy Games；《Drunken Goddess Reflux》为防AI克隆取消Demo，反手首日10.9万在线登顶Steam收入榜。",
+  "editors_pick": [
+    {
+      "section_id": "ai",
+      "item_index": 0,
+      "hook": "斯坦福&Roblox研究：AI自动找关卡逃课路线，比人类快1.4万倍"
+    },
+    {
+      "section_id": "indie",
+      "item_index": 0,
+      "hook": "为防AI克隆取消Demo，首日10.9万同时在线登顶Steam收入榜"
+    },
+    {
+      "section_id": "industry",
+      "item_index": 0,
+      "hook": "沙特PIF拟把EA与Savvy Games合并，Andrew Wilson掌舵"
+    }
+  ],
+  "digest": [
+    {
+      "id": "ai",
+      "text": "斯坦福&Roblox研究：AI自动找关卡逃课路线，比人类快1.4万倍\n独立开发者用Claude Code完成第8款Steam游戏，更快bug更少\nAI克隆游戏次日上线：玩家在买、Steam在推"
+    },
+    {
+      "id": "industry",
+      "text": "沙特PIF拟把EA与Savvy Games合并，数周内或官宣\n《鬼武者：剑之道》销量突破200万，Capcom再下一城\n《巫师4》商店页面提前上线，TGA大公布倒计时\nSwitch2隐藏超分技术NDSR曝光"
+    },
+    {
+      "id": "indie",
+      "text": "《Drunken Goddess Reflux》首日10.9万同时在线登顶收入榜\n德国2人团队4个月做的塔防，24小时入账36万美元\n单人开发者靠一版实机预告拿下40万愿望单\n无胜负纯堆沙堡，450万播放+30万愿望单"
+    },
+    {
+      "id": "tools",
+      "text": "Unity 6.7 LTS发布：Surface Cache GI加持URP，新增2D物理\nRoblox上线AnimatedImage/2D粒子/正交相机，2D门槛再降"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI科技热点",
+      "title_en": "AI & TECH",
+      "color": "#a78bfa",
+      "items": [
+        {
+          "idx": "AI科技热点 01",
+          "source": "AUTOMATON · 研究",
+          "tags": [
+            "AI调试",
+            "玩法测试",
+            "SIGGRAPH"
+          ],
+          "title": "斯坦福&Roblox研究：AI自动找关卡逃课路线，比人类快1.4万倍",
+          "en_title": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ",
+          "full_text": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ。10秒で約39時間分遊び倒す、超高速人外デバッグ\nhttps://t.co/Fn0oHFIlZb https://t.co/xlIHfPo9Wl",
+          "author": "1723093297",
+          "author_name": "AUTOMATON（オートマトン）",
+          "date": "2026-12-09",
+          "likes": 614,
+          "views": 105924,
+          "link": "https://x.com/AUTOMATONJapan/status/2130583052946637216",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HZFZ9ztbYAAUsFN.jpg"
+          },
+          "summary": "斯坦福与 Roblox 团队在 SIGGRAPH Asia 发布“Go-Explore Policy-Selection”系统：用可 GPU 仿真的 Madrona 引擎并行探索约 8000 个 3D 障碍关卡，以约 1.4 万倍于 60fps 实时的速度自动寻找通关路线，并揪出开发者意料外的“逃课”路径，10 秒可模拟约 39 小时游玩，结果会以 3D 轨迹回绘到 Roblox 中验证。",
+          "analysis": "把 AI 用在“关卡能否通关/有没有设计漏洞”这类确定性强的验证环节，避开了 AI 生成资产的版权争议，是当下落地阻力最小的 AI 开发场景。对关卡与难度迭代是数量级提速，也意味着“playtest/QA”岗位的职责会被重新定义——人负责定义“什么叫不合理”，AI 负责穷举。",
+          "recommendation": "斯坦福&Roblox研究：AI自动找关卡逃课路线，比人类快1.4万倍",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 02",
+          "source": "Alva Majo · 开发者",
+          "tags": [
+            "AI编程",
+            "Claude Code",
+            "独立开发"
+          ],
+          "title": "独立开发者 Alva Majo 用 Claude Code 完成第8款 Steam 游戏：更快、功能更多、bug更少",
+          "en_title": "I used Claude Code extensively to code my latest game, the 8th one I've released on Steam, all previous ones having been hand-coded.",
+          "full_text": "I used Claude Code extensively to code my latest game, the 8th one I've released on Steam, all previous ones having been hand-coded.\n\nThis allowed me to finish the game faster, with more functionality and barely any bugs, and made development way less tiring and stressful.",
+          "author": "84956194",
+          "author_name": "Alva Majo",
+          "date": "2026-12-09",
+          "likes": 1756,
+          "views": 76611,
+          "link": "https://x.com/5ro4/status/2130671260594303323",
+          "media": null,
+          "summary": "已在 Steam 发布 7 款手写代码游戏的独立开发者 Alva Majo 表示，第 8 款游戏大量使用 Claude Code 编写，结果开发更快、功能更多、bug 很少，过程也不再那么疲惫高压。",
+          "analysis": "一线独立开发者的亲身样本比厂商宣传更有说服力：AI 编程在“个人全栈、时间有限”的场景里收益最大，正在抬高独立游戏的产能天花板。但同时也让“会不会用 Agent 编排工作流”成为新的分水岭——工具拉平了起跑线，判断力与审美仍是稀缺项。",
+          "recommendation": "第8款Steam游戏全靠Claude Code编写：更快、功能更多、bug更少",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 03",
+          "source": "The Code Otter · 开发者",
+          "tags": [
+            "AI克隆",
+            "Steam",
+            "独立开发"
+          ],
+          "title": "独立开发者控诉：AI 克隆我的游戏上线了，玩家在买、Steam 在推",
+          "en_title": "AI CLONE of my game came out yesterday. So it actually happened.",
+          "full_text": "AI CLONE of my game came out yesterday. So it actually happened. I was not able to do anything to prevent this… \n\nPeople are buying it.\nPeople are playing it.\nSteam is pushing it.\n\nCan I say now that MY GAME released yesterday and is doin alright? \n\nPeak Game Dev!",
+          "author": "2106026486104797184",
+          "author_name": "The Code Otter",
+          "date": "2026-12-09",
+          "likes": 215,
+          "views": 27456,
+          "link": "https://x.com/thecodeotter/status/2130650387958943884",
+          "media": null,
+          "summary": "开发者 The Code Otter 称自己游戏上线次日就出现 AI 克隆版本，“人们在下单、在玩，Steam 也在给它流量”，他对此无能为力。",
+          "analysis": "从“担心被抄”变成“已被抄并在同平台竞争”，是 AI 降低开发门槛最直接的负面外溢。对平台方提出新问题——如何在推荐与审核环节识别并抑制 AI 复刻，很可能成为下一阶段商店治理的焦点，也倒逼原创者把重心转向社区与品牌而非单款玩法。",
+          "recommendation": "AI克隆游戏次日上线：玩家在买、Steam在推，原作者无能为力",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "游戏行业动态",
+      "title_en": "INDUSTRY",
+      "color": "#D7263D",
+      "items": [
+        {
+          "idx": "游戏行业 01",
+          "source": "Eurogamer · 收购",
+          "tags": [
+            "EA",
+            "沙特PIF",
+            "并购"
+          ],
+          "title": "继550亿美元私有化后，沙特PIF拟将EA与旗下Savvy Games合并",
+          "en_title": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group",
+          "full_text": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group\n\nhttps://t.co/bQ3OJx5bR1 https://t.co/bu76wccAqF",
+          "author": "14799177",
+          "author_name": "Eurogamer",
+          "date": "2026-12-09",
+          "likes": 9,
+          "views": 3821,
+          "link": "https://x.com/eurogamer/status/2130652689990332501",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HZGYmn8aEAADFB7.jpg"
+          },
+          "summary": "据 FT，沙特主权基金 PIF 拟把游戏投资臂膀 Savvy Games Group 与 EA 合并为一家公司，最快数周内公布，合并后由 EA CEO Andrew Wilson 掌舵；Savvy 旗下含 Moonton、Scopely/Niantic、ESL、Faceit 等，但 Silver Lake 与 Affinity Partners 对 EA 的持股不受影响，交易仍需监管批准。",
+          "analysis": "若成行，全球最大第三方发行商之一与沙特系手游/电竞资产被装进同一屋檐，等于把“3A 发行+手游+电竞赛事”纵向打通。对行业是资本集中度再上一个台阶，更关键的是 PIF 从“财务投资”转向“运营整合”——中东资本正从金主变成真正的操盘手。",
+          "recommendation": "沙特PIF拟把EA与Savvy Games合并，Andrew Wilson掌舵，数周内或官宣",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业 02",
+          "source": "Eurogamer · 销量",
+          "tags": [
+            "Capcom",
+            "销量",
+            "动作"
+          ],
+          "title": "《鬼武者：剑之道》全球销量突破200万份，Capcom再下一城",
+          "en_title": "Onimusha: Way of the Sword, has passed two million sales.",
+          "full_text": "It looks like Capcom has got yet another big hit on its hands, as the publisher announced overnight that this year's samurai-flavoured action-adventure romp, Onimusha: Way of the Sword, has passed two million sales. https://t.co/y9y18DwlOJ https://t.co/cqkKrkUihL",
+          "author": "14799177",
+          "author_name": "Eurogamer",
+          "date": "2026-12-09",
+          "likes": 50,
+          "views": 3671,
+          "link": "https://x.com/eurogamer/status/2130656237251379242",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HZGcjnWXUAAxr9V.jpg"
+          },
+          "summary": "Capcom 宣布今年推出的武士题材动作冒险《Onimusha: Way of the Sword》销量突破 200 万份，成为又一款百万级大作。",
+          "analysis": "老 IP 重启 + 和风动作的组合被再次验证有稳定受众，说明大厂在“复活经典 IP”上仍有红利。对国产/中小团队的含义是：在同质化市场里，题材差异化（武士/东方动作）与扎实手感依然能撬动增量，而不是只能卷画面。",
+          "recommendation": "《鬼武者：剑之道》销量破200万，Capcom老IP重启再下一城",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业 03",
+          "source": "Polygon · 新作",
+          "tags": [
+            "巫师4",
+            "TGA",
+            "CDPR"
+          ],
+          "title": "《巫师4》低调登陆各大商店页面，为TGA大公布预热",
+          "en_title": "The Witcher 4 Appears on Storefronts, Teasing a Big The Game Awards Announcement",
+          "full_text": "The Witcher 4 Appears on Storefronts, Teasing a Big The Game Awards Announcement https://t.co/a9ab4WZ0FU https://t.co/bMhXsCnAvk",
+          "author": "454340464",
+          "author_name": "Polygon",
+          "date": "2026-12-09",
+          "likes": 30,
+          "views": 6550,
+          "link": "https://x.com/Polygon/status/2130638612865712295",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HZGMhyKW8AAFpDw.jpg"
+          },
+          "summary": "《巫师4》出现在 Xbox 等商店页面，被视为将在 The Game Awards 上放出重要消息的前兆（TGA 于北京时间 12 月 10 日晚/11 日早直播）。",
+          "analysis": "用“商店页先行上线”做悬念营销已成大厂标准动作，能在正式公布前先收割一波愿望单与讨论度。TGA 作为年度最大曝光窗口，仍是 3A 首曝/定档的首选舞台——谁在 TGA 前放烟雾弹，往往就能抢到首波声量。",
+          "recommendation": "《巫师4》商店页面提前上线，TGA大公布进入倒计时"
+        },
+        {
+          "idx": "游戏行业 04",
+          "source": "Digital Foundry / Eurogamer · 硬件",
+          "tags": [
+            "Switch2",
+            "NDSR",
+            "超分"
+          ],
+          "title": "数据挖掘曝光Switch 2隐藏技术NDSR：自研神经网络空间超分",
+          "en_title": "Report: Switch 2 Features Nintendo's Secret \"NDSR\" Neural Network Upscaler",
+          "full_text": "Report: Switch 2 Features Nintendo's Secret \"NDSR\" Neural Network Upscaler https://t.co/geV8N1FWPL",
+          "author": "20795811",
+          "author_name": "Digital Foundry",
+          "date": "2026-12-09",
+          "likes": 104,
+          "views": 8092,
+          "link": "https://x.com/digitalfoundry/status/2130704041386619342",
+          "media": null,
+          "summary": "OatmealDome 的数据挖掘显示，Switch 2 内置未公开的“NDSR”神经网络空间超分技术，为单帧图像超分（更接近 AMD FSR1 而非 DLSS）。《塞尔达传说 时之笛》重制版用了 Normal/VR/VR Light 三种变体，马里奥赛车世界、大金刚 Bananza、异度神剑X 等十余款第一方游戏均有使用。",
+          "analysis": "主机厂商自研超分已是标配，NDSR 的意义在于“用算法换 GPU 预算”，让 Switch 2 在有限功耗下把分辨率与帧率拉回可用区间。对开发者的实操含义是——针对超分做美术/shimmer 调优，会成为 Switch 2 移植的必修课，而不是事后补丁。",
+          "recommendation": "Switch2隐藏技术NDSR曝光：自研神经网络空间超分，十余款第一方在用"
+        }
+      ]
+    },
+    {
+      "id": "indie",
+      "title": "新游推文",
+      "title_en": "INDIE GAMES",
+      "color": "#E8B04B",
+      "items": [
+        {
+          "idx": "新游推文 01",
+          "source": "AI Days · 独游爆款",
+          "tags": [
+            "独游",
+            "爆款",
+            "Steam"
+          ],
+          "title": "WHO YOU《Drunken Goddess Reflux》：为防AI克隆取消Demo，首日10.9万同时在线",
+          "en_title": "Drunken Goddess Reflux",
+          "full_text": "AI 복제를 막겠다고 스팀 데모를 돌연 취소했던 인디 게임이 출시 첫날 동시접속자 10만 명을 넘겼습니다\n\n위시리스트 2.5만 건 시점에 데모를 접고도 출시 전 찜 100만 건을 채운 뒤 12월 8일 정식 출시 직후 동접 109,934명을 찍었습니다\n\n주인공은 일본 인디 개발자 WHO YOU와 퍼블리셔 Alliance Arts가 내놓은 러시안 룰렛 음주 서바이벌 게임 Drunken Goddess Reflux입니다\n\n① 데모를 뺐더니 역설적으로 팬이 모였습니다\n지난해 10월 스팀 넥스트 페스트 개막 사흘 전 개발사는 무료 데모 공개를 전격 취소했습니다\n데모가 풀리면 AI 바이브 코딩으로 연출과 게임 구조를 베낀 복제 게임이 정식 출시 전에 먼저 나올 수 있다는 이유였습니다\n대신 디스코드 추첨을 통한 비공개 테스트로 돌렸는데 이 결정이 화제가 되면서 출시 전 위시리스트가 100만 건을 돌파했습니다\n\n② 5,600원짜리 악마와의 술대결이 터진 이유\n지옥의 술집 판데모니움에서 악마 펨 소울을 상대로 총알 대신 독한 술잔을 돌려 마시는 러시안 룰렛 게임입니다\n술에 취할수록 규칙이 하나씩 무너지고 트릭 카드로 상대를 먼저 쓰러뜨려야 하는 심리전과 과장된 연출이 스트리밍 방송을 타고 빠르게 퍼졌습니다\n단순한 밈 게임처럼 보이지만 3D 바 탐색과 7가지 엔딩이 들어가 있어 정가 5,600원 대비 가성비가 압도적이라는 평가가 쏟아졌습니다\n\n③ 첫날 스팀 글로벌 매출 최상단까지 올라섰습니다\n출시 당일 스팀DB 기준 최고 동접 109,934명을 기록하며 글로벌 매출 차트에서 오버워치와 카운터스트라이크2를 앞질렀습니다\n스팀 리뷰도 5,000건 넘게 쌓이며 압도적으로 긍정적 등급을 유지 중이고 한국어 포함 15개 언어를 지원합니다\n\n무료 체험판을 포기하더라도 확실한 콘셉트와 팬덤 신뢰만 지키면 출시 당일 폭발로 이어질 수 있다는 걸 제대로 보여준 사례입니다\n\n스팀 페이지\nhttps://t.co/99d6JBMYUK",
+          "author": "1787853723429113856",
+          "author_name": "AI Days",
+          "date": "2026-12-08",
+          "likes": 38,
+          "views": 2255,
+          "link": "https://x.com/s21walker/status/2130422967255564769",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2130422898427125760/img/yegAf0EZ8nzGmdEY.jpg",
+            "video_url": "https://x.com/s21walker/status/2130422967255564769/video/1"
+          },
+          "summary": "日本独立开发者 WHO YOU + 发行商 Alliance Arts 的俄式轮盘赌酒局生存游戏《Drunken Goddess Reflux》（酒鬼女神的酒诡）12 月 8 日发售，首日 Steam 同时在线达 109,934 人；发售前为防 AI 克隆临时取消免费 Demo、改做 Discord 抽签测试，反而把愿望单推到 100 万+，发售当日冲上 Steam 全球收入榜前列，一度超越《守望先锋》与 CS2。",
+          "analysis": "",
+          "recommendation": "为防AI克隆取消Demo，首日10.9万同时在线登顶Steam收入榜",
+          "enrichment": {
+            "game_name": "Drunken Goddess Reflux",
+            "zh_name": "酒鬼女神的酒诡",
+            "genre": "心理博弈 / 轮盘赌 / 生存",
+            "developer": "WHO YOU（个人开发者）· 发行 Alliance Arts",
+            "country": "日本",
+            "platforms": [
+              "Steam",
+              "PC"
+            ],
+            "price": "¥15.00",
+            "release_date": "已发售 · 2026年12月8日",
+            "steam_rating": "93% 好评（16,000+ 条评价）",
+            "pcu": "128,399（2026-12-08 Steam 峰值）",
+            "current_players": "次日仍在高位",
+            "estimated_sales": "首日冲上全球收入榜前列（超越《守望先锋》/CS2）",
+            "gi_summary": "「俄式轮盘赌」套「地狱酒馆」新瓶，低价强概念，靠直播传播首日爆发",
+            "description": "【核心玩法】俄式轮盘赌酒局生存——在地狱酒馆 Pandemonium 里与恶魔展开“喝到倒下”的心理博弈：以烈酒代替子弹轮转，用 Trick 卡牌抢先放倒对手，酒精越高规则越崩坏，玩家要在失控边缘读牌、下注、反制。\n\n【结构】3D 酒馆探索 + 7 种结局，定价约 5600 韩元（约 ¥15），体量小但性价比被评为“压倒性”。\n\n【美术与演出】夸张、上头的恶魔角色与醉酒演出，天然适合直播截取高光，这是它被短视频/直播带火的直接原因。\n\n【优势】强概念 + 极低价格 + 强传播性；为防 AI 克隆临时取消 Demo，反而放大话题度，愿望单突破 100 万。\n\n【不足】核心玩法偏“整活”，长线留存与深度待观察，热度对直播依赖度高。\n\n【综合】首日 12.8 万 Steam 同时在线、冲上全球收入榜前列，是“概念游戏 + 社区信任”逆袭 AI 克隆焦虑的代表样本。",
+            "why_notable": "反 AI 克隆的“取消 Demo”反而成了最强营销，验证强概念 + 粉丝信任能撑起首日爆发",
+            "steam_url": "https://store.steampowered.com/app/4150720/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/20a0f0a6f33f028e6879ac73efccc9cd506e0589/header_schinese.jpg?t=1796777147",
+            "youtube_video": null
+          },
+          "featured": true
+        },
+        {
+          "idx": "新游推文 02",
+          "source": "黑箱之外 · 独游观察",
+          "tags": [
+            "塔防",
+            "爆款",
+            "独立开发"
+          ],
+          "title": "德国2人团队《长官，兽人大军冲上来了》：4个月做完，24小时入账36万美元",
+          "en_title": "Sir, We Have an Orc Problem",
+          "full_text": "德国 2 人小团队磨了快 2 年的精致像素游戏扑街，上线一年多才 201 条评测...\n\n结果两人彻底摆烂不抠美术了，只花 4 个多月搓了款画风粗糙的塔防，付费推广就花 200 美元，还故意挑《光环》发售同一天撞车上线——24 小时直接入账 361,657 美元，20 天卖了 20 万份🤯\n\n这游戏叫《长官，兽人大军冲上来了》（Sir, We Have an Orc Problem）。我把他们前作、灵感原型和今天（12 月 8 日）的 Steam 实时数据全拉出来对比了一遍，画面反差简直离谱：\n\n直接看上面 42 秒三作实机和成绩单：\n\n0:00–0:11 4 个月新作《长官，兽人大军冲上来了》：画风极简到像几何色块，但上万只兽人带着物理碰撞像潮水一样挤爆走廊，链式闪电一劈炸满屏，再配上荧光技能树。卖 ¥28.90，今天 Steam 总评测 5,314 条（英文区 85% 特别好评，近 30 天 88%）\n\n0:11–0:19 同团队前作《自走骑士团》：手绘像素、精美 UI、构筑遗物样样到位，吭哧吭哧干了 1.5–2 年，去年 11 月卖 ¥58 上线，至今也就 201 条评测（82% 好评）——新作 4 个月直接干出前作 26.4 倍的评测数😅\n\n0:19–0:27 灵感原型《Outhold》：去年 12 月爆火的极简增量塔防，上线整一年 2,128 条评测。Mumpitz Games 压根没想着发明新玩法，直接抄了《Outhold》的作业，把敌人数量暴力放大到 1 万–10 万加自研物理——结果徒弟不到 5 个月评测数已经反超师父 2.5 倍\n\n0:27–0:42 怎么推广的？广告费就花了 200 美元报独立展，其余全靠每天花 10–15 分钟手机/录屏随手拍实机发 TikTok、IG 和 Shorts，没剪辑套路照样动辄 10 万+ 播放，还没开 Steam 页玩家就在评论区催着上架。Demo 中位试玩干到 1 小时 26 分钟，发售前攒下 15 万愿望单，最后故意挑和《光环》同日发，理由是觉得另外两款爆款小独游才是真对手\n\n有一说一，对比完视频 0:00 和 0:11 这两套画风，我真觉得很多独立开发者都走反了路：\n\n第一，精雕细琢的美术在信息流里往往不如“1 秒看懂的荒诞奇观”。前作像素画得那么用心，刷过去也只是“又一款常见自走棋”；新作美术省了九成工时，可一万只绿皮兽人堵死屏幕的画面，静音看 1 秒就能让人手停下来\n\n第二，小团队千万别迷信“品类缝合创新”。把两个不搭边的玩法硬捏在一起，等于一个人做两款游戏，工期拉到两年还找不到精准玩家。最稳的巧劲反而是找一个已被验证的上头循环，把其中某一个数字暴力乘以一万倍\n\n第三，创始人那句大实话最扎心：Steam 上哪款能火根本算不准，如果游戏真带“魔力”，你随手发点粗糙切片愿望单就会自己狂涨；真要发了几个月还得靠求人转发续命，与其咬牙硬撑两年赌命，不如把周期砍到 4–6 个月，多给自己几次重抽的机会",
+          "author": "2093731591340056578",
+          "author_name": "黑箱之外",
+          "date": "2026-12-09",
+          "likes": 89,
+          "views": 8950,
+          "link": "https://x.com/BeyondTheBoxCN/status/2130452369926185400",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2130386235784900608/img/2Etx9WyUO-F8QHz9.jpg",
+            "video_url": "https://x.com/BeyondTheBoxCN/status/2130452369926185400/video/1"
+          },
+          "summary": "德国 2 人团队前作磨 1.5–2 年的精致像素自走棋只拿到 201 条评测；转而 4 个多月做出画风极简的塔防《Sir, We Have an Orc Problem》，付费推广仅 200 美元，靠每天随手拍实机发 TikTok/IG/Shorts 积累 15 万愿望单，故意撞《光环》发售日上线，24 小时入账 361,657 美元、20 天卖 20 万份。",
+          "analysis": "",
+          "recommendation": "德国2人团队4个月做的塔防，24小时入账36万美元",
+          "enrichment": {
+            "game_name": "Sir, We Have an Orc Problem",
+            "zh_name": "长官，兽人大军冲上来了",
+            "genre": "塔防 / 增量 / 策略",
+            "developer": "Mumpitz Games（2 人小团队）",
+            "country": "德国",
+            "platforms": [
+              "Steam",
+              "PC"
+            ],
+            "price": "¥28.90",
+            "release_date": "已发售 · 2026年7月28日",
+            "steam_rating": "5,331 条评价（英文区 85% 特别好评）",
+            "pcu": "未进 Top500（长尾在线）",
+            "estimated_sales": "20 天约 20 万份（开发者口径）",
+            "gi_summary": "把《Outhold》验证过的增量塔防循环，用「上万兽人物理尸潮」暴力放大一万倍",
+            "description": "【核心玩法】极简增量塔防——把《Outhold》已验证的上头循环搬到“上万只兽人带物理碰撞挤爆走廊”的荒诞奇观上：链式闪电、荧光技能树、几何色块画风，主打“1 秒看懂”的信息流冲击。\n\n【开发背景】德国 2 人团队 Mumpitz Games，前作精致像素自走棋《自走骑士团》磨 1.5–2 年仅 201 条评测；本作 4 个多月做出，¥28.90，付费推广仅 200 美元报独立展。\n\n【发行打法】每天花 10–15 分钟手机/录屏随手拍实机发 TikTok、IG、Shorts，未开商店页就已有人催上架；Demo 中位试玩 1 小时 26 分钟，发售前攒下 15 万愿望单，还故意挑《光环》同日上线。\n\n【优势】极端性价比的美术投入换传播力，“1 秒荒诞奇观”比精雕美术更适合信息流；24 小时入账 36.1 万美元、20 天 20 万份。\n\n【不足】画风粗糙、品类同质，长线依赖持续更新与梗的续航。\n\n【综合】一个“把已验证循环的某一个数字乘以一万倍”的教科书式小体量爆款，也印证了“周期砍到 4–6 个月、多给自己几次重抽机会”的小团队策略。",
+            "why_notable": "美术省九成工时换传播力，24 小时入账 36 万美元——小团队“轻美术+强奇观+短周期”的范本",
+            "steam_url": "https://store.steampowered.com/app/4594150/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4594150/3eaf33a4fe194fd0d2a81e43fda431d9b3c7caef/header_alt_assets_0.jpg?t=1796653179",
+            "youtube_video": null
+          },
+          "featured": true
+        },
+        {
+          "idx": "新游推文 03",
+          "source": "黑箱之外 · 独游观察",
+          "tags": [
+            "RTS",
+            "射击",
+            "Unity"
+          ],
+          "title": "单人开发者 ProjectAlive《Ebbtide》：Unity 6实机预告三周斩获40万+愿望单",
+          "en_title": "Ebbtide",
+          "full_text": "没有公开 Demo、没有定价、连发售日都没定...\n\n结果就靠 1 个人用 Unity 6 + C# 搓出来的实机预告，Steam 商店页 10 月 20 日一开，首日 1.5 万、3 天破 10 万、三周直接干到 40 万+ 愿望单🤯（按10%的转化率就是4万的真实用户购买意愿！）\n\n这游戏叫《Ebbtide》，单人作者 ProjectAlive 正在 12 月跑封闭测试。画面一出来你就懂它为什么能在全网炸屏——上面 44 秒全程高能：\n\n- 0:00–0:06.5 黑夜阵地交火：一片漆黑的防线突然被红色曳光弹和巨型火球轰亮，动态橘光照透密密麻麻的 3D 像素尸潮，这光影反差太抓眼了\n\n- 0:06.5–0:13 航母起飞支援：双机开着蓝色加力尾焰从“方舟号”甲板呼啸起飞，随时召唤海空火力洗地\n\n- 0:13–0:19 地球到街区零加载缩放：从 3D 地球大地图一路直接钻进洛杉矶好莱坞，顺手就能在街道拉起围墙和近防炮塔\n\n- 0:19–0:25 夜间炮击切社区巷战：火球砸完直接切坦克和装甲车推街，最骚的是随时按一下 TAB，能从上帝视角指挥官直接钻进任意坦克、单兵或直升机里亲手打\n\n- 0:25–0:34 丧尸叠罗汉爬墙 + 夜空巨型空爆：看着黑压压的尸潮直接踩着墙往上翻，炮群齐射炸出一片白橙强光和浓烟，静音刷 3 秒手直接停住\n\n- 0:34–0:44 四个实打实的愿望单里程碑曲线和三大爆点拆解\n\n有一说一，刷完这 44 秒，我觉得这个单人作者最聪明的地方有两个：\n\n一个是选对了“用光影掩护工作量”的路线。一个人做航母、战机、城市街区加万级尸潮，走写实 PBR 绝对会做到怀疑人生；换成风格化 3D 像素模型，单件精度容错高得多，再靠 Unity 6 的黑夜爆炸光、曳光弹和体积黑烟把视觉压迫感拉爆，性价比简直拉满\n\n另一个是够坦诚：他直接摊牌说单人原型阶段用过生成式 AI 占位部分音效、插图和模型，但承诺正式版全换成人工资产。比起偷偷用被玩家扒皮差评轰炸，先亮底牌反而圈了一波好感\n\n不过话说回来，我也得泼盆冷水：40 万愿望单在发售前照样是 0 美元进账😅 同时把全球大战略、航母呼叫、基地建墙、RTS 编队、TAB 附身直控和爬墙尸潮全塞进一款单人游戏，范围大到吓人——真玩到中后期，同屏寻路帧率扛不扛得住、附身射击手感会不会发飘，全看 12 月这波封闭测试能不能兜住了",
+          "author": "2093731591340056578",
+          "author_name": "黑箱之外",
+          "date": "2026-12-09",
+          "likes": 28,
+          "views": 1771,
+          "link": "https://x.com/BeyondTheBoxCN/status/2130646829129691635",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2130645958903971840/img/x6Uu3TPvi_9aLglH.jpg",
+            "video_url": "https://x.com/BeyondTheBoxCN/status/2130646829129691635/video/1"
+          },
+          "summary": "无 Demo、无定价、无发售日，单人作者 ProjectAlive 用 Unity 6 + C# 做的 RTS/射击混合《Ebbtide》靠一版实机预告，Steam 商店页 10 月 20 日上线后首日 1.5 万、3 天破 10 万、三周 40 万+ 愿望单；卖点是 3D 像素尸潮 + 航母空地一体 + 从上帝视角 TAB 附身直控任意单位。",
+          "analysis": "",
+          "recommendation": "单人开发者靠一版实机预告，三周拿下40万愿望单",
+          "enrichment": {
+            "game_name": "Ebbtide",
+            "zh_name": "Ebbtide",
+            "genre": "动作 / 独立 / 策略",
+            "developer": "ProjectAlive（单人开发者）",
+            "country": "未知",
+            "platforms": [
+              "Steam",
+              "PC"
+            ],
+            "price": "未公布",
+            "release_date": null,
+            "steam_rating": "未发售",
+            "pcu": "未发售（2026年12月封闭测试）",
+            "estimated_sales": "暂无（愿望单 40 万+）",
+            "gi_summary": "单人用 Unity 6 搓的「上帝视角 RTS + 附身直控」空地一体尸潮游戏，预告即炸屏",
+            "description": "Ebbtide 是一款丧尸生存策略游戏。率领人类最后的航母特遣舰队，从洛杉矶出发，在死者横行的世界中作战。在实时作战地图上调遣部队，随后直接拉近视角，进入 3D 像素风战场，指挥战斗或亲自操控士兵与载具。\n\n【核心玩法】RTS + 射击混合——从 3D 地球大地图零加载缩放到街区，上帝视角调兵、建墙、拉近防炮塔；随时按 TAB 附身任意坦克/单兵/直升机亲手打，并可召唤航母战机与海空火力支援。\n\n【视觉路线】风格化 3D 像素尸潮 + 夜间爆炸光、曳光弹与体积黑烟，用光影“掩护”单人工作量——写实 PBR 做航母+战机+城市+万级尸潮会做到怀疑人生，像素风格容错高得多。\n\n【坦诚策略】作者直接摊牌：单人原型期用过生成式 AI 占位部分音效、插图、模型，但承诺正式版全部换成人工资产，比偷偷用被玩家扒皮更容易圈好感。\n\n【优势】预告即炸屏，首日 1.5 万→三周 40 万+ 愿望单；空地一体 + 附身直控的操作想象力强。\n\n【风险】范围极大（大战略 + 航母 + 建墙 + RTS 编队 + 附身 + 爬墙尸潮），同屏寻路帧率与附身射击手感待 12 月封闭测试验证；且发售前 40 万愿望单仍是 0 收入。\n\n【综合】单人 + AI 辅助产能的最佳营销样本，成败看测试期能否兜住范围。",
+            "why_notable": "无 Demo 无定价靠一版实机预告三周 40 万愿望单，是“用光影掩护单人工作量”的产能样本",
+            "steam_url": "https://store.steampowered.com/app/4915700/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915700/b2005f59eb292ca2909fb1bab06976ee1f89c47e/header.jpg?t=1792676931",
+            "youtube_video": null
+          }
+        },
+        {
+          "idx": "新游推文 04",
+          "source": "AI Days · 独游观察",
+          "tags": [
+            "治愈",
+            "沙盒",
+            "物理"
+          ],
+          "title": "卢森堡单人开发者《Sandcastle》：无胜负纯堆沙堡，一条视频450万播放+30万愿望单",
+          "en_title": "Sandcastle",
+          "full_text": "총도 괴물도 없이 그저 모래성 하나 쌓는 영상이 인스타그램에서 450만 뷰를 터뜨리고 스팀 위시리스트 30만 건을 모았습니다\n\n오는 12월 15일 스팀에 출시되는 1인 개발 게임 'Sandcastle' 이야기입니다\n\n룩셈부르크 1인 개발자 Fabien Weibel이 만든 이 게임은 거창한 경쟁이나 타임어택 대신 따사로운 해변에서 모래성을 쌓고 해자를 파며 조개껍데기와 유목으로 꾸미는 물리 기반 샌드박스입니다\n\n① 요즘 사람들이 진짜 원하는 휴식이 무엇인지 숫자가 보여줍니다\n\n전작 'Haven Park'로 소소한 힐링 감성을 증명했던 개발자가 이번에는 아예 승패도 압박감도 없는 순수 백사장을 꺼내 들었습니다\n공개 몇 달 만에 30만 명이 스팀 찜하기를 눌렀다는 건 화려한 대작 사이에서 조용히 몰입할 공간을 찾는 수요가 그만큼 크다는 뜻이기도 합니다\n\n② 단순해 보이지만 손맛을 살린 물리 디테일이 핵심입니다\n\n모래를 퍼 올려 성벽과 탑을 세우면 파도와 물결이 닿는 위치에 따라 모래가 젖고 무너지는 물리 반응이 자연스럽게 이어집니다\n해변에 떠밀려 온 조약돌과 해초를 주워 성을 장식하다 보면 어릴 적 바닷가에서 시간 가는 줄 모르고 모래를 만지던 기억이 그대로 살아납니다\n\n전투와 랭킹 경쟁에 지친 날 아무 생각 없이 켜 두고 파도 소리만 들어도 본전을 뽑을 만한 기대작입니다\n\nhttps://t.co/K6oJ1KvnbV",
+          "author": "1787853723429113856",
+          "author_name": "AI Days",
+          "date": "2026-12-09",
+          "likes": 172,
+          "views": 8747,
+          "link": "https://x.com/s21walker/status/2130489109076652449",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2130489055033077760/img/Q4Oc0fWnYZoxINOb.jpg",
+            "video_url": "https://x.com/s21walker/status/2130489109076652449/video/1"
+          },
+          "summary": "卢森堡单人开发者 Fabien Weibel（前作 Haven Park）的物理沙盒《Sandcastle》将于 12 月 15 日登陆 Steam，主打无战斗、无计时，在海边堆沙堡、挖壕沟的纯粹放松；一条纯堆沙堡的视频在 Instagram 拿下 450 万播放、Steam 愿望单 30 万。",
+          "analysis": "",
+          "recommendation": "无胜负纯堆沙堡，一条视频450万播放+30万愿望单",
+          "enrichment": {
+            "game_name": "沙堡",
+            "zh_name": "Sandcastle",
+            "genre": "休闲 / 独立 / 模拟",
+            "developer": "Fabien Weibel / Bubblebird Studio（单人为主）",
+            "country": "卢森堡",
+            "platforms": [
+              "Steam",
+              "PC"
+            ],
+            "price": "未公布",
+            "release_date": "2026年12月15日",
+            "steam_rating": "未发售",
+            "pcu": "未发售（2026-12-15 上线）",
+            "estimated_sales": "暂无（愿望单 30 万）",
+            "gi_summary": "「无胜负无计时」的纯堆沙堡物理沙盒，靠一条 Instagram 视频炸出 450 万播放",
+            "description": "沐浴在热带海岸的微温阳光下，静下心来筑起宏伟的沙堡。挖掘护城河，高筑城墙与塔楼，再用些许浮木、卵石、贝壳与海藻点缀一番，平缓的潮汐与轻柔的海浪加上治愈的色彩，让每一次建造都成为宁静放松的时刻。\n\n【核心玩法】无胜负、无计时的物理沙盒——在海边堆沙堡、挖壕沟，用贝壳与浮木装饰，浪潮与水位会自然打湿、冲垮沙墙，手感细腻。\n\n【定位】卢森堡单人开发者 Fabien Weibel（前作治愈系 Haven Park）对准“现代人真正想要的休息”：没有战斗、没有排行榜，纯放松。\n\n【传播】一条纯堆沙堡视频在 Instagram 拿下 450 万播放，Steam 愿望单 30 万——说明在华丽大作之间，想“安静沉浸”的需求同样巨大。\n\n【优势】题材零门槛、情绪价值高、画面治愈；在一堆打打杀杀里做“减法”反而差异化。\n\n【不足】玩法深度与长线留存依赖后续内容，纯放松品类的受众天花板相对固定。\n\n【综合】12 月 15 日上线，是“反内卷”情绪型独立游戏的代表，验证“不竞争的玩法”也能聚起可观需求。",
+            "why_notable": "无战斗无排行的纯放松玩法，一条视频 450 万播放——情绪价值型独立游戏的样本",
+            "steam_url": "https://store.steampowered.com/app/3216520/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7db8d308395d2a111dbe026b5b064ee93e502d9a/header_schinese.jpg?t=1796490461",
+            "youtube_video": null
+          }
+        },
+        {
+          "idx": "新游参考 01",
+          "unselected": true,
+          "source": "左海 · 独游观察",
+          "tags": [
+            "独游",
+            "愿望单",
+            "Reddit"
+          ],
+          "title": "《Duck Duck GOAL》：一条Reddit帖子零成本换来1500个Steam愿望单",
+          "en_title": "Duck Duck GOAL",
+          "full_text": "卧槽，这个独立开发者只靠 Reddit 一条帖子，就拿了 13 万曝光、647 个赞，算下来差不多零成本涨了 1500 个 Steam 愿望单。\n\n看了他的游戏《Duck Duck GOAL》的Demo视频，主题是鸭子在水上踢足球，玩法特别简单，特别适合在 Reddit 这种社区自然传播。\n\n我分享出来是希望对开发者有点启发吧。游戏地址我放在评论区啦 ⬇️⬇️⬇️",
+          "author": "1469066779",
+          "date": "2026-12-09",
+          "likes": 30,
+          "views": 1802,
+          "link": "https://x.com/zuohai/status/2130659339769893024",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2130656126207451136/img/rX9sz2VPbQejAZo1.jpg",
+            "video_url": "https://x.com/zuohai/status/2130659339769893024/video/1"
+          },
+          "summary": "鸭子在水上踢足球的极简玩法小游戏，开发者仅靠一条 Reddit 帖子拿到 13 万曝光、647 赞，约零成本涨了 1500 个 Steam 愿望单。",
+          "recommendation": "鸭子水上踢足球，一条Reddit帖零成本换1500愿望单"
+        },
+        {
+          "idx": "新游参考 02",
+          "unselected": true,
+          "source": "Rock Paper Shotgun · 新游",
+          "tags": [
+            "RPG",
+            "抢先体验",
+            "独立"
+          ],
+          "title": "《Ardenfall》：Morrowind式开放世界+嘴碎NPC，2027年1月进EA",
+          "en_title": "Ardenfall",
+          "full_text": "Ardenfall, with its Morrowind-like world full of judgy NPCs and clever baddies, makes its way into early access in January 2027 https://t.co/ojy7Wen6Fx",
+          "author": "16220934",
+          "date": "2026-12-09",
+          "likes": 3,
+          "views": 1929,
+          "link": "https://x.com/rockpapershot/status/2130611559999078908",
+          "media": null,
+          "summary": "RPS 报道，拥有 Morrowind 气质、满世界会评判你的 NPC 与聪明敌人的开放世界 RPG《Ardenfall》，将于 2027 年 1 月进入抢先体验。",
+          "recommendation": "Morrowind式开放世界RPG，2027年1月EA"
+        },
+        {
+          "idx": "新游参考 03",
+          "unselected": true,
+          "source": "Rock Paper Shotgun · 评测",
+          "tags": [
+            "城建",
+            "独立",
+            "评测"
+          ],
+          "title": "《Whiskerwood》：紧绷感让它跻身2026最佳城建游戏",
+          "en_title": "Whiskerwood",
+          "full_text": "The horrible tension at the heart of Whiskerwood makes it one of the best city builders of 2026 https://t.co/lvY6BAkx0A",
+          "author": "16220934",
+          "date": "2026-12-09",
+          "likes": 0,
+          "views": 1823,
+          "link": "https://x.com/rockpapershot/status/2130634167603929162",
+          "media": null,
+          "summary": "RPS 认为《Whiskerwood》核心处那种“可怕的张力”让它成为 2026 年最好的城建游戏之一。",
+          "recommendation": "被RPS评为2026最佳城建游戏之一"
+        },
+        {
+          "idx": "新游参考 04",
+          "unselected": true,
+          "source": "Indie Games Devel · 新游",
+          "tags": [
+            "叙事",
+            "反乌托邦",
+            "独立"
+          ],
+          "title": "《Ironreach》：工人维系整座工业城，却在每班结束时失忆",
+          "en_title": "Ironreach",
+          "full_text": "In Ironreach, workers spend their days keeping an entire industrial city running, only to lose their memories when their shifts come to an end. But what happens when one of them starts questioning the world he lives in?\n\n@Ember_League #bitawakening #indiegame #indiegames https://t.co/IGKgmMFWiY",
+          "author": "2751816499",
+          "date": "2026-12-09",
+          "likes": 13,
+          "views": 254,
+          "link": "https://x.com/indiegamesdevel/status/2130679488178483373",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HZGuiV5WcAAs752.jpg"
+          },
+          "summary": "Ember League 的《Ironreach》设定中，工人们终日维持整座工业城市运转，却在每班结束时失去记忆——直到其中一人开始质疑自己所处的世界。",
+          "recommendation": "工人维持工业城却下班失忆的反乌托邦叙事"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "开发工具",
+      "title_en": "DEV TOOLS",
+      "color": "#60a5fa",
+      "items": [
+        {
+          "idx": "开发工具 01",
+          "source": "Unity · 引擎",
+          "tags": [
+            "Unity",
+            "引擎",
+            "LTS"
+          ],
+          "title": "Unity 6.7 LTS 正式发布：Surface Cache GI 加持 URP，新增2D物理组件",
+          "en_title": "Unity 6.7 LTS is available today",
+          "full_text": "Unity 6.7 LTS is available today ✨\n\nFrom stunning URP visuals powered by Surface Cache GI and new 2D physics components to Project Auditor upgrade guidance and extended platform reach, Unity 6.7 LTS has something for your entire development team! https://t.co/5KsMWnfMZg",
+          "author": "15531582",
+          "author_name": "Unity for Games",
+          "date": "2026-12-09",
+          "likes": 96,
+          "views": 5008,
+          "link": "https://x.com/unitygames/status/2130694740635205747",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2130694634875604992/img/NDesgapP-dsHiHQB.jpg",
+            "video_url": "https://x.com/unitygames/status/2130694740635205747/video/1"
+          },
+          "summary": "Unity 6.7 LTS 正式发布：URP 借 Surface Cache GI 提升画质，新增 2D 物理组件，升级 Project Auditor 指引并扩展平台支持，覆盖整个开发团队。",
+          "analysis": "长期支持版是团队实际生产的分水岭。6.7 把 GI 与 2D 物理这两块“高频痛点”补齐，意味着 2D/URP 项目升级的经济性提高。对正在选型的工作室，值得评估从旧 LTS 迁移的 ROI；对个人开发者，新 LTS 也降低了“画面不够好看”的兜底成本。",
+          "recommendation": "Unity 6.7 LTS发布：Surface Cache GI加持URP，新增2D物理组件",
+          "featured": true
+        },
+        {
+          "idx": "开发工具 02",
+          "source": "Roblox Creators · 平台",
+          "tags": [
+            "Roblox",
+            "2D",
+            "Studio"
+          ],
+          "title": "Roblox 让2D游戏更好做：AnimatedImage、2D粒子、正交相机进入Studio Beta",
+          "en_title": "We're making 2D games easier to build on Roblox.",
+          "full_text": "We’re making 2D games easier to build on Roblox. This year’s updates include AnimatedImage, 2D Particles, and Orthographic Camera, now in Studio Beta. Enable them, start building, and show us what you make. \n\nLearn more: https://t.co/E9b0XWxHCB https://t.co/IyLJOSUAwZ",
+          "author": "856650515874172928",
+          "author_name": "Roblox Creators",
+          "date": "2026-12-08",
+          "likes": 2463,
+          "views": 120262,
+          "link": "https://x.com/RobloxCreators/status/2130351031502487969",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2130350742699454464/pu/img/OltjfwhKD4dc-6YB.jpg",
+            "video_url": "https://x.com/RobloxCreators/status/2130351031502487969/video/1"
+          },
+          "summary": "Roblox 在 Studio Beta 推出 AnimatedImage、2D Particles、Orthographic Camera 三项更新，降低在 Roblox 上构建 2D 游戏的门槛。",
+          "analysis": "平台正朝“轻量 2D/独立创作”扩容，配合此前把 AI 一键生成玩法开放到美国，Roblox 在把“从想法到可玩”的链条压到最短。对做小体量/社交向产品的团队，这是新增的高流量分发渠道，但也意味着要与海量 UGC 抢注意力。",
+          "recommendation": "Roblox上线AnimatedImage/2D粒子/正交相机，2D游戏门槛再降"
+        }
+      ]
+    }
+  ],
+  "daily_summary": "**AI开始接管\"找bug\"**\n斯坦福与Roblox团队用Go-Explore Policy-Selection系统，以约1.4万倍于实时的速度自动探索3D关卡，10秒跑完约39小时游玩并揪出\"逃课\"路径——AI用在确定性验证环节，是当下阻力最小的落地场景。\n\n**资本与IP的重量级动作**\n沙特PIF继550亿美元私有化后，拟把EA与旗下Savvy Games合并，由Andrew Wilson掌舵；Capcom《鬼武者：剑之道》销量破200万；《巫师4》商店页提前上线，为TGA大公布预热。\n\n**小团队的两种逆袭**\n《Drunken Goddess Reflux》为防AI克隆取消Demo，反手首日10.9万同时在线登顶Steam收入榜；德国2人团队把已验证的塔防循环\"放大一万倍\"，4个月做出、24小时入账36万美元。\n\n**工具与硬件**\nUnity 6.7 LTS发布，Surface Cache GI加持URP并新增2D物理组件；Switch 2被曝内置自研神经网络超分NDSR。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
