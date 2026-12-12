@@ -1,0 +1,594 @@
+{
+ "date": "2026-12-12",
+ "meta": {
+  "raw_count": 598,
+  "filtered_count": 527,
+  "selected_count": 12,
+  "crawl_time": "2026-12-12 09:30"
+ },
+ "lede": "TGA 2026 落幕：GTA VI 横扫年度游戏；BioWare 关闭、《质量效应 5》取消；Steam 取消 2027 Next Fest，独立开发者开始自己补位。",
+ "editors_pick": [
+  {
+   "section_id": "ai",
+   "item_index": 0,
+   "hook": "Nano Banana 3 全流程做像素竞技场：连音效都从图片开始"
+  },
+  {
+   "section_id": "indie",
+   "item_index": 0,
+   "hook": "写实公园打雪仗：爆头一发淘汰的在线派对射击——186万播放"
+  },
+  {
+   "section_id": "industry",
+   "item_index": 0,
+   "hook": "GTA VI 拿下 TGA 年度游戏，叙事/配乐/表演/指导全线横扫"
+  }
+ ],
+ "digest": [
+  {
+   "id": "ai",
+   "text": "Nano Banana 3 全流程像素竞技场：地图/角色/技能/音效都从图片开始\nAI 像素八原则：每条原则配可交给 Agent 的 Prompt\nSteam 千评新游 6 年从 109 涨到 446，AI 挤死独游说法站不住"
+  },
+  {
+   "id": "industry",
+   "text": "GTA VI 拿下 TGA 年度游戏，叙事/配乐/表演全线横扫\nBioWare 关闭、《质量效应 5》取消，前主创带 Exodus 填真空\nBig Walk 制作人 TGA 台上呼吁退订 Game Pass，微软当天回应\nSteam 取消 2027 Next Fest，独立开发者自办展示补位"
+  },
+  {
+   "id": "indie",
+   "text": "《SNOWBALLZ》：写实公园在线雪仗，爆头一发淘汰\n《The Wings of Dawn》：从蛋孵成龙的多人生存\n《Ovates of the Wheel》：《星之海》团队低多边形四季冒险\n《Circe》：凡尔赛建筑师团队拿下 TGA 首个首曝"
+  },
+  {
+   "id": "tools",
+   "text": "Unity Spark 内测：输入 Prompt 选资产，AI 连测试都替你做"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "title": "AI科技热点",
+   "title_en": "AI & TECH",
+   "color": "#a78bfa",
+   "items": [
+    {
+     "idx": "AI科技热点 01",
+     "source": "Kevin Ngo · AI 技术拆解",
+     "tags": [
+      "Nano Banana 3",
+      "AI 资产",
+      "像素风"
+     ],
+     "title": "Nano Banana 3 全流程做像素竞技场：地图、角色、技能连音效都从图片开始",
+     "en_title": "I made a technical breakdown of how I used Nano Banana 3 on fal to make a pixel art battle arena game.",
+     "full_text": "I made a technical breakdown of how I used Nano Banana 3 on fal to make a pixel art battle arena game.\n\nEverything started as an image: the map, the characters, and the spells. The strangest trick is that the sound effects started as images too. https://t.co/xoUn14JHeb",
+     "author": "Kevin Ngo",
+     "author_name": "Kevin Ngo",
+     "date": "2026-12-10",
+     "likes": 2161,
+     "views": 118390,
+     "link": "https://x.com/kevin_t_ngo/status/2131041299927339474",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131040686019641345/img/6gB7CoI6MeEkp0BW.jpg",
+      "video_url": "https://x.com/kevin_t_ngo/status/2131041299927339474/video/1"
+     },
+     "summary": "开发者 Kevin Ngo 公开技术拆解：在 fal 上使用 Nano Banana 3 制作一款像素风战斗竞技场游戏，地图、角色与技能全部以图片为起点生成；最反常的一步是音效也先生成图片再转成声音。",
+     "analysis": "AI 生成正在从“单张素材”走向“整条资产管线”。当音效也能沿图像链路生产，小团队的最小可用美术与音频成本会被进一步压低；但风格一致性、版权来源与后期可编辑性，仍然不能交给模型。",
+     "recommendation": "Nano Banana 3 全流程做像素竞技场：连音效都从图片开始",
+     "featured": true
+    },
+    {
+     "idx": "AI科技热点 02",
+     "source": "Ming Yin · AI 像素实践",
+     "tags": [
+      "AI 像素",
+      "Prompt",
+      "Agent"
+     ],
+     "title": "《AI 像素风八原则》：每条原则都配一段可直接交给 Agent 的 Prompt",
+     "en_title": "八个原则，每条都附上可以直接交给 Agent 的 Prompt。",
+     "full_text": "我们一直在琢磨，怎么用 AI 做出真正好看的像素风游戏。\n\n读了很多优秀像素画师写的东西，又在自己的游戏里一条条试过，最后把学到的都整理了下来：八个原则，每条都附上可以直接交给 Agent 的 Prompt。希望对你有用。\n\n#像素风 #AI #游戏开发 https://t.co/Qxy1gzVosl",
+     "author": "Ming Yin",
+     "author_name": "Ming Yin",
+     "date": "2026-12-11",
+     "likes": 286,
+     "views": 33771,
+     "link": "https://x.com/kalasoo/status/2131305734633841081",
+     "media": null,
+     "summary": "作者称为了弄清“怎么用 AI 做出真正好看的像素风游戏”，读了大量优秀像素画师的经验，并在自己的游戏里逐条验证，最终整理成八条原则，每条都附可直接交给 Agent 的 Prompt。",
+     "analysis": "这类“把审美拆成可执行约束”的实践，比单纯展示生成图更有价值：它把像素风的构图、色板、轮廓、动画节奏变成了 Agent 可复用的规格，也让 AI 产出的可审校性提高。",
+     "recommendation": "AI 像素八原则：把“好看”拆成可交给 Agent 的 Prompt"
+    },
+    {
+     "idx": "AI科技热点 03",
+     "source": "Harlis · Steam 数据",
+     "tags": [
+      "Steam 数据",
+      "独立开发",
+      "AI 争议"
+     ],
+     "title": "反驳“AI 游戏挤死独游”：2026 年千评新游 446 款，是 2019 年的 4 倍",
+     "en_title": "Is it harder to make money on Steam in 2026 as an Indie Dev?",
+     "full_text": "Is it harder to make money on Steam in 2026 as an Indie Dev? \n\nThe popular opinion right now is certainly that due to all AI games, making money on Steam is getting increasingly harder. \n\nI looked at Steam data from 2019 to 2026. \n\nHere's how many games each year (Jan - Nov 10th) reached 1000+ reviews in 30 days since release: \n\n2019: 109\n2020: 194\n2021: 207\n2022: 206\n2023: 258\n2024: 318\n2025: 359\n2026: 446\n\nSo yes, there are way more games being released. Next Fest got cancelled. But despite that, there are way more games reaching the level of sales that most indie devs would call a success. \n\nAt this point, it's hard to forecast how the dynamics will change as the no. of games keeps increasing and curation will definitely get harder, but for now I'd say that the structural growth of players & demand for good games is still there.",
+     "author": "Harlis",
+     "author_name": "Harlis",
+     "date": "2026-12-10",
+     "likes": 38,
+     "views": 5111,
+     "link": "https://x.com/happle_tree/status/2131135046463508665",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZNOlPzXEAAPML1.png"
+     },
+     "summary": "开发者 Harlis 统计 2019–2026 年（每年 1 月至 11 月 10 日）发售后 30 天内达到 1000+ 评测的 Steam 游戏数量：2019 年 109 款，2026 年 446 款，逐年上升；他同时提到 Next Fest 已被取消，但达到“多数独立开发者认为成功”的销量档位的游戏反而更多。",
+     "analysis": "数据说明“AI 游戏涌入 = 独游赚不到钱”至少不是全貌：玩家与需求仍在结构性增长。但上架量暴涨叠加 Next Fest 取消，曝光与策展难度确实在上升，竞争重心从“能不能做出来”转向“能不能被看见”。",
+     "recommendation": "Steam 千评新游 6 年从 109 涨到 446：AI 挤死独游的说法站不住"
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "游戏行业动态",
+   "title_en": "INDUSTRY",
+   "color": "#D7263D",
+   "items": [
+    {
+     "idx": "游戏行业 01",
+     "source": "The Game Awards · TGA 2026",
+     "tags": [
+      "TGA",
+      "GTA VI",
+      "年度游戏"
+     ],
+     "title": "《GTA VI》拿下 TGA 2026 年度游戏，叙事、配乐、表演与游戏指导全线横扫",
+     "en_title": "We crown our final winner of the night, Grand Theft Auto VI wins Game of the Year!",
+     "full_text": "We crown our final winner of the night, Grand Theft Auto VI wins Game of the Year! @rockstargames #TheGameAwards https://t.co/RWhXxBSVQj",
+     "author": "The Game Awards",
+     "author_name": "The Game Awards",
+     "date": "2026-12-11",
+     "likes": 56356,
+     "views": 3632712,
+     "link": "https://x.com/thegameawards/status/2131243243039756779",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131243172902641664/img/PKCFBh-iBJfWNxmU.jpg",
+      "video_url": "https://x.com/thegameawards/status/2131243243039756779/video/1"
+     },
+     "summary": "TGA 2026 颁奖礼落幕，《GTA VI》获得年度游戏，并拿下最佳叙事、最佳配乐、最佳音频设计、最佳表演（Manni L. Perez）、最佳游戏指导与 Players' Voice 等奖项，成为当晚最大赢家。",
+     "analysis": "在发售前就完成奖项层面的“提前封神”，说明 Rockstar 的品牌与内容势能仍处于行业顶点；对同行而言，真正的信号是叙事与表演被持续当作核心竞争力计价，而不是单纯的画面军备竞赛。",
+     "recommendation": "GTA VI 拿下 TGA 年度游戏，叙事/配乐/表演/指导全线横扫",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业 02",
+     "source": "Eurogamer · 行业",
+     "tags": [
+      "BioWare",
+      "工作室关闭",
+      "质量效应"
+     ],
+     "title": "BioWare 关闭、《质量效应 5》取消：前主创称留下“真空”，Exodus 想接住",
+     "en_title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
+     "full_text": "\"It's an opportunity\" - Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but it creates a \"void\" for their game Exodus to fill https://t.co/yFNXyBxO1s https://t.co/XY2olPKPbv",
+     "author": "Eurogamer",
+     "author_name": "Eurogamer",
+     "date": "2026-12-11",
+     "likes": 33,
+     "views": 4706,
+     "link": "https://x.com/eurogamer/status/2131313057779577236",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZMUZbvX0AAXBw9.jpg"
+     },
+     "summary": "Eurogamer 报道，BioWare 关闭与《质量效应 5》取消令前员工感到悲伤；Archetype 联合创始人 Chad Robertson（BioWare 九年）与主笔 Drew Karpyshyn（十八年、《质量效应 1/2》主笔）表示，这为他们的科幻 RPG《Exodus》留下了一个可以填补的“真空”，但也强调要靠作品证明自己。《Exodus》2027 年 4 月 7 日发售，Demo 已上线。",
+     "analysis": "一家定义过品类的工作室退场，意味着叙事驱动科幻 RPG 的产能真空与人才再分配。对从业者，这既是岗位流动窗口，也是“老 IP 空缺由新团队承接”的典型样本；但玩家是否会迁移，取决于 Demo 与完整作的交付质量。",
+     "recommendation": "BioWare 关闭、《质量效应 5》取消，前主创带 Exodus 来填真空",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业 03",
+     "source": "Rock Paper Shotgun · 行业",
+     "tags": [
+      "TGA",
+      "平台政策",
+      "争议"
+     ],
+     "title": "《Big Walk》制作人 TGA 台上呼吁退订 Game Pass、抵制 Xbox，微软当天回应",
+     "en_title": "“We take human rights seriously,” insist Microsoft, after Big Walk devs call on people to “cancel your Game Pass” over Israel war links during Game Awards speech",
+     "full_text": "\"We take human rights seriously,\" insist Microsoft, after Big Walk devs call on people to \"cancel your Game Pass\" over Israel war links during Game Awards speech https://t.co/dN7s7iQPoe",
+     "author": "Rock Paper Shotgun",
+     "author_name": "Rock Paper Shotgun",
+     "date": "2026-12-11",
+     "likes": 11,
+     "views": 1692,
+     "link": "https://x.com/rockpapershot/status/2131337835202429180",
+     "media": null,
+     "summary": "《Big Walk》获得 Games for Impact 后，制作人 Jake Strasser 在 TGA 领奖台上呼吁玩家取消 Game Pass、抵制 Xbox 游戏并支持巴勒斯坦；微软随后回应称“重视人权”，并提到已限制以色列方面对其云服务的访问。事件在颁奖礼当晚迅速扩散。",
+     "analysis": "颁奖礼的政治表达正直接撞上平台商业关系：获奖者拥有最大话语权，平台则必须在用户情绪与政府/合规之间作答。对从业者，这意味着品牌合作、平台独占与公开发言的风险评估需要前置，而不是事后公关。",
+     "recommendation": "Big Walk 制作人 TGA 台上呼吁退订 Game Pass，微软当天回应"
+    },
+    {
+     "idx": "游戏行业 04",
+     "source": "Aditya Farrad · 独立开发",
+     "tags": [
+      "Steam",
+      "Next Fest",
+      "发行"
+     ],
+     "title": "Steam 取消 2027 年 Next Fest：独立开发者开始自己补位办展示活动",
+     "en_title": "Steam cancelled Next Fest 2027. So indie showcases are filling the gap themselves.",
+     "full_text": "Steam cancelled Next Fest 2027. So indie showcases are filling the gap themselves. \n\nI checked every Jan 2027 deadline I could find. Here are the dates, rules, links and AI rules for each of them. \n\nShare and bookmark this",
+     "author": "Aditya Farrad",
+     "author_name": "Aditya Farrad",
+     "date": "2026-12-11",
+     "likes": 49,
+     "views": 3963,
+     "link": "https://x.com/adityafarrad/status/2131248862673437131",
+     "media": null,
+     "summary": "开发者 Aditya Farrad 称 Steam 已取消 2027 年的 Next Fest，独立开发者与展示活动开始自行补位；他整理了能查到的 2027 年 1 月档期截止日、参与规则、报名链接，以及各活动对 AI 素材的政策。",
+     "analysis": "Next Fest 长期是中小团队成本最低的愿望单窗口，取消会直接改变发行排期：Demo 节奏、媒体档期与自办展示的投入都要前移。对平台而言，这也把“策展权”部分让回给社区与第三方活动。",
+     "recommendation": "Steam 取消 Next Fest 2027：独立开发者开始自办展示补位"
+    }
+   ]
+  },
+  {
+   "id": "indie",
+   "title": "新游推文",
+   "title_en": "INDIE GAMES",
+   "color": "#E8B04B",
+   "items": [
+    {
+     "idx": "新游推文 01",
+     "source": "ごだか · 新游",
+     "tags": [
+      "在线射击",
+      "派对游戏",
+      "已发售"
+     ],
+     "title": "《SNOWBALLZ》：写实公园里的在线雪仗 3D 射击，爆头一发淘汰",
+     "en_title": "【新作】フレンドとオンライン雪合戦 『SNOWBALLZ』 本日リリース。",
+     "full_text": "【新作】フレンドとオンライン雪合戦\n『SNOWBALLZ』\n\n本日リリース。\nフォトリアルな公園を舞台に、フレンドと本気の雪合戦ができるオンライン3Dシューター。\n\nヘッドショットで1発アウト。バトル報酬によりカスタマイズも可能な新作パーティーゲーム。 https://t.co/Gtrz5gVIS6",
+     "author": "ごだか",
+     "author_name": "ごだか",
+     "date": "2026-12-10",
+     "likes": 17126,
+     "views": 1866448,
+     "link": "https://x.com/G_Godaka/status/2131146956198248824",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2131143189579100162/pu/img/XzCxRAw-z3s1ZVqJ.jpg",
+      "video_url": "https://x.com/G_Godaka/status/2131146956198248824/video/1"
+     },
+     "summary": "日本开发者公布并当日发售《SNOWBALLZ》：以写实公园为舞台的在线 3D 雪仗射击，支持好友联机，爆头一发淘汰，战斗奖励可用于外观自定义，定位派对向新作。推文视频播放量达 186 万。",
+     "analysis": "",
+     "recommendation": "写实公园打雪仗：爆头一发淘汰的在线派对射击——186万播放",
+     "featured": true,
+     "game_ref": "SNOWBALLZ",
+     "enrichment": {
+      "game_name": "SNOWBALLZ",
+      "genre": "动作 / 休闲 / 独立 / 在线射击",
+      "developer": "MOROZ GAMES",
+      "platforms": [
+       "Steam",
+       "Windows"
+      ],
+      "price": "¥21.00",
+      "release_date": "已发售 · 2026年12月10日",
+      "steam_rating": "评价数较少（新发售）",
+      "steam_url": "https://store.steampowered.com/app/5618230/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/b75dfd6c4c9414aa3e5d33e4c9824bc4249c18f5/header.jpg",
+      "youtube_video": null,
+      "description": "【核心玩法】把童年雪仗做成写实风格的在线 3D 射击：在公园场景里组队互扔雪球，命中头部一发淘汰，扔雪球、躲闪与走位构成最基础的攻防循环。战斗奖励可用于角色与外观自定义，定位是朋友间短局派对游戏。\n\n【美术与氛围】最大差异点是“写实公园”而不是卡通雪景：真实比例的树木、长椅与路灯让雪球轨迹和掩体关系更直觉，视频里的画面也更适合社交平台传播。\n\n【优势】规则一秒看懂、无需教学；单局节奏快，适合主播与好友开黑；定价 ¥21 属低门槛冲动消费区间。\n\n【不足】玩法深度依赖地图与模式更新，长期留存要看后续内容；写实素材对小团队的美术产能是持续压力。\n\n【综合评价】典型“一个清晰钩子 + 低定价 + 强传播画面”的小体量派对射击，短期爆发力强，能否长线取决于更新节奏。",
+      "why_notable": "把写实公园雪仗做成爆头一发淘汰的在线派对射击，首曝视频 186 万播放，验证了“童年场景 + 低门槛联机”的传播力",
+      "pcu": "暂无公开数据（2026-12-10 发售）",
+      "current_players": "暂无公开数据",
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "「在线雪仗」套「写实公园」新瓶，MOROZ GAMES 开发，Steam 售价 ¥21"
+     }
+    },
+    {
+     "idx": "新游推文 02",
+     "source": "Indie Game Joe · 新游",
+     "tags": [
+      "生存",
+      "多人",
+      "龙"
+     ],
+     "title": "《The Wings of Dawn》：从蛋里孵成龙的多人生存，学飞行、元素与求偶",
+     "en_title": "In this multiplayer survival game you can play as a human or hatch from an egg and grow into a powerful dragon",
+     "full_text": "In this multiplayer survival game you can play as a human or hatch from an egg and grow into a powerful dragon\n\n- Learn to fly and hunt\n- Learn fire, water, ice, lightning or acid powers\n- Find a mate or adopt young dragons\n\nThis is The Wings of Dawn. https://t.co/HYX0pmcToE",
+     "author": "Indie Game Joe",
+     "author_name": "Indie Game Joe",
+     "date": "2026-12-10",
+     "likes": 390,
+     "views": 101632,
+     "link": "https://x.com/IndieGameJoe/status/2131149543949414650",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131146264788054016/img/3teHjoSlcO0vS4HD.jpg",
+      "video_url": "https://x.com/IndieGameJoe/status/2131149543949414650/video/1"
+     },
+     "summary": "独立游戏账号 Indie Game Joe 介绍《The Wings of Dawn》：多人生存游戏，玩家可以扮演人类，也可以从蛋里孵化并长成巨龙；可学习飞行与狩猎，掌握火、水、冰、雷或酸等元素能力，还能寻找配偶或收养幼龙。",
+     "analysis": "",
+     "recommendation": "从蛋里孵成龙：多人生存里学飞行、元素与求偶",
+     "featured": true,
+     "game_ref": "The Wings of Dawn",
+     "enrichment": {
+      "game_name": "The Wings of Dawn",
+      "genre": "动作 / 冒险 / 独立 / MMO / 模拟",
+      "developer": "Purple Hive Studios LTD",
+      "platforms": [
+       "Steam",
+       "Windows"
+      ],
+      "price": "未公布",
+      "release_date": null,
+      "steam_rating": "未发售",
+      "steam_url": "https://store.steampowered.com/app/2173770/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2173770/d0be7a2ad03f5e03d1cc640bcdd3d9db086e2a6b/header.jpg",
+      "youtube_video": null,
+      "description": "【核心玩法】多人生存 + 龙族成长：玩家既可以作为人类活动，也可以从蛋中孵化、成长为巨龙，学习飞行与狩猎，并在火、水、冰、雷、酸五种元素能力中选择发展路线。系统还包含寻找配偶、收养幼龙等社交与养成环节。\n\n【题材差异】市面龙题材多为“骑龙”或“屠龙”，本作把玩家直接放进龙的生态位：飞行、捕猎、求偶、抚育都成为玩法，而不是演出。\n\n【优势】“从蛋开始长大”的成长叙事天然适合多人分享；元素分支提供了重复游玩动机；飞行+狩猎的组合有较强的动作表达空间。\n\n【不足】多人生存对服务器、同步与内容量要求极高，小团队落地风险大；目前只有概念向展示，实机与发售时间均未公布。\n\n【综合评价】题材与成长弧线有记忆点，属于“概念传播力强、执行难度高”的项目，值得持续观察首段实机。",
+      "why_notable": "把玩家放进龙的生态位：从蛋孵化、学飞行狩猎到求偶收养，题材差异度极高",
+      "pcu": "暂未发售",
+      "current_players": "暂未发售",
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "「多人生存」套「龙族成长」新瓶，Purple Hive Studios 开发，发售日待定"
+     }
+    },
+    {
+     "idx": "新游推文 03",
+     "source": "Niche Gamer · 新游",
+     "tags": [
+      "动作冒险",
+      "低多边形",
+      "四季"
+     ],
+     "title": "《Ovates of the Wheel》：《星之海》团队 Sabotage 的低多边形四季魔法冒险",
+     "en_title": "Sabotage Studio announced low-poly 3D adventure game Ovates of the Wheel",
+     "full_text": "Sabotage Studio announced low-poly 3D adventure game Ovates of the Wheel: https://t.co/w0Af8qOxWC https://t.co/cZJFHKzAtK",
+     "author": "Niche Gamer",
+     "author_name": "Niche Gamer",
+     "date": "2026-12-11",
+     "likes": 82,
+     "views": 4458,
+     "link": "https://x.com/nichegamer/status/2131199634026508681",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2131199579995426816/pu/img/nink_VnhU9uBy5-u.jpg",
+      "video_url": "https://x.com/nichegamer/status/2131199634026508681/video/1"
+     },
+     "summary": "《星之海》《The Messenger》开发商 Sabotage Studio 在 TGA 公布低多边形 3D 动作冒险新作《Ovates of the Wheel》，以四季魔法为核心，Steam 页面已上线，发售日待定。",
+     "analysis": "",
+     "recommendation": "《星之海》团队新作：低多边形四季魔法冒险",
+     "featured": true,
+     "game_ref": "Ovates of the Wheel",
+     "enrichment": {
+      "game_name": "Ovates of the Wheel",
+      "genre": "动作 / 冒险 / 独立",
+      "developer": "Sabotage Studio",
+      "platforms": [
+       "Steam",
+       "Windows"
+      ],
+      "price": "未公布",
+      "release_date": null,
+      "steam_rating": "未发售",
+      "steam_url": "https://store.steampowered.com/app/5027260/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027260/14ac17f62799e5c54df0931b131152a1e02071ed/header.jpg",
+      "youtube_video": null,
+      "description": "【核心玩法】以四季魔法为核心的低多边形 3D 动作冒险：玩家操控季节之力改变环境与战斗条件，用不同季节的能力解开场景谜题、开辟路径并对抗敌人。\n\n【团队背景】Sabotage Studio 曾做出《The Messenger》与《星之海》，以高完成度的像素美术与音乐著称；本作转向低多边形 3D，是其美术管线的明显升级与冒险。\n\n【优势】“四季”是可视化极强的机制钩子，天然适合做环境解谜与战斗组合；团队过往作品的品质口碑，为愿望单转化提供了基础信任。\n\n【不足】从 2D 像素跨到 3D 动作，手感与镜头是全新课题；目前只有公布影像，玩法深度尚未验证。\n\n【综合评价】属于“团队品牌 + 清晰机制钩子”双驱动的独立新作，是本届 TGA 最值得加入愿望单的项目之一。",
+      "why_notable": "《星之海》团队首次转向低多边形 3D，用“四季魔法”做环境与战斗的统一机制",
+      "pcu": "暂未发售",
+      "current_players": "暂未发售",
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "「四季魔法」套「低多边形 3D 动作冒险」新瓶，Sabotage Studio 开发，Steam 页已上线"
+     }
+    },
+    {
+     "idx": "新游推文 04",
+     "source": "The Game Awards · TGA 2026",
+     "tags": [
+      "独立新作",
+      "TGA首曝",
+      "法国"
+     ],
+     "title": "《Circe》：法国凡尔赛的建筑师+开发者小团队，拿下 TGA 首个全球首曝",
+     "en_title": "Our first world premiere is a stunning new indie project from a small team of game developers and architects in Versailles, France. Here’s Circe.",
+     "full_text": "Our first world premiere is a stunning new indie project from a small team of game developers and architects in Versailles, France. Here’s Circe. #TheGameAwards https://t.co/L7xPCj74E9",
+     "author": "The Game Awards",
+     "author_name": "The Game Awards",
+     "date": "2026-12-11",
+     "likes": 481,
+     "views": 100844,
+     "link": "https://x.com/thegameawards/status/2131186040442413230",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131186008049754112/img/4yMFqiUITAUDIaPr.jpg",
+      "video_url": "https://x.com/thegameawards/status/2131186040442413230/video/1"
+     },
+     "summary": "TGA 2026 的第一个全球首曝给了独立项目《Circe》，团队来自法国凡尔赛，由游戏开发者与建筑师组成的小团队制作；官方只放出首曝影像，未公布平台与发售时间。",
+     "analysis": "",
+     "recommendation": "建筑师+开发者小团队：TGA 首个首曝给了《Circe》",
+     "game_ref": "Circe",
+     "enrichment": {
+      "game_name": "Circe",
+      "genre": "独立新作（类型未公布）",
+      "developer": "凡尔赛开发者+建筑师小团队",
+      "platforms": [],
+      "price": "未公布",
+      "release_date": null,
+      "steam_rating": "未发售",
+      "steam_url": null,
+      "header_image": null,
+      "youtube_video": null,
+      "description": "【已知信息】TGA 2026 首个全球首曝项目，团队由法国凡尔赛的游戏开发者与建筑师组成，官方目前只放出首曝影像，玩法类型、平台与发售时间均未公布。\n\n【为什么特别】由建筑师参与的游戏团队通常在空间尺度、材质与光照上带有明显职业烙印；TGA 把开场首曝给了这样一支小团队，本身就是对“独立项目也能拿到顶级舞台”的信号。\n\n【待验证】核心玩法、交互循环与商业化模式仍未知，现阶段更适合作为“值得关注的团队”而非可评估的产品。\n\n【综合评价】信息量有限，但“建筑师做游戏”的构成与 TGA 首曝位，使其成为本届最有悬念的独立项目之一。",
+      "why_notable": "法国凡尔赛的建筑师+开发者小团队，拿下 TGA 2026 第一个全球首曝位",
+      "pcu": "暂未发售",
+      "current_players": "暂未发售",
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "「建筑师团队」打造的独立新作，TGA 2026 首曝，玩法待公布"
+     }
+    },
+    {
+     "idx": "新游参考 01",
+     "unselected": true,
+     "source": "The Game Awards · TGA 2026",
+     "tags": [
+      "动作",
+      "机甲",
+      "2027"
+     ],
+     "title": "《TANKRAT》：拆敌人零件给自己重装，1 月 15 日发售且 Demo 已上线",
+     "en_title": "TANKRAT. Take what you need. Become what you must.",
+     "full_text": "TANKRAT. Take what you need. Become what you must. \n\nHunt hostile enemies, strip them for parts, and rebuild yourself from the wreckage. \n\nOut 15 January on Steam, PlayStation and Epic Games Store, with a Steam Demo available now.\n\n#TheGameAwards https://t.co/8F7hhNyfqG",
+     "author": "The Game Awards",
+     "author_name": "The Game Awards",
+     "date": "2026-12-11",
+     "likes": 378,
+     "views": 105416,
+     "link": "https://x.com/thegameawards/status/2131191695220031980",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZNQBNxakAA-Sy1.jpg"
+     },
+     "summary": "TGA 公布《TANKRAT》：在敌意环境中猎杀敌人、拆下零件重装自身，2027 年 1 月 15 日登陆 Steam、PlayStation 与 Epic，Steam Demo 已可试玩。",
+     "recommendation": "拆敌人零件给自己重装：1月15日发售，Demo 已上线"
+    },
+    {
+     "idx": "新游参考 02",
+     "unselected": true,
+     "source": "The Game Awards · TGA 2026",
+     "tags": [
+      "物理建造",
+      "合作",
+      "攻城"
+     ],
+     "title": "《Besiege Together》：《围攻》的 4 人合作攻城版",
+     "en_title": "Here’s a physics building game where creating and destroying are of equal satisfaction. This is Besiege Together!",
+     "full_text": "Here’s a physics building game where creating and destroying are of equal satisfaction. This is Besiege Together! #TheGameAwards https://t.co/Tmpr5XddLE",
+     "author": "The Game Awards",
+     "author_name": "The Game Awards",
+     "date": "2026-12-11",
+     "likes": 334,
+     "views": 120112,
+     "link": "https://x.com/thegameawards/status/2131186836936577058",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131186780003008513/img/mLvh-NMFLvk73Mof.jpg",
+      "video_url": "https://x.com/thegameawards/status/2131186836936577058/video/1"
+     },
+     "summary": "TGA 公布《Besiege Together》：在《围攻》的物理建造基础上加入多人合作攻城，建造与摧毁同等重要，发售日未定，Steam 页已上线。",
+     "recommendation": "《围攻》多人合作版：造攻城器械，和队友一起拆城墙"
+    },
+    {
+     "idx": "新游参考 03",
+     "unselected": true,
+     "source": "The Game Awards · TGA 2026",
+     "tags": [
+      "动作RPG",
+      "合作",
+      "奇幻"
+     ],
+     "title": "《Dawnfire》：1–3 人合作的奇幻动作 RPG，剑弓斧魔法随时切换",
+     "en_title": "a new action-adventure RPG for 1-3 players.",
+     "full_text": "Your next adventure with friends?  \n\nExplore a colorful fantasy world, discover hidden secrets and battle mighty bosses in @DawnfireGame, a new action-adventure RPG for 1-3 players.  \n\nWatch the reveal trailer from #TheGameAwards: https://t.co/12CxljAsgn https://t.co/fywjn6wO2b",
+     "author": "The Game Awards",
+     "author_name": "The Game Awards",
+     "date": "2026-12-11",
+     "likes": 465,
+     "views": 129190,
+     "link": "https://x.com/thegameawards/status/2131233434714747071",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZNIVvIaoAAhe3Q.jpg"
+     },
+     "summary": "TGA 公布《Dawnfire》：支持 1–3 人合作的动作冒险 RPG，玩家在剑、弓、斧与魔法间切换，收集武器护甲并用符文能力挑战强敌，覆盖 PS5、Xbox Series、PC 与 Switch 2。",
+     "recommendation": "1–3 人奇幻动作 RPG：剑弓斧魔法随时切换"
+    },
+    {
+     "idx": "新游参考 04",
+     "unselected": true,
+     "source": "SacriFire · 独立开发",
+     "tags": [
+      "像素RPG",
+      "零预算营销",
+      "TGA"
+     ],
+     "title": "《SacriFire》：花 0 美元蹭上 TGA 之夜，自己发推展示预告片",
+     "en_title": "We found a $0 spot to show our trailer on The Game Awards night. You're looking at it.",
+     "full_text": "We found a $0 spot to show our trailer on The Game Awards night. You’re looking at it.\n\nHere’s SacriFire.\n\n#gamedev https://t.co/fIdxGV3bqQ",
+     "author": "SacriFire ❤️‍🔥",
+     "author_name": "SacriFire ❤️‍🔥",
+     "date": "2026-12-10",
+     "likes": 824,
+     "views": 31022,
+     "link": "https://x.com/pixelated_milk/status/2131024771542626373",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2130999966537482240/img/q1kIhzqMwWIffa5C.jpg",
+      "video_url": "https://x.com/pixelated_milk/status/2131024771542626373/video/1"
+     },
+     "summary": "独立团队 Pixelated Milk 称找到了“0 美元的 TGA 之夜展位”——在颁奖礼当晚用自己的推文发布《SacriFire》预告片，借 TGA 流量完成一次零预算营销，该推文获得 3.1 万播放。",
+     "recommendation": "0 美元蹭 TGA 之夜：独立团队用一条推文放预告"
+    },
+    {
+     "idx": "新游参考 05",
+     "unselected": true,
+     "source": "The Game Awards · TGA 2026",
+     "tags": [
+      "最佳首作",
+      "独立",
+      "TGA"
+     ],
+     "title": "《Orbitals》拿下 TGA 最佳首作独立游戏",
+     "en_title": "The Best Debut Indie Game goes to Orbitals!",
+     "full_text": "The Best Debut Indie Game goes to Orbitals! @orbitalsgame #TheGameAwards https://t.co/cdBfsz4taT",
+     "author": "The Game Awards",
+     "author_name": "The Game Awards",
+     "date": "2026-12-11",
+     "likes": 730,
+     "views": 138104,
+     "link": "https://x.com/thegameawards/status/2131189926666313821",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131189889139982336/img/ifX1mCYiBMonZHpH.jpg",
+      "video_url": "https://x.com/thegameawards/status/2131189926666313821/video/1"
+     },
+     "summary": "TGA 2026 将 Best Debut Indie Game 颁给《Orbitals》，官方账号与 Unreal Engine 均发文祝贺；该作使用虚幻引擎开发，具体平台与发售信息以官方页面为准。",
+     "recommendation": "TGA 最佳首作独立游戏：《Orbitals》"
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "开发工具",
+   "title_en": "DEV TOOLS",
+   "color": "#60a5fa",
+   "items": [
+    {
+     "idx": "开发工具 01",
+     "source": "Unity for Games · 工具",
+     "tags": [
+      "Unity Spark",
+      "AI 生成",
+      "内测"
+     ],
+     "title": "Unity Spark 内测实机：输入 Prompt、挑选资产，AI 连测试都替你做",
+     "en_title": "クローズドベータ中のUnity Sparkで、試しに3Dゲームのデモを作ってみました。",
+     "full_text": "RT @ryma_jp: クローズドベータ中のUnity Sparkで、試しに3Dゲームのデモを作ってみました。\n\nプロンプトを入力して提案されたアセットを選びながら進めると、テストもAIがやってくれて勝手に仕上がっていく感じです。\n\n3Dゲーム制作のハードルがまた一段下がった…",
+     "author": "Unity for Games",
+     "author_name": "Unity for Games",
+     "date": "2026-12-10",
+     "likes": 0,
+     "views": 832,
+     "link": "https://x.com/unitygames/status/2131093038625866170",
+     "media": null,
+     "summary": "社区开发者用处于封闭测试的 Unity Spark 试做 3D 游戏 Demo：输入 Prompt 后从系统建议的资产中选择，AI 还会自动完成测试环节，最终基本自动生成可运行结果；其评价是“3D 游戏制作的门槛又降了一档”。Unity 官方账号转发了该体验。",
+     "analysis": "引擎层把“生成资产—挑选—自动测试”打包成一条链路，受益最大的是原型验证阶段：小团队可以在数小时内验证玩法方向。但这也把差异化的重心进一步推向玩法设计与美术方向，而不是素材产能。",
+     "recommendation": "Unity Spark 内测：输入 Prompt 选资产，AI 连测试都替你做",
+     "featured": true
+    }
+   ]
+  }
+ ],
+ "daily_summary": "**TGA 2026 的一夜：GTA VI 封神，BioWare 退场**\n《GTA VI》拿下年度游戏，并把最佳叙事、最佳配乐、最佳音频设计、最佳表演与最佳游戏指导一并收入囊中。另一边，BioWare 关闭与《质量效应 5》取消得到前员工确认，老牌叙事 RPG 出现产能真空，前 BioWare 主创带着《Exodus》试图接住这批玩家。\n\n**平台与工具开始重排规则**\n《Big Walk》制作人在 TGA 领奖台上呼吁退订 Game Pass、抵制 Xbox，微软当天回应；Steam 取消 2027 年 Next Fest，独立开发者开始自己补位办展示。开发侧，Unity Spark 内测展示了“输入 Prompt、挑资产、AI 自动测试”的一条龙流程。\n\n**AI 内容生产继续往管线深处走**\nNano Banana 3 被用来做完整像素竞技场，连音效也从图片开始；中文开发者把“AI 像素风”拆成八条原则和可直接交给 Agent 的 Prompt。数据侧则给出反直觉结论：2026 年达到 1000+ 评测的新游有 446 款，是 2019 年的四倍。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
