@@ -40,7 +40,7 @@ const getJson = async url => { // Steam 接口抖动/限流: 递增退避重试
 };
 
 (async () => {
-  const top = src.items.slice(0, 100); // 取满前50名已上线(未上线的挪观测区)
+  const top = src.items.slice(0, 200); // 取满前50名已上线(未上线的挪观测区)；窗口放到200以容忍前100有大量未上线游戏的日子
   const items = [];
   const unreleased = [];
   for (const it of top) {

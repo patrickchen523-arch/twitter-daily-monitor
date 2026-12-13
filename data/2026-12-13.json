@@ -1,0 +1,552 @@
+{
+ "date": "2026-12-13",
+ "meta": {
+  "raw_count": 181,
+  "filtered_count": 131,
+  "selected_count": 12,
+  "crawl_time": "2026-12-13 03:30"
+ },
+ "lede": "GPT-6.3 Astra 一天刷屏：12 小时做出 Unreal 游戏、读懂《街霸6》录像，把 AI 做游戏推到新高度；Anthropic CEO 首次公开解释为何禁止中国用户使用其模型；新游侧，SHIFT UP 发行的潜行解谜《LUFONA》与《死亡细胞》团队《风中行者》值得关注。",
+ "editors_pick": [
+  {
+   "section_id": "ai",
+   "item_index": 0,
+   "hook": "GPT-6.3 Astra 串联 Unreal×fal×Blender，12 小时产出可玩的游戏 preview——158 万播放"
+  },
+  {
+   "section_id": "indie",
+   "item_index": 0,
+   "hook": "LUFONA：倒计时重置古堡里潜行救八子，用能力会发光暴露——SHIFT UP 发行"
+  },
+  {
+   "section_id": "industry",
+   "item_index": 0,
+   "hook": "泄露调研：Xbox 员工对管理层信心降至 53 分、归属感仅 47 分"
+  }
+ ],
+ "digest": [
+  {
+   "id": "ai",
+   "text": "GPT-6.3 Astra 串联 Unreal×fal×Blender，12 小时产出可玩的游戏 preview——158 万播放\nAnthropic CEO 达里奥首次公开解释为何禁止中国用户使用其模型——214 万播放\nGPT-6.3 Astra 读得懂《街霸6》对战录像，自动生成解说视频"
+  },
+  {
+   "id": "industry",
+   "text": "泄露调研：Xbox 员工对管理层信心降至 53 分、归属感仅 47 分，参与率同步下滑\nBioWare 关停、ME5 取消后，前员工携《Exodus》接班，定档 2027 年 4 月\n《无名鹅作剧》下架 Xbox 商店，收入捐给 BDS 运动\nIO Interactive《007 初露锋芒》销量破 500 万份"
+  },
+  {
+   "id": "indie",
+   "text": "LUFONA：倒计时重置古堡里潜行救八子，用能力会发光暴露——SHIFT UP 发行\n《围攻》新作 Besiege Together：4 人联机造攻城机，物理破坏一路炸到底\n《死亡细胞》团队《风中行者》定档 2027 年 3 月转正，快节奏 roguelite 动作\n《堕落之主2》定档 2027 年 4 月 29 日，双界域魂系战斗，国区 ¥268"
+  },
+  {
+   "id": "tools",
+   "text": "fal + GPT-6.3 Astra 做出开源键盘逃跑游戏，浏览器即玩、代码开放"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "title": "AI科技热点",
+   "title_en": "AI & TECH",
+   "color": "#a78bfa",
+   "items": [
+    {
+     "idx": "AI科技热点 01",
+     "source": "@xikhar · 开发者演示",
+     "tags": [
+      "GPT-6.3 Astra",
+      "游戏生成",
+      "Unreal"
+     ],
+     "title": "GPT-6.3 Astra 用 12 小时做出 Unreal 游戏：一句 prompt 到接近 demo 的画面",
+     "en_title": "GPT 6.3 Astra. 12 hours of work. Unreal × fal × Blender",
+     "full_text": "GPT 6.3 Astra. 12 hours of work.\n\nUnreal × fal × Blender\n\nSomething ends. Something begins.\n\nEarly preview: https://t.co/bLdOmkIUti",
+     "author": "xikhar",
+     "date": "2026-12-12",
+     "likes": 16352,
+     "views": 1577263,
+     "link": "https://x.com/xikhar/status/2131710174582960467",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131709398519336960/img/51x6o_nHbwnjgIw5.jpg",
+      "video_url": "https://x.com/xikhar/status/2131710174582960467"
+     },
+     "summary": "开发者 Shikhar 展示用 GPT-6.3 Astra 配合 Unreal、fal 与 Blender，12 小时内做出带完整场景与镜头的游戏 preview，推文播放量超 150 万。",
+     "analysis": "模型能力已从'生成素材'跨到'串起引擎与工具链'：把 Unreal 场景、fal 的音视频、Blender 资产交给 agent 调度，单人 12 小时即可产出接近 demo 级画面。对团队的启示是流程编排（哪一步交给 AI、哪一步人工把关）正成为新的核心技能。",
+     "recommendation": "GPT-6.3 Astra 串联 Unreal×fal×Blender，12 小时产出可玩的游戏 preview——158 万播放",
+     "featured": true
+    },
+    {
+     "idx": "AI科技热点 02",
+     "source": "@Michaelzsguo · AI 行业",
+     "tags": [
+      "Anthropic",
+      "模型政策",
+      "地缘"
+     ],
+     "title": "Anthropic CEO 达里奥首次公开解释为何禁止中国用户使用其大模型",
+     "en_title": "Anthropic CEO Dario first publicly explains why he bans Chinese users from using Anthropic models",
+     "full_text": "Anthropic CEO 达里奥第一次公开阐述为什么他禁止中国人使用Anthropic大模型。 https://t.co/6HSu2b5h9o",
+     "author": "Michaelzsguo",
+     "date": "2026-12-11",
+     "likes": 7671,
+     "views": 2140325,
+     "link": "https://x.com/Michaelzsguo/status/2131192733242995058",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131192522147835905/img/fZTSimIB0kgEWrB_.jpg",
+      "video_url": "https://x.com/Michaelzsguo/status/2131192733242995058"
+     },
+     "summary": "Michael Guo 发布视频解读 Anthropic CEO 达里奥首次公开阐述禁止中国用户使用 Anthropic 大模型的原因，视频播放量超 214 万。",
+     "analysis": "头部 AI 公司把'用户国别'纳入产品边界，意味着模型即地缘资产。对国内游戏团队最直接的提醒是：核心研发链路别把能力押在随时可能'断供'的单一海外模型上，评估本地可替代方案与自建护栏的成本要提前算进去。",
+     "recommendation": "Anthropic CEO 达里奥首次公开解释为何禁止中国用户使用其模型——214 万播放",
+     "featured": true
+    },
+    {
+     "idx": "AI科技热点 03",
+     "source": "@gamemangaanime · 能力测试",
+     "tags": [
+      "GPT-6.3 Astra",
+      "视频理解",
+      "多模态"
+     ],
+     "title": "GPT-6.3 Astra 解锁视频理解：把《街霸6》对战录像自动剪成解说",
+     "en_title": "GPT-6.3 Astra can read video now — turned an SF6 match into commentary",
+     "full_text": "GPT-6.3 Astra が動画読めるようになったということで…\n\nスト6の対戦動画を解説動画にしてもらった\n\nえ？普通にすごすぎてビビってる… https://t.co/N6E1vWyy53",
+     "author": "gamemangaanime",
+     "date": "2026-12-11",
+     "likes": 3379,
+     "views": 561526,
+     "link": "https://x.com/gamemangaanime/status/2131524861654876578",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131524507374694400/img/POpu6fyC_XrC-sGQ.jpg",
+      "video_url": "https://x.com/gamemangaanime/status/2131524861654876578"
+     },
+     "summary": "日本用户测试 GPT-6.3 Astra 的新视频理解能力，喂入《街霸6》对战录像后直接产出带解说的视频。",
+     "analysis": "从'看懂画面'到'理解对局逻辑再复述'，是分析型能力的一次跃迁。这对做玩法分析、竞品录像拆解、甚至自动生成新手教学都是直接可用的生产力，关键在把'看视频→出结论'接进工作流。",
+     "recommendation": "GPT-6.3 Astra 读得懂《街霸6》对战录像，自动生成解说视频"
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "游戏行业动态",
+   "title_en": "INDUSTRY",
+   "color": "#D7263D",
+   "items": [
+    {
+     "idx": "游戏行业 01",
+     "source": "Eurogamer · 媒体",
+     "tags": [
+      "Xbox",
+      "裁员",
+      "内部调研"
+     ],
+     "title": "泄露内部调研：Xbox 员工对管理层信心持续下滑",
+     "en_title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+     "full_text": "Xbox employees' confidence in leadership is falling, according to leaked internal survey\nhttps://t.co/CRxuF8HgT1 https://t.co/01QiEX1Sjp",
+     "author": "eurogamer",
+     "date": "2026-12-12",
+     "likes": 459,
+     "views": 42271,
+     "link": "https://x.com/eurogamer/status/2131717437091434601",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZVhr4jXgAAWlj9.jpg"
+     },
+     "summary": "Eurogamer 援引泄露的微软内部 Signals 调研：Xbox 整体'thriving'降至 72 分（较 4 月 -3），'归属感'跌至 47 分、'对 Xbox 管理层信心'降至 53 分，参与率从 74% 降到 69%。背景是新 CEO Asha Sharma 主导的重组将裁员 3200 人。",
+     "analysis": "裁员与重组正在侵蚀一线士气——'归属感'47 分是最危险的信号，它往往先于离职潮和产出下滑出现。对同业的启示：结构性降本之后，如何重建信任与清晰方向，比裁员本身更决定团队能否保住 AAA 产能。",
+     "recommendation": "泄露调研：Xbox 员工对管理层信心降至 53 分、归属感仅 47 分，参与率同步下滑",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业 02",
+     "source": "PC Gamer · 媒体",
+     "tags": [
+      "BioWare",
+      "Exodus",
+      "工作室关停"
+     ],
+     "title": "BioWare 关停后，前员工工作室 Archetype 谈《Exodus》：想填补空缺",
+     "en_title": "Exodus' devs are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity'",
+     "full_text": "Exodus' devs are 'sad' about BioWare's closure, but want to think of it more as an 'opportunity' https://t.co/MeJ9mIbjeq",
+     "author": "pcgamer",
+     "date": "2026-12-12",
+     "likes": 60,
+     "views": 11364,
+     "link": "https://x.com/pcgamer/status/2131728525703172340",
+     "media": null,
+     "summary": "EA 关停 BioWare、取消《质量效应5》后，由前 BioWare 成员创立的 Archetype 表示对老东家关停感到惋惜，但把这视为填补'太空 RPG 真空'的机会。其新作《Exodus》定档 2027 年 4 月 7 日。",
+     "analysis": "一个传奇工作室的关闭会瞬间腾出一个品类空位，也把'继承者'推上台。对行业的启示是：人才与 IP 的迁移往往比公司存续更持久，关注'人往哪去'比关注'谁倒闭'更有价值。",
+     "recommendation": "BioWare 关停、ME5 取消后，前员工携《Exodus》接班，定档 2027 年 4 月",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业 03",
+     "source": "PC Gamer · 媒体",
+     "tags": [
+      "House House",
+      "下架",
+      "BDS"
+     ],
+     "title": "《无名鹅作剧》开发商下架 Xbox 商店，收入捐给 BDS 运动",
+     "en_title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
+     "full_text": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement https://t.co/RNnde28kxL",
+     "author": "pcgamer",
+     "date": "2026-12-12",
+     "likes": 28,
+     "views": 3091,
+     "link": "https://x.com/pcgamer/status/2131801506202763370",
+     "media": null,
+     "summary": "House House 将《Untitled Goose Game》从 Xbox 商店下架，并把相关收入捐给 BDS（抵制、撤资、制裁）运动。此前其新作《Big Walk》在 TGA 舞台喊出'Free Palestine'并呼吁抵制 Xbox。",
+     "analysis": "开发者正把发行渠道当作政治表态的杠杆，平台与创作者的价值对齐问题会越来越常见。对发行与商务的提醒：签约与上架前，团队的政治立场可能反过来影响渠道关系与营收结构。",
+     "recommendation": "《无名鹅作剧》下架 Xbox 商店，收入捐给 BDS 运动",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业 04",
+     "source": "Eurogamer · 媒体",
+     "tags": [
+      "007",
+      "销量",
+      "IO Interactive"
+     ],
+     "title": "《007 初露锋芒》销量突破 500 万份",
+     "en_title": "007 First Light has sold 5 million copies",
+     "full_text": "007 First Light has sold 5 million copies\nhttps://t.co/2l13cyL0F8 https://t.co/2qttPat4Ye",
+     "author": "eurogamer",
+     "date": "2026-12-12",
+     "likes": 59,
+     "views": 5840,
+     "link": "https://x.com/eurogamer/status/2131707297046863895",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZVYeohXEAACaQX.jpg"
+     },
+     "summary": "Eurogamer 报道，IO Interactive 的《007 初露锋芒》累计销量突破 500 万份。该作 2026 年 5 月发售，Steam 好评数超 4.2 万。",
+     "analysis": "邦德 IP + IO 的潜行射击基因，跑出了单机叙事动作片的一条可行商业曲线。对做买断制叙事的团队是个正面样本：强 IP 授权叠加成熟玩法框架，仍能在服务型游戏主导的市场里站稳。",
+     "recommendation": "IO Interactive《007 初露锋芒》销量破 500 万份"
+    }
+   ]
+  },
+  {
+   "id": "indie",
+   "title": "新游推文",
+   "title_en": "INDIE GAMES",
+   "color": "#E8B04B",
+   "items": [
+    {
+     "idx": "新游推文 01",
+     "source": "Indie Game Joe · 独立游戏曝光",
+     "tags": [
+      "动作",
+      "解谜",
+      "潜行"
+     ],
+     "title": "LUFONA: Lior's Nocturne：倒计时重置古堡里潜行救八子，SHIFT UP 发行",
+     "en_title": "LUFONA: Lior's Nocturne",
+     "game_ref": "LUFONA: Lior's Nocturne",
+     "full_text": "You have to save eight children from a secret ritual in a castle that resets every time the clock runs out\n\n- Using your powers makes you glow so enemies can see you\n- Turn invisible to spy on them\n- Use what you learn to change the ending\n\nThis is LUFONA: Lior's Nocturne. https://t.co/3sJwhLHwo6",
+     "author": "IndieGameJoe",
+     "date": "2026-12-12",
+     "likes": 110,
+     "views": 3773,
+     "link": "https://x.com/IndieGameJoe/status/2131744071882559513",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131743724518461440/img/tOsdDCJxtVlJ-JkQ.jpg",
+      "video_url": "https://x.com/IndieGameJoe/status/2131744071882559513"
+     },
+     "summary": "《LUFONA: Lior's Nocturne》是一款动作解谜冒险：玩家化身莉奥尔潜入永夜古堡，在倒计时重置前救出八名'光之子'；使用能力会发光暴露身份，隐身可窃听守卫，学到的情报能改写结局。",
+     "recommendation": "LUFONA：倒计时重置古堡里潜行救八子，用能力会发光暴露——SHIFT UP 发行",
+     "featured": true,
+     "enrichment": {
+      "game_name": "LUFONA: Lior's Nocturne",
+      "genre": "动作 / 解谜冒险",
+      "developer": "Unbound Inc.（SHIFT UP 发行）",
+      "platforms": [
+       "Steam"
+      ],
+      "price": "未公布",
+      "release_date": "2027 年（未定）",
+      "steam_rating": "未发售",
+      "steam_url": "https://store.steampowered.com/app/4924600/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924600/3dc2490491a4e273268e94aea086b8d031223c4c/header_schinese.jpg?t=1796950805",
+      "youtube_video": null,
+      "description": "【核心玩法】动作解谜冒险。玩家扮演莉奥尔潜入被永夜笼罩的古堡，目标是在'最终仪式'完成前救出八名光之子。核心张力来自'使用能力会绽放光芒'——发光让解谜与战斗可行，却也会让你成为敌人眼中的猎物；反之可隐身潜入、窃听守卫，用获得的情报改写结局。\n\n【重置机制】古堡会随倒计时反复重置，但玩家的'发现'（情报、路线、道具理解）不会清零，形成'失败但不白费'的循环，鼓励反复试探。\n\n【美术与氛围】暗黑哥特古堡 + 光效驱动，整体视觉围绕'光与暗'的对立展开。\n\n【对标定位】潜行解谜 + 时间循环的叙事向作品，接近《耻辱》的潜行骨架叠加 roguelite 式重置。\n\n【优势】机制与主题高度自洽，重置不惩罚学习；有 SHIFT UP 的发行与美术背书。\n\n【不足】公开信息有限，玩法深度与内容量待验证；发售仅标注'2027 年'。\n\n【综合】概念完成度高的一款叙事潜行新游，值得关注后续实机。",
+      "why_notable": "由《胜利女神：NIKKE》《剑星》母公司 SHIFT UP 发行，把'发光=暴露'的机制做成核心张力",
+      "pcu": "暂未发售",
+      "current_players": null,
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": ""
+     }
+    },
+    {
+     "idx": "新游推文 02",
+     "source": "Niche Gamer · 媒体",
+     "tags": [
+      "动作",
+      "合作",
+      "物理建造"
+     ],
+     "title": "《围攻小队》Besiege Together 公布：4 人联机造攻城机、手忙脚乱保命",
+     "en_title": "Newly revealed Besiege Together lets 4 players build and crew siege engines",
+     "game_ref": "Besiege Together",
+     "full_text": "Newly revealed Besiege Together lets 4 players build and crew siege engines: https://t.co/UeGJI8j2CJ https://t.co/YAh5va5xL5",
+     "author": "nichegamer",
+     "date": "2026-12-11",
+     "likes": 50,
+     "views": 4745,
+     "link": "https://x.com/nichegamer/status/2131518282825912404",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2131518230141255680/pu/img/Tp2ufiYlNbLy2dqK.jpg",
+      "video_url": "https://x.com/nichegamer/status/2131518282825912404"
+     },
+     "summary": "《Besiege》系列新作《围攻小队 / Besiege Together》：支持 4 人合作，共同搭建脑洞攻城机器并开上战场，靠战利品解锁更多建造部件与装备，主打物理破坏。",
+     "recommendation": "《围攻》新作 Besiege Together：4 人联机造攻城机，物理破坏一路炸到底",
+     "enrichment": {
+      "game_name": "Besiege Together",
+      "genre": "动作 / 独立 / 模拟（物理建造）",
+      "developer": "Spiderling Studios",
+      "platforms": [
+       "Steam"
+      ],
+      "price": "未公布",
+      "release_date": null,
+      "steam_rating": "未发售",
+      "steam_url": "https://store.steampowered.com/app/3352490/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/947400ab4635ef62515daf6192c7be086ba4e2a8/header_schinese.jpg?t=1796949280",
+      "youtube_video": null,
+      "description": "【核心玩法】合作攻城。4 名玩家在同一台攻城机器上分工——有人搭建、有人驾驶、有人临场救火，把《Besiege》标志性的'组装中世纪机械 + 物理破坏'搬到多人协作场景。\n\n【成长/解锁】赢得战斗获得战利品，用来解锁更多建造部件与装备，形成'建造→上阵→解锁'的正循环。\n\n【美术与氛围】延续系列的木质机械 + 卡通质感，混乱物理与'友尽式'合作是主要笑点。\n\n【对标定位】《Besiege》多人衍生作，思路接近《Human: Fall Flat》《Pico Park》的'合作即混乱'。\n\n【优势】原作玩家基数与 UGC 建造文化可复用；合作模式天然适合直播与短视频传播。\n\n【不足】发售日仅'即将宣布'；多人物理同步与平衡性是难点。\n\n【综合】把成熟单机沙盒社交化的稳妥尝试，适合关注合作类与 UGC 方向的产品。",
+      "why_notable": "把单机物理沙盒的'造机器'变成 4 人分工合作，是社交化改造经典独游的典型样本",
+      "pcu": "暂未发售",
+      "current_players": null,
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": ""
+     }
+    },
+    {
+     "idx": "新游推文 03",
+     "source": "Niche Gamer · 媒体",
+     "tags": [
+      "roguelite",
+      "动作",
+      "EA转正"
+     ],
+     "title": "《死亡细胞》团队新作《风中行者》将于 2027 年 3 月正式发售",
+     "en_title": "Dead Cells' devs new game, Windblown, hits full release in March 2027",
+     "game_ref": "Windblown",
+     "full_text": "Dead Cells' devs new game, Windblown, hits full release in March 2027: https://t.co/eeDc9LcE9l https://t.co/giQeKKqb5g",
+     "author": "nichegamer",
+     "date": "2026-12-12",
+     "likes": 8,
+     "views": 734,
+     "link": "https://x.com/nichegamer/status/2131781822384144716",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2131781776397737985/pu/img/jHn0ag82AvQ-gqQo.jpg",
+      "video_url": "https://x.com/nichegamer/status/2131781822384144716"
+     },
+     "summary": "Niche Gamer 报道，《死亡细胞》开发商 Motion Twin 的轻度 roguelite 动作游戏《风中行者 / Windblown》将于 2027 年 3 月结束抢先体验、正式发售。",
+     "recommendation": "《死亡细胞》团队《风中行者》定档 2027 年 3 月转正，快节奏 roguelite 动作",
+     "enrichment": {
+      "game_name": "Windblown",
+      "genre": "动作 / 独立 / 抢先体验（roguelite）",
+      "developer": "Motion Twin",
+      "platforms": [
+       "Steam"
+      ],
+      "price": "¥61.60（EA 期）",
+      "release_date": "2027年3月（正式发售）",
+      "steam_rating": "9,284 条评价",
+      "steam_url": "https://store.steampowered.com/app/1911610/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1911610/54e4df7d0e340df965acc7aee2c0f5ab578ee6aa/header_schinese.jpg?t=1796996262",
+      "youtube_video": null,
+      "description": "【核心玩法】超快节奏 roguelite 动作。玩家在破碎浮岛间冲刺、俯冲、连斩，通过切换武器触发特殊攻击来击败头目；单人可玩，也支持最多三人在线组队，围绕'切换武器'构筑强到离谱的组合。\n\n【成长结构】典型 roguelite 循环：不断失败、解锁、变强，官方以'兑现你怎么都想不起来的一个诺言'作为叙事钩子。\n\n【美术与氛围】Motion Twin 一贯的高饱和手绘 + 动感演出，动作手感是其最强项。\n\n【对标定位】《死亡细胞》的精神续作方向，但转向'高速连招 + 切换武器'的立体机动战斗。\n\n【优势】团队动作调校功力深厚；EA 期已积累近万条评价；在线组队扩大受众。\n\n【不足】roguelite 赛道拥挤、同质化风险；'死亡细胞'光环既是背书也是压力。\n\n【综合】2027 年 3 月转正，是检验 Motion Twin 能否再出一款口碑爆款的关键节点。",
+      "why_notable": "《死亡细胞》班底的下一款 roguelite，EA 转正是观察'高口碑小团队'能否复制爆款的窗口",
+      "pcu": "EA 期在榜（约 0.7–1 万量级）",
+      "current_players": null,
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": ""
+     }
+    },
+    {
+     "idx": "新游推文 04",
+     "source": "The Game Awards · 官方",
+     "tags": [
+      "魂系",
+      "动作RPG",
+      "TGA官宣"
+     ],
+     "title": "《堕落之主2》定档 2027 年 4 月 29 日：双界域魂系动作 RPG",
+     "en_title": "Lords of the Fallen II launches April 29, 2027",
+     "game_ref": "Lords of the Fallen II",
+     "full_text": "Lords of the Fallen II, the brutal, players-first dark fantasy action-RPG, launches April 29, 2027.\n\nPre-order now to receive the exclusive Crusader Scythe & Devil Horns emote: https://t.co/OQiKLvv4kB\n\n #TheGameAwards https://t.co/Nv8vqj1Z0n",
+     "author": "thegameawards",
+     "date": "2026-12-12",
+     "likes": 556,
+     "views": 40928,
+     "link": "https://x.com/thegameawards/status/2131579793233576091",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZNWeo5aMAAi5Rg.jpg"
+     },
+     "summary": "The Game Awards 官宣，《堕落之主2 / Lords of the Fallen II》将于 2027 年 4 月 29 日发售，主打'一个世界、两重界域'的硬核魂系战斗，预购赠送专属武器与表情。Steam 国区定价 ¥268。",
+     "recommendation": "《堕落之主2》定档 2027 年 4 月 29 日，双界域魂系战斗，国区 ¥268",
+     "enrichment": {
+      "game_name": "Lords of the Fallen II",
+      "genre": "动作 / 冒险 / 角色扮演（魂系）",
+      "developer": "CI Games",
+      "platforms": [
+       "Steam",
+       "PS5",
+       "Xbox Series"
+      ],
+      "price": "¥268（国区）",
+      "release_date": "2027年4月29日",
+      "steam_rating": "未发售",
+      "steam_url": "https://store.steampowered.com/app/4767480/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/f8015d2b3145d7e824993b40782222e78e064a44/header_schinese.jpg?t=1796983317",
+      "youtube_video": null,
+      "description": "【核心玩法】黑暗幻想魂系动作 RPG。玩家在破碎国度中奋战，核心机制是'一个世界、两重界域'——在生者与亡者两个界域间切换来解谜、迂回与战斗，高难度、至死方休的战斗是系列招牌。\n\n【战斗】强调耐力管理、翻滚闪避与重击读招的硬核手感，敌人与 Boss 设计偏压迫式。\n\n【美术与氛围】阴郁哥特 + 崩裂世界观的史诗感，双界域切换带来强烈视觉反差。\n\n【对标定位】魂 like 正统赛道，与《黑暗之魂》《匹诺曹的谎言》同级竞争。\n\n【优势】双世界切换在魂系里辨识度高；前作已建立受众；CI Games 加大投入。\n\n【不足】前作口碑起伏，硬核门槛限制受众；2027 年 4 月与多款大作同期撞档。\n\n【综合】值得魂系玩家关注的续作，成败取决于战斗打磨与双界域机制是否真有深度。",
+      "why_notable": "TGA 档期官宣的硬核魂系续作，'双世界切换'是其核心差异化",
+      "pcu": "暂未发售",
+      "current_players": null,
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": ""
+     }
+    },
+    {
+     "idx": "新游参考 01",
+     "unselected": true,
+     "source": "PC Gamer · 媒体",
+     "tags": [
+      "模拟",
+      "生活",
+      "生态"
+     ],
+     "title": "Mandrake：一款'过度捕捞时河流会抗议'的乡村生活模拟",
+     "en_title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing",
+     "full_text": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing https://t.co/WVxevJGWFN",
+     "author": "pcgamer",
+     "date": "2026-12-12",
+     "likes": 13,
+     "views": 6609,
+     "link": "https://x.com/pcgamer/status/2131767533363658951",
+     "media": null,
+     "summary": "PC Gamer 介绍乡村生活模拟《Mandrake》，特色是生态会'发声'——当玩家过度捕捞时，河流会明显地表达不满。",
+     "recommendation": "乡村生活模拟《Mandrake》：过度捕捞时，河流会当场'抗议'"
+    },
+    {
+     "idx": "新游参考 02",
+     "unselected": true,
+     "source": "TheGamer · 媒体",
+     "tags": [
+      "动作",
+      "蝙蝠侠",
+      "爆料"
+     ],
+     "title": "爆料称新《蝙蝠侠：阿卡姆》游戏目标 2028 年发售",
+     "en_title": "New Arkham Game Is Targeting 2028 Release Date, Says Leaker",
+     "full_text": "New Arkham Game Is Targeting 2028 Release Date, Says Leaker https://t.co/JImiKXCe0d https://t.co/iCRq6BZi68",
+     "author": "thegamerwebsite",
+     "date": "2026-12-12",
+     "likes": 22,
+     "views": 1147,
+     "link": "https://x.com/thegamerwebsite/status/2131660344674202054",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZUtyY1XYAAOH8b.jpg"
+     },
+     "summary": "TheGamer 援引爆料者消息，一款新的《阿卡姆》系列游戏目标 2028 年发售。",
+     "recommendation": "爆料：新的《阿卡姆》蝙蝠侠游戏瞄准 2028 年发售"
+    },
+    {
+     "idx": "新游参考 03",
+     "unselected": true,
+     "source": "Niche Gamer · 媒体",
+     "tags": [
+      "RPG",
+      "重制",
+      "仙剑"
+     ],
+     "title": "《仙剑奇侠传：双剑》重制版重新公开并公布发售日期",
+     "en_title": "Sword & Fairy: The Twin Blades remake got re-revealed with a release date",
+     "full_text": "Sword & Fairy: The Twin Blades remake got re-revealed with a release date: https://t.co/3FbJ7WUSrK https://t.co/eW6HnkDfzQ",
+     "author": "nichegamer",
+     "date": "2026-12-12",
+     "likes": 31,
+     "views": 2319,
+     "link": "https://x.com/nichegamer/status/2131615080584286384",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZUEnrAXUAAgfrS.jpg"
+     },
+     "summary": "Niche Gamer 报道，《仙剑奇侠传：双剑》重制版重新公开，并带来了发售日期。",
+     "recommendation": "《仙剑奇侠传：双剑》重制版再公开，发售日期敲定"
+    },
+    {
+     "idx": "新游参考 04",
+     "unselected": true,
+     "source": "Niche Gamer · 媒体",
+     "tags": [
+      "动作",
+      "合作",
+      "奇幻"
+     ],
+     "title": "合作奇幻动作冒险新游《Dawnfire》公布",
+     "en_title": "Co-op fantasy action-adventure game Dawnfire was announced",
+     "full_text": "Co-op fantasy action-adventure game Dawnfire was announced! https://t.co/Dmj3wX9xL3 https://t.co/e5DhN0VddK",
+     "author": "nichegamer",
+     "date": "2026-12-12",
+     "likes": 5,
+     "views": 861,
+     "link": "https://x.com/nichegamer/status/2131767852092813498",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2131767793045458945/pu/img/NidXom0lnj75f4XP.jpg",
+      "video_url": "https://x.com/nichegamer/status/2131767852092813498"
+     },
+     "summary": "Niche Gamer 报道，合作奇幻动作冒险游戏《Dawnfire》正式公布。",
+     "recommendation": "合作奇幻动作冒险新游《Dawnfire》公布"
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "开发工具",
+   "title_en": "DEV TOOLS",
+   "color": "#60a5fa",
+   "items": [
+    {
+     "idx": "开发工具 01",
+     "source": "@kevin_t_ngo · 开发者",
+     "tags": [
+      "fal",
+      "GPT-6.3 Astra",
+      "开源"
+     ],
+     "title": "fal + GPT-6.3 Astra 做出开源键盘逃跑游戏，浏览器即玩",
+     "en_title": "I used fal and Astra 6.3 to make a keyboard escape game. Open-source and playable in your browser",
+     "full_text": "I used fal and Astra 6.3 to make a keyboard escape game. The more your run, the faster you go.\n\nOpen-source and playable in your browser: https://t.co/VjqcDWOj1o https://t.co/3m5T218s7L",
+     "author": "kevin_t_ngo",
+     "date": "2026-12-12",
+     "likes": 393,
+     "views": 22156,
+     "link": "https://x.com/kevin_t_ngo/status/2131588668800565550",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131587495804706816/img/g3b5ZpwfANYBLIso.jpg",
+      "video_url": "https://x.com/kevin_t_ngo/status/2131588668800565550"
+     },
+     "summary": "开发者 Kevin Ngo 用 fal 平台配合 GPT-6.3 Astra 做了一款'按键盘逃跑'的小游戏——你跑得越多速度越快，代码开源、浏览器可直接试玩。",
+     "analysis": "把'AI 生成 + 托管平台'组合成开箱即用的原型流水线：fal 负责算力与部署、模型负责写逻辑，浏览器即玩、源码开放。对小团队而言，验证一个玩法概念的边际成本正快速降到'一个下午'。",
+     "recommendation": "fal + GPT-6.3 Astra 做出开源键盘逃跑游戏，浏览器即玩、代码开放",
+     "featured": true
+    }
+   ]
+  }
+ ],
+ "daily_summary": "**GPT-6.3 Astra 霸屏，AI 做游戏进入'工具链编排'阶段**\n开发者用 Astra 配合 Unreal、fal、Blender 在 12 小时内产出接近 demo 的画面；它还能读懂《街霸6》对战录像并自动生成解说。模型正从'生成素材'走向'调度引擎与工具链'，流程编排成为新的核心技能。\n\n**Anthropic 把用户国别写进产品边界**\nAnthropic CEO 达里奥首次公开解释为何禁止中国用户使用其模型，视频播放超 214 万。对国内团队的直接提醒是：核心研发链路要有'断供'预案与本地替代方案。\n\n**Xbox 士气与 BioWare 关停：大厂结构性调整仍在继续**\n泄露的内部调研显示 Xbox 员工归属感跌至 47 分、对管理层信心 53 分；EA 关停 BioWare、取消《质量效应5》后，前员工工作室 Archetype 借《Exodus》试图填补真空。\n\n**新游侧：SHIFT UP 发行潜行解谜《LUFONA》、《风中行者》定档 2027 年 3 月**\n《死亡细胞》团队《风中行者》将于 2027 年 3 月转正，《堕落之主2》定档 2027 年 4 月 29 日。详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
