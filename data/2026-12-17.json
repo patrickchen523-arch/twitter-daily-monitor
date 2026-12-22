@@ -1,572 +1,616 @@
 {
-  "date": "2026-12-17",
-  "meta": {
-    "raw_count": 283,
-    "filtered_count": 213,
-    "selected_count": 12,
-    "crawl_time": "2026-12-17 09:50"
+ "date": "2026-12-17",
+ "meta": {
+  "raw_count": 283,
+  "filtered_count": 213,
+  "selected_count": 18,
+  "crawl_time": "2026-12-17 09:35"
+ },
+ "lede": "Talos Engine 发布用 Rust 从零打造的 vibe coding 游戏引擎，称 AI agent 用其完成任务快 2–3 倍、token 省一半以上（889,142 播放、15,212 赞）；卡卡分享的 Astra 浏览器射击游戏《GATEFRONT（枪火军团）》获 1,097,430 播放、3,893 赞。EA 并入沙特 Savvy Games Group 更名 Savvy Entertainment，Scopely 等一并整合；《DokeV》放出 2028 年 PlayStation 怪物收集实机，209,471 播放。新游由《Bless You Again》定档 2027 年 1 月 26 日、《Defilade》单人开发登顶 Steam 全球畅销榜领衔，Astra 6.3 一日做出《料理鼠王》与《王国之心》浏览器游戏。",
+ "editors_pick": [
+  {
+   "section_id": "ai",
+   "item_index": 0,
+   "hook": "Talos Engine 发布：Rust 打造的 vibe coding 游戏引擎——1.5 万赞"
   },
-  "lede": "Talos Engine 推 Rust 版“vibe coding 原生”游戏引擎；FactorioBench 以 41 个 Factorio 世界评测模型；EA 并入沙特 Savvy 成立 Savvy Entertainment；《装甲核心6》Steam 玩家翻四倍；独游 RTS《Defilade》登顶全球畅销榜。",
-  "editors_pick": [
+  {
+   "section_id": "indie",
+   "item_index": 0,
+   "hook": "《Bless You Again》定档 2027 年 1 月 26 日：魔法少女近战攒 MP 放魔法"
+  },
+  {
+   "section_id": "industry",
+   "item_index": 0,
+   "hook": "EA 与沙特 Savvy 合并为 Savvy Entertainment，Scopely 一并整合"
+  }
+ ],
+ "digest": [
+  {
+   "id": "ai",
+   "text": "Talos Engine 发布：Rust 打造的 vibe coding 游戏引擎——1.5 万赞\n《GATEFRONT 枪火军团》：Astra 做的浏览器射击游戏——1,097,430 播放\nFactorioBench 开源：41 个 Factorio 世界考长程规划，前沿模型仍大幅领先\n饅頭遣い：AI 消除编码门槛却把壁垒移到画面与手感，游戏开发早已红海——681 赞"
+  },
+  {
+   "id": "industry",
+   "text": "EA 与沙特 Savvy 合并为 Savvy Entertainment，Scopely 一并整合\n《DokeV》：Pearl Abyss 怪物收集新实机，2028 年登 PlayStation\n《装甲核心6》Steam 玩家翻四倍：新作公布加半价促销，日均 4,500+\n《Pragmata》销量破 300 万：Capcom 新 IP 证明原创大作仍能成功\n德国工作室 5 款 iOS 游戏月入 260 万美元，单款近 200 万——221 赞"
+  },
+  {
+   "id": "indie",
+   "text": "《Bless You Again》定档 2027 年 1 月 26 日：魔法少女近战攒 MP 放魔法\n《Defilade》：单人开发 RTS 发售即登 Steam 全球畅销榜第一——790 赞\nUdula 用 Astra 6.3 做出皮克斯风《料理鼠王》游戏——914 赞\nVaughtton：用 Astra 6.3 一个上午在浏览器复刻《王国之心》——547 赞\n《冒険者はコインで買え！》：RPG 世界观推币机，免费浏览器即点即玩\nProbablyMonsters 公布《Dawnfire》与《Nekome》两款新作"
+  },
+  {
+   "id": "tools",
+   "text": "OpenDesign TV 开源：22 种 Agent + 631 模型——549 赞\n游戏玩法/UI 参考库免费 MCP：300+ 游戏、900+ 片段供 Agent 调用——993 赞\nMAIL 整理 20 个 GitHub 仓库，把 Astra 变成游戏开发工作室——106 赞"
+  }
+ ],
+ "daily_summary": "**AI：Talos Engine 为 vibe coding 造引擎，Astra 浏览器游戏破百万播放**\nSean Pinnock 发布用 Rust 从零打造的 Talos Engine，专为 vibe coding 游戏设计，称 AI agent 完成任务快 2–3 倍、token 约为一半到三分之一，推文 15,212 赞、889,142 播放；卡卡分享的 Astra 浏览器射击游戏《GATEFRONT（枪火军团）》按住左右拖动选门、自动射击，获 1,097,430 播放、3,893 赞；开源基准 FactorioBench 把模型放进 41 个复杂 Factorio 世界，前沿模型仍大幅领先开源权重；日本创作者饅頭遣い指出 AI 消除编码门槛后壁垒转移到画面、动画与手感，游戏开发早已红海化。\n\n**行业：EA 并入沙特 Savvy，DokeV 实机与新作数据齐发**\n沙特 PIF 确认将 EA 与 Savvy Games Group 合并为 Savvy Entertainment，Scopely 一并整合；Pearl Abyss《DokeV》放出 2028 年 PlayStation 怪物收集实机，209,471 播放；《装甲核心6》在新作《Prisoner's Vigil》公布与半价促销带动下 Steam 日均玩家从约 1,000 翻四倍至 4,500+；Capcom《Pragmata》销量突破 300 万份；一家德国工作室 5 款 iOS 游戏月入 260 万美元，其中《Forge Master》单款近 200 万美元。\n\n**新游：日本魔法少女 roguelite 定档，Astra 一日做出两款浏览器游戏**\n日本 Gino 的魔法少女 3D 动作 Roguelite《Bless You Again》定档 2027 年 1 月 26 日，推文 84,461 播放；单人开发、自行发行的现代战争 RTS《Defilade》发售即登顶 Steam 全球畅销榜，当前 15,000+ 人游玩；创作者 Udula 用 Astra 6.3 做出皮克斯风《料理鼠王》游戏（914 赞），Vaughtton 用一个上午在浏览器复刻《王国之心》（547 赞）；日本个人开发者カメリア的 RPG 风推币机《冒険者はコインで買え！》免费上线浏览器；ProbablyMonsters 在 TGA 公布《Dawnfire》与《Nekome: Nazi Hunter》。\n\n**工具：OpenDesign TV 开源，游戏玩法参考库 MCP 与 20 个 Agent 仓库清单**\nOpenDesign 开源 AI 影视工作台 OpenDesign TV，称 48 小时写完 25 万行代码、含 22 种 Agent 与 631+ 模型；Preston 发布 300+ 游戏、900+ 片段的玩法与 UI 参考库 MCP，免费供 Agent 调用；MAIL 整理 20 个 GitHub 仓库，覆盖技能、引擎 MCP、3D 资产生成与音效，把 GPT-6.3 Astra 拼成完整游戏开发工作室。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。",
+ "sections": [
+  {
+   "id": "ai",
+   "title": "AI科技热点",
+   "title_en": "AI & TECH",
+   "color": "#a78bfa",
+   "items": [
     {
-      "section_id": "ai",
-      "item_index": 0,
-      "hook": "Talos Engine 发布：用 Rust 为 vibe coding 从零造游戏引擎——1.5 万赞"
+     "idx": "AI科技热点 01",
+     "source": "@SeanPinnock · 引擎作者",
+     "tags": [
+      "Talos Engine",
+      "游戏引擎",
+      "Rust",
+      "Vibe Coding"
+     ],
+     "title": "Talos Engine 发布：用 Rust 从零打造的“为 vibe coding 而生”游戏引擎，1.5 万赞",
+     "en_title": "Today I'm excited to announce the launch of the Talos Engine. A game engine built in Rust specifically for vibe coding games.",
+     "full_text": "Today I'm excited to announce the launch of the Talos Engine.\n\nA game engine built in Rust specifically for vibe coding games.\n\nI started building this engine because, as amazing as AI is, I kept wondering why it took so long to vibe code games in Unreal when I could vibe code a website or a 3D scene in Three.js and see the results almost instantly.\n\nI realized that most game engines were designed around how humans build games. What would happen if we designed one from the ground up around how AI agents build games?\n\nIn our head-to-head tests, AI agents using Talos completed the same tasks 2–3× as fast, using roughly half to a third as many tokens.\n \nWhat surprised me is that they were learning Talos as they went. The most popular game engines have years of public code, documentation and tutorials that AI models have already ingested. Talos is brand new, and the agents were already getting more done with it.\n\nHow do we accomplish this?\n\nWell, for starters, the simulation in Talos is deterministic. Give the same build the same starting state and the same inputs, and you get the same result.\n\nThis is critical for agents. If a bug happens 20 minutes into a game, your agent can replay the exact inputs that caused it, make a change and run the same test again to see if it actually fixed the problem.\n\nNext, the engine is extremely lightweight. Compiling the game and launching the editor take your agents sub 1 second with a warm cache. You can also edit scripts, scenes and shaders while the game is running.\n\nI can't tell you the countless hours I've spent waiting for the editor to load in Unreal just to manually test bad results because the agents couldn't reliably pass tests themselves.\n\nTalos can also run multiple instances of your game in parallel on the CPU without rendering anything. This is a game changer when you have a swarm of agents building and testing different features at the same time. In fact when building in Talos I rarely ever open the editor. I just wait until the agents tell me it's ready for me and then play. It's designed to work that way.\n\nBut perhaps the most important thing we've done for AI is build a layer we call Argus that gives agents deep visibility into what's happening inside the engine.\n\nYour agents can inspect animations, physics, gameplay systems and UI, profile individual frames and take screenshots at specific points in a replay. If you hit the space bar and your character doesn't jump, your agent can even tell you if a menu ate the input or if it crossed the gap.\n\nWe also built Talos with large-scale simulation and massively multiplayer games in mind.\n\nThe engine is multithreaded and has native support for rollback networking. Each full client simulates the world locally, so the server can relay player inputs instead of constantly sending everyone the position of every object in the game.\n\nIn one development test on a private network, we ran 5,000 connections in a single session, almost all of them scripted. At 9,000 inputs per second, the relay used about a third of ONE CPU core and 94 MB of RAM. What this means in plain English is that creators will be able to build massively multiplayer games without extremely complex or expensive dedicated server hosting by offloading a lot of the compute onto the clients.\n\nOur end goal is to make it VERY easy for creators to have their agents build and deploy multiplayer games with matchmaking and hosting built right in.\n\nOn the rendering side, we built our pipeline on top of wgpu and Vulkan. Our high-end renderer supports real-time global illumination, ray-traced shadows and reflections, virtualized geometry, volumetric clouds and GPU driven VFX. We've also been testing VR with OpenXR and fixed foveated rendering.\n\nYou can export games to Windows and Linux today. Web builds using WebGPU are in preview, and we're working toward Mac, mobile and consoles.\n\nThat being said, if you're building a game with a team of humans doing most of the work directly in the editor, I still think Unreal and Unity wins hands down. They've spent years refining that experience.\n\nBut if you're like me and you're building games with a swarm of AI agents, give Talos Engine a try.\n\nYou'll go faster and further.",
+     "author": "Sean Pinnock",
+     "date": "2026-12-15",
+     "likes": 15212,
+     "views": 889142,
+     "link": "https://x.com/SeanPinnock/status/2132888284900606079",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2132888151408447489/img/pqs9nhyQqNkyOE1c.jpg",
+      "video_url": "https://x.com/SeanPinnock/status/2132888284900606079"
+     },
+     "summary": "Sean Pinnock 发布 Talos Engine：用 Rust 从零构建、专为 vibe coding 游戏设计的引擎。他表示多数引擎围绕人类工作流设计，Talos 则围绕 AI agent：确定性仿真可复现 bug、编译启动亚秒级、CPU 上可并行跑多个不渲染实例，Argus 层供 agent 检查动画、物理与 UI。团队测试称 AI agent 用 Talos 完成同样任务快 2–3 倍、token 约为一半到三分之一。推文获 15,212 赞、889,142 播放。",
+     "recommendation": "Talos Engine 发布：Rust 打造的 vibe coding 游戏引擎——1.5 万赞",
+     "analysis": "Talos 的卖点不是“又一个开源引擎”，而是把 AI 迭代速度当作第一设计约束——即时反馈、减少编译与导入等待，直接针对 vibe coding 最大的痛点。对从业者的信号：当 Unreal/Unity 还在补 AI 工具链时，新引擎开始以 agent 为主用户重新设计工作流；短期它难以承接完整商业项目，但若生态起来，会倒逼主流引擎把“AI 可快速迭代”做成底层能力。",
+     "featured": true
     },
     {
-      "section_id": "indie",
-      "item_index": 0,
-      "hook": "《Defilade》：单人开发的现代战争 RTS 登顶 Steam 全球畅销榜，峰值 1.38 万"
+     "idx": "AI科技热点 02",
+     "source": "卡卡 · 中文 AI 博主（游戏作者：相宁 @xiangning0）",
+     "tags": [
+      "Astra",
+      "GATEFRONT",
+      "枪火军团",
+      "浏览器游戏",
+      "AI 做游戏"
+     ],
+     "title": "《GATEFRONT（枪火军团）》：卡卡称用 Astra 做出浏览器射击游戏，按住左右拖动选门+自动射击，109.7 万播放",
+     "en_title": "谁用 Astra 把这游戏做出来了🥵",
+     "full_text": "谁用 Astra 把这游戏做出来了🥵\n\nhttps://t.co/mC2ENtI1Ws\n\n爽玩一个通宵",
+     "author": "卡卡",
+     "date": "2026-12-14",
+     "likes": 3893,
+     "views": 1097430,
+     "link": "https://x.com/xKaka1456/status/2132533120318759236",
+     "media": null,
+     "summary": "卡卡发文推荐浏览器游戏《GATEFRONT（枪火军团）》，称“谁用 Astra 把这游戏做出来了”，自己爽玩一个通宵。游戏页面（xiangnningm.pages.dev）显示作者为相宁（@xiangning0），玩法是按住左右拖动选择门、自动射击，包含无尽战线、基地强化、连击与排行榜，输入昵称即可开玩。推文获 3,893 赞、1,097,430 播放、191 条评论、347 次分享。",
+     "recommendation": "《GATEFRONT 枪火军团》：Astra 做的浏览器射击游戏——1,097,430 播放",
+     "analysis": "百万播放背后是完成度而不是奇观：选门+自动射击+局外基地强化+排行榜，构成可反复刷的完整闭环，Astra 把常见网页小游戏模板做成了能直接玩的作品。对团队而言，网页/轻量游戏的生成门槛已经低到个人托管 Pages 上线，竞争会回到选题、数值节奏与传播素材；值得作为“AI 产出可玩成品”的参照样本。",
+     "featured": true
     },
     {
-      "section_id": "industry",
-      "item_index": 0,
-      "hook": "EA 并入沙特 Savvy Games Group，更名 Savvy Entertainment，Scopely 等一并整合"
+     "idx": "AI科技热点 03",
+     "source": "@sensho · AI 评测",
+     "tags": [
+      "FactorioBench",
+      "AI Benchmark",
+      "Agent 评测",
+      "长程规划"
+     ],
+     "title": "FactorioBench 开源：把模型丢进 41 个复杂 Factorio 世界，前沿模型仍大幅领先开源权重",
+     "en_title": "Introducing FactorioBench! An open source benchmark that places models into 41 complex Factorio worlds to problem solve in.",
+     "full_text": "Introducing FactorioBench!\n\nAn open source benchmark that places models into 41 complex Factorio worlds to problem solve in.\n\nOpen-weight models seem to be catching up on many public evals. \n\nBut here, frontier models hold a huge lead. Why? https://t.co/M88VFXauYN",
+     "author": "sensho",
+     "date": "2026-12-15",
+     "likes": 4788,
+     "views": 337335,
+     "link": "https://x.com/sensho/status/2132940325325025542",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2132940311894904832/img/9099VA8hkYFcSBSv.jpg",
+      "video_url": "https://x.com/sensho/status/2132940325325025542"
+     },
+     "summary": "sensho 发布开源基准 FactorioBench：把模型放进 41 个复杂的 Factorio 世界中去解决问题。他指出，开源权重模型在不少公开评测上正在追上来，但在 FactorioBench 上前沿模型仍保持大幅领先，并抛出“为什么”引发讨论。推文获 4,788 赞、337,335 播放、175 条评论。",
+     "recommendation": "FactorioBench 开源：41 个 Factorio 世界考长程规划，前沿模型仍大幅领先",
+     "analysis": "Factorio 考的是长程规划、资源管理与多步执行，比一次性代码题更接近真实生产中的 agent 工作。若开源权重模型在公开榜单追平、却在这类环境大幅落后，说明“会答题”和“能长时间不出错地干活”仍是两回事；对游戏与工具团队，这类环境也为评估 agent 能否接管复杂流水线提供了参考。"
+    },
+    {
+     "idx": "AI科技热点 04",
+     "source": "@manju_summoner（饅頭遣い）· 日本创作者",
+     "tags": [
+      "AI 做游戏",
+      "游戏开发",
+      "红海",
+      "创作门槛"
+     ],
+     "title": "日本创作者谈 AI 做游戏：编码门槛归零后壁垒转移到画面、动画与手感，游戏开发已提前红海化",
+     "en_title": "最近AIを使ってゲーム制作をしている人をよく見かけるんだけど、あまり報われる気がしないんだよなぁ。",
+     "full_text": "最近AIを使ってゲーム制作をしている人をよく見かけるんだけど、あまり報われる気がしないんだよなぁ。\n\n確かにAIでコーディングの障壁はゼロになったのだが、それは障壁がビジュアルやアニメーションや手触りに移動しただけで、結局スキルを持っていない人がちゃんとしたものを完成させられるようにはなっていない気がする。すでにそのへんのスキルを持っているなら話は変わってくるのだが。\n\nあと、何よりキラキラしすぎている。ゲーム開発という手段が魅力的すぎる。人を引きつけすぎて、AIがすべてを解決するようになる以前にすでにレッドオーシャン化してしまっている。",
+     "author": "饅頭遣い",
+     "date": "2026-12-16",
+     "likes": 681,
+     "views": 90524,
+     "link": "https://x.com/manju_summoner/status/2133048735932588408",
+     "media": null,
+     "summary": "饅頭遣い（@manju_summoner）发文称，最近常见有人用 AI 做游戏但看不出多少回报：AI 确实把编码门槛降到零，但那只是把门槛转移到画面、动画和手感上，没有相关技能的人依然难以完成像样的作品；本就具备这些技能的人另当别论。他还认为游戏开发看起来太闪耀、吸引力太强，在 AI 解决一切之前就已成了红海。推文获 681 赞、90,524 播放、38 条评论、84 次分享。",
+     "recommendation": "饅頭遣い：AI 消除编码门槛却把壁垒移到画面与手感，游戏开发早已红海——681 赞",
+     "analysis": "这是对“AI 让人人能做游戏”的反向提醒：LLM 压低了代码成本，却没有压低审美、表现与打磨的成本，低完成度作品越多，被淹没的概率反而越高。对从业者，护城河从“写得出来”转向“看得出哪里不对并改到对”；对想入局的人，AI 更适合放大已有能力，而不是替代缺失的美术与手感训练。"
     }
-  ],
-  "digest": [
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "游戏行业动态",
+   "title_en": "INDUSTRY",
+   "color": "#D7263D",
+   "items": [
     {
-      "id": "ai",
-      "text": "Talos Engine 发布：用 Rust 为 vibe coding 从零造游戏引擎——1.5 万赞\nFactorioBench 开源：41 个 Factorio 世界考长程规划，前沿模型仍大幅领先\n中文独立开发者回应“AI 泔水”：用 Codex 做大体量项目，定价压到同体量两成"
+     "idx": "游戏行业 01",
+     "source": "GameSpot · 游戏媒体（多家报道：GameSpot、PC Gamer、Eurogamer、Rock Paper Shotgun、Destructoid）",
+     "tags": [
+      "EA",
+      "Savvy Games",
+      "沙特 PIF",
+      "并购"
+     ],
+     "title": "EA 与沙特 Savvy 合并为 Savvy Entertainment，Scopely 一并整合",
+     "en_title": "EA Changes Forever As It Becomes Savvy Entertainment Under Saudi Ownership",
+     "full_text": "EA Changes Forever As It Becomes Savvy Entertainment Under Saudi Ownership dlvr.​it/TWl5gP https://t.co/YiGMLqt5w9",
+     "author": "GameSpot",
+     "date": "2026-12-16",
+     "likes": 33,
+     "views": 14333,
+     "link": "https://x.com/GameSpot/status/2133222856511373584",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZq64leaIAAVT-y.jpg"
+     },
+     "summary": "GameSpot、Eurogamer、PC Gamer、Rock Paper Shotgun、Destructoid 等多家媒体报道：沙特公共投资基金（PIF）确认将 EA 与 Savvy Games Group 合并，组建 Savvy Entertainment，合并后的集团还将纳入《Pokémon GO》《Monopoly GO!》开发商 Scopely。GameSpot 推文获 33 赞、14,333 播放、19 条评论。",
+     "recommendation": "EA 与沙特 Savvy 合并为 Savvy Entertainment，Scopely 一并整合",
+     "analysis": "这是近年游戏行业最大级别的所有权重组之一：EA 从上市公司进入沙特主权基金主导的庞然大物，与 Scopely 的手游现金流放在同一体系里。对行业的直接影响是欧美大厂的资本与决策重心进一步向中东倾斜；对合作方与从业者，需要关注合并后的工作室整合、IP 运营策略与人员调整，而不是只把它当作一条财经新闻。",
+     "featured": true
     },
     {
-      "id": "industry",
-      "text": "EA 并入沙特 Savvy Games Group，更名 Savvy Entertainment，Scopely 等一并整合\n《装甲核心6》Steam 日均玩家翻两番：从约 1,000 升至 4,500+\nCapcom《Pragmata》销量突破 300 万份：4 月 17 日发售，7 月已达 250 万\n《DokeV》最新实机公开：Pearl Abyss 开放世界怪物收集动作 2028 年登 PlayStation"
+     "idx": "游戏行业 02",
+     "source": "PlayStation · 官方账号（多家报道：PlayStation、The Game Awards、Destructoid）",
+     "tags": [
+      "DokeV",
+      "Pearl Abyss",
+      "开放世界",
+      "2028"
+     ],
+     "title": "《DokeV》最新实机公开：Pearl Abyss 开放世界怪物收集动作，2028 年登 PlayStation",
+     "en_title": "Get a fresh look at DokeV’s creature-collecting gameplay",
+     "full_text": "Get a fresh look at DokeV's creature-collecting gameplay\n\nThe open-world action-adventure game from Pearl Abyss hits PlayStation in 2028. Watch the full trailer: https://t.co/zwPmfbzwTe https://t.co/mZrKnO4z3A",
+     "author": "PlayStation",
+     "date": "2026-12-16",
+     "likes": 894,
+     "views": 209471,
+     "link": "https://x.com/PlayStation/status/2133204248246563182",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZqlLrXWwAAI06z.jpg"
+     },
+     "summary": "PlayStation 与 The Game Awards 发布《DokeV》最新实机画面：这款 Pearl Abyss 打造的开放世界动作冒险/怪物收集游戏将于 2028 年登陆 PlayStation；作品 2019 年首次公布，沉寂约五年后放出最新 gameplay。PlayStation 推文获 894 赞、209,471 播放、107 条评论，The Game Awards 推文获 850 赞、51,175 播放。",
+     "recommendation": "《DokeV》：Pearl Abyss 怪物收集新实机，2028 年登 PlayStation",
+     "analysis": "《DokeV》是“预告片爆红后长期难产”的典型案例，如今终于给出 2028 年档期并放出怪物收集玩法实机。对行业的启示是：Pearl Abyss 同时推进《红色沙漠》与《DokeV》两条开放世界线，2028 年的档期意味着它要面对 GTA 6 之后市场对开放世界产品的更高阈值；怪物收集玩法能否与开放世界探索形成可持续循环，将决定它能否接住当年 PV 积累的人气。",
+     "featured": true
     },
     {
-      "id": "indie",
-      "text": "《Defilade》：单人开发的现代战争 RTS 登顶全球畅销榜，Steam 峰值 1.38 万\n《Bless You Again》：魔法少女 3D 动作 Roguelite，日本 Gino 定档 2027 年 1 月 26 日\n《冒険者はコインで買え！》：RPG 风推币机浏览器游戏，手机 PC 即点即玩"
+     "idx": "游戏行业 03",
+     "source": "Eurogamer · 游戏媒体（援引 SteamDB 数据）",
+     "tags": [
+      "装甲核心6",
+      "FromSoftware",
+      "Steam",
+      "Prisoner's Vigil"
+     ],
+     "title": "《装甲核心6》Steam 日均玩家翻两番：从约 1,000 升至 4,500+，Prisoner’s Vigil 公布带动",
+     "en_title": "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner’s Vigil",
+     "full_text": "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil\n\nhttps://t.co/WRz6EmuOUl https://t.co/36lD4lZ2t9",
+     "author": "Eurogamer",
+     "date": "2026-12-16",
+     "likes": 905,
+     "views": 19065,
+     "link": "https://x.com/eurogamer/status/2133127168163262951",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZpjbNAbcAAzlzP.jpg"
+     },
+     "summary": "Eurogamer 引用 SteamDB 数据报道：过去三个月《装甲核心6 Fires of Rubicon》在 Steam 的日峰值一直在 1,000 人左右；自 TGA 2026 公布新作《Armored Core: Prisoner’s Vigil》后玩家数翻四倍，目前日均超过 4,500 人。报道提到该作 2023 年发售时峰值同时在线 156,171 人，FromSoftware 与万代南梦宫还配合新作公布做了五折促销。推文获 905 赞、19,065 播放。",
+     "recommendation": "《装甲核心6》Steam 玩家翻四倍：新作公布加半价促销，日均 4,500+",
+     "analysis": "老作品被新作公布“带活”并不新鲜，但四倍涨幅说明系列认知度仍在，只是缺少重新上手的理由——一次公开亮相加半价就能把沉睡用户拉回。对发行方的启示是：续作/新作公布前后同步做老作促销与社区运营，是低成本的用户回流窗口；对从业者，也可借此观察《Prisoner’s Vigil》加入类魂合作玩法后的首发潜力。",
+     "featured": true
     },
     {
-      "id": "tools",
-      "text": "OpenDesign TV 开源：48 小时 25 万行代码，22 种 Agent + 631 模型的开源 AI 影视工作台\nPreston 发布游戏玩法与 UI 参考库 MCP：300+ 游戏、900+ 片段免费供 Agent 调用"
+     "idx": "游戏行业 04",
+     "source": "PC Gamer · 游戏媒体（援引 Capcom 公告）",
+     "tags": [
+      "Pragmata",
+      "Capcom",
+      "销量",
+      "新 IP"
+     ],
+     "title": "Capcom《Pragmata》销量突破 300 万份：4 月 17 日发售，7 月已达 250 万",
+     "en_title": "Pragmata surpasses 3 million copies sold, proving that players don't just want remakes and sequels",
+     "full_text": "Pragmata surpasses 3 million copies sold, proving that players don't just want remakes and sequels https://t.co/oZrUqQ1HeM",
+     "author": "PC Gamer",
+     "date": "2026-12-16",
+     "likes": 228,
+     "views": 11736,
+     "link": "https://x.com/pcgamer/status/2133165997519753681",
+     "media": null,
+     "summary": "PC Gamer 报道，Capcom 宣布《Pragmata》销量已突破 300 万份，并称发售以来销售“继续稳步增长”；游戏于 4 月 17 日发售，大部分销量集中在发售后前三个月，7 月时已突破 250 万份。报道回顾该项目 2020 年公布、早期测试一度糟糕到 QA 团队要求“把浪费的时间还回来”，但最终凭射击加黑客玩法获得好评；PC Gamer 认为这证明大厂做全新 IP 仍能成功，Capcom 也暗示它可能成为长期系列。推文获 228 赞、11,736 播放、15 条评论。",
+     "recommendation": "《Pragmata》销量破 300 万：Capcom 新 IP 证明原创大作仍能成功",
+     "analysis": "在续作与重制占主导的环境里，一个从公布起就“看着悬”的新 IP 能卖到 300 万，给的是产品层面的信号：射击加解谜黑客的差异化组合、以及有记忆点的双角色叙事，比题材安全牌更能带来讨论与口碑。对国内团队的借鉴是，新 IP 的验证应看玩法合成是否独特，而不是只看它像不像成功产品；同时也要看到它经历了多年难产，原创试错成本依然高。"
+    },
+    {
+     "idx": "游戏行业 05",
+     "source": "@peekpanda_ · 手游数据分析",
+     "tags": [
+      "Forge Master",
+      "放置 RPG",
+      "手游营收",
+      "广告买量"
+     ],
+     "title": "德国工作室 5 款 iOS 游戏月入 260 万美元，《Forge Master》单款近 200 万美元/月，投放 452 个广告",
+     "en_title": "This German studio makes $2.6M/month from just 5 iOS games. Forge Master alone pulls in close to $2M/month, and they’re running 452 ads across their apps right now.",
+     "full_text": "This German studio makes $2.6M/month from just 5 iOS games\n\nForge Master alone pulls in close to $2M/month, and they're running 452 ads across their apps right now\n\nAn idle RPG where you basically just tap to forge gear... that's it https://t.co/thYjRn396Q",
+     "author": "PeekPanda",
+     "date": "2026-12-15",
+     "likes": 221,
+     "views": 19127,
+     "link": "https://x.com/peekpanda_/status/2132958946499375110",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2132958903973322752/pu/img/sya23MCC2y4PBwzR.jpg",
+      "video_url": "https://x.com/peekpanda_/status/2132958946499375110"
+     },
+     "summary": "PeekPanda 报道，一家德国工作室仅凭 5 款 iOS 游戏月收入达 260 万美元，其中放置 RPG《Forge Master》单款月收入接近 200 万美元，旗下应用当前投放 452 个广告；推文形容该作玩法极简——基本就是点击锻造装备。推文获 221 赞、19,127 播放、7 条评论、26 次分享。",
+     "recommendation": "德国工作室 5 款 iOS 游戏月入 260 万美元，单款近 200 万——221 赞",
+     "analysis": "“极简放置玩法 + 高密度买量”仍是手游最成熟的商业机器之一：玩法体量很小，靠数值成长与广告投放放大 LTV、支撑数百个广告的持续获客。对团队的观察点是这种模式的买量成本与回收周期，以及它对小体量创意产品的挤压——差异化题材、社区与低 CPI 渠道可能是避开正面买量战的路径。"
     }
-  ],
-  "sections": [
+   ]
+  },
+  {
+   "id": "indie",
+   "title": "新游推文",
+   "title_en": "INDIE GAMES",
+   "color": "#E8B04B",
+   "items": [
     {
-      "id": "ai",
-      "title": "AI科技热点",
-      "title_en": "AI & TECH",
-      "color": "#a78bfa",
-      "items": [
-        {
-          "idx": "AI科技热点 01",
-          "source": "@SeanPinnock · 引擎作者",
-          "tags": [
-            "Talos Engine",
-            "游戏引擎",
-            "Rust",
-            "Vibe Coding"
-          ],
-          "title": "Talos Engine 发布：用 Rust 从零打造的“为 vibe coding 而生”游戏引擎，1.5 万赞",
-          "en_title": "Today I'm excited to announce the launch of the Talos Engine. A game engine built in Rust specifically for vibe coding games.",
-          "full_text": "Today I'm excited to announce the launch of the Talos Engine.\n\nA game engine built in Rust specifically for vibe coding games.\n\nI started building this engine because, as amazing as AI is, I kept wondering why it took so long to vibe code games in Unreal when I could vibe code a website or a 3D scene in Three.js and see the results almost instantly.\n\nI realized that most game engines were designed around how humans build games. What would happen if we designed one from the ground up around how AI agents build games?\n\nIn our head-to-head tests, AI agents using Talos completed the same tasks 2–3× as fast, using roughly half to a third as many tokens.\n \nWhat surprised me is that they were learning Talos as they went. The most popular game engines have years of public code, documentation and tutorials that AI models have already ingested. Talos is brand new, and the agents were already getting more done with it.\n\nHow do we accomplish this?\n\nWell, for starters, the simulation in Talos is deterministic. Give the same build the same starting state and the same inputs, and you get the same result.\n\nThis is critical for agents. If a bug happens 20 minutes into a game, your agent can replay the exact inputs that caused it, make a change and run the same test again to see if it actually fixed the problem.\n\nNext, the engine is extremely lightweight. Compiling the game and launching the editor take your agents sub 1 second with a warm cache. You can also edit scripts, scenes and shaders while the game is running.\n\nI can't tell you the countless hours I've spent waiting for the editor to load in Unreal just to manually test bad results because the agents couldn't reliably pass tests themselves.\n\nTalos can also run multiple instances of your game in parallel on the CPU without rendering anything. This is a game changer when you have a swarm of agents building and testing different features at the same time. In fact when building in Talos I rarely ever open the editor. I just wait until the agents tell me it's ready for me and then play. It's designed to work that way.\n\nBut perhaps the most important thing we've done for AI is build a layer we call Argus that gives agents deep visibility into what's happening inside the engine.\n\nYour agents can inspect animations, physics, gameplay systems and UI, profile individual frames and take screenshots at specific points in a replay. If you hit the space bar and your character doesn't jump, your agent can even tell you if a menu ate the input or if it crossed the gap.\n\nWe also built Talos with large-scale simulation and massively multiplayer games in mind.\n\nThe engine is multithreaded and has native support for rollback networking. Each full client simulates the world locally, so the server can relay player inputs instead of constantly sending everyone the position of every object in the game.\n\nIn one development test on a private network, we ran 5,000 connections in a single session, almost all of them scripted. At 9,000 inputs per second, the relay used about a third of ONE CPU core and 94 MB of RAM. What this means in plain English is that creators will be able to build massively multiplayer games without extremely complex or expensive dedicated server hosting by offloading a lot of the compute onto the clients.\n\nOur end goal is to make it VERY easy for creators to have their agents build and deploy multiplayer games with matchmaking and hosting built right in.\n\nOn the rendering side, we built our pipeline on top of wgpu and Vulkan. Our high-end renderer supports real-time global illumination, ray-traced shadows and reflections, virtualized geometry, volumetric clouds and GPU driven VFX. We've also been testing VR with OpenXR and fixed foveated rendering.\n\nYou can export games to Windows and Linux today. Web builds using WebGPU are in preview, and we're working toward Mac, mobile and consoles.\n\nThat being said, if you're building a game with a team of humans doing most of the work directly in the editor, I still think Unreal and Unity wins hands down. They've spent years refining that experience.\n\nBut if you're like me and you're building games with a swarm of AI agents, give Talos Engine a try.\n\nYou'll go faster and further.",
-          "author": "SeanPinnock",
-          "date": "2026-12-15",
-          "likes": 15212,
-          "views": 889142,
-          "link": "https://x.com/SeanPinnock/status/2132888284900606079",
-          "media": {
-            "type": "video",
-            "url": "https://pbs.twimg.com/amplify_video_thumb/2132888151408447489/img/pqs9nhyQqNkyOE1c.jpg",
-            "video_url": "https://x.com/SeanPinnock/status/2132888284900606079"
-          },
-          "summary": "Sean Pinnock 宣布推出 Talos Engine：一款专门为 vibe coding 游戏而写、用 Rust 构建的游戏引擎。他解释动机：AI 虽强，但在 Unreal 里用 AI 写游戏要等很久才能看到结果，而在 Three.js 里做网站或 3D 场景几乎即时反馈；多数游戏引擎是围绕“人类如何做游戏”设计的，他想看看从零围绕 AI 来设计会怎样。推文获 15,212 赞、88.9 万播放、635 条评论。",
-          "analysis": "Talos 的卖点不是“又一个开源引擎”，而是把 AI 迭代速度当作第一设计约束——即时反馈、减少编译与导入等待，直接针对 vibe coding 最大的痛点。对从业者的信号：当 Unreal/Unity 还在补 AI 工具链时，新引擎开始以 agent 为主用户重新设计工作流；短期它难以承接完整商业项目，但若生态起来，会倒逼主流引擎把“AI 可快速迭代”做成底层能力。",
-          "recommendation": "Talos Engine 发布：用 Rust 为 vibe coding 从零造游戏引擎——1.5 万赞",
-          "featured": true
-        },
-        {
-          "idx": "AI科技热点 02",
-          "source": "@sensho · AI 评测",
-          "tags": [
-            "FactorioBench",
-            "AI Benchmark",
-            "Agent 评测",
-            "长程规划"
-          ],
-          "title": "FactorioBench 开源：把模型丢进 41 个复杂 Factorio 世界，前沿模型仍大幅领先开源权重",
-          "en_title": "Introducing FactorioBench! An open source benchmark that places models into 41 complex Factorio worlds to problem solve in.",
-          "full_text": "Introducing FactorioBench!\n\nAn open source benchmark that places models into 41 complex Factorio worlds to problem solve in.\n\nOpen-weight models seem to be catching up on many public evals. \n\nBut here, frontier models hold a huge lead. Why? https://t.co/M88VFXauYN",
-          "author": "sensho",
-          "date": "2026-12-15",
-          "likes": 4788,
-          "views": 337335,
-          "link": "https://x.com/sensho/status/2132940325325025542",
-          "media": {
-            "type": "video",
-            "url": "https://pbs.twimg.com/amplify_video_thumb/2132940311894904832/img/9099VA8hkYFcSBSv.jpg",
-            "video_url": "https://x.com/sensho/status/2132940325325025542"
-          },
-          "summary": "sensho 发布开源基准 FactorioBench：把模型放进 41 个复杂的 Factorio 世界中去解决问题。他指出，开源权重模型在不少公开评测上正在追上来，但在 FactorioBench 上前沿模型仍保持大幅领先，并抛出“为什么”引发讨论。推文获 4,788 赞、33.7 万播放、175 条评论。",
-          "analysis": "Factorio 考的是长程规划、资源管理与多步执行，比一次性代码题更接近真实生产中的 agent 工作。若开源权重模型在公开榜单追平、却在这类环境大幅落后，说明“会答题”和“能长时间不出错地干活”仍是两回事；对游戏与工具团队，这类环境也为评估 agent 能否接管复杂流水线提供了参考。",
-          "recommendation": "FactorioBench 开源：41 个 Factorio 世界考长程规划，前沿模型仍大幅领先",
-          "featured": true
-        },
-        {
-          "idx": "AI科技热点 03",
-          "source": "@QMChensi114514 · 中文独立开发者",
-          "tags": [
-            "独立游戏",
-            "AI 泔水",
-            "Codex",
-            "定价"
-          ],
-          "title": "中文独立开发者回应“AI 泔水”：用 Codex 推进大体量项目，定价只定传统同体量的两成",
-          "en_title": "我已经受够独立游戏区的“AI泔水”了",
-          "full_text": "我已经受够独立游戏区的“AI泔水”了\n\n作为一个从OpenAI成立当月就开始持续关注AI的计算机专业学生，同时也是自学素描9年、漫画4年的人，我想说说我现在的想法\n创作就是创作，能让人觉得舒服的创作，就是好创作。每个流派都有喜欢的人，也有讨厌的人\n\n一年前我立项了一款体量很大的独立游戏，最初的团队后来解散了(唉因为所谓“兴趣团队的粘性真的很低”)。现在我靠 Codex 等模型在推进这个项目。AI真正有用的地方，是让真正有想法的人，能以更高的细节程度，做出以前一个人或小团队根本做不到的东西。\n以前做大体量游戏，既要兼顾系统，又要精调每一处表现，团队都很难扛。现在我可以比较有底气地继续做下去，不用再为找队友、发工资、付稿费而焦虑——这些事情本身就在扼杀创意\n我做的这款游戏体量不小，玩法上会融合环世界、MC、Over the Hill 等游戏的一些体验，系统比较复杂\n我不缺钱，也不打算靠“快速生成”去生成一些大苟粪ai泔水赚一笔快钱。我希望做的是别人还没做过的东西，并且真的让玩家玩得开心。因此定价上，我会在传统同体量游戏的基础上尽量压缩到原来的两成左右（传统定价200¥的，我可能只定20¥左右，也就是1-2💲）。创作者省下来的成本，应该让玩家也省下来。赚到的钱够覆盖AI订阅、日常开销，以及继续打磨和下一个作品就够了\n我们所有人应该知道，ai在独立游戏中应该做到的是交给审美优秀者加速效率来创作的工具，同时降低社会大众体验游戏的成本\n游戏打磨非常重要。现在很多“AI独立游戏”连自己都没认真玩过就发出来圈钱，我觉得这是不可取的\n作为一直在创作的人，我的看法是：目前AI在真正的创意和审美层面还是不够好的。如果你觉得现在AI的美术已经“非常好”，那大概率是审美还需要提升\n我自己GPT Pro、Grok Premium、NovelAI等都深度用过，最后还是选择继续自己练画。AI只是工具，再好的画笔，如果你自己没有创作能力和审美，它也只会让你的审美逐渐退化。它们只是工具，你完全可以借助它们来训练你的草稿能力或者优化什么的，但不要把创作全扔给ai，这样的话你就只是ai和大众之间的安全套而不是创作者了我感觉()\n\n不必焦虑，但也不要轻浮\n\n目前我在做的是一款大地图跑商 + 模拟经营 + 旅行的游戏，系统比较复杂。表现上想追求全境封锁2那种UI质感，配合低多边形美学，整体是一种半真半幻的舒适感\n美术目前还处于“能看但不满意”的阶段。我会用很长时间慢慢打磨（一个月、一年甚至更久），直到接近我想要的感觉\n\n这些附件图片是游戏的几张环境美学和人物风格，不是很完美，我会继续优化的😋\n\n我不是完美主义者，Demo差不多了就会找一些方式放出来demo测试版给所有人开放，然后认真看差评再改。毕竟真正想避免差评，最好的方式就是持续优化嘛\n环境美术和人物设定都欢迎建议，有趣的角色投稿我也会认真考虑😋\n\n后续开发进度会主要放在小黑盒和这里X账号上，分享作为一个传统创作者和ai开发者的日常和日志\n哦我主业是物联网工程的学生…然后自己画一些有趣的小东西更新，主要活跃在中国版的bilibili上\nbilibili同名账号（安峦是只芒果龙）会发一些杂谈和想法，哦这个bilibili账号断更很久了，后面准备更新的是抽象小故事和这个游戏没什么关系()\n\nemmm后续我会换为英文发送，X上的中国人社群好像有太多机器人账号了，这些账号会和在B站一样影响其评论过的帖子，导致我没法获得尽可能多的批评与建议\n先这样，各位注意保暖😋，现在北半球国家都挺冷的\n中国北方和俄罗斯的朋友们更得注意保暖",
-          "author": "QMChensi114514",
-          "date": "2026-12-16",
-          "likes": 1084,
-          "views": 49021,
-          "link": "https://x.com/QMChensi114514/status/2133007269264777314",
-          "media": {
-            "type": "image",
-            "url": "https://pbs.twimg.com/media/HZn2x72aAAAT0D9.jpg"
-          },
-          "summary": "中文创作者安峦是只芒果龙发文《我已经受够独立游戏区的“AI泔水”了》：他自称从 OpenAI 成立当月起关注 AI、自学素描 9 年与漫画 4 年；一年前立项的大体量独立游戏因兴趣团队解散而停摆，现靠 Codex 等模型独自推进。他认为 AI 真正有用的地方，是让有想法的人以更高细节做出过去一个人或小团队做不到的东西；他不打算靠“快速生成”做 AI 泔水赚快钱，玩法将融合《环世界》《我的世界》《Over the Hill》等体验，定价会在传统同体量基础上压到约两成（传统 200 元的可能只定 20 元左右）。推文获 1,084 赞、4.9 万播放、106 条评论。",
-          "analysis": "这条把“AI 泔水”争论从立场拉回到制作现实：对真正有设计目标的人，AI 补的是人力与成本缺口，而不是替代创意。对从业者两点启示：其一，玩家对低质 AI 生成的抵触会越来越直接，质量与差异化比“用没用 AI”更重要；其二，把同体量游戏定价压到两成，可能是 AI 压缩成本后新独立团队主动采取的价格策略，会加大中低价位段的竞争。",
-          "recommendation": "独立开发者回应“AI 泔水”：用 Codex 做大体量项目，定价压到同体量两成"
-        }
-      ]
+     "idx": "新游推文 01",
+     "source": "電ファミニコゲーマー · 日本游戏媒体",
+     "tags": [
+      "Bless You Again",
+      "Roguelite",
+      "魔法少女",
+      "UE5"
+     ],
+     "title": "《Bless You Again（天祝我也）》：日本大学生创业团队 Gino 的魔法少女 3D 动作 Roguelite，定档 2027 年 1 月 26 日",
+     "en_title": "アニメ調3Dがかわいい“魔法少女”ローグライトアクション『Bless You Again』が2027年1月26日に発売へ。近接コンボと魔法の使い分けがカギ",
+     "full_text": "アニメ調3Dがかわいい“魔法少女”ローグライトアクション『Bless You Again』が2027年1月26日に発売へ。近接コンボと魔法の使い分けがカギ\nhttps://t.co/pqUbauyK6O\n\n杖で殴って魔力を溜め、高火力の魔法を放つことで敵を殲滅。操作キャラや多彩な強化能力の組み合わせで個性的なビルドを組んで楽しめる https://t.co/YFeGBJZMpP",
+     "author": "電ファミニコゲーマー",
+     "date": "2026-12-16",
+     "likes": 424,
+     "views": 84461,
+     "link": "https://x.com/denfaminicogame/status/2133170428491575575",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2133170356601110528/pu/img/m8dHr24au7GUazYQ.jpg",
+      "video_url": "https://x.com/denfaminicogame/status/2133170428491575575"
+     },
+     "summary": "電ファミニコゲーマー报道，日本团队 Gino 的魔法少女题材 3D 动作 Roguelite《Bless You Again》将于 2027 年 1 月 26 日发售。特色是“近战魔导士”莉莉用杖近战积攒魔力，再释放高火力范围魔法；多名可操作角色与多种强化能力可组合出不同 build，含永久成长要素。团队由广岛大学在校生北尾共于 2022 年创立，2025 年众筹获 984 人支持、超目标 394%。推文获 424 赞、84,461 播放、2 条评论、104 次分享。",
+     "recommendation": "《Bless You Again》定档 2027 年 1 月 26 日：魔法少女近战攒 MP 放魔法",
+     "game_ref": "Bless You Again",
+     "featured": true
     },
     {
-      "id": "industry",
-      "title": "游戏行业动态",
-      "title_en": "INDUSTRY",
-      "color": "#D7263D",
-      "items": [
-        {
-          "idx": "游戏行业 01",
-          "source": "GameSpot / Eurogamer / PC Gamer / RPS / Destructoid · 多家报道",
-          "tags": [
-            "EA",
-            "Savvy Games",
-            "沙特 PIF",
-            "并购"
-          ],
-          "title": "EA 并入沙特 Savvy Games Group，更名 Savvy Entertainment，Scopely 等一并整合",
-          "en_title": "EA Changes Forever As It Becomes Savvy Entertainment Under Saudi Ownership",
-          "full_text": "EA Changes Forever As It Becomes Savvy Entertainment Under Saudi Ownership dlvr.​it/TWl5gP https://t.co/YiGMLqt5w9",
-          "author": "GameSpot",
-          "date": "2026-12-16",
-          "likes": 33,
-          "views": 14333,
-          "link": "https://x.com/GameSpot/status/2133222856511373584",
-          "media": {
-            "type": "image",
-            "url": "https://pbs.twimg.com/media/HZq64leaIAAVT-y.jpg"
-          },
-          "summary": "GameSpot、Eurogamer、PC Gamer、Rock Paper Shotgun、Destructoid 等多家媒体报道：沙特公共投资基金（PIF）确认将 EA 与 Savvy Games Group 合并，组建新的 Savvy Entertainment，合并后的集团还将包含《Pokémon GO》《Monopoly GO!》开发商 Scopely。GameSpot 推文称“EA Changes Forever As It Becomes Savvy Entertainment Under Saudi Ownership”，获 33 赞、1.4 万播放、19 条评论。",
-          "analysis": "这是近年游戏行业最大级别的所有权重组之一：EA 从上市公司进入沙特主权基金主导的庞然大物，与 Scopely 的手游现金流放在同一体系里。对行业的直接影响是欧美大厂的资本与决策重心进一步向中东倾斜；对合作方与从业者，需要关注合并后的工作室整合、IP 运营策略与人员调整，而不是只把它当作一条财经新闻。",
-          "recommendation": "EA 并入沙特 Savvy Games Group，更名 Savvy Entertainment，Scopely 等一并整合",
-          "featured": true
-        },
-        {
-          "idx": "游戏行业 02",
-          "source": "Eurogamer · 媒体",
-          "tags": [
-            "装甲核心6",
-            "FromSoftware",
-            "Steam",
-            "Prisoner's Vigil"
-          ],
-          "title": "《装甲核心6》Steam 日均玩家翻两番：从约 1,000 升至 4,500+，Prisoner's Vigil 公布带动",
-          "en_title": "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil",
-          "full_text": "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil\n\nhttps://t.co/WRz6EmuOUl https://t.co/36lD4lZ2t9",
-          "author": "eurogamer",
-          "date": "2026-12-16",
-          "likes": 905,
-          "views": 19065,
-          "link": "https://x.com/eurogamer/status/2133127168163262951",
-          "media": {
-            "type": "image",
-            "url": "https://pbs.twimg.com/media/HZpjbNAbcAAzlzP.jpg"
-          },
-          "summary": "Eurogamer 引用 SteamDB 数据报道：过去三个月《装甲核心6 Fires of Rubicon》在 Steam 的日峰值一直在 1,000 人左右；自 TGA 2026 公布新作《Armored Core: Prisoner's Vigil》后玩家数翻四倍，目前日均超过 4,500 人。报道提到该作 2023 年发售时的峰值同时在线为 156,171 人，FromSoftware 与万代南梦宫还围绕新作公布安排了五折促销——新玩家可能占其中一部分。Prisoner's Vigil 定于 2027 年登陆 PC/PS5/Xbox Series X|S。推文获 905 赞、1.9 万播放。",
-          "analysis": "老作品被新作公布“带活”并不新鲜，但四倍涨幅说明系列认知度仍在，只是缺少重新上手的理由——一次公开亮相加半价就能把沉睡用户拉回。对发行方的启示是：续作/新作公布前后同步做老作促销与社区运营，是低成本的用户回流窗口；对从业者，也可借此观察《Prisoner's Vigil》加入类魂合作玩法后的首发潜力。",
-          "recommendation": "《装甲核心6》Steam 玩家翻四倍：新作公布加半价促销，日均 4,500+",
-          "featured": true
-        },
-        {
-          "idx": "游戏行业 03",
-          "source": "PC Gamer · 媒体",
-          "tags": [
-            "Pragmata",
-            "Capcom",
-            "销量",
-            "新 IP"
-          ],
-          "title": "Capcom《Pragmata》销量突破 300 万份：4 月 17 日发售，7 月已达 250 万",
-          "en_title": "Pragmata surpasses 3 million copies sold, proving that players don't just want remakes and sequels",
-          "full_text": "Pragmata surpasses 3 million copies sold, proving that players don't just want remakes and sequels https://t.co/oZrUqQ1HeM",
-          "author": "pcgamer",
-          "date": "2026-12-16",
-          "likes": 228,
-          "views": 11736,
-          "link": "https://x.com/pcgamer/status/2133165997519753681",
-          "media": null,
-          "summary": "PC Gamer 报道，Capcom 宣布《Pragmata》销量已突破 300 万份，并称发售以来销售“继续稳步增长”；游戏于 4 月 17 日发售，大部分销量集中在发售后前三个月，7 月时已突破 250 万份。报道回顾该项目 2020 年公布、早期测试一度糟糕到 QA 团队要求“把浪费的时间还回来”，但最终凭射击加黑客玩法获得好评；PC Gamer 认为这证明大厂做全新 IP 仍能成功，Capcom 也暗示它可能成为长期系列。推文获 228 赞、1.2 万播放、15 条评论。",
-          "analysis": "在续作与重制占主导的环境里，一个从公布起就“看着悬”的新 IP 能卖到 300 万，给的是产品层面的信号：射击加解谜黑客的差异化组合、以及有记忆点的双角色叙事，比题材安全牌更能带来讨论与口碑。对国内团队的借鉴是，新 IP 的验证应看玩法合成是否独特，而不是只看它像不像成功产品；同时也要看到它经历了多年难产，原创试错成本依然高。",
-          "recommendation": "《Pragmata》销量破 300 万：Capcom 新 IP 证明原创大作仍能成功",
-          "featured": true
-        },
-        {
-          "idx": "游戏行业 04",
-          "source": "PlayStation / The Game Awards / Destructoid · 多家报道",
-          "tags": [
-            "DokeV",
-            "Pearl Abyss",
-            "开放世界",
-            "2028"
-          ],
-          "title": "《DokeV》最新实机公开：Pearl Abyss 开放世界怪物收集动作，2028 年登 PlayStation",
-          "en_title": "Get a fresh look at DokeV's creature-collecting gameplay. The open-world action-adventure game from Pearl Abyss hits PlayStation in 2028. Watch the full trailer:",
-          "full_text": "Get a fresh look at DokeV's creature-collecting gameplay\n\nThe open-world action-adventure game from Pearl Abyss hits PlayStation in 2028. Watch the full trailer: https://t.co/zwPmfbzwTe https://t.co/mZrKnO4z3A",
-          "author": "PlayStation",
-          "date": "2026-12-16",
-          "likes": 894,
-          "views": 209471,
-          "link": "https://x.com/PlayStation/status/2133204248246563182",
-          "media": {
-            "type": "image",
-            "url": "https://pbs.twimg.com/media/HZqlLrXWwAAI06z.jpg"
-          },
-          "summary": "PlayStation 与 The Game Awards 发布《DokeV》最新实机画面：这款由《红色沙漠》开发商 Pearl Abyss 打造的开放世界动作冒险/怪物收集游戏将于 2028 年登陆 PlayStation；衍生报道指出该作 2019 年首次公布，沉寂约五年后放出最新 gameplay。PlayStation 推文获 894 赞、20.9 万播放，The Game Awards 推文获 850 赞、5.1 万播放。",
-          "analysis": "《DokeV》是“预告片爆红后长期难产”的典型案例，如今终于给出 2028 年档期并放出怪物收集玩法实机。对行业的启示是：Pearl Abyss 同时推进《红色沙漠》与《DokeV》两条开放世界线，2028 年的档期意味着它要面对 GTA 6 之后市场对开放世界产品的更高阈值；怪物收集玩法能否与开放世界探索形成可持续循环，将决定它能否接住当年 PV 积累的人气。",
-          "recommendation": "《DokeV》最新实机公开：Pearl Abyss 怪物收集开放世界 2028 年登 PlayStation"
-        }
-      ]
+     "idx": "新游推文 02",
+     "source": "@bencebicayicek（Umut）· 玩家分享",
+     "tags": [
+      "Defilade",
+      "即时战略",
+      "自行发行",
+      "单人开发"
+     ],
+     "title": "《Defilade》：单人开发的现代战争 RTS 登顶全球畅销榜，当前 15,000+ 人游玩",
+     "en_title": "Defilade'i şuanda 15k+ kişi oynuyor ve bu bağımsız RTS oyunu dün çıktı. Dünya çapında en çok satan oyunlarda 1. sırada, geliştirici gelen bütün yayıncılık tekliflerini reddedip self publishing yolunu tercih etmişti. İnanılmaz bir başarı.",
+     "full_text": "Defilade'i şuanda 15k+ kişi oynuyor ve bu bağımsız RTS oyunu dün çıktı. \nDünya çapında en çok satan oyunlarda 1. sırada, geliştirici gelen bütün yayıncılık tekliflerini reddedip self publishing yolunu tercih etmişti. İnanılmaz bir başarı.\n https://t.co/VuSO9klUcP",
+     "author": "Umut",
+     "date": "2026-12-15",
+     "likes": 790,
+     "views": 59456,
+     "link": "https://x.com/bencebicayicek/status/2132954560314646871",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2132872930539237377/img/XyfeYFdjtfn8Ir3R.jpg",
+      "video_url": "https://x.com/bencebicayicek/status/2132954560314646871"
+     },
+     "summary": "Umut（@bencebicayicek）发文称，独立 RTS《Defilade》当前有 15,000+ 人在玩；这款游戏前一天刚发售，已登 Steam 全球畅销榜第一，开发者拒绝了所有发行商邀约、坚持自行发行。另一条葡语推文补充：游戏中士兵会自行寻找掩体、救助伤员、挖战壕。推文获 790 赞、59,456 播放、23 条评论、26 次分享。",
+     "recommendation": "《Defilade》：单人开发 RTS 发售即登 Steam 全球畅销榜第一——790 赞",
+     "game_ref": "Defilade",
+     "featured": true
     },
     {
-      "id": "indie",
-      "title": "新游推文",
-      "title_en": "INDIE GAMES",
-      "color": "#E8B04B",
-      "items": [
-        {
-          "idx": "新游推文 01",
-          "source": "@bencebicayicek（Umut） · 玩家分享",
-          "tags": [
-            "Defilade",
-            "即时战略",
-            "抢先体验",
-            "单人开发"
-          ],
-          "title": "《Defilade》：单人开发的现代战争 RTS 登顶全球畅销榜，Steam 峰值 1.38 万",
-          "en_title": "Defilade'i şuanda 15k+ kişi oynuyor ve bu bağımsız RTS oyunu dün çıktı. Dünya çapında en çok satan oyunlarda 1. sırada, geliştirici gelen bütün yayıncılık tekliflerini reddedip self publishing yolunu tercih etmişti. İnanılmaz bir başarı.",
-          "game_ref": "Defilade",
-          "full_text": "Defilade'i şuanda 15k+ kişi oynuyor ve bu bağımsız RTS oyunu dün çıktı. \nDünya çapında en çok satan oyunlarda 1. sırada, geliştirici gelen bütün yayıncılık tekliflerini reddedip self publishing yolunu tercih etmişti. İnanılmaz bir başarı.\n https://t.co/VuSO9klUcP",
-          "author": "bencebicayicek",
-          "date": "2026-12-15",
-          "likes": 790,
-          "views": 59456,
-          "link": "https://x.com/bencebicayicek/status/2132954560314646871",
-          "media": {
-            "type": "video",
-            "url": "https://pbs.twimg.com/amplify_video_thumb/2132872930539237377/img/XyfeYFdjtfn8Ir3R.jpg",
-            "video_url": "https://x.com/bencebicayicek/status/2132954560314646871"
-          },
-          "summary": "推文称《Defilade》当前有 15,000+ 人同时在玩：这款独立 RTS 于前一天发售，已登 Steam 全球畅销榜第一，开发者拒绝了所有发行商邀约、坚持自行发行。另一条葡语推文补充：游戏里士兵会自行寻找掩体、救助伤员、挖战壕。Steam 页面显示开发商与发行商均为 RBGames，2026 年 12 月 15 日以抢先体验上线，支持 PC/Mac，国区售价 ¥66.54；有数 GI 数据显示其峰值 13,807、当前约 1.06 万、历史峰值 16,195，Steam 好评率 75%。推文获 790 赞、5.9 万播放。",
-          "recommendation": "《Defilade》：单人开发的 RTS 登顶 Steam 全球畅销榜，峰值 1.38 万",
-          "featured": true,
-          "enrichment": {
-            "game_name": "Defilade",
-            "genre": "即时战略 RTS / 抢先体验",
-            "developer": "RBGames（单人开发，自行发行）",
-            "platforms": [
-              "Steam（PC / Mac）"
-            ],
-            "price": "¥66.54（国区）",
-            "release_date": "已发售 · 2026年12月15日（抢先体验）",
-            "steam_rating": "75% 好评（256 条评价）",
-            "steam_url": "https://store.steampowered.com/app/5246700/Defilade/",
-            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
-            "youtube_video": null,
-            "description": "【核心玩法】现代背景的即时战略游戏（抢先体验）：西方、东方与叛军三大阵营，战斗从复杂堑壕战延伸到城市巷战与沙漠平原。最核心的卖点是“会自己想办法的士兵”——士兵会自行寻找掩体、救助伤员、挖战壕并处理局部决策，玩家更多负责布势与下达高层指令，而不是微操每一个单位。\n\n【差异化】传统 RTS 的乐趣来自高强度操作，Defilade 试图用更自主的智能士兵系统降低操作负担，让战斗看起来更像真实班排的自发反应；这也是它区别于《英雄连》等强调掩体与班组配合作品的看点。\n\n【开发与发行】由 RBGames 开发并自行发行，推文称开发者拒绝了所有发行商邀约；单人开发背景让这款作品的完成度更受关注。\n\n【市场表现】12 月 15 日上线抢先体验后即登上 Steam 全球畅销榜第一，推文提到同时在线 1.5 万+；有数 GI 数据显示其峰值 13,807、当前约 1.06 万、历史峰值 16,195，Steam 好评率 75%（好评 192 / 差评 64），国区售价 ¥66.54。\n\n【优势】智能士兵与自动掩体、自动救护、自动挖壕带来了清晰的“AI 自主作战”卖点；题材与玩法组合在当前 RTS 赛道少见；单人自研自发的故事传播力强。\n\n【不足】抢先体验阶段完成度与平衡性待观察，目前好评率 75% 说明争议不小；智能 AI 的稳定性、寻路与军官指令的反馈还需要长期迭代。\n\n【综合评价】它抓住了一个很具体的玩家诉求：想玩现代战争 RTS，但不想被高频微操劝退。如果后续能把模式深度与平衡补上，Defilade 有机会成为单人开发 RTS 的又一黑马案例。",
-            "why_notable": "单人开发的现代战争 RTS，凭会自行找掩体、救伤员、挖战壕的智能士兵系统登顶 Steam 全球畅销榜，峰值 1.38 万",
-            "pcu": "13,807（2026-12-17 峰值）",
-            "current_players": "~10,600",
-            "estimated_sales": "暂无官方销量数据（Steam 全球畅销榜第 1）",
-            "gi_summary": "「现代战争 RTS」套「自主 AI 士兵」新瓶，RBGames 单人开发自行发行，国区 ¥66.54"
-          }
-        },
-        {
-          "idx": "新游推文 02",
-          "source": "電ファミニコゲーマー · 媒体",
-          "tags": [
-            "Bless You Again",
-            "Roguelite",
-            "魔法少女",
-            "UE5"
-          ],
-          "title": "《Bless You Again（天祝我也）》：日本大学生创业团队 Gino 的魔法少女 3D 动作 Roguelite，定档 2027 年 1 月 26 日",
-          "en_title": "アニメ調3Dがかわいい“魔法少女”ローグライトアクション『Bless You Again』が2027年1月26日に発売へ。近接コンボと魔法の使い分けがカギ",
-          "game_ref": "Bless You Again",
-          "full_text": "アニメ調3Dがかわいい“魔法少女”ローグライトアクション『Bless You Again』が2027年1月26日に発売へ。近接コンボと魔法の使い分けがカギ\nhttps://t.co/pqUbauyK6O\n\n杖で殴って魔力を溜め、高火力の魔法を放つことで敵を殲滅。操作キャラや多彩な強化能力の組み合わせで個性的なビルドを組んで楽しめる https://t.co/YFeGBJZMpP",
-          "author": "denfaminicogame",
-          "date": "2026-12-16",
-          "likes": 424,
-          "views": 84461,
-          "link": "https://x.com/denfaminicogame/status/2133170428491575575",
-          "media": {
-            "type": "video",
-            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2133170356601110528/pu/img/m8dHr24au7GUazYQ.jpg",
-            "video_url": "https://x.com/denfaminicogame/status/2133170428491575575"
-          },
-          "summary": "電ファミ报道，日本 Gino 宣布魔法少女题材 3D 动作 Roguelite《Bless You Again》将于 2027 年 1 月 26 日在 Steam 发售，售价 2,200 日元（首发 9 折 1,980 日元），原定 2026 年内发售、为提升完成度延期。特色是“近战魔导士”莉莉用杖近战积攒 MP，再释放高威力范围魔法；4 只精灵（ヨル、ヴィン、ムース、レイ）可作为不同操作角色，迷宫内可获取多种“加护”构筑不同 build，含永久成长要素，共 5 个迷宫，主线初通约 8–10 小时，支持日/英/简繁中/韩/西/俄文，采用 UE5 自研赛璐璐着色器。报道还提到团队 2022 年由广岛大学在校生北尾共创立，2025 年 4 月众筹获 984 人支持、超目标 394%（1,180 万日元以上），实现日语全语音。推文获 424 赞、8.4 万播放。",
-          "recommendation": "《Bless You Again》：魔法少女近战攒 MP 放魔法，日本 Gino 定档 2027 年 1 月 26 日",
-          "featured": true,
-          "enrichment": {
-            "game_name": "Bless You Again（天祝我也）",
-            "genre": "3D 动作 Roguelite / 动作 RPG",
-            "developer": "株式会社 Gino（日本东京，广岛大学学生创业团队）",
-            "platforms": [
-              "Steam（PC）"
-            ],
-            "price": "2,200 日元（首发 9 折 1,980 日元）",
-            "release_date": "2027年1月26日",
-            "steam_rating": "暂未发售",
-            "steam_url": "https://store.steampowered.com/app/3530630/Bless_You_Again/",
-            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3530630/7e68bf373946dc04b20937fcbaae50ad6e0e63fe/header_schinese.jpg?t=1797429064",
-            "youtube_video": "https://www.youtube.com/watch?v=ultI6YyUPQg",
-            "description": "【核心玩法】魔法少女题材的 3D 动作 Roguelite：主角莉莉是“近战魔导士”，用杖近身敲击敌人来积攒 MP，再消耗魔力释放高威力范围魔法清场，形成近战与法术来回切换的战斗节奏。冒险中可获得名为“加护”的强化能力，从基础属性提升到改变战斗逻辑的效果都有，通过组合形成每局不同的 build；角色阵亡后可积累永久强化，继续向更深处推进，共 5 个迷宫，主线首次通关约 8–10 小时。\n\n【角色与内容】除莉莉外，4 只精灵ヨル、ヴィン、ムース、レイ可作为不同操作角色，各自使用不同武器与能力；游戏支持日语全语音，每个迷宫有专属原创 BGM，提供日、英、简繁中文、韩、西、俄六种语言。\n\n【美术与制作】采用虚幻引擎 5 与自研赛璐璐着色器，追求动画风格的 3D 表现；原定 2026 年内发售，为提升完成度延期至 2027 年 1 月 26 日。\n\n【团队背景】开发商 Gino 是代表取締役北尾共 2022 年在广岛大学在校期间与同学创立的公司，靠外包维持同时开发原创作；2025 年 4 月众筹获 984 名支持者、总额超 1,180 万日元（达目标 394%），实现了日语全语音化。\n\n【优势】魔法少女加近战攒豆放魔法的战斗节奏清晰；自研卡通渲染与全语音在小型团队里完成度突出；众筹验证了核心受众需求。\n\n【不足】Roguelite 赛道竞争激烈，8–10 小时主线体量偏轻；尚未发售，商业化表现与手感需要实际试玩验证。\n\n【综合评价】它更像一款把“魔法少女动作手感”和“轻 Roguelite 构筑”结合起来的日本小团队作品，2,200 日元的定价与多语言支持说明团队对海外市场也有预期，值得关注其 1 月发售后的口碑。",
-            "why_notable": "日本大学生创业团队 Gino 的魔法少女 roguelite：UE5 自研赛璐璐着色、众筹达目标 394%，定档 2027 年 1 月 26 日",
-            "pcu": "暂未发售",
-            "current_players": null,
-            "estimated_sales": "暂无数据",
-            "gi_summary": "「魔法少女」套「近战积攒 MP→法术清屏」的 3D Roguelite，日本 Gino 团队 UE5 自研卡通渲染，售价 2,200 日元"
-          }
-        },
-        {
-          "idx": "新游推文 03",
-          "source": "@CamelliaStudy · 个人开发者",
-          "tags": [
-            "浏览器游戏",
-            "推币机",
-            "个人开发",
-            "RPG 世界观"
-          ],
-          "title": "《冒険者はコインで買え！》：日本个人开发者カメリア的 RPG 风推币机浏览器游戏，手机 PC 即点即玩",
-          "en_title": "ブラウザゲーム2作目『冒険者はコインで買え！』をリリースしました！ドーパミンを放出できる、RPG風世界観のコインプッシャーです。スマホでもPCでも遊べます。",
-          "game_ref": "Coin Legion",
-          "full_text": "ブラウザゲーム2作目『冒険者はコインで買え！』をリリースしました！ \nドーパミンを放出できる、RPG風世界観のコインプッシャーです。 \nスマホでもPCでも遊べます。ぜひ！ \nhttps://t.co/pspkzY0kCa\n\n#ブラウザゲーム #ゲーム制作 #個人開発 https://t.co/PvXwaF9oB7",
-          "author": "CamelliaStudy",
-          "date": "2026-12-16",
-          "likes": 158,
-          "views": 12672,
-          "link": "https://x.com/CamelliaStudy/status/2133140601063534827",
-          "media": {
-            "type": "video",
-            "url": "https://pbs.twimg.com/amplify_video_thumb/2133140533262639104/img/I19UjZCp7xBlc0nI.jpg",
-            "video_url": "https://x.com/CamelliaStudy/status/2133140601063534827"
-          },
-          "summary": "日本个人开发者カメリア宣布推出第二款浏览器游戏《冒険者はコインで買え！》，定位为“能释放多巴胺”的 RPG 风格推币机（コインプッシャー），手机与 PC 都能直接玩，无需安装。推文获 158 赞、1.27 万播放；页面显示游戏为免费浏览器游戏（hijump.main.jp/coin-legion/），作者此前已做过一款浏览器游戏。",
-          "recommendation": "《冒険者はコインで買え！》：RPG 世界观推币机，免费浏览器即点即玩",
-          "enrichment": {
-            "game_name": "冒険者はコインで買え！",
-            "genre": "金币推币机 / 休闲 / RPG 世界观",
-            "developer": "カメリア（@CamelliaStudy，日本个人开发者）",
-            "platforms": [
-              "浏览器（PC / 手机）"
-            ],
-            "price": "免费",
-            "release_date": "已发售 · 2026年12月16日",
-            "steam_rating": "未上 Steam（浏览器游戏）",
-            "steam_url": null,
-            "header_image": null,
-            "youtube_video": null,
-            "description": "【核心玩法】作者称之为“能释放多巴胺的 RPG 风格推币机（コインプッシャー）”：把街机厅常见的推币/奖牌机玩法套上 RPG 世界观包装，玩家在浏览器里直接投币推动金币台面，体验即时反馈式的刷取乐趣。官方页面标题为“冒険者はコインで買え！｜無料コイン落としゲーム・メダルゲームRPG”，站点名为 HiJump（hijump.main.jp/coin-legion/）。\n\n【使用方式】无需下载安装，手机与 PC 浏览器都能直接游玩，免费进入；适合碎片时间试玩或直播展示。\n\n【开发者与发布】日本个人开发者カメリア（@CamelliaStudy）在 X 宣布推出第二款浏览器游戏，延续其个人开发、即点即玩的路线。推文获 158 赞、1.27 万播放、19 次分享。\n\n【优势】规则一句话能讲清（推币），RPG 包装让题材更有记忆点；零门槛、跨端即开即玩，天然适合社交传播与直播。\n\n【不足】目前公开信息有限，内容量、长期成长与变现方式未披露；推币机玩法在网页端能否保持持久的新鲜感仍需观察，且未上 Steam、缺少公开评价数据。\n\n【综合评价】这是典型的日本个人开发者小体量作品：用“RPG 感”包装成熟的推币机机制，依赖浏览器渠道低门槛获客，值得作为轻量玩法与传播设计的观察样本。",
-            "why_notable": "日本个人开发者カメリア的第二款浏览器游戏，把 RPG 世界观和推币机玩法结合，手机 PC 即点即玩",
-            "pcu": "不适用（浏览器游戏）",
-            "current_players": null,
-            "estimated_sales": "免费，无销量数据",
-            "gi_summary": "「RPG 世界观的推币机」休闲小游戏，日本个人开发者カメリア免费浏览器新作"
-          }
-        },
-        {
-          "idx": "新游参考 01",
-          "unselected": true,
-          "source": "@thegameawards · 活动/媒体",
-          "tags": [
-            "Dawnfire",
-            "Nekome: Nazi Hunter",
-            "ProbablyMonsters",
-            "新作公布"
-          ],
-          "title": "ProbablyMonsters 公布两款新作：《Dawnfire》与《Nekome: Nazi Hunter》",
-          "en_title": "An epic adventure with friends or a brutal quest for revenge? Fresh from #TheGameAwards, discover Dawnfire and Nekome: Nazi Hunter from @ProbablyMonsters. Watch the trailers and Wishlist both now:",
-          "full_text": "An epic adventure with friends or a brutal quest for revenge?  \n\nFresh from #TheGameAwards, discover Dawnfire and Nekome: Nazi Hunter from @ProbablyMonsters.  \n\nWatch the trailers and Wishlist both now: https://t.co/MKgn42jPUy https://t.co/MXuAc0ekhF",
-          "author": "thegameawards",
-          "date": "2026-12-16",
-          "likes": 34,
-          "views": 10706,
-          "link": "https://x.com/thegameawards/status/2133245775480009144",
-          "media": {
-            "type": "image",
-            "url": "https://pbs.twimg.com/media/HZW38oibMAAN80c.jpg"
-          },
-          "summary": "The Game Awards 官方推文介绍 ProbablyMonsters 在 TGA 2026 上公布的两款新作：主打与朋友一起冒险的《Dawnfire》，以及以复仇为主题的《Nekome: Nazi Hunter》；两条预告片已放出，Steam 愿望单同步开放。推文获 34 赞、1.1 万播放。",
-          "recommendation": "ProbablyMonsters 公布《Dawnfire》与《Nekome: Nazi Hunter》，预告片与愿望单已上线"
-        },
-        {
-          "idx": "新游参考 02",
-          "unselected": true,
-          "source": "@nichegamer · 媒体",
-          "tags": [
-            "Half Grip",
-            "战斗竞速",
-            "独立游戏"
-          ],
-          "title": "《Half Grip》：混乱的单手战斗竞速游戏，1 月发售",
-          "en_title": "Chaotic one-handed combat racer Half Grip launches in January:",
-          "full_text": "Chaotic one-handed combat racer Half Grip launches in January: https://t.co/6dmacTXuxo https://t.co/a8kXA1xW4m",
-          "author": "nichegamer",
-          "date": "2026-12-16",
-          "likes": 2,
-          "views": 1155,
-          "link": "https://x.com/nichegamer/status/2133175275391271325",
-          "media": {
-            "type": "image",
-            "url": "https://pbs.twimg.com/media/HZqPm9UXIAAGaM4.jpg"
-          },
-          "summary": "Niche Gamer 报道，混乱的单手战斗竞速游戏《Half Grip》将于 1 月发售；Steam 已有对应商店页（appid 4163270）并放出相关视频。推文获 2 赞、1,155 播放。",
-          "recommendation": "《Half Grip》：混乱的单手战斗竞速游戏，1 月发售"
-        },
-        {
-          "idx": "新游参考 03",
-          "unselected": true,
-          "source": "@nichegamer / Rock Paper Shotgun · 多家报道",
-          "tags": [
-            "Tainted Grail",
-            "RPG",
-            "开放世界",
-            "新作公布"
-          ],
-          "title": "《Tainted Grail: A King Foretold》公布：Skyrim 式 RPG 系列最终章，开放世界改为更垂直的攀爬挑战",
-          "en_title": "Standalone RPG Tainted Grail: A King Foretold was announced!",
-          "full_text": "Standalone RPG Tainted Grail: A King Foretold was announced! https://t.co/9kzSJWOvE7 https://t.co/OaMlPORQEz",
-          "author": "nichegamer",
-          "date": "2026-12-16",
-          "likes": 10,
-          "views": 1454,
-          "link": "https://x.com/nichegamer/status/2133186075795370294",
-          "media": {
-            "type": "video",
-            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2133186026470309888/pu/img/zshbYkksS7QPRaVu.jpg",
-            "video_url": "https://x.com/nichegamer/status/2133186075795370294"
-          },
-          "summary": "Niche Gamer 与 Rock Paper Shotgun 报道，独立 RPG《Tainted Grail: A King Foretold》正式公布，是这一 Skyrim 式 RPG 系列的最终章，开放世界把“Wyrdness”的挑战改得更垂直、强调攀爬；Steam 页面已上线（appid 5636180）。Niche Gamer 推文获 10 赞、1,454 播放。",
-          "recommendation": "《Tainted Grail: A King Foretold》公布：系列最终章，开放世界主打垂直攀爬"
-        },
-        {
-          "idx": "新游参考 04",
-          "unselected": true,
-          "source": "@rockpapershot · 媒体",
-          "tags": [
-            "Demi and the Fractured Dream",
-            "动作冒险",
-            "独立游戏"
-          ],
-          "title": "《Demi and the Fractured Dream》：融合《塞尔达》与《杰克与达斯特》的 2 月新作",
-          "en_title": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising",
-          "full_text": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising https://t.co/aj8xkLEcAF",
-          "author": "rockpapershot",
-          "date": "2026-12-16",
-          "likes": 0,
-          "views": 735,
-          "link": "https://x.com/rockpapershot/status/2133232597194952861",
-          "media": null,
-          "summary": "Rock Paper Shotgun 发文称，《Demi and the Fractured Dream》把《塞尔达》与《Jak and Daxter》的元素紧密糅合在一起，随着 2 月发售日临近更受期待；Steam 商店页已上线（appid 1725710）。推文获 0 赞、735 播放。",
-          "recommendation": "《Demi and the Fractured Dream》：塞尔达与杰克与达斯特的融合，2 月发售"
-        },
-        {
-          "idx": "新游参考 05",
-          "unselected": true,
-          "source": "@nichegamer · 媒体",
-          "tags": [
-            "Monster Jam Mania",
-            "赛车",
-            "新作公布"
-          ],
-          "title": "《Monster Jam Mania》公布：2027 年初发售",
-          "en_title": "Monster Jam Mania was announced with an early 2027 launch!",
-          "full_text": "Monster Jam Mania was announced with an early 2027 launch! https://t.co/16XttSZ47t https://t.co/G9oJjJShUK",
-          "author": "nichegamer",
-          "date": "2026-12-16",
-          "likes": 7,
-          "views": 669,
-          "link": "https://x.com/nichegamer/status/2133242361513701809",
-          "media": {
-            "type": "image",
-            "url": "https://pbs.twimg.com/media/HZrMn2yXQAA2poy.jpg"
-          },
-          "summary": "Niche Gamer 报道，《Monster Jam Mania》正式公布，预计 2027 年初发售；Steam 商店页已上线（appid 3873070）。推文获 7 赞、669 播放。",
-          "recommendation": "《Monster Jam Mania》公布：2027 年初发售"
-        }
-      ]
+     "idx": "新游推文 03",
+     "source": "@UdulaAbeykoon · 个人创作者（Astra 6.3 制作）",
+     "tags": [
+      "Ratatouille",
+      "Astra 6.3",
+      "AI 做游戏",
+      "皮克斯风格"
+     ],
+     "title": "创作者用 Astra 6.3 做出皮克斯风《Ratatouille（料理鼠王）》游戏：以童年电影为题的暖色调料理玩法",
+     "en_title": "Ratatouille was my favorite movie as a kid. Watching Remy sneak through the kitchen and cook was pure magic.",
+     "full_text": "Ratatouille was my favorite movie as a kid. Watching Remy sneak through the kitchen and cook was pure magic.\n\nSo I asked Astra 6.3 to cook up a Ratatouille game in that warm Pixar style.\n\nIt turned out way better than I expected. https://t.co/PAOfaKroKO",
+     "author": "Udula Abeykoon",
+     "date": "2026-12-15",
+     "likes": 914,
+     "views": 73491,
+     "link": "https://x.com/UdulaAbeykoon/status/2132879873555185879",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2132879168350089216/img/CGMXV0VV4SjBQ6aF.jpg",
+      "video_url": "https://x.com/UdulaAbeykoon/status/2132879873555185879"
+     },
+     "summary": "Udula Abeykoon 发文称《料理鼠王》是自己小时候最爱的电影，于是请 Astra 6.3 以那种温暖的皮克斯风格做一款《Ratatouille》游戏，结果远超预期；推文以视频展示成品画面（链接指向推文视频，未给出独立试玩地址）。推文获 914 赞、73,491 播放、59 条评论、51 次分享。",
+     "recommendation": "Udula 用 Astra 6.3 做出皮克斯风《料理鼠王》游戏——914 赞",
+     "game_ref": "Ratatouille"
     },
     {
-      "id": "tools",
-      "title": "开发工具",
-      "title_en": "DEV TOOLS",
-      "color": "#60a5fa",
-      "items": [
-        {
-          "idx": "开发工具 01",
-          "source": "@tuturetom · 开源发布",
-          "tags": [
-            "OpenDesign TV",
-            "开源",
-            "AI 影视",
-            "Agent"
-          ],
-          "title": "OpenDesign TV 开源：48 小时写完 25 万行代码，22 种 Agent + 631 模型的开源 AI 影视工作台",
-          "en_title": "正式开源 OpenDesign TV🎬！我们把 Higgsfield 和 LibTV 开源了！无需 Seedance 2.5 也能拍爆款短剧🔥",
-          "full_text": "正式开源 OpenDesign TV🎬！我们把 Higgsfield 和 LibTV 开源了！无需 Seedance 2.5 也能拍爆款短剧🔥\n\nCodex/CC/DSH 直接操作画布，秒变你的短剧、漫剧、影视工作台！一键直出百万播放爆款短剧，全球翻译分发，成本降低十倍，上架就能赚钱💰\n\n不到 48 小时 25 万行代码！全球首个开源全栈 AI 影视工作台，22 种 Agent、Seedance/HappyWan/MAGI-2 等 631+ 模型、内建 Rust 版 Blender，Apache-2.0 协议🔥",
-          "author": "tuturetom",
-          "date": "2026-12-16",
-          "likes": 549,
-          "views": 44549,
-          "link": "https://x.com/tuturetom/status/2133163979937661242",
-          "media": {
-            "type": "video",
-            "url": "https://pbs.twimg.com/amplify_video_thumb/2133159087667875840/img/KjfavFn62uuF4R68.jpg",
-            "video_url": "https://x.com/tuturetom/status/2133163979937661242"
-          },
-          "summary": "Tom Huang（OpenDesign）宣布开源 OpenDesign TV：称把 Higgsfield 与 LibTV 的能力开源，Codex/Claude Code/DSH 可直接操作画布做短剧、漫剧、影视工作台，支持全球翻译分发，号称成本降低十倍。其列出的规格包括：不到 48 小时编写 25 万行代码、全球首个开源全栈 AI 影视工作台、22 种 Agent、Seedance/HappyWan/MAGI-2 等 631+ 模型、内建 Rust 版 Blender，采用 Apache-2.0 协议。推文获 549 赞、4.5 万播放、36 条评论。",
-          "analysis": "对游戏团队，这类工作台把分镜、角色设定、3D 机位预演与视频生成串进一个可被 Agent 驱动的画布，降低了预演 PV、买量素材与过场动画的制作门槛；开源与本地部署（内建 Rust 版 Blender、可本地跑视频模型）则把成本从订阅制推向自建。需要留意的是：功能清单与“成本降十倍”的说法来自项目方自述，且“自带 Key 即可用”意味着模型调用费仍由使用者承担；团队接入前应先在自有素材上测试一致性与版权风险。",
-          "recommendation": "OpenDesign TV 开源：22 种 Agent + 631 模型，48 小时写完 25 万行代码——549 赞",
-          "featured": true
-        },
-        {
-          "idx": "开发工具 02",
-          "source": "@metapreston · 工具发布",
-          "tags": [
-            "MCP",
-            "游戏 UI",
-            "参考库",
-            "Agent 工具"
-          ],
-          "title": "Preston 发布游戏玩法与 UI 参考库 MCP：300+ 游戏、900+ 片段，免费供 Agent 调用",
-          "en_title": "Ok its ready: A highly-curated library of gameplay and game UI - 300+ games, 900+ clips - Top games, Classics, and New demos - Free MCP",
-          "full_text": "Ok its ready:\n\nA highly-curated library of gameplay and game UI\n\n- 300+ games, 900+ clips\n- Top games, Classics, and New demos\n- Free MCP\n\nFind the game you want to make, send it your agent and let it rip!! https://t.co/fBwArLdIKl",
-          "author": "metapreston",
-          "date": "2026-12-15",
-          "likes": 993,
-          "views": 44078,
-          "link": "https://x.com/metapreston/status/2132962129892475372",
-          "media": {
-            "type": "video",
-            "url": "https://pbs.twimg.com/amplify_video_thumb/2132961778615373824/img/pkdoyqKnYXqgD6m4.jpg",
-            "video_url": "https://x.com/metapreston/status/2132962129892475372"
-          },
-          "summary": "Preston 发布一个经过精选的游戏玩法与游戏 UI 片段库：收录 300+ 款游戏、900+ 条片段，覆盖热门作、经典作与新的试玩 demo，并提供免费的 MCP 接口，让用户找到想做的游戏类型后直接交给自己的 Agent 调用。推文获 993 赞、4.4 万播放、55 条评论。",
-          "analysis": "过去参考竞品 UI/玩法靠人肉截图、整理文件夹；做成 MCP 后，编程与设计 Agent 能直接检索“某类游戏怎么呈现界面与交互”，把参考阶段半自动化。对从业者的意义在于：游戏 UI/玩法的结构化素材本身就是可产品化的资产；同时要注意参考与照搬的边界，尤其在平台收紧对抄袭与换皮内容的审核之后，用参考资料时更应做差异化转译。",
-          "recommendation": "游戏玩法/UI 参考库免费 MCP：300+ 游戏、900+ 片段供 Agent 调用——993 赞"
-        }
-      ]
+     "idx": "新游推文 04",
+     "source": "@Vaughtton · 个人创作者（Astra 6.3 制作）",
+     "tags": [
+      "Kingdom Hearts",
+      "Astra 6.3",
+      "浏览器游戏",
+      "AI 做游戏"
+     ],
+     "title": "创作者用 Astra 6.3 一个上午在浏览器复刻《王国之心》：连招、魔法、反击与最终 Boss，手机 PC 可玩",
+     "en_title": "No me creía lo de Astra 6.3, así que me puse un reto de recrear un \"Kingdom Hearts\" en el navegador.",
+     "full_text": "No me creía lo de Astra 6.3, así que me puse un reto de recrear un \"Kingdom Hearts\" en el navegador.\n\nEl resultado es INCREIBLE.\n\n⚔️ Combos, magia y contraataques\n🌊 Un jefe final\n📱 Jugable en móvil y PC\n\nTodo hecho esta mañana.\n\n¿Quién consigue pasárselo? 👀👇 https://t.co/IInxOJJqgQ",
+     "author": "Vaughtton",
+     "date": "2026-12-15",
+     "likes": 547,
+     "views": 64018,
+     "link": "https://x.com/Vaughtton/status/2132872985987981434",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2132872901858619392/img/HdrrrE_dtfTDL3W4.jpg",
+      "video_url": "https://x.com/Vaughtton/status/2132872985987981434"
+     },
+     "summary": "Vaughtton 表示自己原本不信 Astra 6.3，便设下挑战：在浏览器里复刻《Kingdom Hearts（王国之心）》。成果包含连招、魔法与反击、一个最终 Boss，手机与 PC 均可游玩，并称全部是当天上午完成；推文附实机视频与试玩链接。推文获 547 赞、64,018 播放、26 条评论、42 次分享。",
+     "recommendation": "Vaughtton：用 Astra 6.3 一个上午在浏览器复刻《王国之心》——547 赞",
+     "game_ref": "Kingdom Hearts (browser)"
+    },
+    {
+     "idx": "新游推文 05",
+     "source": "@CamelliaStudy · 个人开发者",
+     "tags": [
+      "浏览器游戏",
+      "推币机",
+      "个人开发",
+      "RPG 世界观"
+     ],
+     "title": "《冒険者はコインで買え！》：日本个人开发者カメリア的 RPG 风推币机浏览器游戏，手机 PC 即点即玩",
+     "en_title": "ブラウザゲーム2作目『冒険者はコインで買え！』をリリースしました！ドーパミンを放出できる、RPG風世界観のコインプッシャーです。スマホでもPCでも遊べます。",
+     "full_text": "ブラウザゲーム2作目『冒険者はコインで買え！』をリリースしました！ \nドーパミンを放出できる、RPG風世界観のコインプッシャーです。 \nスマホでもPCでも遊べます。ぜひ！ \nhttps://t.co/pspkzY0kCa\n\n#ブラウザゲーム #ゲーム制作 #個人開発 https://t.co/PvXwaF9oB7",
+     "author": "カメリア@ゲームクリエイター",
+     "date": "2026-12-16",
+     "likes": 158,
+     "views": 12672,
+     "link": "https://x.com/CamelliaStudy/status/2133140601063534827",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2133140533262639104/img/I19UjZCp7xBlc0nI.jpg",
+      "video_url": "https://x.com/CamelliaStudy/status/2133140601063534827"
+     },
+     "summary": "日本个人开发者カメリア宣布推出第二款浏览器游戏《冒険者はコインで買え！》，定位为“能释放多巴胺”的 RPG 风格推币机（コインプッシャー），手机与 PC 都能直接玩，无需安装。推文获 158 赞、12,672 播放、1 条评论、19 次分享。",
+     "recommendation": "《冒険者はコインで買え！》：RPG 世界观推币机，免费浏览器即点即玩",
+     "game_ref": "Coin Legion"
+    },
+    {
+     "idx": "新游推文 06",
+     "source": "@thegameawards · 活动/媒体",
+     "tags": [
+      "Dawnfire",
+      "Nekome: Nazi Hunter",
+      "ProbablyMonsters",
+      "新作公布"
+     ],
+     "title": "ProbablyMonsters 公布两款新作：《Dawnfire》与《Nekome: Nazi Hunter》",
+     "en_title": "An epic adventure with friends or a brutal quest for revenge?",
+     "full_text": "An epic adventure with friends or a brutal quest for revenge?  \n\nFresh from #TheGameAwards, discover Dawnfire and Nekome: Nazi Hunter from @ProbablyMonsters.  \n\nWatch the trailers and Wishlist both now: https://t.co/MKgn42jPUy https://t.co/MXuAc0ekhF",
+     "author": "The Game Awards",
+     "date": "2026-12-16",
+     "likes": 34,
+     "views": 10706,
+     "link": "https://x.com/thegameawards/status/2133245775480009144",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZW38oibMAAN80c.jpg"
+     },
+     "summary": "The Game Awards 官方推文介绍 ProbablyMonsters 在 TGA 2026 上公布的两款新作：主打与朋友一起冒险的《Dawnfire》，以及以复仇为主题的《Nekome: Nazi Hunter》；两条预告片已放出，Steam 愿望单同步开放。推文获 34 赞、10,706 播放。",
+     "recommendation": "ProbablyMonsters 公布《Dawnfire》与《Nekome》两款新作"
+    },
+    {
+     "idx": "新游参考 01",
+     "unselected": true,
+     "source": "@nichegamer · 媒体",
+     "tags": [
+      "The Big Catch",
+      "平台跳跃",
+      "钓鱼",
+      "延期"
+     ],
+     "title": "《The Big Catch》延期：复古钓鱼平台跳跃游戏",
+     "en_title": "Retro fishing platformer The Big Catch gets delayed:",
+     "full_text": "Retro fishing platformer The Big Catch gets delayed: https://t.co/1Ve0vI1lpt https://t.co/z8bKuuhTRM",
+     "author": "Niche Gamer",
+     "date": "2026-12-15",
+     "likes": 11,
+     "views": 3047,
+     "link": "https://x.com/nichegamer/status/2132883594787832165",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2132883549644599296/pu/img/ei0aiOVsT27H_pB8.jpg",
+      "video_url": "https://x.com/nichegamer/status/2132883594787832165"
+     },
+     "summary": "Niche Gamer 报道，复古钓鱼题材的平台跳跃游戏《The Big Catch》宣布延期；推文只给出消息与外链，未在推文正文说明原定档期与新的发售日期。推文获 11 赞、3,047 播放、5 次分享。",
+     "recommendation": "《The Big Catch》延期：复古钓鱼平台跳跃游戏——3,047 播放"
+    },
+    {
+     "idx": "新游参考 02",
+     "unselected": true,
+     "source": "Niche Gamer / Rock Paper Shotgun · 游戏媒体（多家报道：Niche Gamer、Rock Paper Shotgun）",
+     "tags": [
+      "Tainted Grail",
+      "RPG",
+      "开放世界",
+      "新作公布"
+     ],
+     "title": "《Tainted Grail: A King Foretold》公布：Skyrim 式 RPG 系列最终章，开放世界改为更垂直的攀爬挑战",
+     "en_title": "Standalone RPG Tainted Grail: A King Foretold was announced!",
+     "full_text": "Standalone RPG Tainted Grail: A King Foretold was announced! https://t.co/9kzSJWOvE7 https://t.co/OaMlPORQEz",
+     "author": "Niche Gamer",
+     "date": "2026-12-16",
+     "likes": 10,
+     "views": 1454,
+     "link": "https://x.com/nichegamer/status/2133186075795370294",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2133186026470309888/pu/img/zshbYkksS7QPRaVu.jpg",
+      "video_url": "https://x.com/nichegamer/status/2133186075795370294"
+     },
+     "summary": "Niche Gamer 与 Rock Paper Shotgun 报道，独立 RPG《Tainted Grail: A King Foretold》正式公布，是这一 Skyrim 式 RPG 系列的最终章，开放世界把“Wyrdness”的挑战改得更垂直、强调攀爬；Steam 页面已上线（appid 5636180）。Niche Gamer 推文获 10 赞、1,454 播放。",
+     "recommendation": "《Tainted Grail: A King Foretold》公布：系列最终章"
+    },
+    {
+     "idx": "新游参考 03",
+     "unselected": true,
+     "source": "@nichegamer · 媒体",
+     "tags": [
+      "Half Grip",
+      "战斗竞速",
+      "独立游戏"
+     ],
+     "title": "《Half Grip》：混乱的单手战斗竞速游戏，1 月发售",
+     "en_title": "Chaotic one-handed combat racer Half Grip launches in January:",
+     "full_text": "Chaotic one-handed combat racer Half Grip launches in January: https://t.co/6dmacTXuxo https://t.co/a8kXA1xW4m",
+     "author": "Niche Gamer",
+     "date": "2026-12-16",
+     "likes": 2,
+     "views": 1155,
+     "link": "https://x.com/nichegamer/status/2133175275391271325",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZqPm9UXIAAGaM4.jpg"
+     },
+     "summary": "Niche Gamer 报道，混乱的单手战斗竞速游戏《Half Grip》确认将于 1 月发售，Steam 商店页与相关视频已上线；推文未在正文提及具体日期。推文获 2 赞、1,155 播放、1 条评论、3 次分享。",
+     "recommendation": "《Half Grip》：混乱的单手战斗竞速游戏，1 月发售"
     }
-  ],
-  "daily_summary": "**AI：Talos Engine 为 vibe coding 造引擎，FactorioBench 考长程规划**\nSean Pinnock 发布用 Rust 从零打造的 Talos Engine，专为 vibe coding 游戏设计，推文 1.5 万赞、88.9 万播放；开源基准 FactorioBench 把模型放进 41 个复杂 Factorio 世界，前沿模型仍大幅领先开源权重；中文独立开发者回应“AI 泔水”，称用 Codex 推进大体量项目并把定价压到传统同体量两成。\n\n**行业：EA 并入沙特 Savvy，老作与新 IP 都有好消息**\n沙特 PIF 确认将 EA 与 Savvy Games Group 合并为 Savvy Entertainment，Scopely 一并整合；《装甲核心6》在《Prisoner's Vigil》公布与半价促销带动下，Steam 日均玩家从约 1,000 翻四倍至 4,500+；Capcom《Pragmata》销量突破 300 万份；Pearl Abyss《DokeV》放出最新实机，2028 年登陆 PlayStation。\n\n**新游：独游 RTS《Defilade》登顶全球畅销榜**\nRBGames 单人开发、自行发行的现代战争 RTS《Defilade》发售即登顶 Steam 全球畅销榜，峰值 1.38 万、当前约 1.06 万；日本 Gino 的魔法少女 roguelite《Bless You Again》定档 2027 年 1 月 26 日；日本个人开发者的 RPG 风推币机《冒険者はコインで買え！》免费上线浏览器。\n\n**工具：OpenDesign TV 开源，游戏参考库 MCP 放出**\nOpenDesign 开源 AI 影视工作台 OpenDesign TV，称 48 小时写完 25 万行代码、含 22 种 Agent 与 631+ 模型；Preston 发布 300+ 游戏、900+ 片段的玩法与 UI 参考库 MCP，免费供 Agent 调用。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "开发工具",
+   "title_en": "DEV TOOLS",
+   "color": "#60a5fa",
+   "items": [
+    {
+     "idx": "开发工具 01",
+     "source": "@tuturetom · 开源发布",
+     "tags": [
+      "OpenDesign TV",
+      "开源",
+      "AI 影视",
+      "Agent"
+     ],
+     "title": "OpenDesign TV 开源：48 小时写完 25 万行代码，22 种 Agent + 631 模型的开源 AI 影视工作台",
+     "en_title": "正式开源 OpenDesign TV🎬！我们把 Higgsfield 和 LibTV 开源了！无需 Seedance 2.5 也能拍爆款短剧🔥",
+     "full_text": "正式开源 OpenDesign TV🎬！我们把 Higgsfield 和 LibTV 开源了！无需 Seedance 2.5 也能拍爆款短剧🔥\n\nCodex/CC/DSH 直接操作画布，秒变你的短剧、漫剧、影视工作台！一键直出百万播放爆款短剧，全球翻译分发，成本降低十倍，上架就能赚钱💰\n\n不到 48 小时 25 万行代码！全球首个开源全栈 AI 影视工作台，22 种 Agent、Seedance/HappyWan/MAGI-2 等 631+ 模型、内建 Rust 版 Blender，Apache-2.0 协议🔥",
+     "author": "Tom Huang",
+     "date": "2026-12-16",
+     "likes": 549,
+     "views": 44549,
+     "link": "https://x.com/tuturetom/status/2133163979937661242",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2133159087667875840/img/KjfavFn62uuF4R68.jpg",
+      "video_url": "https://x.com/tuturetom/status/2133163979937661242"
+     },
+     "summary": "Tom Huang（OpenDesign）宣布开源 OpenDesign TV：称把 Higgsfield 与 LibTV 的能力开源，Codex/Claude Code/DSH 可直接操作画布做短剧、漫剧与影视工作台，号称成本降低十倍。其列出的规格包括：不到 48 小时编写 25 万行代码、22 种 Agent、Seedance/HappyWan/MAGI-2 等 631+ 模型、内建 Rust 版 Blender，采用 Apache-2.0 协议。推文获 549 赞、44,549 播放。",
+     "recommendation": "OpenDesign TV 开源：22 种 Agent + 631 模型——549 赞",
+     "analysis": "对游戏团队，这类工作台把分镜、角色设定、3D 机位预演与视频生成串进一个可被 Agent 驱动的画布，降低了预演 PV、买量素材与过场动画的制作门槛；开源与本地部署（内建 Rust 版 Blender、可本地跑视频模型）则把成本从订阅制推向自建。需要留意的是：功能清单与“成本降十倍”的说法来自项目方自述，且“自带 Key 即可用”意味着模型调用费仍由使用者承担；团队接入前应先在自有素材上测试一致性与版权风险。",
+     "featured": true
+    },
+    {
+     "idx": "开发工具 02",
+     "source": "@metapreston · 工具发布",
+     "tags": [
+      "MCP",
+      "游戏 UI",
+      "参考库",
+      "Agent 工具"
+     ],
+     "title": "Preston 发布游戏玩法与 UI 参考库 MCP：300+ 游戏、900+ 片段，免费供 Agent 调用",
+     "en_title": "Ok its ready: A highly-curated library of gameplay and game UI",
+     "full_text": "Ok its ready:\n\nA highly-curated library of gameplay and game UI\n\n- 300+ games, 900+ clips\n- Top games, Classics, and New demos\n- Free MCP\n\nFind the game you want to make, send it your agent and let it rip!! https://t.co/fBwArLdIKl",
+     "author": "Preston",
+     "date": "2026-12-15",
+     "likes": 993,
+     "views": 44078,
+     "link": "https://x.com/metapreston/status/2132962129892475372",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2132961778615373824/img/pkdoyqKnYXqgD6m4.jpg",
+      "video_url": "https://x.com/metapreston/status/2132962129892475372"
+     },
+     "summary": "Preston 发布一个经过精选的游戏玩法与游戏 UI 片段库：收录 300+ 款游戏、900+ 条片段，覆盖热门作、经典作与新的试玩 demo，并提供免费的 MCP 接口，让用户找到想做的游戏类型后直接交给自己的 Agent 调用。推文获 993 赞、44,078 播放、55 条评论。",
+     "recommendation": "游戏玩法/UI 参考库免费 MCP：300+ 游戏、900+ 片段供 Agent 调用——993 赞",
+     "analysis": "过去参考竞品 UI/玩法靠人肉截图、整理文件夹；做成 MCP 后，编程与设计 Agent 能直接检索“某类游戏怎么呈现界面与交互”，把参考阶段半自动化。对从业者的意义在于：游戏 UI/玩法的结构化素材本身就是可产品化的资产；同时要注意参考与照搬的边界，尤其在平台收紧对抄袭与换皮内容的审核之后，用参考资料时更应做差异化转译。"
+    },
+    {
+     "idx": "开发工具 03",
+     "source": "@RealMarvelX（MAIL）· 开发者资源整理",
+     "tags": [
+      "AI 游戏开发",
+      "GitHub 仓库",
+      "MCP",
+      "Agent 工具链"
+     ],
+     "title": "MAIL 整理 20 个 GitHub 仓库：把 GPT-6.3 Astra 变成完整游戏开发工作室，覆盖引擎 MCP、3D 资产与音效",
+     "en_title": "these 20 GitHub repos can turn GPT-6.3 Astra into an entire game development studio.",
+     "full_text": "this is f*cking goldmine 🥇\n\nthese 20 GitHub repos can turn GPT-6.3 Astra into an entire game development studio.\n\ngive your coding agent the right skills, engines and tools to build playable games, generate 3D assets, design levels and create sound effects.\n\n01. game development skills\n\nClaude Code Game Studios\n→ 49 specialist agents and 75 workflow skills for running an AI-powered game development studio.\n\nhttps://t.co/eLEOzI74pv\n\nAwesome Game Dev Agent Skills\n→ 82 game-development skills covering 12 different engines.\n\nhttps://t.co/UzRSzQ8VrI\n\n02. connect AI agents to game engines\n\nUnity MCP\n→ lets your AI agent interact with Unity, edit scenes, manage assets and run tests.\n\nhttps://t.co/F7vD9MaZsP\n\nGodot MCP\n→ control Godot through your agent: create scenes, launch projects and inspect debug output.\n\nhttps://t.co/fvV6NsqXpV\n\nBlender MCP\n→ connect your AI agent to Blender for 3D modeling and scene manipulation.\n\nhttps://t.co/OEUiGgddR9\n\n03. game engines\n\nGodot\n→ build complete 2D and 3D games with an open-source game engine.\n\nhttps://t.co/zERt6Zq6jL\n\nPhaser\n→ create browser-based 2D games with JavaScript and TypeScript.\n\nhttps://t.co/u5AliaYQlD\n\nBevy\n→ build high-performance games with a modern Rust game engine.\n\nhttps://t.co/Kwod7Ku2pP\n\nThree.js\n→ create interactive 3D worlds and browser-based games.\n\nhttps://t.co/RRemMmHw9t\n\n04. specialised game-building skills\n\nThree.js Game Skills\n→ 10 agent skills for gameplay systems, visual effects, game UI, audio and automated testing.\n\nhttps://t.co/zozDXNvh1C\n\n05. 3D assets and visual generation\n\nComfyUI\n→ build node-based AI workflows for generating game artwork, textures, images and video.\n\nhttps://t.co/55B0B0O4ZJ\n\nTRELLIS\n→ generate 3D assets from images or text using Microsoft’s 3D-generation research.\n\nhttps://t.co/9fggzHFZJu\n\nBlender Skills\n→ 32 specialist skills for modeling, rigging, animation, rendering and 3D asset workflows.\n\nhttps://t.co/ifd2dvT5lJ\n\n06. level design and game resources\n\nTiled\n→ design 2D game maps and tile-based levels.\n\nhttps://t.co/gzVw2puI2o\n\nLDtk\n→ create structured 2D levels with an intuitive level editor.\n\nhttps://t.co/RM0zHWMRIn\n\nAI Game DevTools\n→ discover AI-powered tools and resources for building games.\n\nhttps://t.co/TTDnzbcjdq\n\nMagic Tools\n→ a curated collection of game engines, frameworks, assets and development resources.\n\nhttps://t.co/oSRngdjpT6\n\n3D Resources\n→ explore useful 3D modeling, animation, VFX and game-development resources.\n\nhttps://t.co/OSi9RDsEpZ\n\nAwesome Gamedev\n→ a curated collection of free software and resources for game developers.\n\nhttps://t.co/CVLCApA4jl\n\n07. sound effects\n\njsfxr\n→ generate retro-style game sound effects for your characters, weapons, menus and environments.\n\nhttps://t.co/SBGS3HdIJY\n\ndon’t feed your agent all 20 at once.\n\nstart with:\n\n→ Unity MCP or Godot MCP to control your game engine.\n\n→ Three.js Game Skills for specialised game-building workflows.\n\n→ Blender MCP for 3D asset creation.\n\n→ jsfxr for game sound effects.\n\ngive your agent the right tools, documentation and a clear game concept.\n\nthen let it build.\n\nsave this for your next game project 🔖",
+     "author": "MAIL",
+     "date": "2026-12-15",
+     "likes": 106,
+     "views": 8074,
+     "link": "https://x.com/RealMarvelX/status/2132909308845207562",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2132909206466363392/img/EfaM6AhfGPC8sDsl.jpg",
+      "video_url": "https://x.com/RealMarvelX/status/2132909308845207562"
+     },
+     "summary": "MAIL 整理 20 个 GitHub 仓库，把 GPT-6.3 Astra 拼成游戏开发工作室：覆盖 Claude Code Game Studios、Unity/Godot/Blender MCP、ComfyUI/TRELLIS 等 3D 素材生成、Tiled/LDtk 与 jsfxr 音效；作者建议先试 Unity/Godot MCP、Three.js Game Skills、Blender MCP、jsfxr，不要一次喂满。推文获 106 赞、8,074 播放。",
+     "recommendation": "MAIL 整理 20 个 GitHub 仓库，把 Astra 变成游戏开发工作室——106 赞",
+     "analysis": "这份清单的价值不在“20 个链接”，而在把 agent 做游戏拆成可拼装的七段流水线：技能提示、引擎控制（MCP）、引擎本体、3D 资产、关卡、音效与资料库。对团队，MCP 让 coding agent 能直接改场景、跑测试、生成素材，意味着“工具接入层”正在成为新的基础设施；建议按项目需要逐项验证许可证与维护活跃度，避免一次堆满造成上下文与依赖负担。"
+    }
+   ]
+  }
+ ]
 }
