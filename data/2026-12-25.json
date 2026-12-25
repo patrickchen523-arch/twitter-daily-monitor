@@ -1,0 +1,560 @@
+{
+ "date": "2026-12-25",
+ "meta": {
+  "raw_count": 114,
+  "filtered_count": 90,
+  "selected_count": 17,
+  "crawl_time": "2026-12-25 09:30"
+ },
+ "lede": "猫咪拼图《Catomino》因开发者拒绝加入「切猫」机制爆火，单条推文 646 万播放、10.4 万赞，成为今日最大话题；发行商公开用 19 款独立游戏做到近 1000 万美元的完整营销方法论；AI 侧最硬的一条是 MiniMax-H3 特征缓存显存占用被削 98%（19.56GB→0.39GB）、生成速度提升 2.61 倍，台湾阳明交大开源项目 LiteCa 入选 ICLR 2027。",
+ "editors_pick": [
+  {
+   "section_id": "indie",
+   "item_index": 0,
+   "hook": "《Catomino》拒绝加「切猫」玩法：开发者拍片回「不伤害，只抚摸」，646 万播放——103,764 赞"
+  },
+  {
+   "section_id": "industry",
+   "item_index": 0,
+   "hook": "19 款独立游戏做到近 1000 万美元：发行商公开完整营销流程——1,425 赞"
+  },
+  {
+   "section_id": "ai",
+   "item_index": 0,
+   "hook": "MiniMax-H3 显存占用砍 98%（19.56GB→0.39GB）、速度 2.61 倍，LiteCa 入选 ICLR 2027——1,177 赞"
+  }
+ ],
+ "digest": [
+  {
+   "id": "ai",
+   "text": "MiniMax-H3 特征缓存显存占用被削 98%（19.56GB→0.39GB）、生成速度 2.61 倍，台湾阳明交大 LiteCa 已入选 ICLR 2027——1,177 赞\n法国开发者给出「AI 做游戏不像 slop」的方法论：别一上来追 AAA，先用 three.js 做一个场景一个动作——1,181 赞\n20 个 AI Agent 并行 8 小时做出游戏更新：从单间屋子扩到整个街区——744 赞"
+  },
+  {
+   "id": "industry",
+   "text": "发行商公开 19 款独立游戏做到近 1000 万美元的完整营销流程，从准备到发售不藏私——1,425 赞\nPC Gamer 年度复盘：2026 本该是 Valve 吃下 PC 游戏的一年，结果没做到——22,536 播放\n《Crimson Desert》确认登陆 Switch 2，Pearl Abyss 同时在开发全新「Desert MMO」——12,805 播放\n从业者建议现在布局元旦春节的抖音小站：套圈/祝福/烟花靠裂变抢年节流量——579 赞"
+  },
+  {
+   "id": "indie",
+   "text": "《Catomino》拒绝加「切猫」机制：开发者拍片回「不伤害，只抚摸」，646 万播放——103,764 赞\n《Teeth Are Money》：拔怪牙换钱、强化后成排拔，12 月 30 日发售——85,713 播放\n《Carry Crew》双人抬 100kg 货台掉一件就重来，12 月 28 日发售——563 赞\n《WonderPaws》首个 playtest 开放报名：1/15 截止、仅 PC/Steam——2,600 赞\n《Halo 3》被搬进浏览器：11 张原版地图、加载<50MB——498 赞\n48 小时做出兵马俑题材恶魔城：Opus 5.6 + Meshy MCP——287 赞\n能生出约 1 兆种角色的 3D 扭蛋游戏：每个角色寿命只有 3 分钟——198 赞"
+  },
+  {
+   "id": "tools",
+   "text": "TsubuNova 把 3D 特效编辑器搬进浏览器：256 组件 + 88 套图集，能接 Codex/Claude Code——415 赞\n「做游戏只是做资产，做独立游戏站才是在做 IP」：宣发与全渠道分发要拉满——199 赞\nEpic 官方：UE 的材质与后处理技能可直接迁到 UEFN——1,933 播放"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "title": "AI科技热点",
+   "title_en": "AI & TECH",
+   "color": "#a78bfa",
+   "items": [
+    {
+     "idx": "AI科技热点 01",
+     "source": "かぶまる · 日本 AI 技术博主（国立阳明交通大学 LiteCa 项目）",
+     "tags": [
+      "MiniMax-H3",
+      "LiteCa",
+      "VRAM 优化",
+      "视频生成",
+      "ICLR 2027"
+     ],
+     "title": "MiniMax-H3 特征缓存显存占用被削 98%（19.56GB→0.39GB）、生成速度提升 2.61 倍：台湾阳明交大开源项目 LiteCa 已入选 ICLR 2027",
+     "en_title": "MiniMax-H3の特徴量キャッシュのVRAM使用量が、98%も削減。しかも動画生成速度は従来の2.61倍に🤯\n\n19.56GB → 0.39GB🚩\n\nちょっと待ってくれwww\nモデル本体とは別に、高速化するためのキャッシュだけで約20GBもVRAMを消費していたのかよ🤣\n\n一般的なVRAM16GBのグラボなら、キャッシュだけで容量オーバーする世界です😂\n\nこのとんでもない技術を開発したのが、台湾の国立陽明交通大学の研究チーム。\n「LiteCa」というオープンソースプロジェクトで、12月17日にはAI分野の世界的なトップカンファレンス、ICLR 2027への採択も発表されました。\n\nしかもモデルの再学習は一切不要です。\n何がすごいのか、簡単に解説します👇\n\nAIによる画像・動画生成では、何十回も計算を繰り返しながら映像を作っていきます。\nそこで、途中の計算結果を保存して使い回せば、生成時",
+     "full_text": "MiniMax-H3の特徴量キャッシュのVRAM使用量が、98%も削減。しかも動画生成速度は従来の2.61倍に🤯\n\n19.56GB → 0.39GB🚩\n\nちょっと待ってくれwww\nモデル本体とは別に、高速化するためのキャッシュだけで約20GBもVRAMを消費していたのかよ🤣\n\n一般的なVRAM16GBのグラボなら、キャッシュだけで容量オーバーする世界です😂\n\nこのとんでもない技術を開発したのが、台湾の国立陽明交通大学の研究チーム。\n「LiteCa」というオープンソースプロジェクトで、12月17日にはAI分野の世界的なトップカンファレンス、ICLR 2027への採択も発表されました。\n\nしかもモデルの再学習は一切不要です。\n何がすごいのか、簡単に解説します👇\n\nAIによる画像・動画生成では、何十回も計算を繰り返しながら映像を作っていきます。\nそこで、途中の計算結果を保存して使い回せば、生成時間を短縮できるわけです。\n\n今までの動画高速化はこんな感じです…\n👨‍💻「動画生成を高速化したい」\n🤖「では途中の計算結果を保存しましょう」\n👨‍💻「お願いします！」\n🤖「追加でVRAMを約20GBいただきます」\nお前は何を言っているんだ😂\n\nLiteCaは、この膨大な中間データから共通する特徴を取り出してコンパクトに集約し、生成中に誤差まで補正してくれます。\n\n実際に公開論文を確認すると、ほかのモデルでも凄まじい結果が出ています。\n\n✅ FLUX.1-dev\n生成速度4.88倍／キャッシュ97.7%削減\n\n✅ HunyuanVideo\n生成速度3.43倍／キャッシュ96.7%削減\n\n✅ Wan2.1\n生成速度3.09倍／キャッシュ97.8%削減\n\n✅ Qwen-Image-2512\n生成速度3.19倍／キャッシュ98.3%削減\n\n✅ MiniMax-H3\n生成速度3.02倍／キャッシュ98%削減\n\n※速度は通常のフルステップ推論比、削減率は従来のモジュール単位のキャッシュ比。冒頭の2.61倍は開発者の比較動画での実測値。\n\nもちろん、モデル本体を含めたVRAM全体が98%削減されるわけではありません。\nワイが、一番興奮したのはここです😎\n\n論文のMiniMax-H3の実測値で100本生成した場合、単純計算すると……\n🔴 通常生成：約3時間26分\n🟢 LiteCa：約1時間8分\n\n時間課金のクラウドGPUなら、同じ条件で推論にかかる料金も約67%削減できる計算です。\n\n動画生成AIって、1本作って終わりじゃないんですよ。\n\n✅️カメラワークが気に入らない。\n✅️人物の動きがおかしい。\n✅️あと少しで神動画なのに最後の1秒で崩壊する。\n\nたった数秒の採用カットを手に入れるために、何十本も生成することが普通にあります。\n\nだから生成速度が3倍になるということは、同じクラウド予算でボツにできる動画も3倍になるということ。\nこれ、クリエイターにとっては作品のクオリティに直結するんですよね。\n\nGPUの進化ばかり追いかけていましたが、世界中の研究者がソフトウェア側からもGPUの限界を突破しにきているのが面白すぎる。\nこれで次世代グラボを買わなくて済むかもしれません。\nまぁ、買って生成本数をさらに増やすんですけどね😇\n\n▼公式GitHub・導入方法\nhttps://t.co/rwmqv0rxNh\n\n▼研究論文\nhttps://t.co/zSliuIHF5I\n\n▼開発者による比較",
+     "author": "かぶまる",
+     "date": "2026-12-24",
+     "likes": 1177,
+     "views": 78802,
+     "link": "https://x.com/kabumaru555/status/2135960408800571421",
+     "media": null,
+     "summary": "日本技术博主かぶまる 拆解了台湾国立阳明交通大学研究团队的 LiteCa 项目：针对 MiniMax-H3 视频生成模型的特征缓存（feature cache）做优化，显存占用从 19.56GB 压到 0.39GB，降幅 98%，同时视频生成速度提升到原来的 2.61 倍。他指出问题的根源在于：除模型本体外，用于加速的缓存本身就要吃掉约 20GB 显存，一块 16GB 显存的消费级显卡光缓存就会爆。LiteCa 已开源且无需重新训练模型，12 月 17 日官宣被 AI 顶会 ICLR 2027 接收。推文获 1,177 赞、78,802 播放。",
+     "recommendation": "MiniMax-H3 显存占用砍 98%：19.56GB→0.39GB、速度 2.61 倍，LiteCa 已入选 ICLR 2027——1,177 赞"
+    },
+    {
+     "idx": "AI科技热点 02",
+     "source": "Katrieme · 法国独立开发者",
+     "tags": [
+      "AI 做游戏",
+      "three.js",
+      "方法论",
+      "独立开发"
+     ],
+     "title": "法国开发者给出「用 AI 做第一款游戏不像 slop」的方法论：先做小，别一上来用 Blender+Unreal 追 AAA，改用 three.js 直接跑浏览器",
+     "en_title": "Vous voulez faire votre premier jeu avec l’IA ? Voilà comment faire sans que ce soit slop :\n\n> Étape 1 : commencez petit\n\nPour mon jeu Berserk, j’avais pris Blender + Unreal + ElevenLabs + Tripo3D et je voulais une qualité AAA. J’ai adoré le résultat, mais c’était un chantier énorme\n\nPartez sur three.js, ça tourne direct dans le navigateur. Une seule zone, un perso et une action qui est cool à fai",
+     "full_text": "Vous voulez faire votre premier jeu avec l’IA ? Voilà comment faire sans que ce soit slop :\n\n> Étape 1 : commencez petit\n\nPour mon jeu Berserk, j’avais pris Blender + Unreal + ElevenLabs + Tripo3D et je voulais une qualité AAA. J’ai adoré le résultat, mais c’était un chantier énorme\n\nPartez sur three.js, ça tourne direct dans le navigateur. Une seule zone, un perso et une action qui est cool à faire, tant que c’est pas parfait, n’allez pas plus loin\n\n> Étape 2 : faites-vous une bibliothèque de références\n\nMettez-y tout ce que vous aimez : tableaux, dessins, captures de jeux, scènes de films, musiques, vidéos de gameplay, etc\n\n> Étape 3 : dites ce que vous voulez récupérer de chacune\n\nPour le jeu que je fais en ce moment :\n\n- Elden Ring : la composition, on a l’impression d’être dans un tableau\n- Shadow of the Colossus : l’effet de grandeur\n- Kensuke Ushio (Devilman) et Susumu Hirasawa (Berserk) : le mélange entre sons orchestraux et combat\n\n> Étape 4 : expliquez ce que vous voulez RESSENTIR\n\nDans mon jeu y’a un animal qui nous suit, et j’ai dit à Claude que je voulais ressentir la même chose qu’avec mon chat (mdr)\n\nIl m’a demandé ce que je préférais chez lui, je lui ai fait une liste, et maintenant l’animal joue, réagit à ce qui l’entoure et vient frotter sa tête contre le perso\n\n> Étape 5 : fixez des règles de style avant de coder\n\n4 ou 5 couleurs, un type de lumière, une seule police, et une liste de ce que vous voulez pas voir (les dégradés violets et les néons partout par exemple)\n\nDemandez à Claude de noter tout ça dans un fichier et de le relire avant chaque modif\n\n> Étape 6 : changez une chose à la fois\n\n« Rends le jeu plus beau », ça donne du générique. « Le saut est trop flottant, je veux sentir le poids du perso à l’atterrissage », là Claude sait quoi corriger\n\n> Étape 7 : jouez, et envoyez-lui des captures\n\nMontrez-lui ce qui cloche à côté de la référence de départ, et demandez-lui ce qui les différencie\n\nSi vous en faites un, envoyez le moi je testerais avec plaisir !",
+     "author": "Katrieme",
+     "date": "2026-12-23",
+     "likes": 1181,
+     "views": 83737,
+     "link": "https://x.com/katr_ieme/status/2135789339200098335",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135789274536587264/img/-vbcp1TkTJ6iWHTf.jpg",
+      "video_url": "https://x.com/katr_ieme/status/2135789339200098335"
+     },
+     "summary": "法国独立开发者 Katrieme 分享了自己踩坑后的结论：做第一款 AI 辅助游戏时，他曾用 Blender + Unreal + ElevenLabs + Tripo3D 追求 AAA 品质，结果「效果很喜欢，但工程量巨大」。他的建议是先从 three.js 起步——直接在浏览器里跑，只做一个场景、一个角色、一个玩起来爽的核心动作，把范围压小；这样 AI 生成的内容才能被有效收敛，而不是堆出一堆无法整合的素材。推文获 1,181 赞、83,737 播放，评论区多位开发者共鸣「第一次做游戏最容易死在范围失控」。",
+     "recommendation": "AI 做游戏不像 slop 的方法论：别一上来 Blender+Unreal 追 AAA，先用 three.js 做一个场景一个动作——1,181 赞"
+    },
+    {
+     "idx": "AI科技热点 03",
+     "source": "John Holliman · 独立开发者",
+     "tags": [
+      "AI Agent",
+      "多智能体",
+      "游戏开发",
+      "并行开发"
+     ],
+     "title": "开发者用 20 个 AI Agent 并行干 8 小时做出游戏更新：从「1 英寸高骑滑板车」扩展到能骑出家门逛整个街区，还要加上呼叫玩具直升机的手机",
+     "en_title": "20 agents have been cooking for 8 hours and we're finally out of the kitchen. literally\n\nyou're still one inch tall on a scooter, but now you can leave the house and ride around the whole neighborhood. i asked for a little phone so you can call a toy helicopter to come pick you up\n\nthe crazy part is the grass. when you're an inch tall it's basically a forest, something like 1,300 blades per square",
+     "full_text": "20 agents have been cooking for 8 hours and we're finally out of the kitchen. literally\n\nyou're still one inch tall on a scooter, but now you can leave the house and ride around the whole neighborhood. i asked for a little phone so you can call a toy helicopter to come pick you up\n\nthe crazy part is the grass. when you're an inch tall it's basically a forest, something like 1,300 blades per square foot, and you can't really load that into a browser. so none of it is saved anywhere. each blade is just a number and the gpu works out where it goes and how it bends while it's drawing\n\nit's pushing around 2.5 million triangles a frame and still does 60 fps on a mac mini, which is wild for a browser tab. a lot of that is just being sneaky about loading. the ground gets built around you as you ride, your browser makes the low detail models itself in the background, and new stuff only goes to the gpu in the few ms left over after a frame. when you're inside it only draws the bit of outside you can see through the kitchen door\n\nno physics engine and no sound files either, the frog is synthesized. whole thing is 33 mb\n\ni kept bonking into the grass when i tried it earlier so that's fixed now. also look for the gnome who's been on lunch since 1987, and there's a museum with one painting and it's a potato. and a crocodile under the porch? did not ask for that one\n\nmostly claude opus 5.6, link below",
+     "author": "John Holliman",
+     "date": "2026-12-24",
+     "likes": 744,
+     "views": 44022,
+     "link": "https://x.com/j_h_h_3/status/2135912569659621801",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135911491543113728/img/oAb72KAc8L2jGDYp.jpg",
+      "video_url": "https://x.com/j_h_h_3/status/2135912569659621801"
+     },
+     "summary": "独立开发者 John Holliman 展示了多智能体协作的开发方式：同时开 20 个 AI Agent 跑了 8 小时（他形容「终于从厨房出来了」），把此前只能在一间屋子里骑滑板车的小人，扩展到可以离开房子、在整个街区骑行，并要求加入一部能呼叫玩具直升机的手机。这条推文的看点不在游戏本身，而在于「20 个 agent 并行 8 小时」这种开发范式——把任务拆给多个 agent 同时推进，人类只做验收和方向决策。推文获 744 赞、44,022 播放。",
+     "recommendation": "20 个 AI Agent 并行 8 小时做游戏更新：从单间屋子扩到整个街区，还能呼叫玩具直升机——744 赞"
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "游戏行业动态",
+   "title_en": "INDUSTRY",
+   "color": "#D7263D",
+   "items": [
+    {
+     "idx": "游戏行业动态 01",
+     "source": "Kirill Oreshkin · 独立发行商（19 款 Steam 游戏、累计约 1000 万美元）",
+     "tags": [
+      "独立游戏",
+      "发行",
+      "营销",
+      "营收"
+     ],
+     "title": "发行商公开 19 款独立游戏做出近 1000 万美元的完整营销方法论：从上线前准备到发售全流程，称「不保密，就是想让独立开发者自己也能发好」",
+     "en_title": "We've released 19 indie games on Steam and made almost $10M so far. Here's how we market a game, step by step, from prep to release. We don't keep it a secret - we want to help indie devs self-publish even better :) https://t.co/dZUa3MPBe7",
+     "full_text": "We've released 19 indie games on Steam and made almost $10M so far. Here's how we market a game, step by step, from prep to release. We don't keep it a secret - we want to help indie devs self-publish even better :) https://t.co/dZUa3MPBe7",
+     "author": "Kirill Oreshkin",
+     "date": "2026-12-23",
+     "likes": 1425,
+     "views": 257778,
+     "link": "https://x.com/KirillOresxma1/status/2135688289533210785",
+     "media": null,
+     "summary": "Kirill Oreshkin 公布了自己的成绩单：团队已在 Steam 发行 19 款独立游戏、累计营收接近 1000 万美元，并把整套营销流程完全公开——从上线前的准备、商店页与愿望单运营，到发售节点的节奏安排，逐步拆解。他明确表示不打算保密，目标是帮独立开发者把自发行做得更好。对做独游发行与市场的人来说，这是一份难得的、带真实营收背书的作战手册。推文获 1,425 赞、257,778 播放、161 次分享。",
+     "recommendation": "19 款独立游戏做到近 1000 万美元：发行商公开完整营销流程，从准备到发售不藏私——1,425 赞"
+    },
+    {
+     "idx": "游戏行业动态 02",
+     "source": "PC Gamer · 游戏媒体（多家报道：PC Gamer）",
+     "tags": [
+      "Valve",
+      "Steam",
+      "PC 游戏",
+      "2026 年度回顾"
+     ],
+     "title": "PC Gamer 年度复盘：2026 本应是 Valve 彻底吃下 PC 游戏的一年，结果没有——硬件、平台与生态的多线推进都没能收口",
+     "en_title": "It should have been the year Valve had PC gaming all sewn up https://t.co/FG6Z7oSdnW",
+     "full_text": "It should have been the year Valve had PC gaming all sewn up https://t.co/FG6Z7oSdnW",
+     "author": "PC Gamer",
+     "date": "2026-12-24",
+     "likes": 141,
+     "views": 22536,
+     "link": "https://x.com/pcgamer/status/2136099902929383890",
+     "media": null,
+     "summary": "PC Gamer 发布 2026 年度评述，标题直接点出落差：「这本该是 Valve 把 PC 游戏全部缝进自己口袋的一年」。文章复盘 Valve 在硬件（Steam Machine 系）、平台生态与内容节奏上的多条战线，认为其在 PC 游戏领域本有绝对优势窗口，却因推进节奏与产品完成度问题没能兑现。对关注平台格局的人来说，这是判断 2027 年 Steam 与主机/云游戏竞争态势的一个参照。推文获 141 赞、22,536 播放。",
+     "recommendation": "PC Gamer 年度复盘：2026 本该是 Valve 吃下 PC 游戏的一年，结果没做到——22,536 播放"
+    },
+    {
+     "idx": "游戏行业动态 03",
+     "source": "Eurogamer · 游戏媒体（多家报道：Eurogamer）",
+     "tags": [
+      "Crimson Desert",
+      "Pearl Abyss",
+      "Switch 2",
+      "MMO"
+     ],
+     "title": "《Crimson Desert》确认登陆 Switch 2，Pearl Abyss 同时在开发一款全新的「Desert MMO」",
+     "en_title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"\n\nhttps://t.co/PfBh8Lj0A1 https://t.co/LwpyBEBRoT",
+     "full_text": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"\n\nhttps://t.co/PfBh8Lj0A1 https://t.co/LwpyBEBRoT",
+     "author": "Eurogamer",
+     "date": "2026-12-24",
+     "likes": 149,
+     "views": 12805,
+     "link": "https://x.com/eurogamer/status/2136039780940943390",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HaS82gyXwAADLJa.png"
+     },
+     "summary": "Eurogamer 报道，《Crimson Desert》将登陆 Switch 2；与此同时，开发商 Pearl Abyss 正在制作一款全新的「Desert MMO」，延续其在沙漠题材开放世界上的积累。对韩国大厂而言，这既是把旗舰单机作品铺到新硬件（Switch 2 装机红利），也是在 MMO 赛道补充新品线——两条线同时推进，说明 Pearl Abyss 在《黑色沙漠》之后仍在加码自有 IP 的沙漠世界观。推文获 149 赞、12,805 播放。",
+     "recommendation": "《Crimson Desert》登陆 Switch 2，Pearl Abyss 同时开做全新「Desert MMO」——12,805 播放"
+    },
+    {
+     "idx": "游戏行业动态 04",
+     "source": "clanhj · 抖音小站实践者",
+     "tags": [
+      "抖音小站",
+      "小游戏",
+      "流量",
+      "节点运营"
+     ],
+     "title": "从业者建议现在就去布局元旦与春节的抖音小站：做套圈、祝福、烟花等节日元素，靠抖音裂变传播抢年节流量",
+     "en_title": "听我的，现在去布局元旦、春节的抖音小站\n\n做些相关元素的内容，比如套圈、祝福、烟花\n\n靠着抖音的裂变传播，想不火都难",
+     "full_text": "听我的，现在去布局元旦、春节的抖音小站\n\n做些相关元素的内容，比如套圈、祝福、烟花\n\n靠着抖音的裂变传播，想不火都难",
+     "author": "clanhj",
+     "date": "2026-12-23",
+     "likes": 579,
+     "views": 58130,
+     "link": "https://x.com/clanhj611/status/2135663200020701600",
+     "media": null,
+     "summary": "clanhj 从实操角度给出建议：元旦和春节是抖音小站（AI 小游戏分发入口）的流量窗口，现在就该开始布局，内容上做套圈、祝福、烟花这类强节日属性的玩法，借助抖音本身的裂变机制放大传播，认为「想不火都难」。这条的价值在于它反映出一线开发者正在把小游戏当作节点营销来做——不是做完挂着等流量，而是围绕节日节点预制内容。推文获 579 赞、58,130 播放。",
+     "recommendation": "现在就去布局元旦春节的抖音小站：套圈/祝福/烟花靠裂变抢年节流量——579 赞"
+    }
+   ]
+  },
+  {
+   "id": "indie",
+   "title": "新游推文",
+   "title_en": "INDIE GAMES",
+   "color": "#E8B04B",
+   "items": [
+    {
+     "idx": "新游推文 01",
+     "source": "driko · 独立开发者（多家报道：電ファミニコゲーマー）",
+     "tags": [
+      "Catomino",
+      "独立游戏",
+      "猫咪",
+      "解谜",
+      "愿望单"
+     ],
+     "title": "猫咪拼图《Catomino》因「拒绝加入切猫机制」爆火：玩家要求把前作的切割玩法搬过来，开发者拍片断然拒绝并说「我们不伤害，我们抚摸」，单条推文 646 万播放",
+     "en_title": "People keep asking me to add the cutting mechanic from Block Puzzle Torture to my cozy cat puzzle game… 😭\n\nSo I made this little skit.\n\nWishlist Catomino on Steam: https://t.co/rj1zBohSHx\n\n#Catomino #indiegames #BlockPuzzleTorture #BlockPuzzle https://t.co/eZnRmAhFLw",
+     "full_text": "People keep asking me to add the cutting mechanic from Block Puzzle Torture to my cozy cat puzzle game… 😭\n\nSo I made this little skit.\n\nWishlist Catomino on Steam: https://t.co/rj1zBohSHx\n\n#Catomino #indiegames #BlockPuzzleTorture #BlockPuzzle https://t.co/eZnRmAhFLw",
+     "author": "driko | Wishlist Catomino 🐱",
+     "date": "2026-12-23",
+     "likes": 103764,
+     "views": 6464881,
+     "link": "https://x.com/driko_dev/status/2135691307255291946",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135691006213226496/img/Tx7sau6TTLK-TzSA.jpg",
+      "video_url": "https://x.com/driko_dev/status/2135691307255291946"
+     },
+     "summary": "独立开发者 driko 的新作《Catomino》是一款把猫塞进格子的治愈系解谜游戏。有玩家持续要求他把上一款《Block Puzzle Torture》里的「切割机制」加到猫身上，他干脆拍了一条小短剧正面回应：绝不加。日本媒体電ファミニコゲーマー 跟进报道，称开发者面对粉丝呼声「断固 NO」，并在视频里强调「我们不会伤害它们，只会抚摸它们」，这种「猫咪优先」的态度引来大量称赞。推文获 103,764 赞、646 万播放、847 条评论，是本日互动最高的一条，游戏已在 Steam 开放愿望单。",
+     "recommendation": "《Catomino》拒绝加「切猫」玩法：开发者拍片回「不伤害，只抚摸」，646 万播放——103,764 赞"
+    },
+    {
+     "idx": "新游推文 02",
+     "source": "電ファミニコゲーマー · 日本独立游戏媒体",
+     "tags": [
+      "Teeth Are Money",
+      "独立游戏",
+      "roguelite",
+      "Steam 试玩"
+     ],
+     "title": "《Teeth Are Money》：靠拔怪物牙齿换钱的猎奇游戏，从一次拔一颗到强化后成排拔，12 月 30 日发售、Steam 试玩已上线",
+     "en_title": "怪物の歯を引っこ抜いてお金に換えるゲーム『Teeth Are Money』がグロいけど中毒性がありそう。体験版がSteamで配信中\nhttps://t.co/5gQWKHniB4\n\n抜いて、稼いで、強化して、また抜く。最初は1本ずつだけど、強化すればまとめて抜けるようになる。12月30日発売 https://t.co/eUTEZJ9sGO",
+     "full_text": "怪物の歯を引っこ抜いてお金に換えるゲーム『Teeth Are Money』がグロいけど中毒性がありそう。体験版がSteamで配信中\nhttps://t.co/5gQWKHniB4\n\n抜いて、稼いで、強化して、また抜く。最初は1本ずつだけど、強化すればまとめて抜けるようになる。12月30日発売 https://t.co/eUTEZJ9sGO",
+     "author": "電ファミニコゲーマー",
+     "date": "2026-12-24",
+     "likes": 333,
+     "views": 85713,
+     "link": "https://x.com/denfaminicogame/status/2136026456727970226",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2136026404169129984/pu/img/c1ZSPyawfWoSEwsA.jpg",
+      "video_url": "https://x.com/denfaminicogame/status/2136026456727970226"
+     },
+     "summary": "電ファミニコゲーマー 介绍了《Teeth Are Money》：玩家要拔下怪物的牙齿换成金钱，用赚到的钱强化自己，再去拔更多、更硬的牙。玩法循环是「拔—换钱—强化—再拔」，最初一次只能拔一颗，强化之后可以成排拔下。媒体形容它「看着猎奇但意外上瘾」，Steam 体验版已开放下载，12 月 30 日正式发售。推文获 333 赞、85,713 播放。",
+     "recommendation": "《Teeth Are Money》：拔怪牙换钱、强化后成排拔，12 月 30 日发售，Steam 试玩已开——85,713 播放"
+    },
+    {
+     "idx": "新游推文 03",
+     "source": "ミルゲーム · 日本游戏媒体",
+     "tags": [
+      "Carry Crew",
+      "合作游戏",
+      "双人",
+      "物理搞笑"
+     ],
+     "title": "《Carry Crew》双人抬 100kg 以上货台，掉一件就重来：熔岩旁走钢丝、激流漂流、滑雪速降共 7 关，12 月 28 日发售、支持 Remote Play Together",
+     "en_title": "100kg以上の荷台を2人で運び、1個落とせばやり直しの『Carry Crew』\n\n溶岩横の綱渡り、激流下り、スノボ滑降など全7ステージ。\n12月28日発売、Remote Play Togetherなら1本で友達も遊べる。\n\n溶岩の横で「そっちいって」は絶対揉める👻 https://t.co/E3MWQ6mRyv",
+     "full_text": "100kg以上の荷台を2人で運び、1個落とせばやり直しの『Carry Crew』\n\n溶岩横の綱渡り、激流下り、スノボ滑降など全7ステージ。\n12月28日発売、Remote Play Togetherなら1本で友達も遊べる。\n\n溶岩の横で「そっちいって」は絶対揉める👻 https://t.co/E3MWQ6mRyv",
+     "author": "ミルゲーム",
+     "date": "2026-12-23",
+     "likes": 563,
+     "views": 68161,
+     "link": "https://x.com/mirugame_jp/status/2135858876302217697",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135858840105304064/img/3Z-phVNEJEH3LBAx.jpg",
+      "video_url": "https://x.com/mirugame_jp/status/2135858876302217697"
+     },
+     "summary": "ミルゲーム 介绍双人合作新作《Carry Crew》：两人共同抬着 100 公斤以上的货台前进，只要掉下一件货物就得整关重来。关卡包括熔岩旁走钢丝、激流下行、单板滑雪速降等共 7 个场景；游戏 12 月 28 日发售，支持 Remote Play Together，买一份就能和朋友一起玩。媒体点出这类设计必然制造「你往那边点」的争吵场面，正是双人搞笑合作的卖点。推文获 563 赞、68,161 播放。",
+     "recommendation": "《Carry Crew》双人抬 100kg 货台掉一件就重来：7 关含熔岩走钢丝，12 月 28 日发售——563 赞"
+    },
+    {
+     "idx": "新游推文 04",
+     "source": "WonderPaws · 官方账号",
+     "tags": [
+      "WonderPaws",
+      "playtest",
+      "抓宠",
+      "Steam"
+     ],
+     "title": "《WonderPaws》首个 playtest「Pawty Test」开放报名：12 月 23 日至次年 1 月 15 日报名，1 月 20 日开测，仅 PC / Steam 发放、名额有限且无内购",
+     "en_title": "Paws up everyone, time to sign up for the first #WonderPaws playtest, Pawty Test!\n\n📅 Sign-Up Period: December 23, 2026 at 10:00  - January 15, 2027 at 10:59 (UTC-5)\n🎮 Playtest Starts: January 20, 2027 at 21:00  (UTC-5)\n🐾 Platform: PC Only. Access will be granted through Steam.\nThis is a playtest with limited spots and no in-game purchases. \n\nSign up now and start your Pawty Time in Paw City! https",
+     "full_text": "Paws up everyone, time to sign up for the first #WonderPaws playtest, Pawty Test!\n\n📅 Sign-Up Period: December 23, 2026 at 10:00  - January 15, 2027 at 10:59 (UTC-5)\n🎮 Playtest Starts: January 20, 2027 at 21:00  (UTC-5)\n🐾 Platform: PC Only. Access will be granted through Steam.\nThis is a playtest with limited spots and no in-game purchases. \n\nSign up now and start your Pawty Time in Paw City! https://t.co/QNCmprxAIs\n\nWishlist us on Steam! 🐾https://t.co/cI7PKDYWC5\n\n#PreRegister Now 👉https://t.co/W1OLcve6zV\n\nFuture residents, ready to move into Paw City? 🐾\nDon't feel like being human today? Morph into a cat, a dog, or even a little frog, and get up to some mischief with your besties!\nMake boba, zip around on your scooter, and hustle by day. By night, team up with your besties, become pop stars, and shine in the spotlight. ✨",
+     "author": "WonderPaws",
+     "date": "2026-12-24",
+     "likes": 2600,
+     "views": 107101,
+     "link": "https://x.com/WonderPawsGame/status/2135918383837163987",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135592638753783810/img/bEXAf5R0ODIX8ozB.jpg",
+      "video_url": "https://x.com/WonderPawsGame/status/2135918383837163987"
+     },
+     "summary": "官方账号 WonderPaws 宣布首次 playtest「Pawty Test」开放报名：报名期为 2026 年 12 月 23 日 10:00 至 2027 年 1 月 15 日 10:59（UTC-5），测试于 2027 年 1 月 20 日 21:00（UTC-5）开始，仅限 PC 平台、通过 Steam 发放资格。官方特别说明这是名额有限的测试、不含任何内购。推文获 2,600 赞、107,101 播放、383 次分享，报名链接的分享量明显高于点赞，说明实际参与意愿强。",
+     "recommendation": "《WonderPaws》首个 playtest 开放报名：1/15 截止、1/20 开测、仅 PC/Steam、无名额内购——2,600 赞"
+    },
+    {
+     "idx": "新游推文 05",
+     "source": "Stephen Jayakar · 独立开发者",
+     "tags": [
+      "Halo 3",
+      "浏览器",
+      "Astra",
+      "Neon",
+      "多人"
+     ],
+     "title": "独立开发者把《Halo 3》搬进浏览器：11 张原版地图全部移植、加载小于 50MB，支持与好友本地联机或对打最多 7 个 bot",
+     "en_title": "Introducing Halo 3 in the browser! Play locally with your friends or against bots on any machine that can run Chrome :). I made heavy use of Neon + Astra:\n\n* Ported all 11 OG maps, loading is < 50MB, as well as the game modes\n* Can play with up to 7 bots with different difficulties: the game is super fun to play PvP gamemodes against them\n* Runs at 60FPS on older machines in a browser tab",
+     "full_text": "Introducing Halo 3 in the browser! Play locally with your friends or against bots on any machine that can run Chrome :). I made heavy use of Neon + Astra:\n\n* Ported all 11 OG maps, loading is < 50MB, as well as the game modes\n* Can play with up to 7 bots with different difficulties: the game is super fun to play PvP gamemodes against them\n* Runs at 60FPS on older machines in a browser tab",
+     "author": "Stephen Jayakar",
+     "date": "2026-12-23",
+     "likes": 498,
+     "views": 26151,
+     "link": "https://x.com/stephenjayakar/status/2135854661865214342",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135851254869905408/img/4iDyNeWOnUnF_AR7.jpg",
+      "video_url": "https://x.com/stephenjayakar/status/2135854661865214342"
+     },
+     "summary": "Stephen Jayakar 发布了一个浏览器版《Halo 3》：把全部 11 张原版对局地图移植进来，整体加载体积控制在 50MB 以内，支持与好友联机，或对战最多 7 个 bot，任何能跑 Chrome 的机器都能玩。他说明项目大量使用了 Neon 与 Astra 的工具链。对关注浏览器 3D 与 AI 辅助移植的人来说，这条演示了「经典主机游戏 + 现代 Web 技术」的可行性边界。推文获 498 赞、26,151 播放。",
+     "recommendation": "《Halo 3》被搬进浏览器：11 张原版地图、加载<50MB、可对打 7 个 bot——498 赞"
+    },
+    {
+     "idx": "新游推文 06",
+     "source": "Sac · 独立开发者",
+     "tags": [
+      "兵马俑",
+      "恶魔城",
+      "Opus 5.6",
+      "Meshy",
+      "浏览器"
+     ],
+     "title": "开发者用 Opus 5.6 + Meshy MCP 在 48 小时内做出兵马俑题材恶魔城：剧情改编自秦始皇史实记载，浏览器可直接在线游玩",
+     "en_title": "我用 Opus 5.6 + Meshy MCP 48h 内制作了一款兵马俑题材的恶魔城游戏\n\n游戏情节改编自真实记载的中国第一位皇帝秦始皇的故事\n\n浏览器在线游玩链接👉：https://t.co/Cz2n2Zq8S6 https://t.co/jOCerbC40v",
+     "full_text": "我用 Opus 5.6 + Meshy MCP 48h 内制作了一款兵马俑题材的恶魔城游戏\n\n游戏情节改编自真实记载的中国第一位皇帝秦始皇的故事\n\n浏览器在线游玩链接👉：https://t.co/Cz2n2Zq8S6 https://t.co/jOCerbC40v",
+     "author": "Sac",
+     "date": "2026-12-24",
+     "likes": 287,
+     "views": 33520,
+     "link": "https://x.com/Saccc_c/status/2135989961950364110",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135960730772099072/img/gsCnsTzseHuwlYvq.jpg",
+      "video_url": "https://x.com/Saccc_c/status/2135989961950364110"
+     },
+     "summary": "开发者 Sac 用 Opus 5.6 配合 Meshy MCP，在 48 小时内完成了一款兵马俑题材的横版动作游戏，玩法结构走恶魔城（探索 + 战斗）路线，剧情改编自中国第一位皇帝秦始皇的真实记载。项目提供浏览器在线游玩链接，无需下载。这条的价值在于展示了「大模型写代码 + 3D 素材生成服务」组合后的产出速度：48 小时从想法到可玩 demo，题材还落在本土文化上。推文获 287 赞、33,520 播放、109 条评论。",
+     "recommendation": "48 小时做出兵马俑题材恶魔城：Opus 5.6 + Meshy MCP，剧情改编自秦始皇史实——287 赞"
+    },
+    {
+     "idx": "新游推文 07",
+     "source": "ゆきち/AI · 日本创作者",
+     "tags": [
+      "3D 扭蛋",
+      "角色生成",
+      "Astra",
+      "Opus",
+      "浏览器"
+     ],
+     "title": "日本创作者做出能生出约 1 兆种角色的 3D 扭蛋游戏：每个角色寿命只有 3 分钟，主打「一期一会」",
+     "en_title": "約1兆通りのゆるキャラが生まれる3Dガチャゲームを作りました。\n\n寿命は3分。一期一会を大切に、全力でお散歩させてあげてください。\n\nhttps://t.co/fx68VdGhZH\n\n制作：Astra、Opus\n#くせのこ #KUSENOKO https://t.co/Ibcil8Qrtu",
+     "full_text": "約1兆通りのゆるキャラが生まれる3Dガチャゲームを作りました。\n\n寿命は3分。一期一会を大切に、全力でお散歩させてあげてください。\n\nhttps://t.co/fx68VdGhZH\n\n制作：Astra、Opus\n#くせのこ #KUSENOKO https://t.co/Ibcil8Qrtu",
+     "author": "ゆきち/ AI",
+     "date": "2026-12-24",
+     "likes": 198,
+     "views": 8434,
+     "link": "https://x.com/fe_yukichi/status/2136074796412883371",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136074748258086912/img/zRYxGKClSpJr_gdD.jpg",
+      "video_url": "https://x.com/fe_yukichi/status/2136074796412883371"
+     },
+     "summary": "日本创作者ゆきち 用 Astra 与 Opus 制作了一款 3D 扭蛋游戏，宣称可生成约 1 万亿种「ゆるキャラ」（软萌角色）。玩法设定很轻：抽到的角色寿命只有 3 分钟，玩家要在这 3 分钟里带它散步，「一期一会，请全力陪它走完」。作品的核心不是耐玩度，而是把「生成式 AI 的海量角色」直接当成玩法资源来用。推文获 198 赞、8,434 播放。",
+     "recommendation": "能生出约 1 兆种角色的 3D 扭蛋游戏：每个角色寿命只有 3 分钟，主打一期一会——198 赞"
+    },
+    {
+     "idx": "新游推文 08",
+     "source": "Romulus · 独立开发者",
+     "tags": [
+      "Opus 5.6",
+      "雪球",
+      "无引擎",
+      "纯代码"
+     ],
+     "title": "用 Claude Opus 5.6 做出「吃村庄的雪球」游戏：不用游戏引擎、不下载 3D 模型，连音乐都是代码写的",
+     "en_title": "I had Claude Opus 5.6 build me a game where you're a snowball.\n\nYou start by eating presents. You end up eating the whole village.\n\nNo game engine. No downloaded 3D models. Even the music is code.\n\nSound on. What should it eat next? https://t.co/sVi0RqgmxX",
+     "full_text": "I had Claude Opus 5.6 build me a game where you're a snowball.\n\nYou start by eating presents. You end up eating the whole village.\n\nNo game engine. No downloaded 3D models. Even the music is code.\n\nSound on. What should it eat next? https://t.co/sVi0RqgmxX",
+     "author": "Romulus",
+     "date": "2026-12-24",
+     "likes": 51,
+     "views": 2664,
+     "link": "https://x.com/romulusxyz/status/2135972602523107599",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135972510705287169/img/lsh8G5z3bvyhUKiw.jpg",
+      "video_url": "https://x.com/romulusxyz/status/2135972602523107599"
+     },
+     "summary": "开发者 Romulus 让 Claude Opus 5.6 做了一款扮演雪球的游戏：从吃礼物开始，最后吃掉整个村庄。他强调整个过程没有使用游戏引擎、没有下载任何 3D 模型，连背景音乐都是用代码生成的。属于「纯代码生成游戏」的又一案例。推文获 51 赞、2,664 播放。",
+     "recommendation": "Opus 5.6 做出「吃村庄的雪球」：无引擎、无外部模型、音乐也是代码——2,664 播放",
+     "unselected": true
+    },
+    {
+     "idx": "新游推文 09",
+     "source": "Niche Gamer · 游戏媒体",
+     "tags": [
+      "FFFF",
+      "Balatro",
+      "独立游戏"
+     ],
+     "title": "《FFFF: Fatal Five Finger Fillet》被形容为「Balatro 遇上刀尖游戏」：敲真键盘得分，切掉手指扣血、切光就失血而亡",
+     "en_title": "FFFF: Fatal Five Finger Fillet is like Balatro meets the knife game!\n\nhttps://t.co/SSonYLiFAO \n\nSmash your real life keyboard to score points and hopefully survive. Cut off a finger, lose some life points but cut them all off and you’ll bleed out~ https://t.co/bakYEaN5Xy",
+     "full_text": "FFFF: Fatal Five Finger Fillet is like Balatro meets the knife game!\n\nhttps://t.co/SSonYLiFAO \n\nSmash your real life keyboard to score points and hopefully survive. Cut off a finger, lose some life points but cut them all off and you’ll bleed out~ https://t.co/bakYEaN5Xy",
+     "author": "Niche Gamer",
+     "date": "2026-12-24",
+     "likes": 3,
+     "views": 1227,
+     "link": "https://x.com/nichegamer/status/2136109148202762743",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2136109094935089153/pu/img/FblY2ZuzNTr3M5RH.jpg",
+      "video_url": "https://x.com/nichegamer/status/2136109148202762743"
+     },
+     "summary": "Niche Gamer 介绍独立游戏《FFFF: Fatal Five Finger Fillet》，把它类比为「Balatro 遇上刀插手指游戏」：玩家要猛敲现实中的键盘来得分，切掉一根手指会损失生命值，全部切完就会失血死亡。属于把roguelike 计分循环和自虐式反馈结合的猎奇设计。推文获 3 赞、1,227 播放。",
+     "recommendation": "《FFFF》= Balatro 遇上皮肉惊悚：敲键盘得分、切光手指就失血而亡——1,227 播放",
+     "unselected": true
+    },
+    {
+     "idx": "新游推文 10",
+     "source": "左海 · 中文玩家",
+     "tags": [
+      "Catomino",
+      "讨论"
+     ],
+     "title": "玩家吐槽《Catomino》：换自己会把猫做成 3D 的，而不是用一张图糊弄，但作者就这样也拿到了 3 万曝光",
+     "en_title": "如果是我做这个游戏，我至少会把猫猫做成 3D 的。\n\n而不是用一张图来糊弄玩家！但他就这样靠糊弄玩家也拿到了 3 万曝光，你说找谁说理去？😭\n\n https://t.co/BpQDa0aJ0n",
+     "full_text": "如果是我做这个游戏，我至少会把猫猫做成 3D 的。\n\n而不是用一张图来糊弄玩家！但他就这样靠糊弄玩家也拿到了 3 万曝光，你说找谁说理去？😭\n\n https://t.co/BpQDa0aJ0n",
+     "author": "左海",
+     "date": "2026-12-24",
+     "likes": 47,
+     "views": 7165,
+     "link": "https://x.com/zuohai/status/2135932474257481888",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135337907795963904/img/kSUzlg7A3V9MFjpT.jpg",
+      "video_url": "https://x.com/zuohai/status/2135932474257481888"
+     },
+     "summary": "中文玩家左海对爆火的《Catomino》提出不同看法：他认为如果是自己做，至少会把猫做成 3D 模型，而不是用一张图表现，但同时承认作者「就这样靠糊弄玩家也拿到了 3 万曝光」，语气无奈。可作为《Catomino》热度的一个反面视角补充。推文获 47 赞、7,165 播放。",
+     "recommendation": "玩家吐槽《Catomino》用一张图糊弄：换我会做成 3D，但他照样拿 3 万曝光——7,165 播放",
+     "unselected": true
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "开发工具",
+   "title_en": "DEV TOOLS",
+   "color": "#60a5fa",
+   "items": [
+    {
+     "idx": "开发工具 01",
+     "source": "喵总研究所 · 中文技术博主",
+     "tags": [
+      "TsubuNova",
+      "特效编辑器",
+      "开源",
+      "MCP"
+     ],
+     "title": "开源工具 TsubuNova 把 3D 游戏特效编辑器搬进浏览器：256 个特效组件、88 套组合特效、88 套 64 帧透明 PNG 图集，可直接导出到引擎并接入 Codex/Claude Code",
+     "en_title": "做独立游戏缺技能特效的朋友，这次真挖到宝了！🎮\n\nGitHub 上有个叫 TsubuNova 的开源工具，直接把一套 3D 游戏特效编辑器搬进了浏览器。\n\n火球、雷电、剑气、黑洞、魔法阵、粒子爆炸……\n\n全部可以自由组合、调整参数，还能导出到游戏引擎。\n\n最香的是，它已经准备好了：\n\n▪️ 256 个特效组件\n▪️ 88 套组合特效\n▪️ 10 个可交互试玩的技能模板\n▪️ 88 套包含64帧的透明 PNG 特效图集\n▪️ 支持 Codex、Claude Code 的 MCP 服务\n\n做一个冰系法师，可以直接复用现成的雷枪模板，调整粒子颜色、技能大小、蓄力时间和音效，再做出自己的冰霜魔法。\n\n甚至连蓄力、释放、格挡、命中地面时的特效表现，都可以分别编辑。\n\n更关键的是，它支持导出 Unity、Unreal、Godot .NET 工程组件，以及适用于 2D 游戏的 PNG 序列帧图集。\n\n如",
+     "full_text": "做独立游戏缺技能特效的朋友，这次真挖到宝了！🎮\n\nGitHub 上有个叫 TsubuNova 的开源工具，直接把一套 3D 游戏特效编辑器搬进了浏览器。\n\n火球、雷电、剑气、黑洞、魔法阵、粒子爆炸……\n\n全部可以自由组合、调整参数，还能导出到游戏引擎。\n\n最香的是，它已经准备好了：\n\n▪️ 256 个特效组件\n▪️ 88 套组合特效\n▪️ 10 个可交互试玩的技能模板\n▪️ 88 套包含64帧的透明 PNG 特效图集\n▪️ 支持 Codex、Claude Code 的 MCP 服务\n\n做一个冰系法师，可以直接复用现成的雷枪模板，调整粒子颜色、技能大小、蓄力时间和音效，再做出自己的冰霜魔法。\n\n甚至连蓄力、释放、格挡、命中地面时的特效表现，都可以分别编辑。\n\n更关键的是，它支持导出 Unity、Unreal、Godot .NET 工程组件，以及适用于 2D 游戏的 PNG 序列帧图集。\n\n如果你只是想快速丰富自己的像素游戏，直接去 Releases 下载 Flipbooks 素材包就行。\n\n想让 AI 帮忙设计专属特效，还可以接入它自带的 MCP 服务，让 Agent 创建、预览、修改和导出特效。\n\n特效编辑和现成素材使用无需额外购买 AI 额度。可选的 AI 模型调用则另计。\n\n代码采用 MIT 开源协议，Windows 提供免安装版本，内置录音来源为 CC0，外部导入素材仍需自行确认授权。\n\n注意，游戏里的伤害判定、碰撞和技能逻辑需要自己实现，导出时也要确认引擎版本兼容。\n\nGitHub：\nhttps://t.co/SWnLJe8LGI\n\nAI游戏开发军火库 EP.23\n\n#AI游戏开发 #独立游戏",
+     "author": "喵总研究所",
+     "date": "2026-12-23",
+     "likes": 415,
+     "views": 19904,
+     "link": "https://x.com/Maxdkhye/status/2135763546395017451",
+     "media": null,
+     "summary": "喵总研究所推荐了 GitHub 开源项目 TsubuNova：把一套 3D 游戏特效编辑器直接搬进浏览器，火球、雷电、剑气、黑洞、魔法阵、粒子爆炸等效果可以自由组合、调参，并导出到游戏引擎。项目已备好 256 个特效组件、88 套组合特效、10 个可交互试玩的技能模板、88 套含 64 帧的透明 PNG 特效图集，同时提供支持 Codex、Claude Code 的 MCP 服务——意味着 AI 也能直接调用这套特效库生成技能。推文获 415 赞、19,904 播放。",
+     "recommendation": "TsubuNova 把 3D 特效编辑器搬进浏览器：256 组件 + 88 套图集，还能接 Codex/Claude Code——415 赞"
+    },
+    {
+     "idx": "开发工具 02",
+     "source": "JimmyLongbow · 中文独立开发者",
+     "tags": [
+      "独立游戏",
+      "自建站",
+      "分发",
+      "IP"
+     ],
+     "title": "「做游戏只是做资产，做独立游戏站才是在做 IP」：中文开发者主张把宣发与分发全渠道拉满，别指望随手发段录屏就能火",
+     "en_title": "做游戏的人，一定要搭一个自己的独立游戏站。\n\n做游戏只是在做资产，做独立游戏站才是在做 IP。\n\n别再指望只把游戏丢到微信小游戏上，然后在 X 上随手发段录屏就能火了——老老实实埋头做产品，在这个时代几乎是没有自然流量的。\n\n正确的做法是把分发拉满：\n\n1. 宣发升级：别发枯燥的实况录屏，花心思剪一个真正的游戏宣传片，同步铺到 X、抖音、小红书、B站、YouTube 等一切能发的平台。\n\n2. 全渠道分发：除了自己的独立站，微信小游戏、TapTap、TapTap Play、抖音小站、233乐园、B站 Toy 全部铺开；打磨成熟后，果断上 Steam、Google Play、App Store。\n\n流量会过期，平台规则会变，但沉淀在自己手里的 IP 才是核心护城河。",
+     "full_text": "做游戏的人，一定要搭一个自己的独立游戏站。\n\n做游戏只是在做资产，做独立游戏站才是在做 IP。\n\n别再指望只把游戏丢到微信小游戏上，然后在 X 上随手发段录屏就能火了——老老实实埋头做产品，在这个时代几乎是没有自然流量的。\n\n正确的做法是把分发拉满：\n\n1. 宣发升级：别发枯燥的实况录屏，花心思剪一个真正的游戏宣传片，同步铺到 X、抖音、小红书、B站、YouTube 等一切能发的平台。\n\n2. 全渠道分发：除了自己的独立站，微信小游戏、TapTap、TapTap Play、抖音小站、233乐园、B站 Toy 全部铺开；打磨成熟后，果断上 Steam、Google Play、App Store。\n\n流量会过期，平台规则会变，但沉淀在自己手里的 IP 才是核心护城河。",
+     "author": "JimmyLongbow",
+     "date": "2026-12-24",
+     "likes": 199,
+     "views": 20208,
+     "link": "https://x.com/jimmy_longbow_/status/2135899333258297741",
+     "media": null,
+     "summary": "JimmyLongbow 提出一个反常识观点：做游戏的人一定要搭自己的独立游戏站，「做游戏只是在做资产，做独立游戏站才是在做 IP」。他直言在这个时代老老实实埋头做产品几乎没有自然流量，正确做法是把分发拉满：① 宣发升级——不要发枯燥的实况录屏，花心思剪真正的宣传片，同步铺到 X、抖音、小红书、B 站、YouTube；② 全渠道分发——独立站之外，微信小游戏、TapTap、TapTap Play、抖音小站、233 乐园、B 站 Toy 全部铺开。推文获 199 赞、20,208 播放。",
+     "recommendation": "「做游戏只是做资产，做独立游戏站才是在做 IP」：宣发+全渠道分发要拉满——199 赞"
+    },
+    {
+     "idx": "开发工具 03",
+     "source": "Unreal Engine · 官方账号",
+     "tags": [
+      "UEFN",
+      "材质",
+      "后处理",
+      "Unreal"
+     ],
+     "title": "Epic 官方说明：Unreal Engine 里的材质与后处理技能可直接迁移到 UEFN，用 Material Editor 搭材质、用 Decal 给现成资产换视觉风格",
+     "en_title": "Material and post-processing skills you're using in Unreal Engine can be used in UEFN in recognizable and efficient ways!\n\n🧱 Build and edit materials with the Material Editor\n🖌️ Apply your own visual identity to existing assets with Decals\n🎞️ Adjust Post-Process manually or use presets for quick, stylized looks\n\nLearn more: https://t.co/eCzPftNpvj",
+     "full_text": "Material and post-processing skills you're using in Unreal Engine can be used in UEFN in recognizable and efficient ways!\n\n🧱 Build and edit materials with the Material Editor\n🖌️ Apply your own visual identity to existing assets with Decals\n🎞️ Adjust Post-Process manually or use presets for quick, stylized looks\n\nLearn more: https://t.co/eCzPftNpvj",
+     "author": "Unreal Engine",
+     "date": "2026-12-24",
+     "likes": 9,
+     "views": 1933,
+     "link": "https://x.com/UnrealEngine/status/2136145466211590436",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136144905974247425/img/nLJtay7XQEVJJn0r.jpg",
+      "video_url": "https://x.com/UnrealEngine/status/2136145466211590436"
+     },
+     "summary": "Unreal Engine 官方账号提示：你在 UE 里积累的材质与后处理技能，可以在 UEFN（Fortnite 的 Unreal Editor）里以几乎相同的方式复用——用 Material Editor 构建与编辑材质、用 Decal 给现成资产套上自己的视觉风格、再调整后处理参数完成氛围。对想切入 UEFN 生态的 UE 开发者来说，这条明确了技术栈的可迁移性，学习成本主要在工具边界而非美术管线。推文获 9 赞、1,933 播放。",
+     "recommendation": "Epic 官方：UE 的材质与后处理技能可直接迁到 UEFN，Material Editor + Decal 照用——1,933 播放"
+    }
+   ]
+  }
+ ],
+ "daily_summary": "**新游：猫咪拼图《Catomino》拒绝「切猫」爆火，646 万播放**\n《Catomino》是一款把猫塞进格子的治愈系解谜游戏。玩家持续要求开发者 driko 把前作的切割机制加到猫身上，他直接拍片断然拒绝——「我们不伤害，我们抚摸」，電ファミニコゲーマー 跟进报道后迅速传播，单条推文 103,764 赞、646 万播放，是今日互动最高的一条。同日还有 12 月 30 日发售的猎奇向《Teeth Are Money》（拔怪牙换钱）、双人合作《Carry Crew》（12 月 28 日）、《WonderPaws》开放首个 playtest 报名，以及浏览器版《Halo 3》和 48 小时做出的兵马俑题材恶魔城。\n\n**行业：19 款独立游戏做到近 1000 万美元，发行商公开全部营销流程**\nKirill Oreshkin 公布成绩单并公开整套发行营销方法论，从上线前准备到发售节奏逐步拆解，带真实营收背书。平台侧，PC Gamer 年度复盘认为 2026 本该是 Valve 吃下 PC 游戏的一年却没做到；《Crimson Desert》确认登陆 Switch 2，Pearl Abyss 同时开发全新「Desert MMO」；一线开发者建议现在就开始布局元旦春节的抖音小站。\n\n**AI：MiniMax-H3 显存占用砍 98%，LiteCa 入选 ICLR 2027**\n台湾阳明交大的开源项目 LiteCa 把 MiniMax-H3 的特征缓存显存占用从 19.56GB 压到 0.39GB（-98%），生成速度提升 2.61 倍，且无需重训模型，12 月 17 日官宣被 ICLR 2027 接收。方法论层面，法国开发者指出用 AI 做第一款游戏应先用 three.js 压小范围，而非一上来用 Blender+Unreal 追 AAA；开发范式上，已有人同时开 20 个 Agent 跑 8 小时推进同一个游戏更新。\n\n**工具：TsubuNova 把 3D 特效编辑器搬进浏览器**\n开源项目 TsubuNova 提供 256 个特效组件、88 套组合特效、88 套 64 帧透明 PNG 图集，可导出到引擎，并支持 Codex/Claude Code 通过 MCP 调用。观点侧，「做游戏只是做资产，做独立游戏站才是在做 IP」引发共鸣；Epic 官方确认 UE 的材质与后处理技能可直接迁移到 UEFN。"
+}
