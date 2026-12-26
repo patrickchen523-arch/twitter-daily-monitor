@@ -1,0 +1,607 @@
+{
+ "date": "2026-12-26",
+ "meta": {
+  "raw_count": 125,
+  "filtered_count": 86,
+  "selected_count": 12,
+  "crawl_time": "2026-12-26 09:35"
+ },
+ "lede": "Higgsfield 用 Opus 5.6 + MCP 约 3 小时做出浏览器可玩的 3v3 射击游戏（205 万播放）；中文开发者相宁用 GPT-6.3 Astra 做出「第二人称决斗」网页游戏；《Pigeon Agents》免费上线两周拿到 492 条「特别好评」、同时在线破 7,100；Square Enix 用 Gemini 自动化游戏 QA。",
+ "editors_pick": [
+  {
+   "section_id": "ai",
+   "item_index": 0,
+   "hook": "Higgsfield 用 Opus 5.6 + Higgsfield MCP 约 3 小时做出可玩 3v3 浏览器射击——7,690 赞 / 205 万播放"
+  },
+  {
+   "section_id": "indie",
+   "item_index": 0,
+   "hook": "扮成鸽子混进鸽群、找出同类再开枪：《Pigeon Agents》免费上线两周 492 条『特别好评』、同时在线破 7,100——6,783 赞"
+  },
+  {
+   "section_id": "industry",
+   "item_index": 0,
+   "hook": "Square Enix 用 Google Gemini 自动化游戏 QA 与「行动后果」测试，目标缩短《勇者斗恶龙 XII》等开发周期——151,938 播放"
+  }
+ ],
+ "digest": [
+  {
+   "id": "ai",
+   "text": "Higgsfield 用 Opus 5.6 + MCP 约 3 小时做出可玩 3v3 浏览器射击——7,690 赞\n奥师傅拆解 Alma 架构：去 Electron 改 Go 原生、518 篇事故复盘——329 赞"
+  },
+  {
+   "id": "industry",
+   "text": "Square Enix 用 Gemini 自动化游戏 QA 与后果测试，缩短《DQ XII》周期——151,938 播放\nPC Gamer 年度评论：AI 让 2026 年的游戏业走到「没有道德消费」时刻——7,534 播放\nPC Gamer 年度游戏 2026 选进 3 款策略游戏，含《战争黎明 4》与《无尽帝国 2》——62,711 播放"
+  },
+  {
+   "id": "indie",
+   "text": "《Pigeon Agents》扮鸽子混鸽群找同类：免费两周 492 条『特别好评』、在线破 7,100——6,783 赞\nfuzzwaa 自研 JS+WebGL2 引擎做微缩送快递游戏：开邮车送橡果，200 万面减到 7 万——4,717 赞\n《Zeverland》2027-02-17 EA：7000+ 物件随手拆搬、房车焊成移动基地——1,302 赞\nLINE Games《Ember and Blade》1 月 8 日 EA：删自动射击改连招——8,245 播放\n相宁用 GPT-6.3 Astra 做出「第二人称决斗」网页游戏：操控对面骑士打 BOSS——1,516 赞"
+  },
+  {
+   "id": "tools",
+   "text": "搬砖阿灿整理 AI 数值设计 Skill 清单：NVlabs Skill2Env 等 6 个工具——339 赞\nSac 实测 Codex 新声音模型：按画面直接生成音效与配乐，配合 6.3 Astra 重做游戏音效——218 赞"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "title": "AI科技热点",
+   "title_en": "AI & TECH",
+   "color": "#a78bfa",
+   "items": [
+    {
+     "idx": "AI科技热点 01",
+     "source": "Higgsfield AI 🧩 · AI 视频/3D 生成平台（官方账号）",
+     "tags": [
+      "Claude Opus 5.6",
+      "Higgsfield MCP",
+      "Three.js",
+      "AI 做游戏"
+     ],
+     "title": "Higgsfield 用 Claude Opus 5.6 + Higgsfield MCP 约 3 小时做出可玩 3v3 射击游戏：Three.js 直接跑在浏览器里",
+     "en_title": "We built a playable 3v3 shooter in around 3 hours with Claude Opus 5.6 and Higgsfield MCP.\n\nOpus wrote the game logic, movement physics and combat mechanics, while Three.js handles real-time 3D rendering directly in your browser. https://t.co/8VijY33yyz",
+     "full_text": "We built a playable 3v3 shooter in around 3 hours with Claude Opus 5.6 and Higgsfield MCP.\n\nOpus wrote the game logic, movement physics and combat mechanics, while Three.js handles real-time 3D rendering directly in your browser. https://t.co/8VijY33yyz",
+     "author": "Higgsfield AI 🧩",
+     "date": "2026-12-24",
+     "likes": 7690,
+     "views": 2049176,
+     "link": "https://x.com/higgsfield_ai/status/2136174087902748699",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136173501652332544/img/cZ60FEe003it4RaN.jpg",
+      "video_url": "https://x.com/higgsfield_ai/status/2136174087902748699"
+     },
+     "summary": "Higgsfield AI 发推称，团队用 Claude Opus 5.6 与 Higgsfield MCP，在大约 3 小时内制作出一款可玩的 3v3 射击游戏：Opus 负责编写游戏逻辑、移动物理与战斗机制，Three.js 负责在浏览器中实时 3D 渲染。推文附实机视频，获 7,690 赞、2,049,176 播放、328 条评论、606 次分享。",
+     "recommendation": "Higgsfield 用 Opus 5.6 + MCP 约 3 小时做出可玩 3v3 浏览器射击——7,690 赞",
+     "analysis": "把「3 小时」「可玩 3v3 射击」「浏览器直跑」三个条件放在一起，意味着 AI 已经把原型从玩法逻辑写到移动物理与战斗机制。值得注意的不只是速度，而是分工：模型写代码、Three.js 做实时渲染、MCP 接工具链，这正是小团队最缺的原型流水线。不过从可玩 demo 到上线仍有联机同步、反作弊、性能与内容量的工程化距离，真正拉开差距的是把原型继续做深的能力。",
+     "featured": true
+    },
+    {
+     "idx": "AI科技热点 03",
+     "source": "奥师傅 Orlando Liu（@xiaoyushui2022）· 中文开发者",
+     "tags": [
+      "Alma",
+      "AI Agent 客户端",
+      "架构拆解",
+      "Go"
+     ],
+     "title": "奥师傅通读 Alma 源码：去掉 Electron 改用 Go+MyGo 原生 GPU 绘制，49 项能力下沉 CLI + 技能文档、仓库沉淀 518 篇事故复盘",
+     "en_title": "今天把 @yetone 的 Alma 源码拉下来通读了一遍。本来只是好奇它是怎么同时接管 Claude Code、Codex 这些终端 Agent 的，结果确实是心服口服，大佬就是大佬\n\n现在做 AI 桌面端，九成团队选的都是最省事的路：Electron 套一层 React，内置工具和 MCP 往 System Prompt 里猛塞，能跑就行\n\nAlma 几乎在每一个关键架构分岔口，都选了那条最难、但长期上限极高的路——关键是他真的全走通了。聊几个看完源码最让我服气的技术细节：\n\n1. 彻底干掉 Electron，而且干得极其体面\n\n大家都嫌 Electron 吃内存，但真敢动刀重写的没几个。Alma 直接基于 Go + @_egoist 的 MyGo 把桌面端重写成了原生 GPU 绘制\n\n真正狠的不是重写本身，而是顺手做绝了三件事： 一是浏览器的 Web UI 根本没另维护一套前端，只用了 38 行入口代码，就把同一个 Go 桌面应用编译成 WASM 跑在浏览器 WebGL 上； 二是 UI 和后端零私有 IPC，纯走标准 HTTP + WebSocket，顺手就解锁了“本地零后端、零端口、不落一行数据库”的纯瘦客户端模式，轻薄本打开直接无感挂远端主力机； 三是自研打包器直接生成兼容 Electron 升级协议的 Feed，存量老用户点一次常规更新，底层就静默换血成了纯 Go 原生应用\n\n2. 后端迁移不搞“停更重写”，而是 Go 网关 + Node 按需懒唤醒\n\nNode.js 的 AI SDK 和 IM 生态最全，但常驻后台费内存。很多团队想切 Go，一重写业务就停摆半年\n\nAlma 用的是极老辣的“绞杀者模式”：前面顶一个 Go 服务独占端口，把冷启动、SQLite、模型流式对话、记忆检索这些高频热路径全迁到纯 Go。默认打开软件时，Node 子进程压根不会启动；只有当你踩中某个还没迁完的长尾插件或特定渠道 Bot 时，Go 才按需把 Node 唤醒，闲置后再让它睡回去，底下还垫了 450 多份契约测试锁死新旧输出一致。天天照常发版，一点不乱\n\n3. 把 AI 上下文做成“减法”：禁加内置工具 + 凌晨三点的记忆睡眠\n\n很多 Agent 越迭代越蠢，本质是因为挂载了几十个工具的 JSON Schema，还没开始干活先烧掉两万 Token，顺带把大模型的 Prompt Cache 也击穿了\n\nAlma 在架构规范里立了一条死规矩：严禁靠增加内置工具来扩功能。49 种能力全部下沉成 alma CLI 子命令加按需挂载的 Markdown 技能文档，系统前缀高度稳定，缓存吃满；而且每次跑完复杂任务，系统还能自动从对话里提炼出新的技能文件——软件不是靠等作者发版加功能，而是靠你每天用它自己长出新能力\n\n长期记忆的降噪也做得很巧。它没有无脑调大模型洗库，而是模仿人类睡眠，在凌晨 3 点跑一套“三层成本漏斗”：第一层零模型做跨渠道精确去重和过期淘汰；第二层在本地 sqlite-vec 里算余弦聚类，直接归档高度重复项；只有落在模糊区间的相关记忆簇，才进第三层交给小模型结合时间线合并。不花冤枉钱，记忆库也不会越用越脏\n\n4. 用一套四端同构的状态机，治好了流式聊天的祖传顽疾\n\n写过 AI 客户端的都懂，“流式吐字吐一半突然闪没”“切个会话回来新回复被旧缓存盖掉”“发送气泡飘两次”有多折磨人\n\nAlma 没在界面层到处打 setTimeout 脏补丁，而是借分布式对账的思路定了一套单调状态账本：快照拉取必须带请求前时间栅栏、默认只合不删、删消息必须查显式墓碑、列表行绑定乐观发送身份键。最硬核的是，这套逻辑在 TypeScript、Go、Swift、Kotlin 四套语言里 1:1 严格同构并共享测试矩阵，外面还套了一层运行时自愈哨兵\n\n5. 穿透到系统底层的“零打扰”，以及连中继自己都防的加密\n\n市面上的 Computer Use 一跑起来就抢鼠标、切前台窗口，电脑根本没法同时用。Alma 在 macOS 上直接穿透到底层窗口服务（Carbon CPS / SkyLight），只激活后台目标窗口的键盘输入焦点，不切前台进程、不动鼠标光标，连应用点击自激活引发的闪烁都用底层事件拦截器压死了\n\n跨设备这块也是拉满：控制面跟 herdr 守护进程彻底解耦，关掉界面后台十几个编码 Agent 照跑；手机连电脑走临时 P-256 ECDH 端到端加密，连 URL 里的路由标识都是单向 HKDF 派生的，Cloudflare 中继节点连配对码都反推不出；甚至直接在 Go 层调系统硬件编码器，把电脑屏幕和跑着的 iOS/Android 模拟器通过 WebRTC 串流到手机上实时操控验收\n\n6. 最让人服气的工程底牌：518 篇事故复盘\n\n翻目录时最震住我的其实不是功能代码，而是仓库根目录躺着的 518 篇 Postmortem——从 001 一路编号到 518，每次线上踩坑的根因、坏代码对比和防复发测试全沉淀在库里，并且明文写进规则：不管是人还是 AI 改代码，动手前先查历史复盘。这也是为什么它能一路狂飙到 0.4.3000+ 版本、横跨桌面 Web 和原生双移动端还没散架的真正底气。\n\n现在 AI 圈太热闹了，三天搓一个好看的套壳 Demo 很容易；但愿意在多端状态机、窗口服务底层、双栈无感迁移和五百多篇复盘文档上这么死磕的，真的凤毛麟角。\n\n从当年的 openai-translator、avante.nvim 到如今的 herdr + Alma，翻完源码只剩一句感慨：不愧是大佬，这架构审美和工程手艺，确实厉害。",
+     "full_text": "今天把 @yetone 的 Alma 源码拉下来通读了一遍。本来只是好奇它是怎么同时接管 Claude Code、Codex 这些终端 Agent 的，结果确实是心服口服，大佬就是大佬\n\n现在做 AI 桌面端，九成团队选的都是最省事的路：Electron 套一层 React，内置工具和 MCP 往 System Prompt 里猛塞，能跑就行\n\nAlma 几乎在每一个关键架构分岔口，都选了那条最难、但长期上限极高的路——关键是他真的全走通了。聊几个看完源码最让我服气的技术细节：\n\n1. 彻底干掉 Electron，而且干得极其体面\n\n大家都嫌 Electron 吃内存，但真敢动刀重写的没几个。Alma 直接基于 Go + @_egoist 的 MyGo 把桌面端重写成了原生 GPU 绘制\n\n真正狠的不是重写本身，而是顺手做绝了三件事： 一是浏览器的 Web UI 根本没另维护一套前端，只用了 38 行入口代码，就把同一个 Go 桌面应用编译成 WASM 跑在浏览器 WebGL 上； 二是 UI 和后端零私有 IPC，纯走标准 HTTP + WebSocket，顺手就解锁了“本地零后端、零端口、不落一行数据库”的纯瘦客户端模式，轻薄本打开直接无感挂远端主力机； 三是自研打包器直接生成兼容 Electron 升级协议的 Feed，存量老用户点一次常规更新，底层就静默换血成了纯 Go 原生应用\n\n2. 后端迁移不搞“停更重写”，而是 Go 网关 + Node 按需懒唤醒\n\nNode.js 的 AI SDK 和 IM 生态最全，但常驻后台费内存。很多团队想切 Go，一重写业务就停摆半年\n\nAlma 用的是极老辣的“绞杀者模式”：前面顶一个 Go 服务独占端口，把冷启动、SQLite、模型流式对话、记忆检索这些高频热路径全迁到纯 Go。默认打开软件时，Node 子进程压根不会启动；只有当你踩中某个还没迁完的长尾插件或特定渠道 Bot 时，Go 才按需把 Node 唤醒，闲置后再让它睡回去，底下还垫了 450 多份契约测试锁死新旧输出一致。天天照常发版，一点不乱\n\n3. 把 AI 上下文做成“减法”：禁加内置工具 + 凌晨三点的记忆睡眠\n\n很多 Agent 越迭代越蠢，本质是因为挂载了几十个工具的 JSON Schema，还没开始干活先烧掉两万 Token，顺带把大模型的 Prompt Cache 也击穿了\n\nAlma 在架构规范里立了一条死规矩：严禁靠增加内置工具来扩功能。49 种能力全部下沉成 alma CLI 子命令加按需挂载的 Markdown 技能文档，系统前缀高度稳定，缓存吃满；而且每次跑完复杂任务，系统还能自动从对话里提炼出新的技能文件——软件不是靠等作者发版加功能，而是靠你每天用它自己长出新能力\n\n长期记忆的降噪也做得很巧。它没有无脑调大模型洗库，而是模仿人类睡眠，在凌晨 3 点跑一套“三层成本漏斗”：第一层零模型做跨渠道精确去重和过期淘汰；第二层在本地 sqlite-vec 里算余弦聚类，直接归档高度重复项；只有落在模糊区间的相关记忆簇，才进第三层交给小模型结合时间线合并。不花冤枉钱，记忆库也不会越用越脏\n\n4. 用一套四端同构的状态机，治好了流式聊天的祖传顽疾\n\n写过 AI 客户端的都懂，“流式吐字吐一半突然闪没”“切个会话回来新回复被旧缓存盖掉”“发送气泡飘两次”有多折磨人\n\nAlma 没在界面层到处打 setTimeout 脏补丁，而是借分布式对账的思路定了一套单调状态账本：快照拉取必须带请求前时间栅栏、默认只合不删、删消息必须查显式墓碑、列表行绑定乐观发送身份键。最硬核的是，这套逻辑在 TypeScript、Go、Swift、Kotlin 四套语言里 1:1 严格同构并共享测试矩阵，外面还套了一层运行时自愈哨兵\n\n5. 穿透到系统底层的“零打扰”，以及连中继自己都防的加密\n\n市面上的 Computer Use 一跑起来就抢鼠标、切前台窗口，电脑根本没法同时用。Alma 在 macOS 上直接穿透到底层窗口服务（Carbon CPS / SkyLight），只激活后台目标窗口的键盘输入焦点，不切前台进程、不动鼠标光标，连应用点击自激活引发的闪烁都用底层事件拦截器压死了\n\n跨设备这块也是拉满：控制面跟 herdr 守护进程彻底解耦，关掉界面后台十几个编码 Agent 照跑；手机连电脑走临时 P-256 ECDH 端到端加密，连 URL 里的路由标识都是单向 HKDF 派生的，Cloudflare 中继节点连配对码都反推不出；甚至直接在 Go 层调系统硬件编码器，把电脑屏幕和跑着的 iOS/Android 模拟器通过 WebRTC 串流到手机上实时操控验收\n\n6. 最让人服气的工程底牌：518 篇事故复盘\n\n翻目录时最震住我的其实不是功能代码，而是仓库根目录躺着的 518 篇 Postmortem——从 001 一路编号到 518，每次线上踩坑的根因、坏代码对比和防复发测试全沉淀在库里，并且明文写进规则：不管是人还是 AI 改代码，动手前先查历史复盘。这也是为什么它能一路狂飙到 0.4.3000+ 版本、横跨桌面 Web 和原生双移动端还没散架的真正底气。\n\n现在 AI 圈太热闹了，三天搓一个好看的套壳 Demo 很容易；但愿意在多端状态机、窗口服务底层、双栈无感迁移和五百多篇复盘文档上这么死磕的，真的凤毛麟角。\n\n从当年的 openai-translator、avante.nvim 到如今的 herdr + Alma，翻完源码只剩一句感慨：不愧是大佬，这架构审美和工程手艺，确实厉害。",
+     "author": "奥师傅 Orlando Liu",
+     "date": "2026-12-25",
+     "likes": 329,
+     "views": 35662,
+     "link": "https://x.com/xiaoyushui2022/status/2136360788453437528",
+     "media": null,
+     "summary": "博主奥师傅 Orlando Liu 通读了 @yetone 的 AI 桌面端 Alma 源码，梳理出几处关键架构选择：去掉 Electron，基于 Go + MyGo 做原生 GPU 绘制，浏览器 Web UI 只用 38 行入口把同一个 Go 应用编译成 WASM 跑在 WebGL 上；前后端零私有 IPC，纯走 HTTP + WebSocket；后端用 Go 网关 + Node 按需懒唤醒，并用 450 多份契约测试锁死新旧输出一致；立规矩禁止靠增加内置工具扩功能，把 49 种能力下沉为 alma CLI 子命令与按需加载的 Markdown 技能文档；长期记忆在凌晨 3 点跑三层成本漏斗（精确去重淘汰 → sqlite-vec 余弦聚类 → 小模型合并）；流式状态机在 TypeScript/Go/Swift/Kotlin 四端 1:1 同构；macOS 上穿透到 Carbon CPS/SkyLight 只激活后台窗口输入焦点；仓库根目录有 518 篇事故复盘文档。推文获 329 赞、35,662 播放、36 条评论、40 次分享。",
+     "recommendation": "奥师傅拆解 Alma 架构：去 Electron 改 Go 原生、518 篇事故复盘——329 赞",
+     "analysis": "对做 AI Agent 客户端的团队，这份拆解是一张反套壳的工程清单：控制上下文体积（工具 Schema 会烧 Token 并击穿 Prompt Cache）、用 CLI 与技能文档按需装配能力、用网关绞杀者模式渐进迁栈、用契约测试与事故复盘控制复杂度。它说明下一阶段竞争可能不在「接了多少模型」，而在状态机、上下文成本与跨端一致性这些苦活上。"
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "游戏行业动态",
+   "title_en": "INDUSTRY",
+   "color": "#D7263D",
+   "items": [
+    {
+     "idx": "游戏行业动态 01",
+     "source": "Yoleo and VideoGames · 西语游戏资讯账号（转引 Game Spark）",
+     "tags": [
+      "Square Enix",
+      "Google Gemini",
+      "AI QA",
+      "勇者斗恶龙 XII"
+     ],
+     "title": "Square Enix 用 Google Cloud 的 Gemini 自动化游戏 QA：连「玩家行为的后果」也交给 AI 测试，目标缩短《勇者斗恶龙 XII》等开发周期",
+     "en_title": "🚨SQUARE ENIX AHORA DESARROLLARÁ MÁS RÁPIDO VIDEOJUEGOS COMO DRAGON QUEST XII🚨\n\nSegún informa Game Spark, Square Enix Está automatizado tareas en videojuegos con IA basada en una versión preliminar de las pruebas de control de calidad con tecnología Google Gemini en Google Cloud.\n\nESTÁ VERSIÓN DE IA AUTOMATIZA LAS CONSECUENCIAS 😯 : Las acciones que haces en un videojuego y después tienen una consecuencia se automatizar.\n\n▪️ Eso permite desarrollos más cortos, como en videojuegos como Dragon Quest XII: Beyond Dreams.\n\n¿Os gustaría que los juegos de Square Enix tardasen menos en salir?",
+     "full_text": "🚨SQUARE ENIX AHORA DESARROLLARÁ MÁS RÁPIDO VIDEOJUEGOS COMO DRAGON QUEST XII🚨\n\nSegún informa Game Spark, Square Enix Está automatizado tareas en videojuegos con IA basada en una versión preliminar de las pruebas de control de calidad con tecnología Google Gemini en Google Cloud.\n\nESTÁ VERSIÓN DE IA AUTOMATIZA LAS CONSECUENCIAS 😯 : Las acciones que haces en un videojuego y después tienen una consecuencia se automatizar.\n\n▪️ Eso permite desarrollos más cortos, como en videojuegos como Dragon Quest XII: Beyond Dreams.\n\n¿Os gustaría que los juegos de Square Enix tardasen menos en salir?",
+     "author": "Yoleo and VideoGames",
+     "date": "2026-12-25",
+     "likes": 488,
+     "views": 151938,
+     "link": "https://x.com/YoleoAndGames/status/2136346452121043289",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136265287624228865/img/kNPsIZy7btIHJhNZ.jpg",
+      "video_url": "https://x.com/YoleoAndGames/status/2136346452121043289"
+     },
+     "summary": "西语游戏资讯账号 Yoleo and VideoGames 援引 Game Spark 报道：Square Enix 正在基于 Google Cloud 上 Gemini 技术的初步版本，用 AI 自动化游戏测试（QA）任务——玩家在游戏中做出的行动及其后续后果可被 AI 自动验证，从而缩短《勇者斗恶龙 XII：Beyond Dreams》等作品的开发周期。推文获 488 赞、151,938 播放、18 条评论、27 次分享。",
+     "recommendation": "Square Enix 用 Gemini 自动化游戏 QA 与后果测试，缩短《DQ XII》周期——151,938 播放",
+     "analysis": "QA 是「后果链」最贵的环节：分支、状态与回归测试随内容量增长而膨胀，大模型驱动的自动化恰好对准这块。对国内团队的启示是，AI 进入生产管线的切口更可能是测试与验证，而不是直接生成关卡；但报道未给量化指标与上线范围，仍需观察实际节省的工时与漏测率。",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业动态 02",
+     "source": "PC Gamer · 游戏媒体（作者 Fraser Brown）",
+     "tags": [
+      "AI 披露",
+      "行业伦理",
+      "Paradox",
+      "PC Gamer"
+     ],
+     "title": "PC Gamer 年度评论：2026 年 AI 让游戏业走到「资本主义下没有道德消费」时刻",
+     "en_title": "In 2026 AI reached its no ethical consumption under capitalism moment https://t.co/5YKH9qJ7xw",
+     "full_text": "In 2026 AI reached its no ethical consumption under capitalism moment https://t.co/5YKH9qJ7xw",
+     "author": "PC Gamer",
+     "date": "2026-12-25",
+     "likes": 12,
+     "views": 7534,
+     "link": "https://x.com/pcgamer/status/2136492919544787179",
+     "media": null,
+     "summary": "PC Gamer 编辑 Fraser Brown 发表年末评论，称 2026 年 AI 在游戏业达到了「资本主义下没有道德消费」的时刻。文章列举：Paradox 多家工作室披露 AI 已用于找 Bug、写代码、美术与写作，CK3 游戏总监被曝用 Claude 写 DLC 事件文本且质量低于标准，随后 Steam 页面才补上 AI 披露；《Crimson Desert》开发商 Pearl Abyss 先用 AI 生成占位素材，随后在财报中称要在整条开发管线扩大 AI；2026 年 PC Gamer GOTY《Big Walk》的开发商 House House 承认最终阶段少量使用 LLM 处理技术难题（估计不足 0.1% 代码）但未事先披露；文章还提到 Xbox 大规模裁员部分与 AI 投入有关，并以 Hooded Horse 合同禁止生成式 AI 美术为例说明玩家仍可选择。推文获 12 赞、7,534 播放。",
+     "recommendation": "PC Gamer 年度评论：AI 让 2026 年的游戏业走到「没有道德消费」时刻——7,534 播放",
+     "analysis": "这篇评论把「AI 披露」从道德题变成了消费决策题：当披露滞后、使用比例难以核查时，玩家对工作室的信任会被重新定价。对从业者而言值得提取三点：建立可审计的使用记录与披露流程、在合同层面对美术资产划红线、以及把 AI 降本收益与组织调整（裁员）的因果关系讲清楚。",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业动态 03",
+     "source": "PC Gamer · 游戏媒体",
+     "tags": [
+      "GOTY 2026",
+      "策略游戏",
+      "Dawn of War 4",
+      "Endless Legend 2"
+     ],
+     "title": "PC Gamer 年度游戏 2026 一口气选进 3 款策略游戏：《星战 Zero Company》《无尽帝国 2》《战争黎明 4》",
+     "en_title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games https://t.co/zOqJW00r5J",
+     "full_text": "Our GOTY 2026 list is the best one because we included 3 whole strategy games https://t.co/zOqJW00r5J",
+     "author": "PC Gamer",
+     "date": "2026-12-24",
+     "likes": 178,
+     "views": 62711,
+     "link": "https://x.com/pcgamer/status/2136130066925105252",
+     "media": null,
+     "summary": "PC Gamer 发布年度游戏专题《我们的 GOTY 2026 榜单是最棒的，因为塞进了整整 3 款策略游戏》，作者 Fraser Brown 回顾选评流程并逐一点名：Star Wars Zero Company（Bit Reactor 的战术游戏，评测 90%）、Endless Legend 2（Amplitude 的 4X，引入 rogue 阵营）、Warhammer 40,000: Dawn of War 4（作者评测 93%，称是《星际争霸 2》以来最好的 RTS，也是该榜单十余年来首次收入 RTS）。他同时提到 2025 年策略游戏颗粒无收，今年算一次补偿。推文获 178 赞、62,711 播放、12 条评论。",
+     "recommendation": "PC Gamer 年度游戏 2026 选进 3 款策略游戏，含《战争黎明 4》与《无尽帝国 2》——62,711 播放",
+     "analysis": "年度榜单同时给策略/RTS 三个位置，反映 2026 年策略品类供给回暖：大厂战术、4X 差异化与经典 RTS 各有代表。对开发者的信号是策略品类不必只靠大厂，玩法差异（rogue 阵营、非对称阵营设计）仍能进年度名单；对发行方则可关注 RTS 复兴期的用户预期变化。"
+    }
+   ]
+  },
+  {
+   "id": "indie",
+   "title": "新游推文",
+   "title_en": "INDIE GAMES",
+   "color": "#E8B04B",
+   "items": [
+    {
+     "idx": "新游推文 01",
+     "source": "電ファミニコゲーマー · 日本游戏媒体",
+     "tags": [
+      "Pigeon Agents",
+      "免费开玩",
+      "社交推理",
+      "多人对战"
+     ],
+     "title": "免费多人射击《Pigeon Agents》扮间谍鸽子混进鸽群找出同类：上线两周 492 条评价「特别好评」，同时在线破 7,100",
+     "en_title": "【無料】“ハト”のエージェントになって敵を暗殺するゲーム『Pigeon Agents』が配信中。一般ハトに扮して狩るもよし、グレネードで吹き飛ばすもよし\nhttps://t.co/39QTBLUcWq\n\n飛んだりついばんだり、ハトらしく振る舞いながら同業者を探し出す「非常に好評」の対戦ゲーム。有料DLCではカスタムマップも https://t.co/n24hNOnTNO",
+     "full_text": "【無料】“ハト”のエージェントになって敵を暗殺するゲーム『Pigeon Agents』が配信中。一般ハトに扮して狩るもよし、グレネードで吹き飛ばすもよし\nhttps://t.co/39QTBLUcWq\n\n飛んだりついばんだり、ハトらしく振る舞いながら同業者を探し出す「非常に好評」の対戦ゲーム。有料DLCではカスタムマップも https://t.co/n24hNOnTNO",
+     "author": "電ファミニコゲーマー",
+     "date": "2026-12-25",
+     "likes": 6783,
+     "views": 539968,
+     "link": "https://x.com/denfaminicogame/status/2136309440261607591",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2136309403590819840/pu/img/Wkv7fi2L_t7_Futj.jpg",
+      "video_url": "https://x.com/denfaminicogame/status/2136309440261607591"
+     },
+     "summary": "電ファミニコゲーマー 报道：由 Mr Anderson 开发、G4H 发行的免费在线多人游戏《Pigeon Agents》已在 Steam 免费上线（Steam 商店页标注 2026 年 12 月 11 日发售）。玩家扮演混在鸽群里的「鸽子特工」，在屋顶等场景通过飞行、蹲下、啄食、跳舞等动作装成普通鸽子，同时观察并击杀其他特工；地图上会出现镜面球，普通鸽子会随音乐起舞，潜入者必须模仿动作；武器弹药有限，可拾取狙击枪、机枪、手雷等。报道称截至撰稿已收集 492 条用户评测、拿到「特别好评」，SteamDB 显示 12 月 24 日最高同时在线突破 7,100 人；付费 DLC「Supporter Pack」售价 1,400 日元，可解锁自定义地图制作与开房。推文获 6,783 赞、539,968 播放、2,045 次分享。",
+     "recommendation": "《Pigeon Agents》扮鸽子混鸽群找同类：免费两周 492 条『特别好评』、在线破 7,100——6,783 赞",
+     "featured": true,
+     "game_ref": "Pigeon Agents",
+     "enrichment": {
+      "game_name": "Pigeon Agents",
+      "genre": "免费开玩 / 多人对战 / 社交推理 / 潜行射击",
+      "developer": "Mr Anderson（发行：G4H）",
+      "platforms": [
+       "Steam"
+      ],
+      "price": "免费开玩（Supporter Pack DLC 1,400 日元）",
+      "release_date": "已发售 · 2026年12月11日",
+      "steam_rating": "特别好评（492 条评测，电ファミ 12-25 报道）",
+      "steam_url": "https://store.steampowered.com/app/5538620/Pigeon_Agents/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538620/10d1d8c7171c68c2a584bbd54e686dc05e17c5e1/header.jpg?t=1798020646",
+      "youtube_video": null,
+      "pcu": "7,100+（2026-12-24 峰值，SteamDB）",
+      "current_players": "暂无官方数据",
+      "estimated_sales": "免费游戏，暂无销量数据",
+      "gi_summary": "「伪装成鸽子的间谍社交推理射击」免费多人小游戏，Steam 特别好评、同时在线破 7,100",
+      "description": "【核心玩法】《Pigeon Agents》是一款免费在线多人对战游戏：玩家扮演混在鸽群里的「鸽子特工」，要在屋顶等场景里通过飞行、蹲下、啄食、跳舞等动作把自己伪装成普通鸽子，同时观察并找出手法不对劲的其他特工，在交火中活到最后。地图上偶尔会落下镜面球，普通鸽子会随音乐起舞，潜入者必须跟着做同样的动作才不暴露。\n【武器与道具】主打左轮等枪械，但弹药有限，需要拾取地上的武器或从被击倒的敌人身上补充；场景中还会刷新狙击步枪、机枪与手雷，鼓励近身博弈与路线选择。\n【社交与房间】支持快速匹配随机多人对战，也可开房与机器人或好友对局；付费 DLC「Supporter Pack」（1,400 日元）可解锁自定义地图制作与主机功能。\n【优势】规则一句话能讲清、免费入场、伪装动作带来天然的直播与短视频节目效果；上线约两周即收集 492 条评测拿到「特别好评」，SteamDB 显示 12 月 24 日同时在线突破 7,100 人。\n【不足】内容量与深度仍偏轻，依赖朋友开黑与服务器人气；热度回落时匹配体验可能先受影响。\n【综合评价】Mr Anderson 与 G4H 用小体量做出了辨识度极强的免费社交推理，是「一句话卖点 + 直播友好」的典型样本。",
+      "why_notable": "免费 + 鸽子伪装题材 + 多人社交推理，上线两周拿到特别好评、同时在线破 7,100，是典型的小体量高传播样本"
+     }
+    },
+    {
+     "idx": "新游推文 02",
+     "source": "fuzzwaa（@fuzzwaa）· 独立开发者",
+     "tags": [
+      "微缩景观",
+      "自研引擎",
+      "JavaScript/WebGL2",
+      "iOS"
+     ],
+     "title": "独立开发者 fuzzwaa 在 iPhone 17 上实测微缩快递游戏：开一辆发条小邮车在森林地面送橡果，不用 Unity/Unreal 自研 JS+WebGL2 引擎",
+     "en_title": "Testing my miniature delivery game live on an iPhone 17 right now.\n\nYou drive a tiny wind-up postal van through the forest floor to deliver acorns. I'm taking inspiration from Death Stranding (how cargo, weather, and terrain change the way you drive) and 3D Mario (adding one new mechanic each stage), keeping the UI minimal so it feels like a playable diorama.\n\nNo Unity or Unreal here. I'm building it on an M1 MacBook Air with Claude using Blender Python scripts and a custom JavaScript + WebGL2 engine. Blender handles the scene, decimation (2M tris down to ~70K for mobile), Smart UV unwrap, and Cycles baking, and then all the lighting, reflection probes, and ASTC textures run live in GLSL shaders inside a lightweight iOS wrapper.\n\nStill an early Level 1 prototype, and I'm working on optimizing it for lower-spec devices too. Hoping to eventually release on iOS, Android, and Steam.",
+     "full_text": "Testing my miniature delivery game live on an iPhone 17 right now.\n\nYou drive a tiny wind-up postal van through the forest floor to deliver acorns. I'm taking inspiration from Death Stranding (how cargo, weather, and terrain change the way you drive) and 3D Mario (adding one new mechanic each stage), keeping the UI minimal so it feels like a playable diorama.\n\nNo Unity or Unreal here. I'm building it on an M1 MacBook Air with Claude using Blender Python scripts and a custom JavaScript + WebGL2 engine. Blender handles the scene, decimation (2M tris down to ~70K for mobile), Smart UV unwrap, and Cycles baking, and then all the lighting, reflection probes, and ASTC textures run live in GLSL shaders inside a lightweight iOS wrapper.\n\nStill an early Level 1 prototype, and I'm working on optimizing it for lower-spec devices too. Hoping to eventually release on iOS, Android, and Steam.",
+     "author": "fuzzwaa",
+     "date": "2026-12-23",
+     "likes": 4717,
+     "views": 280510,
+     "link": "https://x.com/fuzzwaa/status/2135855222354546728",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2135854860675551232/img/vp2m_oQBH6abSAPT.jpg",
+      "video_url": "https://x.com/fuzzwaa/status/2135855222354546728"
+     },
+     "summary": "独立开发者 fuzzwaa（@fuzzwaa）发推展示自己的微缩快递游戏原型，在 iPhone 17 上实时运行：玩家开着一辆发条小邮车穿过森林地面送橡果，灵感来自《死亡搁浅》（货物、天气与地形如何改变驾驶方式）和 3D《马力欧》（每个关卡加一个新机制），UI 尽量精简，做出可玩微缩景观的感觉。技术栈方面，他没有用 Unity 或 Unreal，而是在 M1 MacBook Air 上配合 Claude、用 Blender Python 脚本 + 自研 JavaScript/WebGL2 引擎开发：Blender 负责场景、减面（200 万三角面降到约 7 万适配移动端）、Smart UV 展开与 Cycles 烘焙，灯光、反射探针与 ASTC 贴图在轻量 iOS 壳内用 GLSL 着色器实时运行。目前仍是很早期的第一关原型，正在优化低端设备，后续希望登陆 iOS、Android 与 Steam。推文获 4,717 赞、280,510 播放、197 条评论、294 次分享。",
+     "recommendation": "fuzzwaa 自研 JS+WebGL2 引擎做微缩送快递游戏：开邮车送橡果，200 万面减到 7 万——4,717 赞",
+     "featured": true,
+     "game_ref": "Untitled Miniature Delivery Game",
+     "enrichment": {
+      "game_name": "Untitled Miniature Delivery Game（未定名）",
+      "genre": "微缩景观 / 驾驶 / 送货 / 休闲",
+      "developer": "fuzzwaa（独立开发者）",
+      "platforms": [
+       "iOS（原型测试）",
+       "Android（计划）",
+       "Steam（计划）"
+      ],
+      "price": "未公布",
+      "release_date": null,
+      "steam_rating": "尚未上架",
+      "steam_url": null,
+      "header_image": null,
+      "youtube_video": null,
+      "pcu": "暂无（原型阶段）",
+      "current_players": "暂无",
+      "estimated_sales": "暂无",
+      "gi_summary": "「发条邮车送橡果」的微缩世界驾驶游戏，M1 MacBook Air + Claude + Blender Python 自研引擎",
+      "description": "【核心玩法】玩家驾驶一辆发条小邮车，在森林地表的微缩世界把橡果送到指定地点。灵感来自《死亡搁浅》——货物状态、天气与地形会改变驾驶方式；关卡设计参考 3D《马力欧》，每一关加入一个新机制，UI 极简，目标是做出「一盘可操作的小景观」的体验。\n【技术管线】开发者没有使用 Unity/Unreal，而是在 M1 MacBook Air 上配合 Claude：用 Blender Python 脚本建模与处理场景，把 200 万三角面减到约 7 万以适配移动端，做 Smart UV 展开与 Cycles 烘焙；运行时用自研 JavaScript + WebGL2 引擎，灯光、反射探针与 ASTC 贴图在轻量 iOS 壳内以 GLSL 着色器实时渲染。\n【当前进度】已能在 iPhone 17 上实时试玩，仍是很早期的第一关原型，正在优化低配设备；开发者希望最终登陆 iOS、Android 与 Steam。\n【优势】题材与视角辨识度高（微缩景观 + 送货压力）；全流程自研管线证明了移动端也能用 AI 辅助 + Blender 做出高质量小场景。\n【不足】尚未定名、没有商店页与发售信息，内容量、操作手感与商业模型都未公开。\n【综合评价】一个很有潜力的技术 + 美术双演示：把《死亡搁浅》的送货压力搬进微缩世界，也为小团队提供了一条绕开大引擎的移动端制作路径。",
+      "why_notable": "把「死亡搁浅式送货压力 + 马力欧式关卡机制」塞进微缩景观，并证明移动端可用 Blender + 自研 WebGL2 引擎跑出 7 万面实时场景"
+     }
+    },
+    {
+     "idx": "新游推文 03",
+     "source": "AUTOMATON · 日本游戏媒体",
+     "tags": [
+      "Zeverland",
+      "丧尸生存",
+      "开放世界",
+      "合作"
+     ],
+     "title": "末日生存沙盒《Zeverland》2027 年 2 月 17 日开启抢先体验：7000+ 物件可拆可搬，日常用品 DIY 武器、房车焊成移动基地",
+     "en_title": "協力マルチ対応の新たなゾンビサバイバル『Zeverland』来年2月17日早期アクセス配信へ。日用品から珍武器DIY、“武装キャンピングカー”で終末世界を駆け抜ける\nhttps://t.co/lz4sfB1tcK https://t.co/qELzUi2j5s",
+     "full_text": "協力マルチ対応の新たなゾンビサバイバル『Zeverland』来年2月17日早期アクセス配信へ。日用品から珍武器DIY、“武装キャンピングカー”で終末世界を駆け抜ける\nhttps://t.co/lz4sfB1tcK https://t.co/qELzUi2j5s",
+     "author": "AUTOMATON（オートマトン）",
+     "date": "2026-12-25",
+     "likes": 1302,
+     "views": 97605,
+     "link": "https://x.com/AUTOMATONJapan/status/2136307382468960498",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HaWwY8IaAAAkopt.jpg"
+     },
+     "summary": "AUTOMATON 报道：开发商 Quantum Quirks 宣布丧尸生存沙盒《Zeverland》将于 2027 年 2 月 17 日在 Steam 开启抢先体验，支持单人及在线合作，抢先体验前还将推出试玩版。设定是流星崩坏带来红色孢子雨，约九成动植物（含人类）变异；玩家被咬感染后也可变成丧尸继续游玩。卖点是「按现实常识做制造」：场景中 7000 多种物件可拆解或搬运，马桶、邮筒可拆成材料，沙发床铺可直接带走，还能把网球拍配熨斗、金属球棒配单反相机、吉他配橡胶鸡组合成武器。载具可加装尖刺、电锯，也能焊上床与厨具变成移动基地，抢先体验版支持车厢连接，组成卧室、厨房、实验室、仓库等移动据点；还会加入监狱、军事基地、4 种新敌人（火焰喷射器丧尸、橄榄球丧尸等）与 4 个带独立主支线的势力，私服可改 30 多项规则（饥饿速度、丧尸强度、死亡惩罚等），未来计划开数千人协作的 PvE 公共服。团队称本作 2024 年 11 月公布时是 MMO，2026 年 7 月根据测试反馈转为以 PvE 为核心的生存制作，PvP 暂时搁置。推文获 1,302 赞、97,605 播放、230 次分享。",
+     "recommendation": "《Zeverland》2027-02-17 EA：7000+ 物件随手拆搬、房车焊成移动基地——1,302 赞",
+     "featured": true,
+     "game_ref": "Zeverland",
+     "enrichment": {
+      "game_name": "Zeverland（废土乐园）",
+      "genre": "开放世界 / 生存制作 / 丧尸 / 在线合作",
+      "developer": "Quantum Quirks",
+      "platforms": [
+       "PC (Steam)"
+      ],
+      "price": "未公布",
+      "release_date": "2027年2月17日",
+      "steam_rating": "未发售（抢先体验前将推试玩版）",
+      "steam_url": "https://store.steampowered.com/app/3371050/Zeverland/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/b5935ec112a69689f0d5c6b892d3893ad08f76ad/header_schinese.jpg?t=1798169648",
+      "youtube_video": null,
+      "pcu": "暂未发售",
+      "current_players": "暂未发售",
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "「按现实常识拆搬一切」的丧尸生存沙盒，支持单人/合作，2027 年 2 月 EA",
+      "description": "【核心玩法】《Zeverland（废土乐园）》是一款支持单人及在线合作的开放世界生存制作游戏：流星崩坏引发红色孢子雨，约九成动植物（含人类）变异，玩家要在文明崩溃的世界里求生；被丧尸咬伤感染后仍可变成丧尸继续游玩。\n【制造与基地】卖点是「按现实常识做制造」：场景中 7000 多种物件可拆解或搬运，马桶、邮筒可拆成材料，沙发、床可直接带回；日常用品能组合成武器（网球拍 + 熨斗、金属球棒 + 单反相机、吉他 + 橡胶鸡等）。载具可加装尖刺、电锯，也可焊上床与厨具成为移动基地；EA 版支持车厢连接，把卧室、厨房、实验室、仓库装进不同车厢。\n【EA 内容】新增监狱、军事基地等探索点，4 种新敌人（含火焰喷射器丧尸与橄榄球丧尸）与 4 个带独立主支线的势力；私服可改饥饿速度、丧尸强度、死亡惩罚等 30 多项规则；还计划未来开放数千人协作的 PvE 公共服。\n【开发历程】2024 年 11 月公布时开发方向是 MMO，2026 年 7 月根据测试反馈转型为以 PvE 为主的生存制作游戏，PvP 内容暂时搁置。\n【优势】制造系统的「常识感」与可拆搬场景很有传播力；从 MMO 果断转向 PvE 生存制作，说明团队愿意按玩家反馈调整方向。\n【不足】尚未发售，内容量、联机稳定性与长期留存待验证；PvP 搁置也可能影响部分期待完整 MMO 的玩家。\n【综合评价】题材常见，但「现实常识制造 + 武装房车」的差异点足够鲜明，2027 年 2 月 EA 值得关注。",
+      "why_notable": "按现实常识做制造：7000+ 物件可拆可搬 + 武装房车移动基地，从 MMO 转向 PvE 生存制作后重新出发"
+     }
+    },
+    {
+     "idx": "新游推文 04",
+     "source": "AI Days（@s21walker）· 韩国游戏资讯账号",
+     "tags": [
+      "Ember and Blade",
+      "LINE Games",
+      "暗黑动作",
+      "抢先体验"
+     ],
+     "title": "韩国 LINE Games 暗黑动作《Ember and Blade（余烬之刃）》1 月 8 日开启抢先体验：删掉自动射击改走连招，免费 Demo 2.0 已上线",
+     "en_title": "첫 데모에서 혹평받던 국산 신작이 다 뜯어고친 뒤 해외 매체에서 5점 만점 극찬을 받고 있습니다\n\n라인게임즈가 2027년 1월 8일 PC 얼리 액세스로 내놓는 다크 판타지 액션 《엠버 앤 블레이드(Ember and Blade)》 이야기입니다\n\n게임을 만들다 보면 처음 만든 뼈대를 버리기가 제일 어렵거든요 그런데 이 팀은 이용자 말 한마디에 게임의 근본을 아예 갈아엎었습니다\n\n① 혹평을 인정하고 뼈대를 뜯어고친 결단\n\n첫 스팀 넥스트 페스트 당시 반응은 냉정했습니다 화면에 적이 300마리에서 500마리씩 몰려나오며 프레임이 흔들렸고 전투는 다소 밋밋하다는 지적을 받았어요\n\n주인공 펜릭스의 말투가 너무 가볍고 경박하다는 의견까지 겹쳤습니다 보통은 패치 몇 번으로 넘어가지만 김주복 PD는 액트 1 대사를 전부 새로 쓰고 성우 보이스오버까지 돈 들여 다시 녹음했습니다\n\n② 자동 사격을 지우고 손맛을 택한 반전\n\n가장 큰 반전은 서바이버라이크의 상징 같던 자동 사격 보조무기 석궁을 아예 없애버린 점입니다 알아서 싸워주는 편함을 버리고 직접 콤보를 넣는 무쌍 액션을 택했어요\n\n대신 천사의 힘인 축복을 약공격이나 강공격 또는 대시에 직접 연결하는 블레싱 링크를 새로 넣었습니다 같은 축복이라도 약공격에 달면 마법 폭풍이 되고 대시에 달면 지나간 자리마다 불길을 남기는 식이죠\n\n여기에 적 애니메이션과 피격 파티클 연산을 GPU로 옮기고 내비게이션까지 새로 짜서 수백 마리를 한꺼번에 날려 버리는 최적화도 잡았습니다 보스전에서는 브레이크 게이지를 깎아 기절시킨 뒤 폭딜을 넣는 묵직한 한 방까지 살아났고요\n\n③ 1월 8일 출시 전에 지금 무료로 해볼 수 있습니다\n\n정식 얼리 액세스는 2027년 1월 8일 스팀과 에픽게임즈 스토어에서 열리고 아직 판매 가격은 공개되지 않았습니다 하지만 싹 바뀐 전투 시스템이 담긴 무료 데모 2.0은 지금 당장 누구나 내려받아 해볼 수 있거든요\n\n한국어 자막과 인터페이스를 공식 지원해서 진입 장벽도 없습니다 뱀파이어 서바이버즈의 시원한 물량전에 하데스 같은 보스전을 섞은 손맛이 궁금하다면 데모에서 대시와 강공격에 축복을 다르게 엮어 보시는 걸 추천해요\n\n처음의 혹평을 피하지 않고 전부 다시 만든 덕분에 출시 2주 전 가장 기대되는 국산 인디급 다크 판타지가 됐습니다\n\n[ 스팀링크 및 영상출처 ]\nhttps://t.co/nuwHJRj4GL",
+     "full_text": "첫 데모에서 혹평받던 국산 신작이 다 뜯어고친 뒤 해외 매체에서 5점 만점 극찬을 받고 있습니다\n\n라인게임즈가 2027년 1월 8일 PC 얼리 액세스로 내놓는 다크 판타지 액션 《엠버 앤 블레이드(Ember and Blade)》 이야기입니다\n\n게임을 만들다 보면 처음 만든 뼈대를 버리기가 제일 어렵거든요 그런데 이 팀은 이용자 말 한마디에 게임의 근본을 아예 갈아엎었습니다\n\n① 혹평을 인정하고 뼈대를 뜯어고친 결단\n\n첫 스팀 넥스트 페스트 당시 반응은 냉정했습니다 화면에 적이 300마리에서 500마리씩 몰려나오며 프레임이 흔들렸고 전투는 다소 밋밋하다는 지적을 받았어요\n\n주인공 펜릭스의 말투가 너무 가볍고 경박하다는 의견까지 겹쳤습니다 보통은 패치 몇 번으로 넘어가지만 김주복 PD는 액트 1 대사를 전부 새로 쓰고 성우 보이스오버까지 돈 들여 다시 녹음했습니다\n\n② 자동 사격을 지우고 손맛을 택한 반전\n\n가장 큰 반전은 서바이버라이크의 상징 같던 자동 사격 보조무기 석궁을 아예 없애버린 점입니다 알아서 싸워주는 편함을 버리고 직접 콤보를 넣는 무쌍 액션을 택했어요\n\n대신 천사의 힘인 축복을 약공격이나 강공격 또는 대시에 직접 연결하는 블레싱 링크를 새로 넣었습니다 같은 축복이라도 약공격에 달면 마법 폭풍이 되고 대시에 달면 지나간 자리마다 불길을 남기는 식이죠\n\n여기에 적 애니메이션과 피격 파티클 연산을 GPU로 옮기고 내비게이션까지 새로 짜서 수백 마리를 한꺼번에 날려 버리는 최적화도 잡았습니다 보스전에서는 브레이크 게이지를 깎아 기절시킨 뒤 폭딜을 넣는 묵직한 한 방까지 살아났고요\n\n③ 1월 8일 출시 전에 지금 무료로 해볼 수 있습니다\n\n정식 얼리 액세스는 2027년 1월 8일 스팀과 에픽게임즈 스토어에서 열리고 아직 판매 가격은 공개되지 않았습니다 하지만 싹 바뀐 전투 시스템이 담긴 무료 데모 2.0은 지금 당장 누구나 내려받아 해볼 수 있거든요\n\n한국어 자막과 인터페이스를 공식 지원해서 진입 장벽도 없습니다 뱀파이어 서바이버즈의 시원한 물량전에 하데스 같은 보스전을 섞은 손맛이 궁금하다면 데모에서 대시와 강공격에 축복을 다르게 엮어 보시는 걸 추천해요\n\n처음의 혹평을 피하지 않고 전부 다시 만든 덕분에 출시 2주 전 가장 기대되는 국산 인디급 다크 판타지가 됐습니다\n\n[ 스팀링크 및 영상출처 ]\nhttps://t.co/nuwHJRj4GL",
+     "author": "AI Days",
+     "date": "2026-12-25",
+     "likes": 129,
+     "views": 8245,
+     "link": "https://x.com/s21walker/status/2136282194910007370",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136282155915616256/img/Auux7vvgp1jsW6nW.jpg",
+      "video_url": "https://x.com/s21walker/status/2136282194910007370"
+     },
+     "summary": "韩国游戏资讯账号 AI Days（@s21walker）发文梳理 LINE Games 的暗黑奇幻动作游戏《Ember and Blade（余烬之刃）》：团队在首次 Steam 新品节收到尖锐批评——画面同时出现 300–500 只敌人导致掉帧、战斗手感平淡、主角 Felix 台词轻浮；PD 김주복 没有只打小补丁，而是重写第一章全部对白并自费重新录制配音，还直接删掉幸存者类游戏标志性的自动射击副武器弩，改为需要玩家自己打连招的无双动作，并新增「Blessing Link」：把天使的祝福绑定到轻攻击、重攻击或冲刺上——接轻攻击变成魔法风暴，接冲刺则沿途留下火焰。团队还把敌人动画与受击粒子运算迁到 GPU、重写寻路，以支撑同屏数百敌人；Boss 战加入削韧/破防后爆发。游戏将于 2027 年 1 月 8 日在 Steam 与 Epic 开启抢先体验（售价未公布），当前可免费下载包含新战斗系统的 Demo 2.0，官方支持韩语字幕与界面。推文获 129 赞、8,245 播放、13 次分享。",
+     "recommendation": "LINE Games《Ember and Blade》1 月 8 日 EA：删自动射击改连招——8,245 播放",
+     "game_ref": "Ember and Blade",
+     "enrichment": {
+      "game_name": "Ember and Blade（余烬之刃）",
+      "genre": "暗黑奇幻 / 动作 / 砍杀 Roguelike",
+      "developer": "LINE Games Corporation",
+      "platforms": [
+       "PC (Steam / Epic)"
+      ],
+      "price": "未公布",
+      "release_date": "2027年1月8日",
+      "steam_rating": "未发售（Demo 2.0 免费可玩）",
+      "steam_url": "https://store.steampowered.com/app/3470500/Ember_and_Blade/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3470500/07be00dcb8191faa377ce225c5a7e721be649bc9/header_schinese.jpg?t=1798078475",
+      "youtube_video": null,
+      "pcu": "暂未发售",
+      "current_players": "暂未发售",
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "LINE Games 暗黑奇幻砍杀 Roguelike，删自动射击改连招，2027-01-08 抢先体验",
+      "description": "【核心玩法】《Ember and Blade（余烬之刃）》是 LINE Games 的暗黑奇幻砍杀类 Roguelike：玩家扮演借天界之力的资深恶魔猎人 Felix，在敌群中打连招并挑战 Boss。团队在首个 Demo 获得差评后重构了战斗——删掉幸存者类游戏常见的自动射击副武器弩，改为玩家主动输入连招的无双动作，并新增「Blessing Link」系统：把天使祝福绑定到轻攻击、重攻击或冲刺上，接轻攻击可放出魔法风暴，接冲刺则沿途留下火焰，同一祝福因绑定方式不同产生不同效果。\n【手感与性能】团队把敌人动画与受击粒子运算迁到 GPU、重写寻路，让同屏数百只敌人仍保持可玩；Boss 战加入削韧/破防槽，打破后可以打出高伤爆发。整体被形容为《吸血鬼幸存者》式割草规模 +《哈迪斯》式 Boss 战的组合。\n【剧情与配音】首个 Demo 被批主角台词轻浮后，PD 김주복 重写第一章全部对白，并重新录制配音，态度被报道视为少见的彻底返工。\n【发售信息】2027 年 1 月 8 日在 Steam 与 Epic 开启抢先体验，售价未公布；包含全新战斗系统的免费 Demo 2.0 已可下载，官方支持韩语字幕与界面。\n【优势】直面差评并改掉核心战斗，差异化机制（祝福绑定）与同屏规模是记忆点。\n【不足】放弃自动射击会提高操作门槛；游戏尚未发售，长线内容量与数值平衡仍待验证。\n【综合评价】这是 2027 年初最值得留意的韩国动作新作之一，免费 Demo 2.0 已可先试手感。",
+      "why_notable": "听完差评直接重构：删掉自动射击改连招 + 祝福绑定轻重攻击的 Blessing Link，免费 Demo 2.0 已可体验"
+     }
+    },
+    {
+     "idx": "新游推文 05",
+     "source": "相宁（@xiangning0）· 中文独立开发者",
+     "tags": [
+      "第二人称",
+      "暴君之眼",
+      "浏览器游戏",
+      "GPT-6.3 Astra"
+     ],
+     "title": "中文开发者相宁用 GPT-6.3 Astra 做出「第二人称」决斗游戏《暴君之眼》：你操控对面的骑士与 BOSS 对战",
+     "en_title": "我以前一直不理解，\n\n为什么市面上只有第一人称和第三人称的游戏\n\n却没有第二人称呢？\n\nhttps://t.co/0IS50R7vVc\n\n直到我用GPT-6.3Astra做出来玩了一遍，我才恍然大悟",
+     "full_text": "我以前一直不理解，\n\n为什么市面上只有第一人称和第三人称的游戏\n\n却没有第二人称呢？\n\nhttps://t.co/0IS50R7vVc\n\n直到我用GPT-6.3Astra做出来玩了一遍，我才恍然大悟",
+     "author": "相宁",
+     "date": "2026-12-24",
+     "likes": 1516,
+     "views": 409213,
+     "link": "https://x.com/xiangning0/status/2136096203997843790",
+     "media": null,
+     "summary": "中文开发者相宁（@xiangning0）发推称，自己一直想不通为什么市面上只有第一人称和第三人称游戏、却没有第二人称，直到用 GPT-6.3 Astra 做出《暴君之眼·第二人称决斗》并亲自玩了一遍。试玩页显示：玩家从第二人称视角操控对面的蓝羽骑士，以 A/D 侧闪、J 突刺、K 举盾对抗 BOSS 赤狮王，并有耐力条与更高难度挑战。推文获 1,516 赞、409,213 播放、318 条评论、114 次分享。",
+     "recommendation": "相宁用 GPT-6.3 Astra 做出「第二人称决斗」网页游戏：操控对面骑士打 BOSS——1,516 赞",
+     "game_ref": "暴君之眼 · 第二人称决斗",
+     "enrichment": {
+      "game_name": "暴君之眼 · 第二人称决斗",
+      "genre": "动作 / 1v1 Boss 战 / 浏览器游戏",
+      "developer": "相宁（独立开发者）",
+      "platforms": [
+       "浏览器（Web）"
+      ],
+      "price": "免费",
+      "release_date": "已上线 · 2026年12月24日（浏览器免费游玩）",
+      "steam_rating": "未上 Steam（免费浏览器游戏）",
+      "steam_url": null,
+      "header_image": "https://xn2rd.pages.dev/assets/lion-start-90a47131d70f.webp",
+      "youtube_video": null,
+      "pcu": "暂无（浏览器免费游玩）",
+      "current_players": "暂无",
+      "estimated_sales": "暂无",
+      "gi_summary": "「第二人称视角」的 1v1 Boss 决斗网页游戏：你操控的是 BOSS 对面的蓝羽骑士，A/D 侧闪、J 突刺、K 举盾",
+      "description": "【核心玩法】《暴君之眼 · 第二人称决斗》是一款浏览器里直接游玩的 1v1 Boss 战小游戏：镜头站在 BOSS 一侧，玩家「第二人称」操控对面的蓝羽骑士，用 A/D 左右侧闪、J 突刺、K 举盾与 BOSS 赤狮王决斗；界面有耐力条，可重置决斗或挑战更高难度。\n【设计出发点】开发者相宁的疑问是：市面上只有第一人称和第三人称游戏，为什么没有第二人称？他用 GPT-6.3 Astra 把这个设问做成可玩原型，再通过亲自试玩理解第二人称的体验：你看到的不是自己，而是「对手眼中正在逼近的你」。\n【优势】概念清晰、规则一句话能讲清，第二人称把「被 BOSS 注视」变成对抗信息，天然适合 1v1 决斗；浏览器打开即玩，传播门槛低。\n【不足】体量很小，只有单个 BOSS 与基础攻防；判定、镜头与招式深度仍属原型级别，长期内容量未公开。\n【综合评价】这是一次很聪明的设计验证：先提出视角问题，再用 AI 低成本把它做成能上手的小游戏，证明了「第二人称」在 1v1 场景下确实有独特的对位感。",
+      "why_notable": "把「第二人称」做成可玩 1v1 Boss 决斗：你操控的是 BOSS 对面的骑士，A/D 侧闪、J 突刺、K 举盾"
+     }
+    },
+    {
+     "idx": "新游参考 01",
+     "source": "Niche Gamer · 游戏媒体",
+     "tags": [
+      "Roco Kingdom",
+      "腾讯 MoreFun",
+      "宠物收集",
+      "2027"
+     ],
+     "title": "腾讯 MoreFun《Roco Kingdom》专访：16 年 IP 积累 3 亿用户，全球版 2027 上半年上线、承诺零抽卡无 P2W",
+     "en_title": "[INTERVIEW] Roco Kingdom devs talk collecting monsters, multiplayer, and no P2W!\n\nhttps://t.co/bzzRtWF9Z4 \n\nWe talked with the Roco Kingdom devs ahead of its global release about its huge roster of collectible monsters, its approach to multiplayer, and no pay-to-win~ https://t.co/GxSQV6oB1s",
+     "full_text": "[INTERVIEW] Roco Kingdom devs talk collecting monsters, multiplayer, and no P2W!\n\nhttps://t.co/bzzRtWF9Z4 \n\nWe talked with the Roco Kingdom devs ahead of its global release about its huge roster of collectible monsters, its approach to multiplayer, and no pay-to-win~ https://t.co/GxSQV6oB1s",
+     "author": "Niche Gamer",
+     "date": "2026-12-25",
+     "likes": 7,
+     "views": 1008,
+     "link": "https://x.com/nichegamer/status/2136495602758213931",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2136495550564290560/pu/img/UHX7pqJZeEa2xLLG.jpg",
+      "video_url": "https://x.com/nichegamer/status/2136495602758213931"
+     },
+     "summary": "Niche Gamer 在 Gamescom 2026 期间专访腾讯 MoreFun Studios 的《Roco Kingdom》开发团队：原作是 16 年前的页游 MMO，在中国累计超过 3 亿用户；新作定为开放世界宠物收集 RPG，设定在 Carosia 大陆，收集并进化数百种「Jinies」，用动态分配系统控制同屏人数以免破坏田园感。游戏支持 PC/PS/Xbox 与移动端，计划 2027 年上半年全球上线（中国服独立进度）；商业模式为战斗通行证（二选一 Jinies），付费获得的 Jinie 其他玩家可到其世界免费捕捉，团队明确「零抽卡 Jinies、绝不 P2W」；不开放交易市场，只支持队伍内赠送以防工作室刷取。",
+     "recommendation": "腾讯《Roco Kingdom》专访：16 年 IP 3 亿用户，全球版 2027 上半年零抽卡——1,008 播放",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 02",
+     "source": "Niche Gamer · 游戏媒体",
+     "tags": [
+      "Shade of the Marionette",
+      "KIWIWALKS",
+      "动作 RPG",
+      "2027"
+     ],
+     "title": "《魔女之泉》开发商 KIWIWALKS 新作《Shade of the Marionette》放出第二支预告：3D 动作 RPG、2027 年全球上线",
+     "en_title": "Anime ARPG Shade of the Marionette gets new trailer and details: https://t.co/jXqjmBXZQM https://t.co/7RDenuew4J",
+     "full_text": "Anime ARPG Shade of the Marionette gets new trailer and details: https://t.co/jXqjmBXZQM https://t.co/7RDenuew4J",
+     "author": "Niche Gamer",
+     "date": "2026-12-25",
+     "likes": 6,
+     "views": 992,
+     "link": "https://x.com/nichegamer/status/2136489505691414936",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HaZV4kCXoAAqePw.jpg"
+     },
+     "summary": "Niche Gamer 报道：韩国《WitchSpring》系列开发商 KIWIWALKS 公开了首款动作 RPG《Shade of the Marionette: The Story of Piyorita》第二支预告与新情报。游戏沿用 WitchSpring 世界观，主角是没有记忆与情感的人偶 Piyorita，为成为「Masterpiece」走向镜中世界；预告展示与黑衣少女 Ronelize 的镜中对决、多个 Boss 战，以及新机制「Resonating」——两名傀儡可合体发动强力一击；还有需要不同应对方式的 Boss、可暂停时间选目标的 7 珠火魔法等。游戏开发中，计划 2027 年全球登陆 PC（Steam）及未定名的 Xbox/Switch/PlayStation 主机。",
+     "recommendation": "《魔女之泉》开发商新作《Shade of the Marionette》第二支预告：2027 年上线——992 播放",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 03",
+     "source": "Xiaoyao（@xjuly23719）· 中文资讯博主",
+     "tags": [
+      "xQc",
+      "GPT 做游戏",
+      "老鼠踩滚轮",
+      "AI 做游戏"
+     ],
+     "title": "Xiaoyao：xQc 展示 GPT 制作的老鼠踩滚轮游戏开场动画，第一章「下水道」关卡接近完成",
+     "en_title": "xQc圣诞节当天展示了GPT制作的老鼠踩滚轮游戏的开场动画\n\n第一章下水道关卡几乎完成\n\n更多后续关卡设计爆出\n\n他简直是天才游戏制作人 https://t.co/OpcV2zb0Hl",
+     "full_text": "xQc圣诞节当天展示了GPT制作的老鼠踩滚轮游戏的开场动画\n\n第一章下水道关卡几乎完成\n\n更多后续关卡设计爆出\n\n他简直是天才游戏制作人 https://t.co/OpcV2zb0Hl",
+     "author": "Xiaoyao",
+     "date": "2026-12-25",
+     "likes": 625,
+     "views": 110186,
+     "link": "https://x.com/xjuly23719/status/2136264066402517375",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136260962722492416/img/ueBLA5KMTp2hK6m5.jpg",
+      "video_url": "https://x.com/xjuly23719/status/2136264066402517375"
+     },
+     "summary": "Xiaoyao 发推称，xQc 在圣诞节当天展示了用 GPT 制作的老鼠踩滚轮游戏的开场动画：第一章「下水道」关卡几乎完成，还爆出更多后续关卡设计，并在结尾调侃他「简直是天才游戏制作人」。推文附视频，获 625 赞、110,186 播放、27 条评论。",
+     "recommendation": "xQc 展示 GPT 制作的老鼠踩滚轮游戏：开场动画放出、第一章下水道接近完成——110,186 播放",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 04",
+     "source": "Meng To（@MengTo）· 开发者/设计博主",
+     "tags": [
+      "Opus 5.6",
+      "Bloodborne 风",
+      "等距 ARPG",
+      "AI 做游戏"
+     ],
+     "title": "Meng To 用 Opus 5.6 花 3 天、50 亿 token 做出《血源》风味等距 ARPG：Seedream 5.0 Pro 概念、Muse Video 2 动作参考、Tripo3D 建模",
+     "en_title": "I spent 3 days and 5 billion tokens on this Bloodborne-inspired isometric ARPG with Opus 5.6.\n\nIt's incredible at character animations, gameplay and motion design. I used Seedream 5.0 Pro for concepts, Muse Video 2 for animation refs and Tripo3D for models. https://t.co/lriSicNUdp",
+     "full_text": "I spent 3 days and 5 billion tokens on this Bloodborne-inspired isometric ARPG with Opus 5.6.\n\nIt's incredible at character animations, gameplay and motion design. I used Seedream 5.0 Pro for concepts, Muse Video 2 for animation refs and Tripo3D for models. https://t.co/lriSicNUdp",
+     "author": "Meng To",
+     "date": "2026-12-25",
+     "likes": 264,
+     "views": 11168,
+     "link": "https://x.com/MengTo/status/2136478194568188283",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136450891377205248/img/NM5DXwQwWp1Oxm9r.jpg",
+      "video_url": "https://x.com/MengTo/status/2136478194568188283"
+     },
+     "summary": "创作者 Meng To（@MengTo）发推称，自己用 Opus 5.6 花了 3 天、消耗约 50 亿 token，做出一款《血源》启发的等距 ARPG，称其角色动画、玩法与动作设计表现出色；美术流程为 Seedream 5.0 Pro 做概念、Muse Video 2 做动画参考、Tripo3D 做模型。推文附演示视频，获 264 赞、11,168 播放、33 条评论。",
+     "recommendation": "Meng To 3 天 50 亿 token 做出《血源》风等距 ARPG——264 赞",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 05",
+     "source": "Zayed（@ZayedGaming1）· 独立开发者",
+     "tags": [
+      "incremental",
+      "Steam 排行",
+      "独立游戏"
+     ],
+     "title": "独立开发者 Zayed 庆祝自己的游戏登上 Steam incremental 标签排行第一：感谢玩家评测与支持",
+     "en_title": "مني مصدق ان لعبتي المركز الاول على تصنيف الincremental!!! 😰😰😰😰😰\n\nوالله اشكركم من الاعماق وسعيد جداً انه الاغلب استمتع فاللعبة وشكراً لكم على ارائكم في ستيم الله يسعدكم دنيا واخره ❤️❤️❤️❤️ https://t.co/EciTr4MJXW",
+     "full_text": "مني مصدق ان لعبتي المركز الاول على تصنيف الincremental!!! 😰😰😰😰😰\n\nوالله اشكركم من الاعماق وسعيد جداً انه الاغلب استمتع فاللعبة وشكراً لكم على ارائكم في ستيم الله يسعدكم دنيا واخره ❤️❤️❤️❤️ https://t.co/EciTr4MJXW",
+     "author": "Zayed",
+     "date": "2026-12-24",
+     "likes": 505,
+     "views": 67631,
+     "link": "https://x.com/ZayedGaming1/status/2136142809602376003",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HaUajyzasAAGrk_.jpg"
+     },
+     "summary": "独立开发者 Zayed（@ZayedGaming1）发推表示不敢相信自己的游戏登上了 Steam incremental 分类排行第一，并感谢玩家在 Steam 的评测与支持。推文附截图，获 505 赞、67,631 播放、62 条评论、23 次分享。",
+     "recommendation": "独立开发者 Zayed 的游戏登上 Steam incremental 分类第一——505 赞",
+     "unselected": true
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "开发工具",
+   "title_en": "DEV TOOLS",
+   "color": "#60a5fa",
+   "items": [
+    {
+     "idx": "开发工具 01",
+     "source": "搬砖阿灿（@Linwzot）· 中文游戏开发者/博主",
+     "tags": [
+      "数值平衡",
+      "AI Skill",
+      "Skill2Env",
+      "仿真回归"
+     ],
+     "title": "搬砖阿灿整理「游戏数值设计」AI Skill 清单：给 Codex/Claude Code 的提示词 + NVlabs Skill2Env 等 6 个开源工具",
+     "en_title": "游戏数值策划这门老手艺，也该练成焚诀了🔥\n\n同一款游戏，数值调得妙，玩家打一整晚还想着再升一级；数值调得糟，玩家玩十分钟就想卸载。一件装备属性设得不合理，就能让其余几十件装备全成了废品；一个金币产出机制没做好，就能让整盘经济系统直接崩掉。\n\n游戏里的爽感、成长感、挑战性、装备搭配、流派选择，背后几乎都离不开数值策划在撑。特别是那些能让人玩上几百个小时的游戏，真正顶住游戏寿命的，往往是一整套精心打磨的数值体系。\n\n这里专门整理了两套方案，正在用AI做游戏的朋友可以直接拿去用。\n\n1️⃣ 游戏数值设计焚诀·提示词版\n\n适合从零开始做游戏，把下面这段提示词直接交给Codex、Claude Code或Antigravity，让AI在你的项目里建立一套完整的数值设计体系\n\n你是一名资深游戏数值策划与数值系统架构师。请分析当前游戏项目的核心玩法，从预期的玩家体验反向推导数值设计，建立可复用的数值公式库，覆盖属性成长、经验升级、战斗伤害、防御抗性、装备强化、技能收益、关卡难度、掉落概率、资源产出与消耗以及经济循环；根据实际场景选择线性函数、幂函数、指数函数、分段函数、边际收益递减模型和概率模型；确定关键数值锚点并反推公式参数；将公式与业务逻辑解耦，所有参数统一配置管理，支持特殊阶段独立覆盖；建立与正式游戏共用核心逻辑的无界面仿真程序，通过固定随机种子、蒙特卡洛模拟、参数搜索和边界测试验证数值平衡，自动发现属性膨胀、成长断层、收益失衡、经济通胀及无限资源循环等问题；最终在项目中交付数值公式库、参数配置表、数值生成器、仿真工具、可视化曲线及自动化回归测试，实际执行模拟与测试后再提交结果，确保每次新增角色、装备、技能或修改数值参数时，都能重新验证整个数值体系\n\n2️⃣ 游戏数值设计焚诀·项目版\n\n手上已经有游戏项目的，建议直接用下面这些现成的工具和Skills，不必让AI从零开始造轮子\n\n🔹 Game Balance Check\n\n🔗https://t.co/z1gJboPg7V\n\n英伟达Skill2Env仓库里收录的数值平衡Skill，覆盖角色属性、成长曲线、难度设计、奖励机制和统计验证\n\n🔹 Game Economy Designer\n\n专为游戏经济系统设计打造，处理货币、资源产出与消耗、经济通胀和玩家成长周期\n\n🔗https://t.co/J9MsmkIndv\n\n🔹 Headless Game Balance\n\n专门为Codex编写的游戏数值平衡Skill，无需渲染游戏画面即可批量模拟战斗、关卡、掉落和玩家策略，实现自动化数值测试\n\n🔗https://t.co/ft55Vn3Vt2\n\n🔹 Mechflow\n\n支持YAML数值建模、可视化机制分析、自动仿真和参数寻优，并提供MCP Server，让AI能直接操作数值系统\n\n🔗https://t.co/dsttWD95RW\n\n🔹 GEEvo\n\n基于进化算法的游戏经济生成与自动平衡框架，可按预设目标，通过多轮仿真自动寻找合适的数值参数\n\n🔗https://t.co/lPBmwe37tH\n\n🔹 Machinations\n\n成熟的可视化游戏数值建模与仿真平台，内置大量可直接运行和修改的游戏经济模型\n\n🔗https://t.co/7gbEO5XRnZ\n\n我的建议是，Headless Game Balance 和 Mechflow 两个一起上，前者专管验证实际游戏表现，后者专管数值建模与参数寻优。\n\n以后但凡新增一个角色、一件装备或者一个技能，都能交给 AI 自动跑一轮数值平衡测试。\n\n游戏数值策划也给它整套 CI/CD🔥",
+     "full_text": "游戏数值策划这门老手艺，也该练成焚诀了🔥\n\n同一款游戏，数值调得妙，玩家打一整晚还想着再升一级；数值调得糟，玩家玩十分钟就想卸载。一件装备属性设得不合理，就能让其余几十件装备全成了废品；一个金币产出机制没做好，就能让整盘经济系统直接崩掉。\n\n游戏里的爽感、成长感、挑战性、装备搭配、流派选择，背后几乎都离不开数值策划在撑。特别是那些能让人玩上几百个小时的游戏，真正顶住游戏寿命的，往往是一整套精心打磨的数值体系。\n\n这里专门整理了两套方案，正在用AI做游戏的朋友可以直接拿去用。\n\n1️⃣ 游戏数值设计焚诀·提示词版\n\n适合从零开始做游戏，把下面这段提示词直接交给Codex、Claude Code或Antigravity，让AI在你的项目里建立一套完整的数值设计体系\n\n你是一名资深游戏数值策划与数值系统架构师。请分析当前游戏项目的核心玩法，从预期的玩家体验反向推导数值设计，建立可复用的数值公式库，覆盖属性成长、经验升级、战斗伤害、防御抗性、装备强化、技能收益、关卡难度、掉落概率、资源产出与消耗以及经济循环；根据实际场景选择线性函数、幂函数、指数函数、分段函数、边际收益递减模型和概率模型；确定关键数值锚点并反推公式参数；将公式与业务逻辑解耦，所有参数统一配置管理，支持特殊阶段独立覆盖；建立与正式游戏共用核心逻辑的无界面仿真程序，通过固定随机种子、蒙特卡洛模拟、参数搜索和边界测试验证数值平衡，自动发现属性膨胀、成长断层、收益失衡、经济通胀及无限资源循环等问题；最终在项目中交付数值公式库、参数配置表、数值生成器、仿真工具、可视化曲线及自动化回归测试，实际执行模拟与测试后再提交结果，确保每次新增角色、装备、技能或修改数值参数时，都能重新验证整个数值体系\n\n2️⃣ 游戏数值设计焚诀·项目版\n\n手上已经有游戏项目的，建议直接用下面这些现成的工具和Skills，不必让AI从零开始造轮子\n\n🔹 Game Balance Check\n\n🔗https://t.co/z1gJboPg7V\n\n英伟达Skill2Env仓库里收录的数值平衡Skill，覆盖角色属性、成长曲线、难度设计、奖励机制和统计验证\n\n🔹 Game Economy Designer\n\n专为游戏经济系统设计打造，处理货币、资源产出与消耗、经济通胀和玩家成长周期\n\n🔗https://t.co/J9MsmkIndv\n\n🔹 Headless Game Balance\n\n专门为Codex编写的游戏数值平衡Skill，无需渲染游戏画面即可批量模拟战斗、关卡、掉落和玩家策略，实现自动化数值测试\n\n🔗https://t.co/ft55Vn3Vt2\n\n🔹 Mechflow\n\n支持YAML数值建模、可视化机制分析、自动仿真和参数寻优，并提供MCP Server，让AI能直接操作数值系统\n\n🔗https://t.co/dsttWD95RW\n\n🔹 GEEvo\n\n基于进化算法的游戏经济生成与自动平衡框架，可按预设目标，通过多轮仿真自动寻找合适的数值参数\n\n🔗https://t.co/lPBmwe37tH\n\n🔹 Machinations\n\n成熟的可视化游戏数值建模与仿真平台，内置大量可直接运行和修改的游戏经济模型\n\n🔗https://t.co/7gbEO5XRnZ\n\n我的建议是，Headless Game Balance 和 Mechflow 两个一起上，前者专管验证实际游戏表现，后者专管数值建模与参数寻优。\n\n以后但凡新增一个角色、一件装备或者一个技能，都能交给 AI 自动跑一轮数值平衡测试。\n\n游戏数值策划也给它整套 CI/CD🔥",
+     "author": "搬砖阿灿",
+     "date": "2026-12-24",
+     "likes": 339,
+     "views": 29608,
+     "link": "https://x.com/Linwzot/status/2136212824666038355",
+     "media": null,
+     "summary": "中文博主搬砖阿灿（@Linwzot）整理了一套用 AI 做游戏数值设计的方案：一是可直接交给 Codex、Claude Code、Antigravity 的提示词，让 AI 从目标玩家体验反推数值体系，覆盖属性成长、经验升级、伤害/防御、装备强化、掉落概率与经济循环，选择线性/幂/指数/分段/边际递减/概率模型，并要求建立无界面仿真程序、固定随机种子、用蒙特卡洛模拟与边界测试自动发现属性膨胀、成长断层与经济通胀；二是现成工具清单：NVlabs Skill2Env 仓库里的 Game Balance Check 与 Game Economy Designer 两个 Skill、专为 Codex 编写的 Headless Game Balance（无需渲染画面即可批量模拟战斗/关卡/掉落与玩家策略）、支持 YAML 数值建模与 MCP Server 的 Mechflow、基于进化算法的经济平衡框架 GEEvo，以及可视化建模平台 Machinations。他建议 Headless Game Balance 与 Mechflow 搭配：前者验证实际表现，后者做数值建模与参数寻优。推文获 339 赞、29,608 播放、9 条评论、42 次分享。",
+     "recommendation": "搬砖阿灿整理 AI 数值设计 Skill 清单：NVlabs Skill2Env 等 6 个工具——339 赞",
+     "analysis": "把数值校验从策划手工表格迁到「无界面仿真 + 回归测试」，相当于给数值体系装上了 CI/CD——新增角色、装备或技能都能自动跑一轮平衡回归。对中小团队最现实的是先用 NVlabs 这类开源 Skill 起步，再把仿真挂进版本流程；但模型选型、参数搜索与难度体感仍要人判断，AI 适合做穷举与回归，而不是替策划拍板。",
+     "featured": true
+    },
+    {
+     "idx": "开发工具 02",
+     "source": "Sac（@Saccc_c）· 中文开发者",
+     "tags": [
+      "Codex 声音模型",
+      "游戏音效",
+      "6.3 Astra",
+      "AI 工作流"
+     ],
+     "title": "博主 Sac 实测 Codex 新声音模型：按画面直接生成音效与配乐，配合 6.3 Astra 重做恶魔城游戏的动作音效",
+     "en_title": "Codex 新推出的声音模型杀死了elevenlabs，能直接根据画面生成高质量的音效与配乐，太适合用来做游戏了！\n\n我用这个声音模型 + 6.3 Astra，优化了最近制作的恶魔城游戏的动作音效与环境音，质感相比之前得到大幅提升（具体见下面视频）\n\n直接在提示词里说明「调用原生的sound模型」即可使用\n\n目前我也在持续优化这款游戏，大家游玩过程中有任何反馈也可以在原贴评论区直接提出～",
+     "full_text": "Codex 新推出的声音模型杀死了elevenlabs，能直接根据画面生成高质量的音效与配乐，太适合用来做游戏了！\n\n我用这个声音模型 + 6.3 Astra，优化了最近制作的恶魔城游戏的动作音效与环境音，质感相比之前得到大幅提升（具体见下面视频）\n\n直接在提示词里说明「调用原生的sound模型」即可使用\n\n目前我也在持续优化这款游戏，大家游玩过程中有任何反馈也可以在原贴评论区直接提出～",
+     "author": "Sac",
+     "date": "2026-12-25",
+     "likes": 218,
+     "views": 16877,
+     "link": "https://x.com/Saccc_c/status/2136408910441394536",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136407924994117632/img/kA-mjgqp0wpVibVy.jpg",
+      "video_url": "https://x.com/Saccc_c/status/2136408910441394536"
+     },
+     "summary": "中文博主 Sac（@Saccc_c）发推称「Codex 新推出的声音模型杀死了 ElevenLabs」：它能直接根据画面生成高质量音效与配乐，很适合做游戏；他用该声音模型 + 6.3 Astra 优化了自己最近制作的恶魔城游戏的动作音效与环境音，称质感相比之前大幅提升，并附视频对比。推文称在提示词里直接写明「调用原生的 sound 模型」即可使用，同时邀请玩家对游戏反馈。推文获 218 赞、16,877 播放、36 条评论、14 次分享。",
+     "recommendation": "Sac 实测 Codex 新声音模型：按画面直接生成音效与配乐，配合 6.3 Astra 重做游戏音效——218 赞",
+     "analysis": "如果声音模型能读画面生成同步音效，最直接受益的是缺音频人力的独立团队：动作音效、环境音与配乐可以跟画面一起迭代，而不是等美术定稿后再外包。但官方尚未公布该模型的规格与授权，先用小样对比并保留人工混音与母带环节更稳；对游戏而言，音效与画面节奏的匹配度才是玩家能感知的差异。"
+    }
+   ]
+  }
+ ],
+ "daily_summary": "**AI：从「模型做游戏」到「模型拆架构」，速度与工程两条线同时推进**\nHiggsfield AI 用 Claude Opus 5.6 + Higgsfield MCP 约 3 小时做出可玩的 3v3 浏览器射击游戏，Opus 写逻辑/物理/战斗机制、Three.js 负责渲染（7,690 赞、205 万播放）；博主奥师傅通读 Alma 源码，拆出 Go+MyGo 原生、49 项能力下沉 CLI 技能文档与 518 篇事故复盘等工程取舍。\n\n**行业：Square Enix 用 Gemini 做 QA；PC Gamer 年度评论直指 AI 披露难题**\n据 Game Spark 报道，Square Enix 基于 Google Cloud 的 Gemini 自动化游戏测试，连玩家行动及其后果都可自动验证，目标是缩短《勇者斗恶龙 XII》等开发周期；PC Gamer 年末评论称 2026 年 AI 让游戏业走到「资本主义下没有道德消费」时刻，点名 Paradox、Pearl Abyss、House House 的 AI 使用与披露争议；PC Gamer 年度游戏则一口气选了 3 款策略游戏（《星战 Zero Company》《无尽帝国 2》《战争黎明 4》）。\n\n**新游：《Pigeon Agents》免费上线两周在线破 7,100；《Zeverland》定档 EA**\n中文开发者相宁用 GPT-6.3 Astra 做出《暴君之眼·第二人称决斗》，把「第二人称视角」做成可玩的浏览器小游戏（1,516 赞、40.9 万播放）；電ファミ报道免费多人游戏《Pigeon Agents》已收集 492 条评测、拿到「特别好评」，SteamDB 显示 12 月 24 日同时在线突破 7,100；独立开发者 fuzzwaa 在 iPhone 17 上实测自研 JS+WebGL2 引擎做的微缩快递游戏（发条邮车送橡果）；AUTOMATON 报道《Zeverland（废土乐园）》2027 年 2 月 17 日 EA，7000+ 物件可拆可搬、房车可焊成移动基地；LINE Games《Ember and Blade》1 月 8 日 EA，删掉自动射击改连招。\n\n**工具：AI 数值设计 Skill 清单；Codex 声音模型按画面生成游戏音效**\n搬砖阿灿整理游戏数值设计的 AI 提示词与 NVlabs Skill2Env、Headless Game Balance、Mechflow 等 6 个开源工具，主张给数值平衡上 CI/CD；博主 Sac 实测 Codex 新声音模型可直接根据画面生成音效与配乐，并用它配合 6.3 Astra 重做自己恶魔城游戏的动作与环境音。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
