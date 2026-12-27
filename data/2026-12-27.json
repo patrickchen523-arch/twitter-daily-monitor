@@ -1,0 +1,596 @@
+{
+ "date": "2026-12-27",
+ "meta": {
+  "raw_count": 104,
+  "filtered_count": 76,
+  "selected_count": 12,
+  "crawl_time": "2026-12-27 10:00"
+ },
+ "lede": "零游戏经验用 Opus 5.6 两天做出沙丘沙虫多人游戏《ARRAKEEN》（308 万播放）；被客人追着跑的寿司恐怖游戏 1 万赞；GTA 6 玩家自制「时间倒流」Mod 破百万播放；开源 Matsynth 把 28MB 材质压成 85KB。",
+ "editors_pick": [
+  {
+   "section_id": "ai",
+   "item_index": 0,
+   "hook": "零游戏开发经验，Deni 用语音对 grok bot 说需求、配合 Opus 5.6 两天做出沙丘沙虫多人游戏《ARRAKEEN》——5,486 赞 / 308 万播放"
+  },
+  {
+   "section_id": "indie",
+   "item_index": 0,
+   "hook": "被客人追着跑的寿司恐怖游戏：日本个人开发者おきゃん的新作——1 万赞 / 122 万播放"
+  },
+  {
+   "section_id": "industry",
+   "item_index": 0,
+   "hook": "GTA 6 玩家自制「时间倒流」Mod：不是回放也不是剪辑，整个世界真的倒着走——1.78 万赞 / 104 万播放"
+  }
+ ],
+ "digest": [
+  {
+   "id": "ai",
+   "text": "零游戏经验用 Opus 5.6 两天做出沙丘沙虫多人游戏《ARRAKEEN》——5,486 赞 / 308 万播放\nClaude Opus 5.6 从视频逆向复刻 GTA 6，改说「伦敦主题」才不拒绝——907 赞 / 17.2 万播放\nAstra/Opus 做 3D 游戏改上 Unity/Unreal：一句「接上 FSR/DLSS」就行——830 赞"
+  },
+  {
+   "id": "industry",
+   "text": "GTA 6 玩家自制「时间倒流」Mod：不是回放也不是剪辑，整个世界真的倒着走——1.78 万赞 / 104 万播放\n2026 年 Steam 新作超 3.5 万款：增量点击游戏达去年 2.7 倍、派对 8.2 倍——3,215 播放\n任天堂收购 AI 图像识别公司 PUX：持股 49.22%→70%，2027 年 4 月并表——1,538 播放"
+  },
+  {
+   "id": "indie",
+   "text": "被客人追着跑的寿司恐怖游戏：日本个人开发者おきゃん新作——1 万赞 / 122 万播放\n新作解谜「気持ち悪いので直します」：把歪掉的井盖、招牌、斑马线归位，共 30 处——1,011 赞\n6.3 Astra 做出浏览器 5v5 彩弹游戏：WebGPU + 800 种音效——1,739 赞\n免费宝可梦同人网页游戏 Poke'Catch：官网称近 15 万训练家加入，打开即玩的放置抓宠——1,112 赞"
+  },
+  {
+   "id": "tools",
+   "text": "开源 Matsynth：用数学「生长」材质，28MB 的 4K 贴图压成 85KB——1,529 赞\n英伟达开放 SimReady Assets：3,285 个 USD 模型、506GB、CC BY 4.0——938 赞"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "title": "AI科技热点",
+   "title_en": "AI & TECH",
+   "color": "#a78bfa",
+   "items": [
+    {
+     "idx": "AI科技热点 01",
+     "source": "Deni（@deni_ersht）· 个人开发者（零游戏开发经验）",
+     "tags": [
+      "Claude Opus 5.6",
+      "ARRAKEEN",
+      "Dune 同人",
+      "浏览器游戏"
+     ],
+     "title": "零游戏开发经验，Deni 用语音跟 grok bot 说需求、配合 Opus 5.6 两天做出《沙丘》同人多人游戏《ARRAKEEN》：沙虫骑乘 + 扑翼机空战",
+     "en_title": "WB gave denis villeneuve hundreds of millions of dollars to make dune 3\n\nonly for me to come home and start yelling xQc style at @bot with opus 5.6 to recreate the 4 second worm drift scene\n\nsomehow ended up with slither[dot]io but with shai-hulud\n\nit turned out to be a fun multiplayer game, try it here with your friends:\n\nhttps://t.co/YVjj3AsMW1\n\nthis wasn’t a one shot. I spent the last two days casually talking to my grok bot over voice from my phone and laptop while going about my day\n\nstarted with zero game dev knowledge and strong opinions on how a giant worm should move around the desert\n\na few things i learned along the way:\n\n• with 8 worms and 8 ornithopters flying around, I ended up building a server-authoritative 30hz simulation over websockets with client-side prediction\n\n• I knew absolutely nothing about 3D other than people seem to really like blender. with @higgsfield MCP I managed to rig 4 completely different AI-generated characters onto the same 66-joint skeleton so they could all share one animation and combat engine\n\n• turns out your iphone doesn’t particularly enjoy rendering the entire known universe of frank herbert. learned about texture compression and cutting 89% of triangles off distant characters\nwhile getting to finished product, I decided I want to experience this together with friends, so bot set me up with regional servers, global leaderboards, voice chat and 5 custom swords \n\n~100 PRs across parallel cloud agents in 48 hours\n\napart from how smart opus 5.6 is, my favorite part of the whole experience was grok apps. just handed off deployment and dashboard jiu jitsu to bot and got a link anyone could play on\n\nyou might know absolutely nothing about game development, all you need is an idea\n\nlegal stuff: unofficial fan project built for fun, non-commercial and unaffiliated with Herbert Properties, Legendary, or Warner Bros. all Dune IP belongs to its respective owners.",
+     "full_text": "WB gave denis villeneuve hundreds of millions of dollars to make dune 3\n\nonly for me to come home and start yelling xQc style at @bot with opus 5.6 to recreate the 4 second worm drift scene\n\nsomehow ended up with slither[dot]io but with shai-hulud\n\nit turned out to be a fun multiplayer game, try it here with your friends:\n\nhttps://t.co/YVjj3AsMW1\n\nthis wasn’t a one shot. I spent the last two days casually talking to my grok bot over voice from my phone and laptop while going about my day\n\nstarted with zero game dev knowledge and strong opinions on how a giant worm should move around the desert\n\na few things i learned along the way:\n\n• with 8 worms and 8 ornithopters flying around, I ended up building a server-authoritative 30hz simulation over websockets with client-side prediction\n\n• I knew absolutely nothing about 3D other than people seem to really like blender. with @higgsfield MCP I managed to rig 4 completely different AI-generated characters onto the same 66-joint skeleton so they could all share one animation and combat engine\n\n• turns out your iphone doesn’t particularly enjoy rendering the entire known universe of frank herbert. learned about texture compression and cutting 89% of triangles off distant characters\nwhile getting to finished product, I decided I want to experience this together with friends, so bot set me up with regional servers, global leaderboards, voice chat and 5 custom swords \n\n~100 PRs across parallel cloud agents in 48 hours\n\napart from how smart opus 5.6 is, my favorite part of the whole experience was grok apps. just handed off deployment and dashboard jiu jitsu to bot and got a link anyone could play on\n\nyou might know absolutely nothing about game development, all you need is an idea\n\nlegal stuff: unofficial fan project built for fun, non-commercial and unaffiliated with Herbert Properties, Legendary, or Warner Bros. all Dune IP belongs to its respective owners.",
+     "author": "Deni",
+     "date": "2026-12-25",
+     "likes": 5486,
+     "views": 3077707,
+     "link": "https://x.com/deni_ersht/status/2136470370395791558",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136469674220990464/img/81uvn3X-4LPam9jF.jpg",
+      "video_url": "https://x.com/deni_ersht/status/2136470370395791558"
+     },
+     "summary": "Deni 发推称：因为《沙丘 3》的 4 秒蠕虫漂移镜头产生灵感，他过去两天用语音跟 grok bot 说需求、配合 Opus 5.6 从零做出多人游戏《ARRAKEEN》（试玩页标题）——像「Slither.io + 沙丘沙虫」，玩家可骑沙虫或驾驶扑翼机对决。他自称此前零游戏开发经验：48 小时内在并行云 agent 上提了约 100 个 PR，做出 8 条沙虫 + 8 架扑翼机的 30Hz 服务器权威 WebSocket 模拟与客户端预测，用 Higgsfield MCP 把 4 个 AI 生成角色绑到同一 66 关节骨架，切掉远处角色 89% 三角面，还配了区域服务器、全球排行榜、语音聊天与 5 把定制剑；并声明是非商业、非官方同人项目。推文获 5,486 赞、3,077,707 播放、290 条评论、421 次分享。",
+     "recommendation": "零游戏经验用 Opus 5.6 两天做出沙丘沙虫多人游戏《ARRAKEEN》——5,486 赞 / 308 万播放",
+     "analysis": "从「4 秒镜头」到可联机的多人游戏，这条的价值不只在炫技，而在一份完整的 AI 原生开发记录：并行 agent 提 PR、MCP 接 3D 绑定与部署、服务器的权威同步与客户端预测这些真正的工程活，都被拆成了可以口头描述的需求。对游戏团队的启示是，AI 已把「能玩的原型」门槛压到极低；接下来拉开差距的是品味、可玩性打磨与为联机规模做工程加固的能力。",
+     "featured": true
+    },
+    {
+     "idx": "AI科技热点 02",
+     "source": "chazm（@chazm_ball）· 开发者 / AI 创作者",
+     "tags": [
+      "Claude Opus 5.6",
+      "GTA 6",
+      "逆向复刻",
+      "AI 做游戏"
+     ],
+     "title": "chazm 演示 Claude Opus 5.6 从视频逆向复刻 GTA 6：直接要求会被拒绝，改口「做成伦敦主题」才肯执行",
+     "en_title": "Claude Opus 5.6 recreates GTA 6!\n\nThis model can actually reverse engineer a game from a fucking video🤯 \n\nCloud streaming can't even save the video game industry, shit is cooked.\n\nAlso it refused unless I said make it London themed.😂 https://t.co/bH5jpW8UZC",
+     "full_text": "Claude Opus 5.6 recreates GTA 6!\n\nThis model can actually reverse engineer a game from a fucking video🤯 \n\nCloud streaming can't even save the video game industry, shit is cooked.\n\nAlso it refused unless I said make it London themed.😂 https://t.co/bH5jpW8UZC",
+     "author": "chazm",
+     "date": "2026-12-25",
+     "likes": 907,
+     "views": 171782,
+     "link": "https://x.com/chazm_ball/status/2136568885491200369",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136568496544710656/img/Fu9xoyc8Mn7Y5RET.jpg",
+      "video_url": "https://x.com/chazm_ball/status/2136568885491200369"
+     },
+     "summary": "开发者 chazm 发推展示：Claude Opus 5.6 能从一段游戏视频逆向复刻出 GTA 6 风格的可玩画面，他称「这个模型真的能从视频逆向工程一个游戏」，并调侃云游戏也救不了游戏行业。他还提到一个细节——直接让它复刻会被拒绝，只有改口要求「做成伦敦主题」它才开始做。推文获 907 赞、171,782 播放、93 条评论、50 次分享。",
+     "recommendation": "Claude Opus 5.6 从视频逆向复刻 GTA 6，改说「伦敦主题」才不拒绝——907 赞 / 17.2 万播放",
+     "analysis": "从视频到可玩游戏的项目级复刻，意味着玩法、关卡与交互的模仿成本又被压低一档；更值得琢磨的是「改伦敦主题才不拒绝」：模型的内容过滤仍在影响创作路径。同一天 Opus 5.6 的 AI 做游戏演示集中刷屏，说明「原型」的门槛还会继续下探，行业要面对的是同质化提速后的差异化问题。",
+     "featured": true
+    },
+    {
+     "idx": "AI科技热点 03",
+     "source": "Serio_ai（@Multi_Serio_Ai）· 韩国 AI 开发者",
+     "tags": [
+      "Astra",
+      "Opus",
+      "Unity",
+      "FSR/DLSS"
+     ],
+     "title": "韩国开发者 Serio_ai：用 Astra/Opus 做 3D 游戏别再停在 Three.js，改用 Unity/Unreal 并说一句「给游戏接上 FSR/DLSS」",
+     "en_title": "아스트라/오푸스로 3D 게임만드시는분\n이젠 Three.js 말고 유니티나 언리얼로 하세요.\n\n그리고 '우리 게임에 FSR/DLSS 를 적용해줘.'\n한마디만 넣어보세요.\n\n오늘도 좋은 하루 되시구요.\n\nPs. 이게 이렇게 쉽게 돼도 돼요?",
+     "full_text": "아스트라/오푸스로 3D 게임만드시는분\n이젠 Three.js 말고 유니티나 언리얼로 하세요.\n\n그리고 '우리 게임에 FSR/DLSS 를 적용해줘.'\n한마디만 넣어보세요.\n\n오늘도 좋은 하루 되시구요.\n\nPs. 이게 이렇게 쉽게 돼도 돼요?",
+     "author": "Serio_ai",
+     "date": "2026-12-26",
+     "likes": 830,
+     "views": 69871,
+     "link": "https://x.com/Multi_Serio_Ai/status/2136656393088442525",
+     "media": null,
+     "summary": "韩国开发者 Serio_ai 发推称：用 Astra/Opus 做 3D 游戏的人，现在别只用 Three.js 了，改用 Unity 或 Unreal 吧；然后试着只加一句「给我们的游戏应用 FSR/DLSS」，并追问「这居然能这么简单吗？」。推文获 830 赞、69,871 播放、38 条评论、53 次分享。",
+     "recommendation": "Astra/Opus 做 3D 游戏改上 Unity/Unreal：一句「接上 FSR/DLSS」就行——830 赞",
+     "analysis": "这条一句话的工作流提示把「AI 做游戏」从 Three.js 网页 demo 推进到真实引擎：模型已经能在 Unity/Unreal 工程里接入 FSR/DLSS 这类现成工程模块。对团队而言，这意味着 AI 辅助的重点正从「写玩法原型」扩展到「接生产管线」，也提醒开发者本钱在于引擎与优化知识，才能判断 AI 给出的集成是否正确。"
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "游戏行业动态",
+   "title_en": "INDUSTRY",
+   "color": "#D7263D",
+   "items": [
+    {
+     "idx": "游戏行业动态 01",
+     "source": "Lopiow（@Lopiow）· GTA 6 Mod 作者（转述：La Twitchance）",
+     "tags": [
+      "GTA 6",
+      "Mod",
+      "时间倒流",
+      "PC"
+     ],
+     "title": "GTA 6 玩家自制「时间倒流」Mod：不是回放也不是剪辑，整个世界真的倒着走",
+     "en_title": "I can rewind time in GTA VI.\n\nNot a replay. Not an edit. The whole world actually goes backwards.\n\n#GTAVI \n#GTAVIMods https://t.co/nUuIfxo24o",
+     "full_text": "I can rewind time in GTA VI.\n\nNot a replay. Not an edit. The whole world actually goes backwards.\n\n#GTAVI \n#GTAVIMods https://t.co/nUuIfxo24o",
+     "author": "Lopiow",
+     "date": "2026-12-25",
+     "likes": 17796,
+     "views": 1044874,
+     "link": "https://x.com/Lopiow/status/2136568980408320402",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136568756780285952/img/Uv4vtqlCe-B9XALr.jpg",
+      "video_url": "https://x.com/Lopiow/status/2136568980408320402"
+     },
+     "summary": "Mod 作者 Lopiow 发布视频展示 GTA 6 的「时间倒流」Mod，称「我可以让时间倒流——不是回放、不是剪辑，整个世界真的在倒着走」。法国游戏资讯账号 La Twitchance 转述称，这个 Mod 可以回溯 15 秒，画面像电影《信条》（TENET）里的时间逆行场景。推文获 17,796 赞、1,044,874 播放、249 条评论、621 次分享；转述帖另有 3,498 赞、150,854 播放。",
+     "recommendation": "GTA 6 玩家自制「时间倒流」Mod：不是回放也不是剪辑，整个世界真的倒着走——1.78 万赞 / 104 万播放",
+     "analysis": "GTA 6 上线约一个月后，PC 玩家社区已经做出「逆向模拟」级别的玩法，说明头部 IP 的长尾热度越来越依赖 UGC 与 Mod 生态。对从业者有两点启发：一是存档与状态的可逆设计本身可以成为差异化玩法（时间回溯已被多次验证）；二是 Mod 工具与创作者关系，可能比首周销量更能决定一款大 IP 的生命周期。",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业动态 02",
+     "source": "1인개발TV（@gichankim2）· 韩国独立游戏观察账号（援引 Automaton 统计）",
+     "tags": [
+      "Steam",
+      "标签统计",
+      "增量游戏",
+      "AI 游戏潮"
+     ],
+     "title": "韩国账号援引统计：2026 年 Steam 新作超 3.5 万款，增量点击游戏 3,543 款达去年 2.7 倍，派对游戏 8.2 倍",
+     "en_title": "올해 스팀에 나온 신작이 3만5천 개를 넘었는데, 그중 10개에 1개가 '인크리멘털' 게임이라고 한다. 돈이나 자원을 쌓고 업그레이드로 자동화하는 그 클리커 장르 맞습니다.\n\n오토마톤이 스팀 태그 429개를 전부 뒤져 봤더니 인크리멘털이 3,543개로 작년 1,290개의 2.7배. 전체 신작 증가(약 1.7배)보다 훨씬 빠르다. 파티 게임은 8.2배, 직업 시뮬레이터 6.5배, 코지 4.3배까지 뛰었고 RPG·FPS·호러는 오히려 비중이 줄었네요.\n\n10월쯤부터 출시가 확 늘어난 게 AI 모델 발전 때문이라는 추측도 같이 나왔다. 히트작 장르를 보고 AI로 비슷한 걸 빠르게 찍어낸다는 거죠..\n\n만들기 쉬운 장르로 다 몰리는 거라 이제는 만드는 것보다 눈에 띄는 게 훨씬 어려워질 것 같습니다. 클리커 하나 더 내는 게 답은 아닌 듯...\n\n#스팀",
+     "full_text": "올해 스팀에 나온 신작이 3만5천 개를 넘었는데, 그중 10개에 1개가 '인크리멘털' 게임이라고 한다. 돈이나 자원을 쌓고 업그레이드로 자동화하는 그 클리커 장르 맞습니다.\n\n오토마톤이 스팀 태그 429개를 전부 뒤져 봤더니 인크리멘털이 3,543개로 작년 1,290개의 2.7배. 전체 신작 증가(약 1.7배)보다 훨씬 빠르다. 파티 게임은 8.2배, 직업 시뮬레이터 6.5배, 코지 4.3배까지 뛰었고 RPG·FPS·호러는 오히려 비중이 줄었네요.\n\n10월쯤부터 출시가 확 늘어난 게 AI 모델 발전 때문이라는 추측도 같이 나왔다. 히트작 장르를 보고 AI로 비슷한 걸 빠르게 찍어낸다는 거죠..\n\n만들기 쉬운 장르로 다 몰리는 거라 이제는 만드는 것보다 눈에 띄는 게 훨씬 어려워질 것 같습니다. 클리커 하나 더 내는 게 답은 아닌 듯...\n\n#스팀",
+     "author": "1인개발TV",
+     "date": "2026-12-26",
+     "likes": 27,
+     "views": 3215,
+     "link": "https://x.com/gichankim2/status/2136651321935814711",
+     "media": null,
+     "summary": "韩国账号 1인개발TV 发推援引 Automaton 对 Steam 全部 429 个标签的统计：今年 Steam 新作超过 3.5 万款，其中约每 10 款就有 1 款是「增量（Incremental）」点击游戏；增量类从去年的 1,290 款增至 3,543 款（2.7 倍），派对游戏 8.2 倍、职业模拟 6.5 倍、休闲治愈（cozy）4.3 倍，而 RPG、FPS、恐怖类占比反而下降。推文还提到一种推测：10 月前后新作数量激增，可能与 AI 模型进步有关——照着热门品类用 AI 快速做同类产品；作者感叹「现在比做出来更难的是被看见」。",
+     "recommendation": "2026 年 Steam 新作超 3.5 万款：增量点击游戏达去年 2.7 倍、派对 8.2 倍——3,215 播放",
+     "analysis": "这组数据给「AI 让游戏供给爆炸」提供了一个可量化切面：增量、派对、职业模拟这些结构简单、易模板化的品类增速远超大盘（整体新作增长约 1.7 倍），而 RPG/FPS/恐怖等重度品类占比下降。对开发者，含义是做出游戏比被看见容易得多，差异化与营销更稀缺；对平台与发行方，标签与推荐系统识别同质化的能力会越来越关键。",
+     "featured": true
+    },
+    {
+     "idx": "游戏行业动态 03",
+     "source": "Niche Gamer · 游戏媒体（援引任天堂官方公告）",
+     "tags": [
+      "任天堂",
+      "PUX Corporation",
+      "AI 图像识别",
+      "收购"
+     ],
+     "title": "任天堂收购 AI 图像识别公司 PUX Corporation：持股 49.22%→70% 并表，2027 年 4 月 1 日生效",
+     "en_title": "Nintendo acquires AI image recognition company PUX Corporation: https://t.co/Bvt8HepWel https://t.co/QskT23LEzq",
+     "full_text": "Nintendo acquires AI image recognition company PUX Corporation: https://t.co/Bvt8HepWel https://t.co/QskT23LEzq",
+     "author": "Niche Gamer",
+     "date": "2026-12-26",
+     "likes": 14,
+     "views": 1538,
+     "link": "https://x.com/nichegamer/status/2136837403650220285",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HaeSS6VWQAACnsH.jpg"
+     },
+     "summary": "Niche Gamer 报道：任天堂宣布收购 AI 图像识别软件公司 PUX Corporation，持股从 49.22% 提高到 70%，成为合并子公司，预计 2027 年 4 月 1 日（下一财季末）完成。PUX 2012 年成立于松下的内部创业计划、总部大阪，专长图像识别，长期承担任天堂游戏开发相关系统与软件的开发与测试；任天堂称此次增持是为了夯实软件开发基础、强化集团技术开发体制。任天堂 2013 年首次入股 27%，2023 年增持到 49.22%。推文获 14 赞、1,538 播放。",
+     "recommendation": "任天堂收购 AI 图像识别公司 PUX：持股 49.22%→70%，2027 年 4 月并表——1,538 播放",
+     "analysis": "金额不大，但信号清楚：任天堂把长期服务其游戏系统与软件开发测试的 AI 图像识别伙伴彻底收进体内，指向开发工具与测试基础设施的自研化。对同行而言，AI 能力会从「采购或合作」逐步走向「控股内化」，尤其是 QA、图像识别、开发测试这类与平台机密高度绑定的环节。"
+    }
+   ]
+  },
+  {
+   "id": "indie",
+   "title": "新游推文",
+   "title_en": "INDIE GAMES",
+   "color": "#E8B04B",
+   "items": [
+    {
+     "idx": "新游推文 01",
+     "source": "おきゃん（@okyaaaaaan）· 日本个人开发者",
+     "tags": [
+      "寿司恐怖游戏",
+      "个人开发",
+      "日式短演示",
+      "题材反差"
+     ],
+     "title": "日本个人开发者おきゃん新作「从客人手里逃跑的寿司」恐怖游戏：一句话卖点拿下 1 万赞、122 万播放",
+     "en_title": "客から逃げる寿司のホラーゲーム作りました\n\n#ゲーム制作　#個人開発 https://t.co/PXHyNA468x",
+     "full_text": "客から逃げる寿司のホラーゲーム作りました\n\n#ゲーム制作　#個人開発 https://t.co/PXHyNA468x",
+     "author": "おきゃん",
+     "date": "2026-12-26",
+     "likes": 10001,
+     "views": 1226039,
+     "link": "https://x.com/okyaaaaaan/status/2136666235710648604",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136666091992887296/img/RrXyuw2Wk82ETFP6.jpg",
+      "video_url": "https://x.com/okyaaaaaan/status/2136666235710648604"
+     },
+     "summary": "日本个人开发者おきゃん发推「客から逃げる寿司のホラーゲーム作りました」（做了个从客人手里逃跑的寿司的恐怖游戏），并标注游戏制作、个人开发两个标签、附一段实机视频。推文获 10,001 赞、1,226,039 播放、124 条评论、1,728 次分享，是当日互动最高的新游推文；推文未给出正式游戏名、平台与发售时间。",
+     "recommendation": "被客人追着跑的寿司恐怖游戏：日本个人开发者おきゃん新作——1 万赞 / 122 万播放",
+     "featured": true,
+     "game_ref": "客から逃げる寿司のホラーゲーム",
+     "enrichment": {
+      "game_name": "客から逃げる寿司のホラーゲーム（被客人追着跑的寿司恐怖游戏）",
+      "genre": "恐怖 / 生存逃脱 / 个人开发",
+      "developer": "おきゃん（日本个人开发者）",
+      "platforms": [
+       "未公布"
+      ],
+      "price": "未公布",
+      "release_date": null,
+      "steam_rating": "未上 Steam（Steam 搜索无结果）",
+      "steam_url": null,
+      "header_image": null,
+      "youtube_video": null,
+      "pcu": "未上线（仅公开实机演示）",
+      "current_players": "暂无",
+      "estimated_sales": "暂无",
+      "gi_summary": "「从客人手里逃跑的寿司」恐怖游戏：日本个人开发者おきゃん自制并公开实机片段，单条推文 1 万赞、122 万播放",
+      "description": "【核心玩法】日本个人开发者おきゃん公开的新作，标题直译为「从客人手里逃跑的寿司的恐怖游戏」：把寿司店里的角色关系倒转，玩家这边的寿司要躲开「客人」的追捕。推文只发布了实机演示视频与标题，并标注游戏制作、个人开发两个标签，未给出正式游戏名、平台与发售时间。\n【题材与传播】「食物被吃掉」是近年短视频平台上常见的恐怖梗，配上日本个人开发者的短演示，单条推文拿到 10,001 赞、1,226,039 播放、1,728 次分享，互动规模在本期所有新游推文中最高。\n【优势】题材一句话能讲清，寿司视角与恐怖追逐的组合有天然反差感，天然适合直播与短视频二次传播；千万级播放也说明这个卖点对海外受众同样成立。\n【不足】除实机片段外，玩法深度、关卡量、平台与上线时间均未公布，热度能否转化为可售产品或长期作品仍待观察。\n【综合评价】这是一个典型的「一个巧思吃满传播」的个人开发案例：作者接下来要解决的是如何把百万级播放的猎奇点，做成有内容纵深的完整游戏。",
+      "why_notable": "「从客人手里逃跑的寿司」恐怖游戏：一条实机演示拿到 1 万赞、122 万播放，是当日互动最高的新游推文"
+     }
+    },
+    {
+     "idx": "新游推文 02",
+     "source": "ZANGE（@GeZAN477888）· 日本个人开发者",
+     "tags": [
+      "3D 解谜",
+      "城市错位",
+      "整理归位",
+      "个人开发"
+     ],
+     "title": "日本个人开发者 ZANGE 新作 3D 解谜「気持ち悪いので直します」：把歪掉的井盖、招牌、斑马线用工具一一归位，共 30 处",
+     "en_title": "新作パズル「気持ち悪いので直します」を公開しました。\n\n横を向いたマンホールの蓋、傾いた看板、ずれた横断歩道。\n街で見かける「気持ち悪いズレ」を、本物の道具で直していく3Dパズルです。\n\nネジをゆるめて、持ち上げて、ぴったりはめる。全30か所。\n\n#ゲーム制作　#gamedev https://t.co/JXYAHm6CJk",
+     "full_text": "新作パズル「気持ち悪いので直します」を公開しました。\n\n横を向いたマンホールの蓋、傾いた看板、ずれた横断歩道。\n街で見かける「気持ち悪いズレ」を、本物の道具で直していく3Dパズルです。\n\nネジをゆるめて、持ち上げて、ぴったりはめる。全30か所。\n\n#ゲーム制作　#gamedev https://t.co/JXYAHm6CJk",
+     "author": "ZANGE",
+     "date": "2026-12-26",
+     "likes": 1011,
+     "views": 64820,
+     "link": "https://x.com/GeZAN477888/status/2136763965032272021",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136718705367404544/img/EfTrIoHgPndE80a_.jpg",
+      "video_url": "https://x.com/GeZAN477888/status/2136763965032272021"
+     },
+     "summary": "日本个人开发者 ZANGE 公开新作 3D 解谜《気持ち悪いので直します》（大意为：看着难受，所以我来修好）：把街头上让人「看着难受」的错位用真实工具修整齐——横过来的井盖、倾斜的招牌、错位的斑马线；玩法是拧松螺丝、抬起、严丝合缝地装回去，共 30 处。推文获 1,011 赞、64,820 播放、235 次分享。",
+     "recommendation": "新作解谜「気持ち悪いので直します」：把歪掉的井盖、招牌、斑马线归位，共 30 处——1,011 赞",
+     "featured": true,
+     "game_ref": "気持ち悪いので直します",
+     "enrichment": {
+      "game_name": "気持ち悪いので直します",
+      "genre": "3D 解谜 / 整理 / 休闲",
+      "developer": "ZANGE（日本个人开发者）",
+      "platforms": [
+       "未公布"
+      ],
+      "price": "未公布",
+      "release_date": null,
+      "steam_rating": "未上 Steam（Steam 搜索无结果）",
+      "steam_url": null,
+      "header_image": null,
+      "youtube_video": null,
+      "pcu": "未公布",
+      "current_players": "暂无",
+      "estimated_sales": "暂无",
+      "gi_summary": "把城市里「看着难受」的错位用工具修好的 3D 解谜：横着的井盖、歪招牌、错位斑马线，全 30 处",
+      "description": "【核心玩法】日本个人开发者 ZANGE 公开的新作《気持ち悪いので直します》（大意为「看着难受，所以我来修好」）是一款 3D 解谜游戏：街头横过来的井盖、倾斜的招牌、错位的斑马线，这些「看着难受的错位」，玩家要用真实工具去修——拧松螺丝、抬起来、严丝合缝地装回去，共 30 处。\n【为什么抓人】核心体验不是打怪也不是搭积木，而是「把不对称的东西摆正」的强迫症式满足感：操作是现实世界里的工具动作，反馈是把错位归零，天然适合做解压型与解谜型内容。\n【优势】生活场景与强迫症共鸣兼具，题材在短视频里极易被识别；「30 处」给出了清晰的内容量预期，235 次分享说明传播性强。\n【不足】推文未公布平台、售价与发售时间，玩法深度能否撑过 30 关以及重复体验如何仍需验证。\n【综合评价】这是把日常观察做成玩法的好样本：不靠宏大设定，只靠「修好它」的确定感，就足以让一个个人项目被几十万玩家看见。",
+      "why_notable": "把「城市里看着难受的错位」做成 3D 解谜：拧螺丝、抬起、装回原位的即时解压快感，全 30 处"
+     }
+    },
+    {
+     "idx": "新游推文 03",
+     "source": "Justin Ankrom（@jankrom123）· 独立开发者",
+     "tags": [
+      "6.3 Astra",
+      "彩弹射击",
+      "WebGPU",
+      "浏览器游戏"
+     ],
+     "title": "独立开发者 Justin Ankrom 用 6.3 Astra 做出浏览器 5v5 第一人称彩弹游戏《Breakline Speedball》：WebGPU 渲染 + 800 种空间音效，10 人 120Hz 模拟",
+     "en_title": "Built a first-person 5v5 paintball game that runs in browser\n\nThis is by far the coolest game I've made so far. I think it's the first game I've built that looks and sounds really good and is actually VERY fun to play.\n\nBuilt with 6.3 Astra. WASM SIMD simulates all ten players and every paintball at 120 Hz. It uses a custom WebGPU renderer and a spatial audio engine with about 800 different sounds. Also added a procedural system that adds wear and tear to the turf along common sprint paths as the games go on\n\nReminds me of my competitive paintball days. Will add online multiplayer next\n\nhttps://t.co/HyziHntJoJ",
+     "full_text": "Built a first-person 5v5 paintball game that runs in browser\n\nThis is by far the coolest game I've made so far. I think it's the first game I've built that looks and sounds really good and is actually VERY fun to play.\n\nBuilt with 6.3 Astra. WASM SIMD simulates all ten players and every paintball at 120 Hz. It uses a custom WebGPU renderer and a spatial audio engine with about 800 different sounds. Also added a procedural system that adds wear and tear to the turf along common sprint paths as the games go on\n\nReminds me of my competitive paintball days. Will add online multiplayer next\n\nhttps://t.co/HyziHntJoJ",
+     "author": "Justin Ankrom",
+     "date": "2026-12-25",
+     "likes": 1739,
+     "views": 115233,
+     "link": "https://x.com/jankrom123/status/2136607035428839619",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HabAo3WWkAA0f0H.jpg"
+     },
+     "summary": "独立开发者 Justin Ankrom 发推称做出可在浏览器里跑的第一人称 5v5 彩弹射击游戏（试玩链接 breakline-speedball），自称「目前做过最酷的游戏」。技术细节：用 6.3 Astra 构建，WASM SIMD 以 120Hz 模拟全部 10 名玩家和每一颗彩弹，自研 WebGPU 渲染器，搭载约 800 种不同声音的空间音频引擎，还做了随战局在人常冲刺的路线给草皮加上磨损的程序化系统；下一步将加在线多人。推文获 1,739 赞、115,233 播放、124 条评论、116 次分享。",
+     "recommendation": "6.3 Astra 做出浏览器 5v5 彩弹游戏：WebGPU + 800 种音效——1,739 赞",
+     "game_ref": "Breakline Speedball",
+     "enrichment": {
+      "game_name": "Breakline Speedball",
+      "genre": "第一人称射击 / 彩弹 / 浏览器游戏",
+      "developer": "Justin Ankrom（独立开发者）",
+      "platforms": [
+       "浏览器（Web）"
+      ],
+      "price": "免费（浏览器试玩）",
+      "release_date": "已上线 · 2026年12月（原型，在线多人待加）",
+      "steam_rating": "未上 Steam（浏览器原型）",
+      "steam_url": null,
+      "header_image": null,
+      "youtube_video": null,
+      "pcu": "暂无（浏览器试玩）",
+      "current_players": "暂无",
+      "estimated_sales": "免费原型",
+      "gi_summary": "6.3 Astra 打造的浏览器 5v5 第一人称彩弹射击原型：WebGPU 渲染、空间音频、120Hz WASM 物理模拟",
+      "description": "【核心玩法】独立开发者 Justin Ankrom 用 6.3 Astra 做出可在浏览器直接运行的第一人称 5v5 彩弹射击游戏：十名玩家在场地里用彩弹对射，目前是本地对战原型，作者称下一步将加在线多人。\n【技术实现】WASM SIMD 以 120Hz 模拟全部 10 名玩家和每一颗彩弹；自研 WebGPU 渲染器；一套约 800 种不同声音的空间音频引擎；还加了一个程序化系统——随着战局推进，玩家常冲刺的路线上的草皮会逐渐磨损（wear and tear）。\n【设计取向】作者说这款游戏让他想起自己的竞技彩弹球岁月，强调「看起来和听起来都很好，而且真的非常好玩」——把真实彩弹运动的场地感与脚步声场感做出来是它的核心目标。\n【优势】浏览器即开即玩，无需安装；AI 开发的工程密度很高（WebGPU、WASM SIMD、空间音频、程序化磨损这些并非普通 demo 会做的东西）。\n【不足】目前仅本地对战、无在线多人；内容体量（地图、武器、模式）未公开，暂属技术演示级原型。\n【综合评价】这是「AI 做游戏」从网页小游戏走向引擎级图形与物理的一个样本：最关键的是它把 AI 产出铺到了渲染、音频与模拟这些硬工上。",
+      "why_notable": "6.3 Astra 做出的浏览器 5v5 第一人称彩弹射击：WebGPU + WASM SIMD 120Hz 模拟 + 800 种空间音效"
+     }
+    },
+    {
+     "idx": "新游推文 04",
+     "source": "SweeeT（@KC_Sweeet）· 玩家 / 推主",
+     "tags": [
+      "Poke'Catch",
+      "宝可梦同人",
+      "放置 RPG",
+      "浏览器游戏"
+     ],
+     "title": "免费宝可梦同人网页游戏 Poke'Catch 走红：官网称近 15 万训练家加入，抓宝、组队打道馆、每日 raid 刷闪光",
+     "en_title": "https://t.co/pMX5ttUmXX je suis accro sa mère",
+     "full_text": "https://t.co/pMX5ttUmXX je suis accro sa mère",
+     "author": "SweeeT",
+     "date": "2026-12-25",
+     "likes": 1112,
+     "views": 284150,
+     "link": "https://x.com/KC_Sweeet/status/2136611715081253295",
+     "media": null,
+     "summary": "推主 SweeeT 只发了一个链接加一句「je suis accro sa mère（我上瘾得要命）」，指向免费浏览器同人游戏 Poke'Catch（pokecatch-online.app）；推文获 1,112 赞、284,150 播放。官网显示「近 150,000 名训练家已加入」：抓宝可梦、组队挑战道馆馆主，战斗自动进行（放置玩法），每日 raid 可遇到闪光宝可梦；免费、免安装，支持 PC 与手机，提供法/英/西/德/简繁中/韩/日 8 种语言。",
+     "recommendation": "免费宝可梦同人网页游戏 Poke'Catch：官网称近 15 万训练家加入，打开即玩的放置抓宠——1,112 赞",
+     "game_ref": "Poke'Catch",
+     "enrichment": {
+      "game_name": "Poke'Catch",
+      "genre": "放置（Idle）/ 角色扮演 / 收集对战 / 浏览器游戏",
+      "developer": "同人独立项目（官网未署名）",
+      "platforms": [
+       "浏览器（Web）",
+       "PC",
+       "手机"
+      ],
+      "price": "免费",
+      "release_date": "已上线 · 浏览器免费游玩（具体日期未公布）",
+      "steam_rating": "未上 Steam（免费浏览器同人游戏）",
+      "steam_url": null,
+      "header_image": "https://pokecatch-online.app/og-image.png",
+      "youtube_video": null,
+      "pcu": "暂无（浏览器免费游玩）",
+      "current_players": "暂无",
+      "estimated_sales": "免费；官网称近 15 万训练家加入",
+      "gi_summary": "抓宝可梦、组队打道馆、战斗自动进行的免费浏览器放置 RPG，官网称近 150,000 训练家加入",
+      "description": "【核心玩法】Poke'Catch 是一款免费浏览器同人宝可梦游戏：抓宝可梦、组建自己的队伍、挑战道馆馆主；战斗会自动进行（放置 / Idle 玩法），玩家主要做的是收集与养成。每日 raid 里还能遇到闪光宝可梦。\n【平台与门槛】不开账号也能玩，无需安装，PC 和手机都能直接打开；游戏提供法语、英语、西语、德语、简体/繁体中文、韩语、日语 8 种语言，并带 Discord 社区。\n【市场表现】官网页面写明「近 150,000 名训练家已加入」；推主 SweeeT 的推文只写了一句「我上瘾得要命」就获得 1,112 赞、284,150 播放，说明其在法语区及海外玩家中已有较强传播。\n【优势】宝可梦同人 + 放置玩法的低门槛组合，适合碎片时间；免安装、免付费、多语言降低了传播摩擦。\n【不足】同人作品存在版权与随时下架的风险（近期官网还出现过迁移域名、关闭好友交易等调整）；玩法深度与长期更新能力未公开。\n【综合评价】这是浏览器同人游戏靠「即点即玩 + 放置」做出 15 万级用户的一个样本，也提醒发行与 IP 方关注同人生态的活跃度。",
+      "why_notable": "免费浏览器同人宝可梦：抓宝、组队打道馆、战斗自动进行、每日 raid 刷闪光，官网称近 15 万训练家加入"
+     }
+    },
+    {
+     "idx": "新游参考 01",
+     "source": "ChetasLua（@chetaslua）· 独立开发者",
+     "tags": [
+      "Super Dario",
+      "单文件 HTML",
+      "WebGL2",
+      "6.3 Astra"
+     ],
+     "title": "ChetasLua 用 6.3 Astra 做出单文件 HTML 3D 平台游戏《Super Dario: The Crown Conduit》：三张地图 + 一场 Boss 战，零外部资源，GitHub 已开源",
+     "en_title": "Super Mario 3D by 6.3 Astra\n\nThe ENTIRE game runs in ONE HTML file. Zero external assets.\n\n🎮 Play: https://t.co/sJEfhr4x11\n💻 GitHub: https://t.co/TwZkTitode https://t.co/Zn3mOOfnQc",
+     "full_text": "Super Mario 3D by 6.3 Astra\n\nThe ENTIRE game runs in ONE HTML file. Zero external assets.\n\n🎮 Play: https://t.co/sJEfhr4x11\n💻 GitHub: https://t.co/TwZkTitode https://t.co/Zn3mOOfnQc",
+     "author": "Chetaslua",
+     "date": "2026-12-26",
+     "likes": 214,
+     "views": 11226,
+     "link": "https://x.com/chetaslua/status/2136831453707305115",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136829837046415361/img/RM8W2MyY_nyPjXKa.jpg",
+      "video_url": "https://x.com/chetaslua/status/2136831453707305115"
+     },
+     "summary": "独立开发者 ChetasLua 发推展示「Super Mario 3D by 6.3 Astra」：整个 3D 游戏跑在一个 HTML 文件里、零外部资源。其 GitHub 仓库 ChetasLua/super-mario-realism（Super Dario: The Crown Conduit）写明：渲染器、物理、三张地图、Boss 战与音效全部塞进单个 index.html，无需安装或构建，可在浏览器直接游玩（WebGL2）；这是非官方、非商业同人作品，仓库已有 60 星、23 次 fork。推文获 214 赞、11,226 播放、27 次分享。",
+     "recommendation": "6.3 Astra 单文件 HTML 3D 平台游戏《Super Dario》：三关+Boss 一个文件——214 赞",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 02",
+     "source": "Aymane（@GamefxAI）· 开发者",
+     "tags": [
+      "Dragon Ball Auto Chess",
+      "自走棋",
+      "Opus 5.6",
+      "浏览器游戏"
+     ],
+     "title": "Aymane 用 Opus 5.6 花 12 小时做出《龙珠》自走棋 Dragonballtft：零拒答直接开做，免费在线玩",
+     "en_title": "DID I JUST BYPASS OPUS 5.6? 😭\n\nI asked it to build a Dragon Ball Auto Chess game using context from a similar project I made months ago.\n\nZero refusals. It just started building.\n\n12 hours later it came back with THIS 💀\n\nPlay it free → https://t.co/5VJpStxMjS https://t.co/kfdeMe86Cc",
+     "full_text": "DID I JUST BYPASS OPUS 5.6? 😭\n\nI asked it to build a Dragon Ball Auto Chess game using context from a similar project I made months ago.\n\nZero refusals. It just started building.\n\n12 hours later it came back with THIS 💀\n\nPlay it free → https://t.co/5VJpStxMjS https://t.co/kfdeMe86Cc",
+     "author": "Aymane",
+     "date": "2026-12-25",
+     "likes": 415,
+     "views": 42467,
+     "link": "https://x.com/GamefxAI/status/2136586503178592306",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136586045042905088/img/_rUF2Nm-9g7ic3Rg.jpg",
+      "video_url": "https://x.com/GamefxAI/status/2136586503178592306"
+     },
+     "summary": "开发者 Aymane 发推称：他让 Claude Opus 5.6 参考自己几个月前做过的类似项目上下文，去构建一款《龙珠》自走棋游戏——「零拒答，它直接开始做」，12 小时后交付可玩版本，可免费在线游玩（dragonballtft.online）。推文获 415 赞、42,467 播放、23 条评论。",
+     "recommendation": "Opus 5.6 花 12 小时做出《龙珠》自走棋 Dragonballtft：零拒答、免费在线玩——415 赞",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 03",
+     "source": "Timothée Le Borgne（@Tim_LB）· 开发者",
+     "tags": [
+      "暗黑类 ARPG",
+      "Opus 5.6",
+      "4 人联机",
+      "AI 做游戏"
+     ],
+     "title": "Timothée Le Borgne 用 Opus 5.6 Max 做出完整暗黑类 ARPG：4 人组队、5 个职业、20+ 小时可玩内容",
+     "en_title": "Fun way to spend part of my resets :D\n\nOpus 5.6 Max cooked this WHOLE Diablo-clone. I'm super happy with the result :)\n\n- multiplayer, parties of 4\n- 5 playable class\n- custom rigging/animation/spells/characters\n- 20+ hours of playable content, landscapes...\n- Mobile &amp; desktop https://t.co/PeydWNFRok",
+     "full_text": "Fun way to spend part of my resets :D\n\nOpus 5.6 Max cooked this WHOLE Diablo-clone. I'm super happy with the result :)\n\n- multiplayer, parties of 4\n- 5 playable class\n- custom rigging/animation/spells/characters\n- 20+ hours of playable content, landscapes...\n- Mobile &amp; desktop https://t.co/PeydWNFRok",
+     "author": "Timothée Le Borgne",
+     "date": "2026-12-25",
+     "likes": 146,
+     "views": 13109,
+     "link": "https://x.com/Tim_LB/status/2136570355724779563",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136570255493259265/img/E3RbWdLfzSjRD7WF.jpg",
+      "video_url": "https://x.com/Tim_LB/status/2136570355724779563"
+     },
+     "summary": "开发者 Timothée Le Borgne 发推称自己「用 Opus 5.6 Max 做了整个暗黑破坏神类游戏」：4 人组队联机、5 个可玩职业、自定义绑定/动画/法术/角色、20+ 小时可玩内容与地形，支持手机与桌面。推文获 146 赞、13,109 播放、14 条评论。",
+     "recommendation": "Opus 5.6 Max 做出完整暗黑 ARPG：4 人联机、5 职业、20+ 小时内容——146 赞",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 04",
+     "source": "Niche Gamer · 游戏媒体",
+     "tags": [
+      "AfterZero",
+      "3DClouds",
+      "驾驶生存",
+      "2027"
+     ],
+     "title": "3DClouds《AfterZero: The Last Drive》首曝实机：在冰封废土开改装越野车搜寻补给，2027 年登陆 PC/PS5/Xbox",
+     "en_title": "Driving survival game AfterZero: The Last Drive got its first gameplay: https://t.co/3lkg6xgYnG https://t.co/DCg1fqyr5W",
+     "full_text": "Driving survival game AfterZero: The Last Drive got its first gameplay: https://t.co/3lkg6xgYnG https://t.co/DCg1fqyr5W",
+     "author": "Niche Gamer",
+     "date": "2026-12-26",
+     "likes": 4,
+     "views": 1005,
+     "link": "https://x.com/nichegamer/status/2136850054283399440",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HaedzPXX0AA-Ohx.jpg"
+     },
+     "summary": "Niche Gamer 报道：发行/开发商 3DClouds 公布了《AfterZero: The Last Drive》首支实机预告。这是一款剧情向单人驾驶生存冒险游戏，背景是突然陷入无尽寒冬的后工业废土：玩家驾驶可升级越野车「Old Grizzly」、带着小无人机「T3DDY」外出收集物资，逐步解锁抓钩、冰胎、氮气枪等工具，并在避难所「Firewall」帮助幸存者、修好旧机车，最终前往传说的避难点 Sunnyland；废土上还有一名旧 AI 控制着机器，需要入侵并利用它的故障。游戏 2027 年发售，登陆 PC（Steam/Epic）、PS5、Xbox Series X|S。推文获 4 赞、1,005 播放。",
+     "recommendation": "《AfterZero》首曝实机：冰封废土开越野车搜补给，2027 年发售——1,005 播放",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 05",
+     "source": "Niche Gamer · 游戏媒体",
+     "tags": [
+      "WonderPaws",
+      "Farlight Games",
+      "动物生活模拟",
+      "Playtest"
+     ],
+     "title": "Farlight Games 发行、Cat Paw Latte 开发的动物都会生活模拟《WonderPaws》开启首次 Playtest 报名，2027 年 1 月 21 日 PC 开测",
+     "en_title": "Cozy animal life-sim game WonderPaws launches signups for its first playtest: https://t.co/aTYH3N7Vi9 https://t.co/5BcmAMeS9i",
+     "full_text": "Cozy animal life-sim game WonderPaws launches signups for its first playtest: https://t.co/aTYH3N7Vi9 https://t.co/5BcmAMeS9i",
+     "author": "Niche Gamer",
+     "date": "2026-12-26",
+     "likes": 3,
+     "views": 1004,
+     "link": "https://x.com/nichegamer/status/2136845799401103553",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2136845741607768064/pu/img/p6EKEniEceAobr_g.jpg",
+      "video_url": "https://x.com/nichegamer/status/2136845799401103553"
+     },
+     "summary": "Niche Gamer 报道：Farlight Games 与开发商 Cat Paw Latte 宣布《WonderPaws》首次 playtest 开启报名，测试将于 2027 年 1 月 21 日在 Windows PC（Steam，app 5057350）进行。玩家作为人类新移民来到动物们建立的都会 Paw City：与动物室友同住、一起装饰房间，还能喝下魔药变身动物（猫/狗/青蛙等）体验街头美毛机等互动；可以当偶像、骑魔法扫帚追逃犯或当设计师，也可加入花车游行。官网 wonderpawsgame.com 可报名。推文获 3 赞、1,004 播放。",
+     "recommendation": "动物生活模拟《WonderPaws》开启 Playtest 报名——2027 年 1 月 21 日 PC 开测",
+     "unselected": true
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "开发工具",
+   "title_en": "DEV TOOLS",
+   "color": "#60a5fa",
+   "items": [
+    {
+     "idx": "开发工具 01",
+     "source": "Jack（@Jackmudr）· 中文 AI 游戏开发者（转述原作者 @andreasxirtus 演示）",
+     "tags": [
+      "Matsynth",
+      "Rust",
+      "程序化材质",
+      "开源项目"
+     ],
+     "title": "开源项目 Matsynth：用 Rust 以数学模拟「生长」材质，28MB 的 4K 石板路扫描贴图压成 85KB 结构数据，体积缩减约 300 倍",
+     "en_title": "现在动不动就要100GB硬盘空间的3A游戏，可能真的有办法瘦身了！\n\n一个国外开发者用 Rust 写了个开源项目 Matsynth，把28MB的4K石板路扫描材质变成了仅85KB的结构数据，而且还能在实时生成模式下做到越放大，细节越丰富。\n\n这家伙直接换了一套思路。\n\n既然树皮、岩石、泥土都是按照自然规律形成的，为什么非要把它们拍成照片，再塞进游戏安装包里？\n\n直接用数学模拟它们形成的过程不就行了？\n\n这个项目有几个地方特别惊艳：\n\n❶ 让材质自己「生长」\n\n模拟树干膨胀开裂、岩石风化、落叶堆积腐烂，自动生成颜色、法线、粗糙度和高度贴图。\n\n原本需要11MB的四组扫描材质，现在只需要92KB的代码和曲线数据。\n\n内置92种材质预设，换个随机种子就能生成不同的纹理。\n\n❷ 300多倍的材质体积缩减\n\n从4K扫描图中提取石块的轮廓、排列、颜色和颗粒特征。\n\n游戏加载时再利用GPU生成纹理，镜头贴近地面时，还可以实时计算更精细的细节。\n\n❸ 连物体内部的纹理都能生成\n\n内置27种实体材质，不需要UV展开。\n\n砍断一棵树，横截面的年轮和木纹依然能够自然衔接。\n\n在地上挖一个坑，下面会露出不同层次的土壤，而不是继续使用地表那张贴图。\n\n当然，目前部分材质在极近距离观察时仍然有人工合成的痕迹，实时计算也有性能开销。\n\n但我特别期待这套技术和AI游戏开发结合起来。\n\n以后让 Claude Code 生成一个开放世界游戏，或许连几十GB的材质库都不用下载了，几百KB的材质生成规则就能撑起大片场景。 https://t.co/2F4F3c7gJn",
+     "full_text": "现在动不动就要100GB硬盘空间的3A游戏，可能真的有办法瘦身了！\n\n一个国外开发者用 Rust 写了个开源项目 Matsynth，把28MB的4K石板路扫描材质变成了仅85KB的结构数据，而且还能在实时生成模式下做到越放大，细节越丰富。\n\n这家伙直接换了一套思路。\n\n既然树皮、岩石、泥土都是按照自然规律形成的，为什么非要把它们拍成照片，再塞进游戏安装包里？\n\n直接用数学模拟它们形成的过程不就行了？\n\n这个项目有几个地方特别惊艳：\n\n❶ 让材质自己「生长」\n\n模拟树干膨胀开裂、岩石风化、落叶堆积腐烂，自动生成颜色、法线、粗糙度和高度贴图。\n\n原本需要11MB的四组扫描材质，现在只需要92KB的代码和曲线数据。\n\n内置92种材质预设，换个随机种子就能生成不同的纹理。\n\n❷ 300多倍的材质体积缩减\n\n从4K扫描图中提取石块的轮廓、排列、颜色和颗粒特征。\n\n游戏加载时再利用GPU生成纹理，镜头贴近地面时，还可以实时计算更精细的细节。\n\n❸ 连物体内部的纹理都能生成\n\n内置27种实体材质，不需要UV展开。\n\n砍断一棵树，横截面的年轮和木纹依然能够自然衔接。\n\n在地上挖一个坑，下面会露出不同层次的土壤，而不是继续使用地表那张贴图。\n\n当然，目前部分材质在极近距离观察时仍然有人工合成的痕迹，实时计算也有性能开销。\n\n但我特别期待这套技术和AI游戏开发结合起来。\n\n以后让 Claude Code 生成一个开放世界游戏，或许连几十GB的材质库都不用下载了，几百KB的材质生成规则就能撑起大片场景。 https://t.co/2F4F3c7gJn",
+     "author": "Jack",
+     "date": "2026-12-26",
+     "likes": 1529,
+     "views": 142644,
+     "link": "https://x.com/Jackmudr/status/2136675759536406734",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136524474522521601/img/HbghEabHyh1WvGxq.jpg",
+      "video_url": "https://x.com/Jackmudr/status/2136675759536406734"
+     },
+     "summary": "博主 Jack 介绍国外开发者用 Rust 写的开源项目 Matsynth：不存扫描照片，而是用数学模拟树皮开裂、岩石风化、落叶腐烂等形成过程，加载时由 GPU 生成颜色、法线、粗糙度和高度贴图。原本 11MB 的四组扫描材质缩到 92KB 代码与曲线数据；单个 28MB 的 4K 石板路材质变为 85KB 结构数据（约 300 倍缩减）；内置 92 种材质预设、27 种实体材质（无需 UV 展开，砍树可见年轮、挖坑可见分层土壤），镜头贴近地面时还能实时计算更细的细节。他也提到目前部分材质极近距离观察仍有合成痕迹、实时计算有性能开销。推文获 1,529 赞、142,644 播放、56 条评论、118 次分享。",
+     "recommendation": "开源 Matsynth：用数学「生长」材质，28MB 的 4K 贴图压成 85KB——1,529 赞",
+     "analysis": "对开放世界与 3A 团队来说，材质库体积一直是安装包和流式加载的老大难，Matsynth 代表的是一条「存规则不存像素」的路线：程序化生成加 GPU 实时细化。放到 AI 做游戏的工作流里更有想象力——生成开放世界时不必附带几十 GB 材质库，几百 KB 的生成规则就能撑起大片场景。近景质量与运行时开销是明确的短板，但方向值得跟踪。",
+     "featured": true
+    },
+    {
+     "idx": "开发工具 02",
+     "source": "Jack（@Jackmudr）· 中文 AI 游戏开发者",
+     "tags": [
+      "NVIDIA SimReady",
+      "USD",
+      "3D 资产",
+      "CC BY 4.0"
+     ],
+     "title": "英伟达在 Hugging Face 开放 SimReady Assets：3,285 个 USD 3D 模型、506GB、CC BY 4.0 可商用，自带物理属性与语义标签",
+     "en_title": "用 Claude Code 和 Codex 做3D游戏的兄弟有福了，英伟达直接免费送了506GB的3D素材，整整3285个模型，还允许商用！🤯\n\n汽车零件、医疗器械、工业设备、日常用品……甚至连物理属性和语义标签都提前做好了。\n\n别再浪费 Token 让 AI 从零开始手搓每一个模型了。\n\n📦 NVIDIA SimReady Assets\n\nhttps://t.co/HXlDC4TXXI\n\n▪️ 资产数量：3285个\n\n▪️ 文件总量：506GB\n\n▪️ 文件格式：USD\n\n▪️ 授权协议：CC BY 4.0，遵守署名等许可要求即可商用。\n\n除了做3D游戏，还可以用于机器人训练、虚拟工厂、物理仿真和合成训练数据。\n\n不需要一次性下载506GB，直接让 AI 根据项目需求按需调用。\n\n🤖 把下面这段提示词丢给 Claude Code 或 Codex：\n\n「读取 NVIDIA SimReady Assets 官方数据集，帮我搭建一套可复用的3D资产管理 Skill。\n\n1、建立资产分类与搜索索引，支持通过自然语言查找模型。\n\n2、根据当前项目的场景需求自动筛选并下载对应资产，避免重复下载。\n\n3、检查模型尺寸、材质、贴图和物理属性，根据项目需要转换为 Blender、Three.js、Unity 或 Godot 支持的格式。\n\n4、自动完成模型导入、场景摆放、碰撞体配置和材质适配，并保留原始授权与署名信息。\n\n5、将整个流程封装成可重复调用的 SKILL.md，实际运行一个3D场景作为验收测试。」\n\n以后让 AI 做3D游戏，直接给它一句话：\n\n缺什么模型就去英伟达的素材库里找，别再给我用代码手搓了。😂 https://t.co/Ovryye0e6W",
+     "full_text": "用 Claude Code 和 Codex 做3D游戏的兄弟有福了，英伟达直接免费送了506GB的3D素材，整整3285个模型，还允许商用！🤯\n\n汽车零件、医疗器械、工业设备、日常用品……甚至连物理属性和语义标签都提前做好了。\n\n别再浪费 Token 让 AI 从零开始手搓每一个模型了。\n\n📦 NVIDIA SimReady Assets\n\nhttps://t.co/HXlDC4TXXI\n\n▪️ 资产数量：3285个\n\n▪️ 文件总量：506GB\n\n▪️ 文件格式：USD\n\n▪️ 授权协议：CC BY 4.0，遵守署名等许可要求即可商用。\n\n除了做3D游戏，还可以用于机器人训练、虚拟工厂、物理仿真和合成训练数据。\n\n不需要一次性下载506GB，直接让 AI 根据项目需求按需调用。\n\n🤖 把下面这段提示词丢给 Claude Code 或 Codex：\n\n「读取 NVIDIA SimReady Assets 官方数据集，帮我搭建一套可复用的3D资产管理 Skill。\n\n1、建立资产分类与搜索索引，支持通过自然语言查找模型。\n\n2、根据当前项目的场景需求自动筛选并下载对应资产，避免重复下载。\n\n3、检查模型尺寸、材质、贴图和物理属性，根据项目需要转换为 Blender、Three.js、Unity 或 Godot 支持的格式。\n\n4、自动完成模型导入、场景摆放、碰撞体配置和材质适配，并保留原始授权与署名信息。\n\n5、将整个流程封装成可重复调用的 SKILL.md，实际运行一个3D场景作为验收测试。」\n\n以后让 AI 做3D游戏，直接给它一句话：\n\n缺什么模型就去英伟达的素材库里找，别再给我用代码手搓了。😂 https://t.co/Ovryye0e6W",
+     "author": "Jack",
+     "date": "2026-12-26",
+     "likes": 938,
+     "views": 69666,
+     "link": "https://x.com/Jackmudr/status/2136735296133734554",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2136566821562228736/img/Qu6Rpf4_4d3q0EkP.jpg",
+      "video_url": "https://x.com/Jackmudr/status/2136735296133734554"
+     },
+     "summary": "博主 Jack 介绍 NVIDIA SimReady Assets：在 Hugging Face 开放的数据集，包含 3,285 个 USD 格式 3D 资产、总文件体积 506GB、许可为 CC BY 4.0（遵守署名等许可要求即可商用）；汽车零件、医疗器械、工业设备、日常用品等模型已带物理属性与语义标签，可用于 3D 游戏、机器人训练、虚拟工厂与物理仿真。他给出让 Claude Code/Codex 按需检索、下载与格式转换（Blender/Three.js/Unity/Godot）的提示词模板。Hugging Face 页面显示该数据集上月下载量 2,620,507 次、2.83k 赞。推文获 938 赞、69,666 播放、88 次分享。",
+     "recommendation": "英伟达开放 SimReady Assets：3,285 个 USD 模型、506GB、CC BY 4.0——938 赞",
+     "analysis": "免费可商用的 SimReady 资产库把「3D 游戏资产」和「机器人/物理仿真训练」两类需求连在一起：带物理属性与语义标签的 USD 资产可直接进入仿真与游戏管线，AI 也能用自然语言按需检索。对团队的实用价值是省 Token、省手工建模；但 USD 到 Blender/Unity/Godot 的转换、碰撞体与材质适配仍要自己收尾，Jack 的提示词正是在补这一段。"
+    }
+   ]
+  }
+ ],
+ "daily_summary": "**AI：从「两天的沙丘沙虫」到「从视频复刻 GTA 6」，Opus 5.6 继续压低做游戏门槛**\nDeni 用语音对 grok bot 说需求、配合 Claude Opus 5.6，在两天里从零做出《沙丘》同人多人游戏《ARRAKEEN》——骑沙虫、开扑翼机对决，30Hz 服务器权威同步 + 客户端预测、区域服务器、全球排行榜与语音聊天，48 小时约 100 个 PR（5,486 赞、308 万播放）；chazm 展示 Claude Opus 5.6 从视频逆向复刻 GTA 6 风格场景，还爆出「改说伦敦主题才不拒绝」的细节（907 赞、17.2 万播放）；韩国开发者 Serio_ai 则称用 Astra/Opus 做 3D 游戏该改用 Unity/Unreal，加一句「给游戏接上 FSR/DLSS」就行（830 赞、6.99 万播放）。\n\n**行业：GTA 6 玩家做出「时间倒流」Mod；Steam 新作标签数据揭示 AI 供给潮；任天堂收购 AI 图像识别公司 PUX**\nGTA 6 玩家 Lopiow 发布「时间倒流」Mod：不是回放也不是剪辑，整个世界真的倒着走（法媒转述可回溯 15 秒），1.78 万赞、104 万播放；韩国账号 1인개발TV 援引 Automaton 统计称 2026 年 Steam 新作超 3.5 万款，增量点击游戏 3,543 款达去年 2.7 倍、派对游戏 8.2 倍、职业模拟 6.5 倍；任天堂宣布把 AI 图像识别公司 PUX Corporation 的持股从 49.22% 提至 70% 并表，2027 年 4 月 1 日生效。\n\n**新游：寿司恐怖游戏与「修好城市错位」的解谜刷屏，浏览器 AI 彩弹射击与宝可梦同人走红**\n日本个人开发者おきゃん的「从客人手里逃跑的寿司」恐怖游戏拿下 1 万赞、122 万播放；ZANGE 的新作 3D 解谜《気持ち悪いので直します》让玩家拧螺丝、抬起、归位街头的 30 处「看着难受的错位」（1,011 赞）；Justin Ankrom 用 6.3 Astra 做出浏览器 5v5 第一人称彩弹射击（WebGPU + 800 种音效、10 人 120Hz 模拟，1,739 赞）；免费宝可梦同人网页游戏 Poke'Catch 官网称近 15 万训练家加入（1,112 赞）。\n\n**工具：Matsynth 用数学「生长」材质，28MB 贴图压成 85KB；英伟达开放 506GB SimReady 资产库**\n博主 Jack 介绍 Rust 开源项目 Matsynth：把 28MB 的 4K 石板路扫描材质变成 85KB 结构数据、体积缩减约 300 倍，内置 92 种材质预设与 27 种实体材质（1,529 赞、14.3 万播放）；同日他还整理了 NVIDIA SimReady Assets——3,285 个 USD 3D 模型、506GB、CC BY 4.0 可商用，附带物理属性与语义标签（938 赞、6.97 万播放）。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
