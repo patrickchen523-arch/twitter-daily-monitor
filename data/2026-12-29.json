@@ -1,0 +1,659 @@
+{
+ "date": "2026-12-29",
+ "meta": {
+  "raw_count": 115,
+  "filtered_count": 86,
+  "selected_count": 12,
+  "crawl_time": "2026-12-29 09:32"
+ },
+ "lede": "Opus 5.6 六小时做出超写实足球游戏；《干掉那条鱼》TapTap 8.6 分、2.8 万赞刷屏；《谎画连篇》2–6 人画画诈唬卡牌定档 2027-01-14；PC Gamer 复盘 Deadlock 峰值破 30 万。",
+ "editors_pick": [
+  {
+   "section_id": "ai",
+   "item_index": 0,
+   "hook": "Opus 5.6 花 6 小时做出超写实足球游戏，浏览器直接运行——1,785 赞"
+  },
+  {
+   "section_id": "indie",
+   "item_index": 0,
+   "hook": "轻点下刀追着鱼砍，《干掉那条鱼》TapTap 8.6 分、热度 20 万——2.8 万赞 / 223 万播放"
+  },
+  {
+   "section_id": "industry",
+   "item_index": 0,
+   "hook": "PC Gamer：Deadlock 同时在线从 1.5 万涨到峰值 30 万，同人创作成免费广告——334 赞"
+  }
+ ],
+ "digest": [
+  {
+   "id": "ai",
+   "text": "Opus 5.6 花 6 小时做出超写实足球游戏，浏览器直接运行——1,785 赞\n6 个月给 Claude 喂 355 亿 token、API 账单 $44,202，游戏回本了吗——2,528 赞\nTibo 发推「下午 4 点按下了某个按钮，10–15 分钟后世界会注意」——499 万播放"
+  },
+  {
+   "id": "industry",
+   "text": "PC Gamer：Deadlock 同时在线从 1.5 万涨到峰值 30 万，同人创作成免费广告——334 赞\nRoguelike JRPG《勇者小队全灭了。》发售约 1.5 个月销量突破 10 万份——15 赞\n《王国之心 4》确认 2027 年完成开发并发售；桥野桂同谈「JRPG 3.0」——80 赞"
+  },
+  {
+   "id": "indie",
+   "text": "轻点下刀追着鱼砍，《干掉那条鱼》TapTap 8.6 分、热度 20 万——2.8 万赞 / 223 万播放\n画画加诈唬的 2–6 人派对卡牌《谎画连篇》：改牌面骗朋友，2027-01-14 上 Steam——1.6 万赞\n把「骗过你的广告」做成游戏：TapTap Play 称超 1/3 刷到的人点去玩——402 赞 / 13.9 万播放\nOpus 5.6 做出 3D 浏览器游戏《Wrong Way Chicken》：高速逆行躲车钻卡车——1,043 赞"
+  },
+  {
+   "id": "tools",
+   "text": "开源 Skill 一键发布 AI 小游戏到 13 个平台，7 个入口确认后自动提审——1,273 赞\nOpenGame 开源 2,375 个可商用 3D 角色 + 168 动画，免费 MCP/CLI/API——519 赞"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "title": "AI科技热点",
+   "title_en": "AI & TECH",
+   "color": "#a78bfa",
+   "items": [
+    {
+     "idx": "AI科技热点 01",
+     "source": "Leo（@Leo_Elory）· 开发者",
+     "tags": [
+      "Opus 5.6",
+      "AI 做游戏",
+      "浏览器",
+      "足球游戏"
+     ],
+     "title": "开发者 Leo：用 Opus 5.6 花 6 小时做出「超写实」可玩足球游戏，浏览器直接运行",
+     "en_title": "I asked Opus 5.6 to build me a hyperrealistic playable soccer game\n\n6 hours of work\n\nRuns fully in the browser https://t.co/V5DxhUAJUL",
+     "full_text": "I asked Opus 5.6 to build me a hyperrealistic playable soccer game\n\n6 hours of work\n\nRuns fully in the browser https://t.co/V5DxhUAJUL",
+     "author": "Leo",
+     "date": "2026-12-27",
+     "likes": 1785,
+     "views": 554589,
+     "link": "https://x.com/Leo_Elory/status/2137296789736935736",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2137296467916107776/img/6nmBBcCe8IWt8M5N.jpg",
+      "video_url": "https://x.com/Leo_Elory/status/2137296789736935736"
+     },
+     "summary": "开发者 Leo 发推称，他让 Opus 5.6 做了一个「超写实」的可玩足球游戏，前后花费 6 小时，完整在浏览器里运行。推文附演示视频，未给出游戏名、试玩链接与更多制作细节。推文获 1,785 赞、554,589 播放、195 条评论、95 次分享。",
+     "recommendation": "Opus 5.6 花 6 小时做出超写实足球游戏，浏览器直接运行——1,785 赞",
+     "analysis": "「6 小时 + 浏览器」的 AI 游戏 Demo 越来越稳定，这条 55 万播放说明观众对「超写实体育」这类以往高成本品类被快速复刻很敏感。对团队而言，演示质量已不是壁垒，真正值钱的是玩法深度、物理手感调校与可持续更新的内容；同时体育 IP 的版权合规风险也要提前评估。",
+     "featured": true
+    },
+    {
+     "idx": "AI科技热点 02",
+     "source": "Toprak3d · 土耳其开发者",
+     "tags": [
+      "Claude",
+      "Token 成本",
+      "AI 做游戏",
+      "API 账单"
+     ],
+     "title": "土耳其开发者 Toprak3d：6 个月给 Claude 喂了 355 亿 token，API 账单 44,202 美元，反问「游戏收益有多少」",
+     "en_title": "Oyunum için 6 ayda Claude’a 35.5 milyar token yedirdim 💀\n\nAPI faturası 44.202 dolar geldi.\n\nBilin bakalım oyunun getirisi ne kadar oldu?",
+     "full_text": "Oyunum için 6 ayda Claude’a 35.5 milyar token yedirdim 💀\n\nAPI faturası 44.202 dolar geldi.\n\nBilin bakalım oyunun getirisi ne kadar oldu?",
+     "author": "Toprak3d",
+     "date": "2026-12-27",
+     "likes": 2528,
+     "views": 1994967,
+     "link": "https://x.com/Toprak3d/status/2137215317273440623",
+     "media": null,
+     "summary": "土耳其开发者 Toprak3d 发推称，他为自己的游戏在 6 个月里给 Claude 喂了 355 亿（35.5 billion）token，API 账单累计 44,202 美元，并反问大家猜游戏最终收益有多少。推文未给出游戏名、类型与收入答案。推文获 2,528 赞、1,994,967 播放、174 条评论、17 次分享。",
+     "recommendation": "6 个月给 Claude 喂 355 亿 token、API 账单 $44,202，游戏回本了吗——2,528 赞",
+     "analysis": "把 AI 开发成本从月费订阅量化为 4.4 万美元的 API 账单，这条近 200 万播放戳中了很多团队的隐忧：原型速度上去了，但 token 消耗、返工重跑与后期维护会持续吃掉利润。对从业者的提醒是，AI 辅助开发要像算服务器成本一样设预算与阶段止损，也要区分「一次性 Demo」与「能卖钱的产品」的成本结构；推文只抛出问题，尚未给出答案。"
+    },
+    {
+     "idx": "AI科技热点 03",
+     "source": "Tibo（@thsottiaux）· OpenAI 产品负责人",
+     "tags": [
+      "OpenAI",
+      "Tibo",
+      "发布预热",
+      "AI 行业"
+     ],
+     "title": "OpenAI 的 Tibo 发推「太平洋时间下午 4 点按下了某个按钮，10–15 分钟后世界就会注意到」：499 万播放刷屏",
+     "en_title": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+     "full_text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+     "author": "Tibo",
+     "date": "2026-12-28",
+     "likes": 27892,
+     "views": 4989253,
+     "link": "https://x.com/thsottiaux/status/2137338978378641753",
+     "media": null,
+     "summary": "Tibo 发推称「太平洋时间今天下午 4 点，某个东西被按下了。10–15 分钟后世界就会注意到」（At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.）。推文没有点名任何产品、模型或链接，仅这一句话就获 27,892 赞、4,989,253 播放、5,795 条评论、877 次分享。",
+     "recommendation": "Tibo 发推「下午 4 点按下了某个按钮，10–15 分钟后世界会注意」——499 万播放",
+     "analysis": "这条几乎零信息的推文拿到近 500 万播放、2.8 万赞，说明市场对头部 AI 实验室的发布节奏高度敏感，任何预热信号都会被放大。对游戏从业者而言，值得盯的是后续真正落地的能力、价格与接入方式，而不是预热本身；推文未披露具体所指，引用时应以官方信息为准。",
+     "featured": true
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "游戏行业动态",
+   "title_en": "INDUSTRY",
+   "color": "#D7263D",
+   "items": [
+    {
+     "idx": "游戏行业动态 01",
+     "source": "PC Gamer（@pcgamer）· 游戏媒体",
+     "tags": [
+      "Deadlock",
+      "Valve",
+      "Steam",
+      "Live Service"
+     ],
+     "title": "PC Gamer：2026 是《Deadlock》之年——从 1.5–3 万同时在线到峰值破 30 万，同人创作成免费广告",
+     "en_title": "2026 was the year of Deadlock https://t.co/qoVy1xzRET",
+     "full_text": "2026 was the year of Deadlock https://t.co/qoVy1xzRET",
+     "author": "PC Gamer",
+     "date": "2026-12-28",
+     "likes": 334,
+     "views": 19396,
+     "link": "https://x.com/pcgamer/status/2137564499528110365",
+     "media": null,
+     "summary": "PC Gamer 发表年度回顾《2026 是 Deadlock 之年》：文章引用 SteamDB 称游戏同时在线从 2025 年的约 1.5–3 万，涨到 2026 年 1 月「Old Gods, New Blood」更新后首次破 10 万，之后「City Never Sleeps」更新把峰值推到 30 万以上（历史榜单第 59）；文章还提到 Ao3 已有约 2,300 篇 Deadlock 同人、游戏仍处闭测且未开付费。推文获 334 赞、19,396 播放、14 条评论、19 次分享。",
+     "recommendation": "PC Gamer：Deadlock 同时在线从 1.5 万涨到峰值 30 万，同人创作成免费广告——334 赞",
+     "analysis": "Deadlock 仍是未正式发售的闭测产品，却靠持续大更新与同人二创把峰值推到 30 万以上，说明 Valve 的低调运营加社区自发传播依然有效；同时「尚无付费点」也是它能保持口碑的原因之一。对 Live Service 团队的启示：内容更新节奏、角色世界观的可二创性，往往比买量更能撑起长线热度；而商业化一旦开始，才是口碑真正的考验。",
+     "featured": true,
+     "game_ref": "Deadlock",
+     "enrichment": {
+      "game_name": "Deadlock（异锁）",
+      "genre": "动作 / 多人 / MOBA / 第三人称射击（Steam 页标注动作、多人）",
+      "developer": "Valve",
+      "platforms": [
+       "Steam（PC，闭测邀请制）"
+      ],
+      "price": "免费闭测（尚未开放商业化）",
+      "release_date": null,
+      "steam_rating": "闭测中，暂无 Steam 评价数据",
+      "steam_url": "https://store.steampowered.com/app/1422450/Deadlock/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179",
+      "youtube_video": null,
+      "pcu": "190,569（2026-12-29 榜单，历史峰值 303,347）",
+      "current_players": "175,446（2026-12-29）",
+      "estimated_sales": "免费闭测，暂无销量数据",
+      "gi_summary": "「第三人称射击」套「MOBA」玩法：Valve 闭测新作，2026 年峰值突破 30 万同时在线，同人创作带动传播",
+      "description": "【核心玩法】《Deadlock》是 Valve 开发中的第三人称 MOBA 射击游戏，玩家操控风格各异的英雄，在四条分路中推进兵线、争夺资源并摧毁敌方基地。游戏融合了射击游戏的瞄准、走位与 MOBA 的英雄技能、装备克制，角色设计以 1950 年代超自然纽约「Cursed Apple」为舞台。\n\n【内容与更新】2026 年 1 月的「Old Gods, New Blood」大更新让同时在线首次突破 10 万；之后的「City Never Sleeps」更新把峰值推到 30 万以上。PC Gamer 指出，游戏仍处于闭测阶段，没有皮肤、开箱等商业化内容，圣诞期间只有一条节日奖励轨道，因此玩家体验几乎没有 Live Service 负担。\n\n【社区与传播】Ao3 上已有约 2,300 篇 Deadlock 同人，YouTube 上有播放数达数百万的粉丝动画与同人预告；Valve 几乎没有投广告，社区创作成了主要曝光来源。\n\n【市场表现】SteamDB 数据显示同时在线从 2025 年的 1.5–3 万涨到 2026 年峰值 30 万以上，历史峰值榜第 59；2026-12-29 榜单显示当日峰值 190,569、当前在线 175,446。\n\n【优势】Valve 的射击手感与 Source 引擎移动深度、Icefrog 坐镇的 MOBA 系统、极具辨识度的世界观与角色，是它口碑与二创热度的基础。\n\n【不足】尚未正式发售与商业化，后续付费模式、平衡性与新英雄节奏仍待验证；闭测邀请制也限制了新用户进入。\n\n【综合评价】2026 年最值得关注的 Live Service 新作样本：内容更新 + 强角色世界观 + 社区二创，撑起了未发售游戏的现象级热度。",
+      "why_notable": "闭测未发售、未开付费却把峰值推到 30 万同时在线，PC Gamer 把 2026 称为「Deadlock 之年」"
+     }
+    },
+    {
+     "idx": "游戏行业动态 02",
+     "source": "Niche Gamer · 游戏媒体",
+     "tags": [
+      "Annihilated",
+      "勇者小队全灭了",
+      "Roguelite",
+      "销量里程碑"
+     ],
+     "title": "《勇者小队全灭了。》（Annihilated）发售约一个半月销量突破 10 万份，入围 Steam 年度剧情丰富游戏候选",
+     "en_title": "Roguelike JRPG Annihilated tops 100,000 copies sold: https://t.co/1UCh3g7UTY https://t.co/HBJhZEjWMy",
+     "full_text": "Roguelike JRPG Annihilated tops 100,000 copies sold: https://t.co/1UCh3g7UTY https://t.co/HBJhZEjWMy",
+     "author": "Niche Gamer",
+     "date": "2026-12-28",
+     "likes": 15,
+     "views": 1188,
+     "link": "https://x.com/nichegamer/status/2137569553378893989",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HaosLnDWEAE6ISm.jpg"
+     },
+     "summary": "Niche Gamer 报道：发行商 Flashlight Games 与开发商 Desu Kumiai（Death Kumiai）宣布，Roguelike JRPG《Annihilated（勇者小队全灭了。）》在 11 月 10 日全球发售约一个半月后销量突破 10 万份，并放出发售庆祝插图；游戏与 OST 正在 10% 折扣促销至 1 月 4 日，同时入围 Steam 年度大奖「最佳剧情丰富游戏」候选，投票截至 1 月 2 日。Steam 页面显示游戏由 Death Kumiai 开发、Flashlight Games 发行，2026 年 11 月 9 日发售，现价 ¥61.20，已有 3,092 条评价。推文获 15 赞、1,188 播放、2 次分享。",
+     "recommendation": "Roguelike JRPG《勇者小队全灭了。》发售约 1.5 个月销量突破 10 万份——15 赞",
+     "analysis": "小体量故事向 Roguelite 在 1.5 个月卖出 10 万份、Steam 评价 3,000 条以上，说明「剧情驱动 + 高重玩」的组合在独立 JRPG 赛道依然成立；入围 Steam 年度剧情奖也会带来二次曝光。对团队的参考点是：发售折扣与大奖投票窗口要联动，把销量里程碑转成新的传播节点。",
+     "game_ref": "Annihilated",
+     "enrichment": {
+      "game_name": "Annihilated（勇者小队全灭了。）",
+      "genre": "独立 / 角色扮演 / 剧情驱动 Roguelite",
+      "developer": "Death Kumiai（Desu Kumiai）；发行：Flashlight Games",
+      "platforms": [
+       "Steam（PC）"
+      ],
+      "price": "¥61.20（原价 ¥68，10% 折扣至 2027-01-04）",
+      "release_date": "已发售 · 2026年11月9日",
+      "steam_rating": "3,092 条 Steam 评价；入围 2026 Steam 年度大奖最佳剧情丰富游戏候选",
+      "steam_url": "https://store.steampowered.com/app/2638080/Annihilated/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638080/1ad1aa2e652dc9d5a2794a83cef23820d8b482b8/header_schinese.jpg?t=1798073537",
+      "youtube_video": null,
+      "pcu": "暂无榜单数据",
+      "current_players": "暂无",
+      "estimated_sales": "官方宣布发售约一个半月销量突破 10 万份",
+      "gi_summary": "「全灭勇者小队救援」套「剧情驱动 Roguelite」：Death Kumiai 开发、Flashlight Games 发行，2026-11-09 上线 Steam，约 1.5 个月销量破 10 万份",
+      "description": "【核心玩法】《勇者小队全灭了。》是一款剧情驱动的 Roguelite：玩家是救援队最后的幸存者，要在全灭的勇者小队里选择并救出一名成员，与其一同逃离被诅咒的地牢。归途中会逐渐了解他们的过去，并帮助他们面对各自的缺陷——四位勇者对应四段不同的故事。\n\n【叙事与结构】游戏把 Roguelite 的重复挑战与角色支线绑定：每次救援不同的勇者会展开不同对话与背景，失败与重来既是玩法循环，也是补全故事的方式。Steam 页类型为独立/角色扮演，支持单人、Steam 成就、云存档。\n\n【市场与荣誉】发行商 Flashlight Games 与开发商 Desu Kumiai 宣布，游戏自 2026 年 11 月 9 日（报道称 11 月 10 日全球发售）上线约一个半月销量突破 10 万份；游戏与 OST 正 10% 折扣促销至 1 月 4 日，并入围 2026 Steam 年度大奖「最佳剧情丰富游戏」候选，投票截至 1 月 2 日。\n\n【口碑数据】Steam 页面显示现价 ¥61.20（原价 ¥68），已有 3,092 条评价。\n\n【优势】剧情驱动 + Roguelite 重玩的组合兼顾内容深度与时长；四位勇者的差异化故事提供了重复游玩的动力。\n\n【不足】剧情向 Roguelite 对文本量与分支设计要求高，重复刷关的疲劳感取决于战斗变化是否足够；同时受限于小团队体量，后续内容更新节奏仍需观察。\n\n【综合评价】2026 年末表现最亮眼的独立 JRPG 之一，销量与奖项提名验证了「剧情驱动 Roguelite」的小团队可行性。",
+      "why_notable": "发售约一个半月销量突破 10 万份，并入围 Steam 年度最佳剧情丰富游戏候选"
+     }
+    },
+    {
+     "idx": "游戏行业动态 03",
+     "source": "Eurogamer · 游戏媒体",
+     "tags": [
+      "Kingdom Hearts 4",
+      "Square Enix",
+      "Famitsu",
+      "JRPG 3.0"
+     ],
+     "title": "《王国之心 4》联合导演确认 2027 年完成开发并发售；同篇访谈 Atlus 桥野桂提出「JRPG 3.0」",
+     "en_title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director\nhttps://t.co/iH9SbNk5YL https://t.co/1ASi50bzTn",
+     "full_text": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director\nhttps://t.co/iH9SbNk5YL https://t.co/1ASi50bzTn",
+     "author": "Eurogamer",
+     "date": "2026-12-28",
+     "likes": 80,
+     "views": 8500,
+     "link": "https://x.com/eurogamer/status/2137504665331962249",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HanxJfeW0AA4JCi.jpg"
+     },
+     "summary": "Eurogamer 报道 Square Enix 在 Famitsu 年度年终企划（182 位日本创作者谈 2027 计划）中的表态：《王国之心 4》联合导演安江泰（Tai Yasue）确认「2027 年将完成开发并发售」，并称这会是系列规模最大的作品之一、玩法会随所在世界变化；Square Enix 曾在 8 月 D23 公布游戏 2027 年末发售窗口及基于皮克斯《寻梦环游记》的新世界，平台为 PS5、Xbox Series X/S、Switch 2 与 PC。同篇访谈中，Atlus 导演桥野桂也表示正在主导一款新 RPG，目标从「JRPG 1.0/2.0」走向「3.0」。推文获 80 赞、8,500 播放、12 次分享。",
+     "recommendation": "《王国之心 4》确认 2027 年完成开发并发售；桥野桂同谈「JRPG 3.0」——80 赞",
+     "analysis": "Square Enix 把《王国之心 4》与《FF7 Revelation》视作「大反击」的两张牌，2027 年确认窗口让 Switch 2 世代的多平台大作排期更清晰；同篇访谈里 Atlus 桥野桂抛出的「JRPG 3.0」则是日本 RPG 厂商对下一阶段形态的自我命题。对从业者而言，值得观察的不是口号，而是大厂如何用多平台与超长开发周期分摊成本、以及新作能否兑现「随世界改变玩法」这类结构创新。",
+     "featured": true,
+     "game_ref": "Kingdom Hearts 4",
+     "enrichment": {
+      "game_name": "Kingdom Hearts 4（王国之心 4）",
+      "genre": "动作 / 冒险 / 角色扮演",
+      "developer": "Square Enix",
+      "platforms": [
+       "PS5",
+       "Xbox Series X/S",
+       "Nintendo Switch 2",
+       "Steam（PC）"
+      ],
+      "price": "未公布",
+      "release_date": "2027 年（预计）",
+      "steam_rating": "未发售",
+      "steam_url": "https://store.steampowered.com/app/3216600/KINGDOM_HEARTS_IV/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1797852049",
+      "youtube_video": null,
+      "pcu": "暂未发售",
+      "current_players": "暂无",
+      "estimated_sales": "暂无",
+      "gi_summary": "「迪士尼 + Square Enix 群像」动作 RPG 最新作：庆祝系列 25 周年，联合导演确认 2027 年内完成开发并发售，多平台登陆",
+      "description": "【核心玩法】《王国之心 4》是迎来 25 周年的《王国之心》系列最新作，Steam 页类型为动作/冒险/角色扮演，支持单人、手柄与 Steam 成就。Eurogamer 报道称，联合导演安江泰提到本作将是系列规模最大的作品之一，且玩法会随玩家所在的世界发生变化。\n\n【世界与平台】Square Enix 在 2026 年 8 月迪士尼 D23 活动上确认游戏 2027 年末发售窗口，并公布基于皮克斯《寻梦环游记（Coco）》的新世界；作品将登陆 PS5、Xbox Series X/S、Nintendo Switch 2 与 PC。\n\n【开发进展】在 Famitsu 年度年终企划（182 位日本创作者访谈）中，安江泰表示「2027 年将是完成《王国之心 4》开发并正式发售的一年」，团队会全力把游戏做完并交付给玩家。同篇访谈中，Atlus 导演桥野桂也确认正在主导一款新 RPG，并把目标形容为从「JRPG 1.0/2.0」迈向「3.0」。\n\n【系列与团队】Square Enix 此前确认《FF7 Revelation》与《王国之心 4》均由 Creative Studio 1 参与，被视为公司「大反击」的重要作品；系列主创野村哲也此前也参与了衍生动画等跨媒体企划。\n\n【优势】迪士尼与皮克斯世界观的跨世代号召力、系列 25 周年节点、多平台（含 Switch 2）首发，都是销量与话题的基础。\n\n【不足】目前仍未公布确切发售日与实机细节；「随世界改变玩法」能否落地、以及系列剧情对新玩家是否友好，仍需后续信息验证。\n\n【综合评价】2027 年最受关注的日系大作之一，官方确认年内发售让项目排期更明确，接下来关键看实机与具体档期。",
+      "why_notable": "联合导演确认 2027 年内完成开发并发售；系列规模最大作品，登陆 PS5/Xbox/Switch 2/PC"
+     }
+    }
+   ]
+  },
+  {
+   "id": "indie",
+   "title": "新游推文",
+   "title_en": "INDIE GAMES",
+   "color": "#E8B04B",
+   "items": [
+    {
+     "idx": "新游推文 01",
+     "source": "Psyduck（@psyduck4542）· 开发者（humpy game）",
+     "tags": [
+      "干掉那条鱼",
+      "Slice That Fish",
+      "TapTap",
+      "HTML5"
+     ],
+     "title": "《干掉那条鱼》（Slice That Fish!）开发者 Psyduck 发帖爆火：轻点下刀追着鱼砍，TapTap 8.6 分、热度 20 万——2.8 万赞 / 223 万播放",
+     "en_title": "大家好，我是《干掉那条鱼》的开发者。看到好多人问在哪儿玩，点这个 TapTap 链接就可以啦 🐟\n\nhttps://t.co/FKf7Ic5aSO\n\n欢迎来玩！有什么建议，或者遇到了什么问题，都可以在评论里告诉我。 https://t.co/7qB731Amo0",
+     "full_text": "大家好，我是《干掉那条鱼》的开发者。看到好多人问在哪儿玩，点这个 TapTap 链接就可以啦 🐟\n\nhttps://t.co/FKf7Ic5aSO\n\n欢迎来玩！有什么建议，或者遇到了什么问题，都可以在评论里告诉我。 https://t.co/7qB731Amo0",
+     "author": "Psyduck",
+     "date": "2026-12-27",
+     "likes": 28403,
+     "views": 2234743,
+     "link": "https://x.com/psyduck4542/status/2137153463230611816",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2137152509793943552/img/w9yk8IedjohJF1H7.jpg",
+      "video_url": "https://x.com/psyduck4542/status/2137153463230611816"
+     },
+     "summary": "《干掉那条鱼》（Slice That Fish!）开发者 Psyduck 发推回应「在哪玩」：游戏已在 TapTap 上线可试玩，并在次日补充称游戏新增多个 CG、现可直接在浏览器免费玩、支持中英文切换。TapTap 页面（app 1206732）显示游戏由 humpy game 开发，评分 8.6、403 条评价、热度 20 万、关注 21 万，标注「试玩 DEMO」；itch.io 页面显示 humpy2887 发布的 HTML5 免费版《Slice That Fish!》上线 1 天，4.2 分（4 人）、15 关、11 种鱼、18 把刀，并标注 AI 辅助制作（代码/音效/文本）。主推文获 28,403 赞、2,234,743 播放、133 条评论、3,500 次分享；新 CG 推文获 1,126 赞、87,599 播放。",
+     "recommendation": "轻点下刀追着鱼砍，《干掉那条鱼》TapTap 8.6 分、热度 20 万——2.8 万赞 / 223 万播放",
+     "featured": true,
+     "game_ref": "Slice That Fish!",
+     "enrichment": {
+      "game_name": "干掉那条鱼（Slice That Fish!）",
+      "genre": "动作 / 街机 / 追砍反应（3D）",
+      "developer": "humpy game / Psyduck（制作人，itch 账号 humpy2887）",
+      "platforms": [
+       "TapTap（Android / iOS / PC 试玩 DEMO）",
+       "itch.io（HTML5 浏览器免费）"
+      ],
+      "price": "免费（itch HTML5 版免费；TapTap 为试玩 DEMO）",
+      "release_date": "已发售 · itch 版 2026 年 12 月上线（TapTap 试玩 DEMO）",
+      "steam_rating": "未上 Steam；TapTap 8.6 分（403 条评价），itch 4.2/5（4 人评分）",
+      "steam_url": null,
+      "header_image": null,
+      "youtube_video": null,
+      "pcu": "暂无榜单数据",
+      "current_players": "暂无",
+      "estimated_sales": "暂无官方销量数据；TapTap 热度 20 万、关注 21 万",
+      "gi_summary": "「追着鱼砍」套「轻量反应街机」：humpy game 的 3D 休闲动作小游戏，鱼会躲刀、装死、点歌，TapTap 8.6 分、热度 20 万，itch 免费 HTML5 版已上线",
+      "description": "【核心玩法】《干掉那条鱼》是一款 3D 轻量动作街机游戏：玩家看准时机轻点下刀，并拖动镜头追着鱼跑。鱼会跳起、折返、装死，甚至给自己戴上礼帽；玩家要盯紧鱼尾落点、算好提前量出刀命中。\n\n【内容与成长】 itch 页面显示游戏有 11 种鱼、15 个关卡：连续通过前五关会记录冲刺时间，金币可用来解锁 18 把新刀；从第四关起，追得够久还能碰到鱼自己点歌、用尾巴打拍子的彩蛋演出，游戏在收藏（Extras）中支持回放已发现的演出与乐曲。\n\n【操作与适配】鼠标左键、空格或轻点屏幕下刀；右键拖动、方向键、WASD 或触屏拖动移动镜头；F 找鱼、P 暂停、R 重试、M 静音。支持中英文切换与本地存档，手机建议横屏，键鼠与触屏均可操作。\n\n【市场与口碑】TapTap 页面显示由 humpy game 开发，评分 8.6、403 条评价、热度 20 万、关注 21 万，当前标注「试玩 DEMO」；itch.io HTML5 免费版上线 1 天即获 4.2/5 评分。开发者主推文拿下 2.8 万赞、223 万播放，次日又更新了多条新 CG。\n\n【优势】规则一秒上手、反馈直接，鱼的躲刀/装死/点歌等拟人化演出制造了很强的分享点；短关卡与解锁刀具提供轻量成长。\n\n【不足】玩法循环偏短平快，长期留存依赖后续关卡与刀具更新；目前仍处试玩阶段，TapTap 端完整内容与商业化尚未明确，itch 版也标注了 AI 辅助制作。\n\n【综合评价】2026 年末最具传播力的国产休闲小游戏之一，用「追砍鱼」的简单规则加大量趣味演出，证明了轻量 H5 游戏的造梗能力。",
+      "why_notable": "TapTap 评分 8.6、热度 20 万，开发者一条推文拿到 2.8 万赞 / 223 万播放；itch 免费 HTML5 版可即点即玩"
+     }
+    },
+    {
+     "idx": "新游推文 02",
+     "source": "Indie Game Joe（@IndieGameJoe）· 独立游戏资讯账号（开发商：Bluespy Studios）",
+     "tags": [
+      "Draw a Lie",
+      "谎画连篇",
+      "派对游戏",
+      "Steam"
+     ],
+     "title": "Bluespy Studios 的 2–6 人派对卡牌游戏《谎画连篇》（Draw a Lie）：画画加诈唬，2027 年 1 月 14 日登陆 Steam——1.6 万赞 / 263 万播放",
+     "en_title": "A new multiplayer card game has been announced where you cheat by painting your cards to look like a different card\n\n- Every card is played face up\n- Fool your friends and catch their lies too\n- For 2 to 6 players\n\nIt's called Draw a Lie and it's planned for January 14. https://t.co/XiuEPaPpn7",
+     "full_text": "A new multiplayer card game has been announced where you cheat by painting your cards to look like a different card\n\n- Every card is played face up\n- Fool your friends and catch their lies too\n- For 2 to 6 players\n\nIt's called Draw a Lie and it's planned for January 14. https://t.co/XiuEPaPpn7",
+     "author": "Indie Game Joe",
+     "date": "2026-12-27",
+     "likes": 16065,
+     "views": 2630689,
+     "link": "https://x.com/IndieGameJoe/status/2137259831761469476",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2137258888030253056/img/goozB_p3k6DkvQLU.jpg",
+      "video_url": "https://x.com/IndieGameJoe/status/2137259831761469476"
+     },
+     "summary": "Indie Game Joe 公布多人派对卡牌游戏《Draw a Lie（谎画连篇）》：玩家通过给卡面改画、把牌伪装成另一张牌来「出千」，所有牌正面朝上打出，既要骗过朋友也要识破他们的谎言，支持 2–6 人，计划 1 月 14 日推出。Steam 页面（app 5613190，中文名《谎画连篇》）显示开发商 Bluespy Studios、发行商 Nastypunch Co.，类型为休闲/独立/策略，支持多人、线上对战、合作，2027 年 1 月 14 日发售（Coming Soon），平台 Windows/Mac/Linux。推文获 16,065 赞、2,630,689 播放、156 条评论、1,085 次分享。",
+     "recommendation": "画画加诈唬的 2–6 人派对卡牌《谎画连篇》：改牌面骗朋友，2027-01-14 上 Steam——1.6 万赞",
+     "featured": true,
+     "game_ref": "Draw a Lie",
+     "enrichment": {
+      "game_name": "Draw a Lie（谎画连篇）",
+      "genre": "休闲 / 独立 / 策略 / 派对卡牌",
+      "developer": "Bluespy Studios（发行：Nastypunch Co.）",
+      "platforms": [
+       "Steam（Windows / Mac / Linux）"
+      ],
+      "price": "未公布",
+      "release_date": "2027年1月14日",
+      "steam_rating": "未发售",
+      "steam_url": "https://store.steampowered.com/app/5613190/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5613190/48044bf0fe5d8fb29743efb4396203cab21b3067/header_schinese.jpg?t=1798178042",
+      "youtube_video": null,
+      "pcu": "暂未发售",
+      "current_players": "暂无",
+      "estimated_sales": "暂无",
+      "gi_summary": "「画画」套「诈唬卡牌」新瓶：Bluespy Studios 的 2–6 人派对游戏，所有牌明置、改画伪装，2027-01-14 Steam 上线",
+      "description": "【核心玩法】《谎画连篇（Draw a Lie）》是一款把「绘画」与「诈唬」结合的 2–6 人派对卡牌游戏：玩家可以给卡面改画，把它伪装成另一张牌来「出千」；所有牌都正面朝上打出，既要骗过朋友，也要抓出他们谎言里的破绽。Steam 简介还提示，有时你需要放下画笔，静静观察桌上的每一个人。\n\n【模式与平台】Steam 页面（app 5613190）显示开发商为 Bluespy Studios、发行商 Nastypunch Co.，类型为休闲/独立/策略；支持多人、玩家对战、线上玩家对战、局域网对战、合作与在线/局域网合作，并支持 Steam 成就；平台覆盖 Windows、Mac、Linux。\n\n【发售信息】Steam 页显示 2027 年 1 月 14 日发售（Coming Soon），价格尚未公布。公告推文称其为「新多人卡牌游戏」，计划 1 月 14 日推出，演示视频中强调了「每张牌正面朝上」「骗朋友也抓他们的谎」「2–6 人」三个卖点。\n\n【传播表现】Indie Game Joe 的公布推文获 16,065 赞、2,630,689 播放、1,085 次分享，是当日互动最高的游戏公告之一。\n\n【优势】「改画卡面 + 明牌诈唬」规则直观，既有绘画创作的表演性，也有社交推理的对抗性；2–6 人 + 线上/局域网合作适合派对与直播场景。\n\n【不足】尚未公布价格与具体发售日细节，玩法深度与美术素材量仍需后续信息验证；派对游戏对好友在线人数与匹配活跃度依赖较高。\n\n【综合评价】题材与规则都极具社交传播潜力的派对卡牌新作，若内容量与联机体验达标，有望成为 2027 年初的聚会游戏黑马。",
+      "why_notable": "把画画与诈唬结合的 2–6 人派对卡牌，公布视频拿下 1.6 万赞 / 263 万播放，2027-01-14 登陆 Steam"
+     }
+    },
+    {
+     "idx": "新游推文 03",
+     "source": "Dash（@DashHuang）· 开发者（TapTap Play 创作者）",
+     "tags": [
+      "广告没骗你",
+      "As Advertised",
+      "TapTap Play",
+      "小游戏"
+     ],
+     "title": "开发者 Dash 的 TapTap Play 小游戏《广告没骗你》（As Advertised）：把骗过你的广告做成量大管饱的合集，称超 1/3 刷到的人点了去玩",
+     "en_title": "这是我做到现在转化率最高的一款游戏，TapTap Play 上超过 1/3 的人刷到后都点了去玩——《广告没骗你》\n曾经骗过你的广告，量大管饱，一口气让你玩个够！\nhttps://t.co/xzjHfdoUXH https://t.co/kvUsWOdBK8",
+     "full_text": "这是我做到现在转化率最高的一款游戏，TapTap Play 上超过 1/3 的人刷到后都点了去玩——《广告没骗你》\n曾经骗过你的广告，量大管饱，一口气让你玩个够！\nhttps://t.co/xzjHfdoUXH https://t.co/kvUsWOdBK8",
+     "author": "Dash",
+     "date": "2026-12-27",
+     "likes": 402,
+     "views": 138736,
+     "link": "https://x.com/DashHuang/status/2137109061929927029",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2137108754965630976/img/1P7hEtbhW8fiWlZf.jpg",
+      "video_url": "https://x.com/DashHuang/status/2137109061929927029"
+     },
+     "summary": "开发者 Dash 发推介绍自己在 TapTap Play 上的小游戏《广告没骗你》（As Advertised），称这是其目前转化率最高的一款：平台上超过 1/3 的人刷到后都点了去玩，卖点是「曾经骗过你的广告，量大管饱，一口气让你玩个够」。TapTap Play 页面（play.taptap.com/g/uvmk6a-as-advertised）标题为 As Advertised · by Dash，当前页面状态显示「已暂停」。推文获 402 赞、138,736 播放、71 条评论、20 次分享。",
+     "recommendation": "把「骗过你的广告」做成游戏：TapTap Play 称超 1/3 刷到的人点去玩——402 赞 / 13.9 万播放",
+     "game_ref": "As Advertised",
+     "enrichment": {
+      "game_name": "广告没骗你（As Advertised）",
+      "genre": "休闲小游戏 / 恶搞广告合集（H5）",
+      "developer": "Dash（@DashHuang）",
+      "platforms": [
+       "TapTap Play（网页 / H5）"
+      ],
+      "price": "免费（TapTap Play）",
+      "release_date": "已上线 · TapTap Play（页面当前显示「已暂停」）",
+      "steam_rating": "未上 Steam；TapTap Play 平台内小游戏，推文称刷到转化率超 1/3",
+      "steam_url": null,
+      "header_image": null,
+      "youtube_video": null,
+      "pcu": "暂无榜单数据",
+      "current_players": "暂无",
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "「被广告骗过」套「反套路小游戏合集」：开发者 Dash 在 TapTap Play 上线的 H5 小游戏，把各种误导性广告桥段做成可一口气玩的合集",
+      "description": "【核心玩法】《广告没骗你（As Advertised）》是开发者 Dash 在 TapTap Play 上线的 H5 小游戏，核心创意是把「曾经骗过你的广告」做成量大管饱的合集，让玩家一口气玩个够——用反套路的方式回应当年那些误导性广告桥段。\n\n【平台与体验】游戏运行在 TapTap Play 平台，属于点开即玩的竖屏/网页小游戏，页面标题为 As Advertised · by Dash。推文附演示视频，展示的是其游戏在平台内的转化表现与玩法片段；当前 TapTap Play 页面状态显示「已暂停」，具体可玩性需以平台后续状态为准。\n\n【传播与转化】Dash 称这是他目前转化率最高的一款游戏：TapTap Play 上超过 1/3 的人刷到后都点了去玩。推文获 402 赞、138,736 播放、71 条评论、20 次分享。\n\n【优势】「把骗人广告做成游戏」的元叙事非常直白，天然适合短视频与信息流传播；小体量、短时长、强标题，匹配 TapTap Play 的推荐分发逻辑，转化数据也印证了题材吸引力。\n\n【不足】目前只有一条推文与平台页面可核实，具体关卡数量、玩法种类与完成度信息有限；页面显示已暂停，游戏当前是否可玩、后续是否恢复尚不确定；依赖广告梗的共鸣，对不熟悉相关语境的玩家吸引力会下降。\n\n【综合评价】创意与渠道契合度都很高的 H5 小游戏案例，转化率数据值得做小游戏发行的团队参考，但产品状态与内容量仍需观察。",
+      "why_notable": "把「骗过你的广告」做成游戏合集，推文称 TapTap Play 上超 1/3 刷到的人点了去玩"
+     }
+    },
+    {
+     "idx": "新游推文 04",
+     "source": "nick can't code（@0xnickonchain）· 开发者",
+     "tags": [
+      "Wrong Way Chicken",
+      "Opus 5.6",
+      "AI 做游戏",
+      "浏览器"
+     ],
+     "title": "开发者 Nick 用 Opus 5.6 做出 3D 浏览器游戏《Wrong Way Chicken》：在高速公路上逆行、钻卡车底，免费即开即玩——1,043 赞 / 23.9 万播放",
+     "en_title": "thanks to opus 5.6 i now know what it's like to be a chicken on a highway 🐓\n\nplay here: https://t.co/JaMGocopbb https://t.co/axGNX9cETK",
+     "full_text": "thanks to opus 5.6 i now know what it's like to be a chicken on a highway 🐓\n\nplay here: https://t.co/JaMGocopbb https://t.co/axGNX9cETK",
+     "author": "nick can't code",
+     "date": "2026-12-27",
+     "likes": 1043,
+     "views": 238728,
+     "link": "https://x.com/0xnickonchain/status/2137137775388594415",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2137134421845381120/img/bGFdt1AEyVvKSHTV.jpg",
+      "video_url": "https://x.com/0xnickonchain/status/2137137775388594415"
+     },
+     "summary": "开发者 nick can't code 发推称「感谢 Opus 5.6，我现在知道在高速公路上当一只鸡是什么感觉」，并给出试玩链接；官网 wrongwaychicken.ohscene.com 介绍这是一款免费 3D 浏览器游戏：玩家是一只逆行在高速公路车流中的鸡，要躲开汽车、跳过车顶，并在卡车底盘下趴下求生。推文获 1,043 赞、238,728 播放、66 条评论、94 次分享。",
+     "recommendation": "Opus 5.6 做出 3D 浏览器游戏《Wrong Way Chicken》：高速逆行躲车钻卡车——1,043 赞",
+     "game_ref": "Wrong Way Chicken",
+     "enrichment": {
+      "game_name": "Wrong Way Chicken",
+      "genre": "3D 街机 / 躲避跑酷（浏览器）",
+      "developer": "nick can't code（@0xnickonchain）",
+      "platforms": [
+       "Web 浏览器（免费，无需下载）"
+      ],
+      "price": "免费",
+      "release_date": "已上线 · 2026 年 12 月（官网可玩）",
+      "steam_rating": "未上 Steam；官网为纯浏览器试玩",
+      "steam_url": null,
+      "header_image": null,
+      "youtube_video": null,
+      "pcu": "暂无榜单数据",
+      "current_players": "暂无",
+      "estimated_sales": "暂无",
+      "gi_summary": "「逆行过马路」套「3D 浏览器小游戏」：Opus 5.6 辅助开发，扮演高速逆行鸡躲车、跳车、趴卡车底",
+      "description": "【核心玩法】《Wrong Way Chicken》是一款免费 3D 浏览器小游戏：玩家扮演一只在高速公路上逆着车流奔跑的鸡，需要躲开迎面而来的汽车、跳过车顶，并在大卡车底盘下趴下求生。官网用一句话概括规则：「Dodge cars, jump over them and lie down under trucks」。\n\n【操作与平台】游戏直接运行在浏览器中，无需下载安装，打开 wrongwaychicken.ohscene.com 即可游玩，官网需要 JavaScript 支持。页面另提供玩法说明（how-to-play）与制作名单（credits）入口。\n\n【制作背景】开发者 nick can't code 在推文中表示这是借助 Opus 5.6 完成的，并调侃「感谢 Opus 5.6，我现在知道在高速公路上当一只鸡是什么感觉了」。推文获 1,043 赞、238,728 播放、66 条评论、94 次分享。\n\n【优势】题材荒诞、规则一秒懂，高速逆行的高压场景天然有直播与短视频效果；纯浏览器即点即玩，传播门槛极低。\n\n【不足】目前只有官网与推文可核实，关卡数量、存档与移动端适配情况未知；玩法围绕单一躲避循环，长期留存取决于障碍与速度节奏的变化；作为 AI 辅助生成的小体量 Demo，物理碰撞与内容深度仍待玩家检验。\n\n【综合评价】当日传播力最强的 AI 浏览器小游戏之一，把「荒诞设定 + 即点即玩」的优势发挥得很充分，适合作为 AI 游戏原型传播的参考案例。",
+      "why_notable": "Opus 5.6 辅助开发的免费 3D 浏览器小游戏，荒诞设定拿到 1,043 赞 / 23.9 万播放"
+     }
+    },
+    {
+     "idx": "新游参考 01",
+     "source": "何（@ganma_cat）· 日本开发者",
+     "tags": [
+      "浏览器游戏",
+      "1v1 对战",
+      "日本开发者",
+      "免费"
+     ],
+     "title": "日本开发者 何 做了个 1 分钟纯操作对战网页游戏：全员同技能、一击定胜负，PC/手机浏览器免费玩——1,592 赞",
+     "en_title": "うまい方が勝つ、それだけの対戦ゲーム作りました\n\n全員同じスキルで、当てれば一撃\n1試合1分ほどの、純粋な操作の勝負です\n\nPCでもスマホでも、ブラウザですぐ遊べます（無料） https://t.co/BdMUoijh6j",
+     "full_text": "うまい方が勝つ、それだけの対戦ゲーム作りました\n\n全員同じスキルで、当てれば一撃\n1試合1分ほどの、純粋な操作の勝負です\n\nPCでもスマホでも、ブラウザですぐ遊べます（無料） https://t.co/BdMUoijh6j",
+     "author": "何",
+     "date": "2026-12-28",
+     "likes": 1592,
+     "views": 110110,
+     "link": "https://x.com/ganma_cat/status/2137504162640499110",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HanivuAbwAAeygg.jpg"
+     },
+     "summary": "日本开发者 何（@ganma_cat）发推介绍自己做的对战网页游戏：所有人使用相同技能、命中即一击定胜负，一局约 1 分钟，主打纯粹操作对决，PC 与手机浏览器均可免费直接游玩。推文未给出游戏名与独立商店页。推文获 1,592 赞、110,110 播放、16 条评论、152 次分享。",
+     "recommendation": "日本开发者的 1 分钟一击对战网页游戏：同技能、纯操作，浏览器免费玩——1,592 赞",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 02",
+     "source": "Atlas（@atlastwts）· 开发者",
+     "tags": [
+      "Opus 5.6",
+      "AI 做游戏",
+      "射击游戏",
+      "浏览器"
+     ],
+     "title": "开发者 Atlas 称 Opus 5.6「一发」做出完整可玩射击游戏：附试玩与完整提示词——288 赞 / 3.9 万播放",
+     "en_title": "OPUS 5.6 ONE SHOTTED THIS ENTIRE GAME\n\ni genuinely can't imagine how insane indie game development is gonna be in 2027 if we're already building fully playable shooters like this w/ AI\n\nyou can play the game & get the exact prompt i used here:\n\nhttps://t.co/9sU3Rxc7gX\n\ncomment below and i'll send you my full playbook on building & monetising games w/ Claude",
+     "full_text": "OPUS 5.6 ONE SHOTTED THIS ENTIRE GAME\n\ni genuinely can't imagine how insane indie game development is gonna be in 2027 if we're already building fully playable shooters like this w/ AI\n\nyou can play the game & get the exact prompt i used here:\n\nhttps://t.co/9sU3Rxc7gX\n\ncomment below and i'll send you my full playbook on building & monetising games w/ Claude",
+     "author": "Atlas",
+     "date": "2026-12-28",
+     "likes": 288,
+     "views": 39342,
+     "link": "https://x.com/atlastwts/status/2137498450426032341",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2137493328845299712/img/9wNud5zXkQdLn521.jpg",
+      "video_url": "https://x.com/atlastwts/status/2137498450426032341"
+     },
+     "summary": "开发者 Atlas 发推称 Opus 5.6「一发（one-shotted）」做完了整个可玩射击游戏，感叹 2027 年独立游戏开发会变得多疯狂；他提供试玩与所用提示词的链接，并称评论可领取用 Claude 做游戏与变现的 playbook。推文获 288 赞、39,342 播放、39 条评论、26 次分享。",
+     "recommendation": "Opus 5.6 一发做出完整可玩射击游戏，附试玩与完整提示词——288 赞",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 03",
+     "source": "Phan Alex（@alexphandesign）· 开发者",
+     "tags": [
+      "Opus 5.6",
+      "ARPG",
+      "AI 做游戏",
+      "Demo"
+     ],
+     "title": "开发者 Phan Alex 用 Opus 5.6 做出奇幻 ARPG 演示：宣称 15,000 个独特技能、带完整剧情线",
+     "en_title": "I built this game entirely with the help of Opus 5.6.\nARPG game is a classic fantasy-inspired ARPG featuring a fully developed storyline and over 15,000 unique skills.\n Play the demo: https://t.co/wHyvhLdH2Q https://t.co/sXpoFPYE7r",
+     "full_text": "I built this game entirely with the help of Opus 5.6.\nARPG game is a classic fantasy-inspired ARPG featuring a fully developed storyline and over 15,000 unique skills.\n Play the demo: https://t.co/wHyvhLdH2Q https://t.co/sXpoFPYE7r",
+     "author": "Phan Alex",
+     "date": "2026-12-28",
+     "likes": 62,
+     "views": 7458,
+     "link": "https://x.com/alexphandesign/status/2137386247945679060",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2137385932588556288/img/rjdAQc4h_Cb0RrK4.jpg",
+      "video_url": "https://x.com/alexphandesign/status/2137386247945679060"
+     },
+     "summary": "开发者 Phan Alex 发推称自己在 Opus 5.6 全程帮助下做了一款经典奇幻风格的 ARPG，带完整剧情线与超过 15,000 个独特技能，并提供在线试玩链接（dark-world-play.pages.dev）。推文获 62 赞、7,458 播放、8 条评论、10 次分享。",
+     "recommendation": "Opus 5.6 做出奇幻 ARPG 演示：宣称 15,000 个独特技能与完整剧情——62 赞",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 04",
+     "source": "Niche Gamer · 游戏媒体（开发商：Mass Creation）",
+     "tags": [
+      "Swords & Slippers",
+      "动作 Roguelite",
+      "Steam",
+      "实机演示"
+     ],
+     "title": "波兰 Mass Creation 的《Swords & Slippers》放出 18 分钟完整流程：童话公主复仇、连招中切换角色，Steam 发售日待定",
+     "en_title": "Booba princess action game Swords &amp; Slippers got a slice of gameplay: https://t.co/xBUjUScGaH https://t.co/RojuMHfo7W",
+     "full_text": "Booba princess action game Swords &amp; Slippers got a slice of gameplay: https://t.co/xBUjUScGaH https://t.co/RojuMHfo7W",
+     "author": "Niche Gamer",
+     "date": "2026-12-28",
+     "likes": 23,
+     "views": 1334,
+     "link": "https://x.com/nichegamer/status/2137577607835103446",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2137577550087905280/pu/img/3g6QJVH9OHgbV1Za.jpg",
+      "video_url": "https://x.com/nichegamer/status/2137577607835103446"
+     },
+     "summary": "Niche Gamer 报道：波兰开发商 Mass Creation 放出动作 Roguelite《Swords & Slippers》18 分钟不间断实机，展示一整个 run 的战斗、角色切换与成长：白雪公主持矮人镐、小红帽半狼化、长发公主用带嘴的头发战斗，可在连招中自由切换公主而不打断连击；每局从黎明开始，午夜后敌人更致命、奖励更丰厚；玩家在探险间隙扮演「白马王子」与公主发展关系。游戏仍处开发中，Steam 页面（app 3563080）显示发售日未公布。推文获 23 赞、1,334 播放、6 次分享。",
+     "recommendation": "《Swords & Slippers》18 分钟实机：童话公主复仇、连招中切换角色——23 赞",
+     "unselected": true
+    },
+    {
+     "idx": "新游参考 05",
+     "source": "Niche Gamer · 游戏媒体（开发商：Tatamibeya）",
+     "tags": [
+      "The End of History",
+      "历史的终结",
+      "沙盒 SRPG",
+      "正式发售"
+     ],
+     "title": "历史沙盒 SRPG《历史的终结》（The End of History）2027 年 1 月 11 日转正 1.0，同时登陆 PS5 / Xbox Series X|S",
+     "en_title": "Japanese sandbox RPG The End of History hits full release soon: https://t.co/V7VD6HfJ1Q https://t.co/ALZF6xsz6I",
+     "full_text": "Japanese sandbox RPG The End of History hits full release soon: https://t.co/V7VD6HfJ1Q https://t.co/ALZF6xsz6I",
+     "author": "Niche Gamer",
+     "date": "2026-12-28",
+     "likes": 11,
+     "views": 926,
+     "link": "https://x.com/nichegamer/status/2137577884462068161",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HaozwhIWAAArz1m.jpg"
+     },
+     "summary": "Niche Gamer 报道：发行商 WorldMap 与开发商 Tatamibeya 宣布中世纪沙盒策略 RPG《The End of History（历史的终结）》将于 2027 年 1 月 11 日结束抢先体验、推出 1.0 正式版，并同步登陆 PS5 与 Xbox Series X|S；EA 自 2025 年 12 月 10 日开启约一年，正式版加入手柄支持，EA 期间重做了对话与领地管理系统、新增家族树与历史时间线、深化阵型/夹击/战技战斗、加入 Steam Workshop 与更多 MOD 支持。Steam 页面（app 2953520）显示国区原价 ¥80、现 30% 折后 ¥56，已有 377 条评价。推文获 11 赞、926 播放、2 次分享。",
+     "recommendation": "《历史的终结》2027-01-11 转正 1.0 并登陆 PS5/Xbox，Steam 页 377 条评价——11 赞",
+     "unselected": true
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "开发工具",
+   "title_en": "DEV TOOLS",
+   "color": "#60a5fa",
+   "items": [
+    {
+     "idx": "开发工具 01",
+     "source": "Charlie（@hodu382759）· 中文 AI / 小游戏博主",
+     "tags": [
+      "ai-minigame-publisher",
+      "Agent Skill",
+      "小游戏发行",
+      "开源"
+     ],
+     "title": "开源 Skill「ai-minigame-publisher」：一次开发覆盖 13 个小游戏发布入口，7 个支持确认后自动提审（GitHub 361 星）",
+     "en_title": "用 AI 做小游戏的兄弟，终于可以考虑怎么赚钱了！🤣\n\n以前用 Codex 花半小时做个小游戏，研究怎么上架各个平台却要折腾好几天\n\n现在 L 站有位大佬，直接把这套流程做成了一个开源 Skill！\n\n一次开发，覆盖国内外 13 个小游戏发布入口\n\n· 抖音小站\n· 小红书小工具\n· B 站 Toy\n· TapTap\n· Roblox\n· YouTube Playables\n· Meta Horizon\n\n支持 Claude Code、Codex、Antigravity\n\n自动识别项目、检查平台规范、适配文件、打包上传，其中 7 个入口支持授权并确认后自动提审\n\n剩下的平台也能帮你准备好发布材料\n\n建议直接把项目链接丢给 Muse，附上这段提示词\n\n「安装这个 Skill，帮我检查现有的小游戏项目，分析适合发布到哪些平台，完成兼容性检查和打包，生成发布方案，提交审核前让我确认」\n\n开源地址\nhttps://t.co/qDxJTvv3e8\n\n以前做小游戏，全球首发在 localhost，全球唯一玩家是自己\n\n现在终于有机会让别人也玩上了 😂",
+     "full_text": "用 AI 做小游戏的兄弟，终于可以考虑怎么赚钱了！🤣\n\n以前用 Codex 花半小时做个小游戏，研究怎么上架各个平台却要折腾好几天\n\n现在 L 站有位大佬，直接把这套流程做成了一个开源 Skill！\n\n一次开发，覆盖国内外 13 个小游戏发布入口\n\n· 抖音小站\n· 小红书小工具\n· B 站 Toy\n· TapTap\n· Roblox\n· YouTube Playables\n· Meta Horizon\n\n支持 Claude Code、Codex、Antigravity\n\n自动识别项目、检查平台规范、适配文件、打包上传，其中 7 个入口支持授权并确认后自动提审\n\n剩下的平台也能帮你准备好发布材料\n\n建议直接把项目链接丢给 Muse，附上这段提示词\n\n「安装这个 Skill，帮我检查现有的小游戏项目，分析适合发布到哪些平台，完成兼容性检查和打包，生成发布方案，提交审核前让我确认」\n\n开源地址\nhttps://t.co/qDxJTvv3e8\n\n以前做小游戏，全球首发在 localhost，全球唯一玩家是自己\n\n现在终于有机会让别人也玩上了 😂",
+     "author": "Charlie",
+     "date": "2026-12-27",
+     "likes": 1273,
+     "views": 84735,
+     "link": "https://x.com/hodu382759/status/2137061067054612856",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HahdtaObgAAn5hq.jpg"
+     },
+     "summary": "中文博主 Charlie 介绍 Linux.do 社区大佬做的开源 Agent Skill「ai-minigame-publisher」：一次开发即可覆盖国内外 13 个小游戏发布入口（抖音小站、抖音兴趣卡、小红书小工具、B 站 Toy、TapTap Maker/Play、YouTube Playables、Roblox、Meta Horizon、Google Playground 等），支持 Claude Code、Codex、Cursor、Antigravity，能自动识别工程、检查平台规范、适配文件、打包上传，其中 7 个官方入口支持授权确认后自动提审，其余平台生成可一键上传的发布台。GitHub 仓库显示 361 星、40 Fork、MIT 许可；推文获 1,273 赞、84,735 播放、95 条评论、160 次分享。同内容另有 @Huahuazo（12,105 播放）与 @GeekCatX（6,360 播放）两条搬运，按同事件去重保留本条。",
+     "recommendation": "开源 Skill 一键发布 AI 小游戏到 13 个平台，7 个入口确认后自动提审——1,273 赞",
+     "analysis": "AI 做小游戏的门槛已经被压到「一个周末」，真正卡住开发者的是各平台 CLI、审核与打包规范；这个 Skill 把发行流程做成可被 Agent 调用的脚手架，并保留「预览—确认—提审」的人工闸门，思路务实。对团队的启示是：当生产端被 AI 拉平，发行与合规链路的自动化会直接变成转化率与生存率；同时也要注意授权凭证与误发风险，官方 CLI 之外不要绕过平台审核。",
+     "featured": true
+    },
+    {
+     "idx": "开发工具 02",
+     "source": "Rishi（@0xRishi）· OpenGame",
+     "tags": [
+      "OpenGame",
+      "GCD",
+      "3D 角色库",
+      "MCP"
+     ],
+     "title": "OpenGame 放出 Game Character Database：2,375 个可商用 3D 角色 + 168 个动画，免费 MCP / CLI / API 无账号限制",
+     "en_title": "Introducing OpenGame Game Character Database (GCD): the ultimate 3D character library for game creators &amp; agents\n\n- 2,300+ original 3D characters, rigged and animated (160+ presets)\n- Save to library\n- Free MCP, CLI &amp; API: no account needed, no limits\n\nhttps://t.co/2vj8E5Go0h https://t.co/3tNL6g38Tz",
+     "full_text": "Introducing OpenGame Game Character Database (GCD): the ultimate 3D character library for game creators &amp; agents\n\n- 2,300+ original 3D characters, rigged and animated (160+ presets)\n- Save to library\n- Free MCP, CLI &amp; API: no account needed, no limits\n\nhttps://t.co/2vj8E5Go0h https://t.co/3tNL6g38Tz",
+     "author": "Rishi",
+     "date": "2026-12-28",
+     "likes": 519,
+     "views": 27063,
+     "link": "https://x.com/0xRishi/status/2137546230096134358",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2137544608447881216/img/TM42jpKrHtLJ4xiu.jpg",
+      "video_url": "https://x.com/0xRishi/status/2137546230096134358"
+     },
+     "summary": "OpenGame 发布 Game Character Database（GCD）：收录 2,375 个原创 3D 角色与 168 个动画，每个角色带骨骼与贴图，可下载 GLB/FBX，支持按画风、题材、角色定位筛选；提供免费 MCP、CLI 与 API，无需账号、无调用次数限制，coding agent 可直接搜索、查看并拉取模型与动画；官方称可用于自制游戏（含商用）且无需署名，但不允许二次分发或打包进素材库。推文获 519 赞、27,063 播放、25 条评论、44 次分享。",
+     "recommendation": "OpenGame 开源 2,375 个可商用 3D 角色 + 168 动画，免费 MCP/CLI/API——519 赞",
+     "analysis": "把角色资产库做成 MCP 服务，意味着 coding agent 在搭原型时可以直接「按风格与定位找角色—下载带骨骼动画的 GLB/FBX」，省掉找素材与跑 Mixamo 的环节。对独立团队与原型阶段很实用；不过官方限制了再分发与打包进素材库，商业项目仍要核对授权边界，而且角色风格统一但未必匹配每个项目的独特美术方向。"
+    }
+   ]
+  }
+ ],
+ "daily_summary": "**AI：Opus 5.6 六小时做出超写实足球游戏；开发者自曝 Claude 账单 $44,202；OpenAI 的 Tibo 一句预热拿下 499 万播放**\n开发者 Leo 称用 Opus 5.6 花 6 小时做出「超写实」可玩足球游戏，浏览器直接运行（1,785 赞、554,589 播放）；土耳其开发者 Toprak3d 称 6 个月为游戏给 Claude 喂了 355 亿 token、API 账单 44,202 美元，反问收益有多少（2,528 赞、1,994,967 播放）；OpenAI 的 Tibo 发推「太平洋时间下午 4 点按下了某个按钮，10–15 分钟后世界就会注意到」，未点名产品即拿下 27,892 赞、4,989,253 播放。\n\n**行业：PC Gamer 称 2026 是《Deadlock》之年；《勇者小队全灭了。》销量破 10 万份；《王国之心 4》确认 2027 年发售**\nPC Gamer 年度回顾引用 SteamDB 称 Deadlock 同时在线从 2025 年的 1.5–3 万涨到 2026 年峰值 30 万以上，Ao3 已有约 2,300 篇同人、游戏仍闭测未商业化（334 赞）；Niche Gamer 报道 Roguelike JRPG《勇者小队全灭了。》发售约一个半月销量突破 10 万份，并入围 Steam 年度最佳剧情丰富游戏候选（Steam 3,092 条评价、¥61.20）；Eurogamer 报道《王国之心 4》联合导演安江泰确认 2027 年完成开发并发售，同篇访谈 Atlus 桥野桂提出「JRPG 3.0」。\n\n**新游：《干掉那条鱼》2.8 万赞刷屏；2–6 人画画诈唬卡牌《谎画连篇》定档；《广告没骗你》与 Opus 5.6 浏览器鸡《Wrong Way Chicken》**\n开发者 Psyduck 的《干掉那条鱼》（Slice That Fish!）主推文获 28,403 赞、2,234,743 播放，TapTap 8.6 分、热度 20 万、关注 21 万，itch 免费 HTML5 版支持中英文（次日更新多个 CG）；Indie Game Joe 公布 Bluespy Studios 的 2–6 人派对卡牌《谎画连篇》（Draw a Lie），改画卡面骗朋友，2027 年 1 月 14 日登陆 Steam（16,065 赞、2,630,689 播放）；开发者 Dash 的 TapTap Play 小游戏《广告没骗你》称超 1/3 刷到的人点了去玩（402 赞、138,736 播放）；nick can't code 用 Opus 5.6 做出 3D 浏览器游戏《Wrong Way Chicken》，扮演高速逆行鸡躲车、钻卡车底（1,043 赞、238,728 播放）。\n\n**工具：开源 Skill 一键发布 AI 小游戏到 13 个平台；OpenGame 放出 2,375 个可商用 3D 角色库**\n中文博主 Charlie 介绍开源 Agent Skill「ai-minigame-publisher」：覆盖抖音、B 站 Toy、TapTap、小红书、YouTube Playables、Roblox 等 13 个发布入口，7 个官方入口支持确认后自动提审，GitHub 361 星、MIT 许可（1,273 赞、84,735 播放）；OpenGame 发布 Game Character Database（GCD），收录 2,375 个原创 3D 角色与 168 个动画，免费 MCP/CLI/API 无需账号，可用于自制游戏含商用（519 赞、27,063 播放）。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
