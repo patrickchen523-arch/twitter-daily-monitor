@@ -1,0 +1,553 @@
+{
+  "date": "2027-01-01",
+  "meta": {
+    "raw_count": 130,
+    "filtered_count": 124,
+    "selected_count": 12,
+    "crawl_time": "2027-01-01 09:30",
+    "data_date": "2026-12-30",
+    "data_source": "raw-data/2026-12-30.json",
+    "data_note": "API 2026-12-31/2027-01-01 均返回 0 条（爬虫未同步）；本期用最新 raw 中未收录候选补档，发布日期 12-27~12-29"
+  },
+  "lede": "数据说明：推特接口 2026-12-31 与 2027-01-01 均返回 0 条（爬虫自 12-30 后未同步），本期以最新 raw（12-30）中未收录的候选补档，推文发布日为 12-27～12-29。\n开发者 half 用 8 个开源 UI 动效库 + 一段提示词让 Muse 直出网页交互（3,988 赞）；索尼新隐私政策允许用玩家个人数据训练 AI 模型，未设专门退出选项；Wingeon 的像素风 MMORPG《Drakantos》定档 2027 年 4 月。",
+  "editors_pick": [
+    {
+      "section_id": "ai",
+      "item_index": 0,
+      "hook": "开发者 half 整理 8 个开源 UI 动效库 + 一段提示词喂给 Muse：液态玻璃、Motion、NumberFlow 等——3,988 赞 / 57.5 万播放"
+    },
+    {
+      "section_id": "indie",
+      "item_index": 0,
+      "hook": "《Drakantos》：Wingeon 的怀旧像素风 MMORPG 定档 2027 年 4 月，20+ 可玩英雄、本体免费——270 播放"
+    },
+    {
+      "section_id": "tools",
+      "item_index": 0,
+      "hook": "Jack 整理 20 个游戏开发 GitHub 项目：引擎/MCP/地形/敌人 AI/联机，附一段让 AI 直接上手的提示词——142 赞"
+    }
+  ],
+  "digest": [
+    {
+      "id": "ai",
+      "text": "开发者 half 整理 8 个开源 UI 动效库 + 一段提示词喂给 Muse：液态玻璃、Motion、NumberFlow 等——3,988 赞 / 57.5 万播放\nHit 展示 Opus 5.6 + Unity 一条 prompt 做出的完整 Roguelike 演示——477 赞 / 3.6 万播放\nCharles棠 整理 Agent 自主执行与自验收流程：把经验沉淀为 Skills、把要求写成自动检查——87 赞"
+    },
+    {
+      "id": "industry",
+      "text": "索尼新隐私政策允许用玩家个人数据训练 AI 模型，条款 9 月底生效、玩家 12 月 26 日才收到通知——219 播放\nPolygon 2026 年度最佳 Roguelike：Slay the Spire 2、Mewgenics、Saros 等 10 款，类型实验最强的一年——43 赞\nDigital Foundry 实测 PS5 AI 超分 QSSR 第二波：已覆盖三款新游戏——267 赞 / 2.5 万播放"
+    },
+    {
+      "id": "indie",
+      "text": "《Drakantos》：Wingeon 的怀旧像素风 MMORPG 定档 2027 年 4 月，20+ 可玩英雄、本体免费——270 播放\n《Anomaly Inspector Simulator》：「《Papers, Please》× SCP」式恐怖模拟，检查异常物并决定其命运——172 播放\nNiche Gamer 给《Grime II》打 8.5 分：华丽怪诞的类银河恶魔城，战斗与美术出色、Switch 2 版掉帧——4,375 播放"
+    },
+    {
+      "id": "tools",
+      "text": "Jack 整理 20 个游戏开发 GitHub 项目：引擎/MCP/地形/敌人 AI/联机，附一段让 AI 直接上手的提示词——142 赞\n20 个让游戏手感变好的设计技巧日文详解：土狼时间 0.1 秒、输入缓冲、受击判定缩小、命中停顿 0.05 秒——287 赞\nAI 3D 动画提示词 7 步：研究运动生物力学、定步态参数、IK 锁脚 + FK 收腿、自动查脚滑与循环——12 赞"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI科技热点",
+      "title_en": "AI & TECH",
+      "color": "#a78bfa",
+      "items": [
+        {
+          "idx": "AI科技热点 01",
+          "source": "half（@halfxai）· 中文 AI 编程实践者",
+          "tags": [
+            "Muse",
+            "开源 UI 动效库",
+            "前端动效",
+            "提示词"
+          ],
+          "title": "开发者 half 整理 8 个开源 UI 动效库喂给 Muse：液态玻璃、Motion、NumberFlow、dnd kit 等，附整段提示词——3,988 赞 / 57.5 万播放",
+          "en_title": "卧槽🤯，求求你跟Muse不要再说高级一点、样式不对、颜色太土这种许愿式要求了，你不给它参考，它永远做不出来的 😭😭\n\n这 8 个全开源 0 元白嫖的顶级 UI 动效库直接喂给你的 Muse，页面交互直接飙到苹果官网水准，看我演示！👇\n\n1️⃣ Liquid Glass React｜液态玻璃 🧊\n透镜边缘弯折文字，一秒拉出苹果液态质感！\nhttps://t.co/ltDVfHizPt\n\n2️⃣ Motion｜弹簧与布局 ⚡\n面板改宽相邻元素平滑让位，告别生硬跳变！\nhttps://t.co/YpnaYsyYo4\n\n3️⃣ NumberFlow｜数字滚动 🔢\n进度环数字逐位滚动切换，百分号稳稳对齐！\nhttps://t.co/xW1YFpcbCk\n\n4️⃣ dnd kit｜拖拽排序 ✋\n拖起卡片相邻项提前让位，松手后自然落位！\nhttps://t.co/fsKbOimk5k\n\n5️⃣ Animate UI｜开关与按钮 🔘\n自带开关回弹和等待完成态，图标稳稳居中！\nhttps://t.co/LPiLli4u78\n\n6️⃣ React Bits｜文字与背景 ✨\n标题逐字入场配低速动态底图，清晰不抢戏！\nhttps://t.co/8YrQmP9bTW\n\n7️⃣ Magic UI｜微交互组件 🪄\n复制按钮和进度条微交互齐备，拿来就能用！\nhttps://t.co/CINnsqZO7d\n\n8️⃣ Bézier Easing｜贝塞尔缓动 📈\n调两个曲线控制点，精准拿捏起步减速节奏！\nhttps://t.co/eBdpdjsbMz\n\n整篇复制喂给 Muse，让它按需求直接给你搭进项目里 👇\n\n「学习以上 8 个开源 UI 动效库的核心用法与交互特性，结合我当前的前端项目页面，挑选最适配的动效组件直接帮我实现并调优缓动节奏。」",
+          "full_text": "卧槽🤯，求求你跟Muse不要再说高级一点、样式不对、颜色太土这种许愿式要求了，你不给它参考，它永远做不出来的 😭😭\n\n这 8 个全开源 0 元白嫖的顶级 UI 动效库直接喂给你的 Muse，页面交互直接飙到苹果官网水准，看我演示！👇\n\n1️⃣ Liquid Glass React｜液态玻璃 🧊\n透镜边缘弯折文字，一秒拉出苹果液态质感！\nhttps://t.co/ltDVfHizPt\n\n2️⃣ Motion｜弹簧与布局 ⚡\n面板改宽相邻元素平滑让位，告别生硬跳变！\nhttps://t.co/YpnaYsyYo4\n\n3️⃣ NumberFlow｜数字滚动 🔢\n进度环数字逐位滚动切换，百分号稳稳对齐！\nhttps://t.co/xW1YFpcbCk\n\n4️⃣ dnd kit｜拖拽排序 ✋\n拖起卡片相邻项提前让位，松手后自然落位！\nhttps://t.co/fsKbOimk5k\n\n5️⃣ Animate UI｜开关与按钮 🔘\n自带开关回弹和等待完成态，图标稳稳居中！\nhttps://t.co/LPiLli4u78\n\n6️⃣ React Bits｜文字与背景 ✨\n标题逐字入场配低速动态底图，清晰不抢戏！\nhttps://t.co/8YrQmP9bTW\n\n7️⃣ Magic UI｜微交互组件 🪄\n复制按钮和进度条微交互齐备，拿来就能用！\nhttps://t.co/CINnsqZO7d\n\n8️⃣ Bézier Easing｜贝塞尔缓动 📈\n调两个曲线控制点，精准拿捏起步减速节奏！\nhttps://t.co/eBdpdjsbMz\n\n整篇复制喂给 Muse，让它按需求直接给你搭进项目里 👇\n\n「学习以上 8 个开源 UI 动效库的核心用法与交互特性，结合我当前的前端项目页面，挑选最适配的动效组件直接帮我实现并调优缓动节奏。」",
+          "author": "half",
+          "date": "2026-12-29",
+          "likes": 3988,
+          "views": 575030,
+          "link": "https://x.com/halfxai/status/2137719526162858209",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2137719458122874880/img/YKDX-3z8c5zjDwLw.jpg",
+            "video_url": "https://x.com/halfxai/status/2137719526162858209"
+          },
+          "summary": "开发者 half 发推吐槽：跟 Muse 说「再高级一点」「样式不对」「颜色太土」这类许愿式要求没用——不给参考它永远做不出来。于是他整理了 8 个全开源、免费的 UI 动效库并逐一说明用途：1) Liquid Glass React（液态玻璃，透镜边缘弯折文字）；2) Motion（弹簧与布局，面板改宽时相邻元素平滑让位）；3) NumberFlow（数字逐位滚动切换、百分号对齐）；4) dnd kit（拖拽排序，松手自然落位）；5) Animate UI（开关回弹与等待完成态）；6) React Bits（标题逐字入场配低速动态底图）；7) Magic UI（复制按钮、进度条等微交互）；8) Bézier Easing（调两个控制点拿捏起步减速节奏）。推文最后给出整段提示词：让 Muse 学习这 8 个开源库的核心用法与交互特性，结合当前前端项目挑选最适配的动效组件直接实现并调优缓动节奏。推文获 3,988 赞、575,030 播放、192 条评论、297 次分享。",
+          "recommendation": "开发者 half 整理 8 个开源 UI 动效库 + 一段提示词喂给 Muse：液态玻璃、Motion、NumberFlow 等——3,988 赞 / 57.5 万播放",
+          "analysis": "AI 写界面的瓶颈往往不是代码能力，而是「描述不出想要什么」。把 8 个有名字、有交互范式的开源库连同提示词一起交给模型，本质上是把「品味」翻译成可检索的参考集——和 12-30 的 three.js 雪景把调参经验拆成 12 层词表是同一思路。对游戏团队的映射：HUD、商城、活动页、Web 小游戏界面都可以先建一份「参考库 + 词表」再让 Agent 按规格落地，能显著减少来回返工；同时要留意许可证与组件体积，别把演示级动效直接塞进线上包体。",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 02",
+          "source": "Hit（@HitTrades）· 开发者",
+          "tags": [
+            "Opus 5.6",
+            "Unity",
+            "AI 做游戏",
+            "Roguelike"
+          ],
+          "title": "Hit 展示 Opus 5.6 + Unity 用一条 prompt 做出的完整 Roguelike 实机演示——477 赞 / 3.6 万播放",
+          "en_title": "THIS IS GETTING INSANE\n\nOpus 5.6 + Unity built this entire roguelike in ONE prompt\n\nImagine what this will look like in a month https://t.co/JhcyDCRbj5",
+          "full_text": "THIS IS GETTING INSANE\n\nOpus 5.6 + Unity built this entire roguelike in ONE prompt\n\nImagine what this will look like in a month https://t.co/JhcyDCRbj5",
+          "author": "Hit",
+          "date": "2026-12-28",
+          "likes": 477,
+          "views": 36087,
+          "link": "https://x.com/HitTrades/status/2137663031337504986",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/Hap_hYAbQAAQRjt.jpg"
+          },
+          "summary": "开发者 Hit 发推展示一段实机视频，称这个 Roguelike 是「Opus 5.6 + Unity」用一条 prompt（ONE prompt）做出来的，并感叹「想象一个月后它会是什么样」。推文外链指向该帖视频，未给出游戏名、工程结构、美术素材来源与开发耗时等细节。推文获 477 赞、36,087 播放、28 条评论、18 次分享。",
+          "recommendation": "Hit 展示 Opus 5.6 + Unity 一条 prompt 做出的完整 Roguelike 演示——477 赞 / 3.6 万播放",
+          "analysis": "这跟 12-30 集中出现的「无引擎 + 浏览器」路线（ETRI 高达、Opus 5.6 跳伞）形成对照：这一次 Agent 是在成熟商业引擎 Unity 里干活，产出能继续被人类用既有管线迭代（美术、性能、发行）。但「一条 prompt 出完整 roguelike」的演示仍要打问号：视频之外看不到资产授权、数值调优与稳定性，能否落到可发行构建才是分水岭。对团队的启示是尽早把 Agent 接入引擎工程规范（目录、组件、构建脚本），让 AI 产出可维护而不是一次性演示。",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 03",
+          "source": "Charles棠（@CharlesShang66）· 中文 AI 实践者",
+          "tags": [
+            "Agent",
+            "自动化工作流",
+            "Skills",
+            "提示词"
+          ],
+          "title": "Charles棠 拆解土豆姐 1 小时访谈：Agent 如何摆脱人工监督，做到自主执行、自我验收与错误修复，附一段可直接复制的提示词",
+          "en_title": "人与人使用 Agent 的差距，已经大到离谱了😭😭😭\n\n看完土豆姐近 1 小时访谈，我最大的感受是这个。最值得学的，是她如何让 Agent 摆脱持续的人类监督，实现自主执行、自我验收和错误修复。\n\n强烈建议把这期视频丢给 GPT、Claude、Gemini、Grok，再附上这段提示词：\n\n请深入学习视频中的 Agent 自主执行与验证机制，结合你能访问的历史对话和长期记忆，全面分析我目前使用 AI 的工作流。找出所有依赖人工监督、验收和反复纠错的环节，按自动化收益排序。针对每个环节，设计完整的自主执行、结果验证、错误修复和重新验证流程。将可复用经验沉淀为 Skills，将可程序化的要求转化为自动检查机制。明确哪些任务可以完全自主完成，哪些仍需要人类决策。最终目标：尽可能减少我的人工干预，让 Agent 自己完成任务、检查结果并对交付质量负责。\n\n你还在手动验收 AI 的每一步吗？🤔 https://t.co/vOSqy0stlm",
+          "full_text": "人与人使用 Agent 的差距，已经大到离谱了😭😭😭\n\n看完土豆姐近 1 小时访谈，我最大的感受是这个。最值得学的，是她如何让 Agent 摆脱持续的人类监督，实现自主执行、自我验收和错误修复。\n\n强烈建议把这期视频丢给 GPT、Claude、Gemini、Grok，再附上这段提示词：\n\n请深入学习视频中的 Agent 自主执行与验证机制，结合你能访问的历史对话和长期记忆，全面分析我目前使用 AI 的工作流。找出所有依赖人工监督、验收和反复纠错的环节，按自动化收益排序。针对每个环节，设计完整的自主执行、结果验证、错误修复和重新验证流程。将可复用经验沉淀为 Skills，将可程序化的要求转化为自动检查机制。明确哪些任务可以完全自主完成，哪些仍需要人类决策。最终目标：尽可能减少我的人工干预，让 Agent 自己完成任务、检查结果并对交付质量负责。\n\n你还在手动验收 AI 的每一步吗？🤔 https://t.co/vOSqy0stlm",
+          "author": "Charles棠",
+          "date": "2026-12-28",
+          "likes": 87,
+          "views": 13619,
+          "link": "https://x.com/CharlesShang66/status/2137635698324721981",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2132494578322448384/img/i6ALekdnXvh6V2cK.jpg",
+            "video_url": "https://x.com/CharlesShang66/status/2137635698324721981"
+          },
+          "summary": "Charles棠 发推称看完「土豆姐」近 1 小时访谈，最大感受是「人与人使用 Agent 的差距已经很大」，最值得学的是她如何让 Agent 摆脱持续的人类监督，实现自主执行、自我验收和错误修复。他给出一段可直接使用的提示词：先学习视频里的自主执行与验证机制，结合你能访问的历史对话与长期记忆，全面分析当前的 AI 工作流，找出所有依赖人工监督、验收和反复纠错的环节并按自动化收益排序；针对每个环节设计完整的自主执行、结果验证、错误修复与重新验证流程；把可复用经验沉淀为 Skills、把可程序化的要求转化为自动检查机制；明确哪些任务可以完全自主完成、哪些仍需人类决策。推文附视频链接，获 87 赞、13,619 播放、7 条评论、10 次分享。",
+          "recommendation": "Charles棠 整理 Agent 自主执行与自验收流程：把经验沉淀为 Skills、把要求写成自动检查——87 赞",
+          "analysis": "把「Agent 自主」拆成执行—验证—修复—再验证的闭环并用 Skills 固化，是从「对话式助手」走向「可托付流水线」的关键一步。对游戏开发的映射很直接：自动试玩、截图对比、数值回归、包体体检都能写成自动检查项，让 Agent 自己跑验收；难点在于验收标准必须先被量化，否则自主修复只会放大错误。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "游戏行业动态",
+      "title_en": "INDUSTRY",
+      "color": "#D7263D",
+      "items": [
+        {
+          "idx": "游戏行业动态 01",
+          "source": "Niche Gamer（@nichegamer）· 游戏媒体",
+          "tags": [
+            "PlayStation",
+            "隐私政策",
+            "AI 训练",
+            "平台政策"
+          ],
+          "title": "Niche Gamer：索尼更新 PlayStation 隐私政策，明确可用玩家个人数据训练 AI 模型，未设专门的退出选项",
+          "en_title": "PlayStation allows AI training using player data with new privacy policy: https://t.co/fknWug131K https://t.co/0Zae1bEekf",
+          "full_text": "PlayStation allows AI training using player data with new privacy policy: https://t.co/fknWug131K https://t.co/0Zae1bEekf",
+          "author": "Niche Gamer",
+          "date": "2026-12-29",
+          "likes": 2,
+          "views": 219,
+          "link": "https://x.com/nichegamer/status/2137959198591717569",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HauOj-LXUAA1ZNX.jpg"
+          },
+          "summary": "Niche Gamer 报道：索尼互动娱乐（SIE）更新 PlayStation 隐私政策，明确允许公司使用从玩家处收集的个人信息来开发和训练人工智能模型。报道称更新后的条款已于 2026 年 9 月 29 日生效，但玩家直到 12 月 26 日才开始收到变更通知邮件，晚了近三个月。政策在「如何使用个人信息」部分写明：可用于开发、理解、改进和增强服务与体验，以及开发增强技术——例如用个人信息优化用户界面、游戏性能，或开发与训练人工智能及机器学习模型。政策对「个人信息」的定义非常宽，涵盖账号信息、交易历史、语音与文本通信、游玩录像、游戏内行为乃至菜单导航；但索尼没有说明哪些类别会实际用于训练、训练是否已经开始。报道指出用户最关心的是缺少专门的退出（opt-out）选项：PS5 玩家可以在主机隐私设置里限制设备数据收集，但索尼仍会继续收集其认为提供服务所必需的信息，政策也未说明该设置能否阻止数据用于 AI 训练；欧盟用户依法有权反对部分处理行为，但索尼未给出具体退出流程。推文获 2 赞、219 播放。",
+          "recommendation": "索尼新隐私政策允许用玩家个人数据训练 AI 模型，条款 9 月底生效、玩家 12 月 26 日才收到通知——219 播放",
+          "analysis": "平台把「玩家数据 → AI 训练」正式写进条款，意味着游戏公司未来在数据合规上要多一层上游约束：自研模型与第三方 AI 合作都要回答「训练数据来源是否可授权」。对国内团队的参考是，用户协议与隐私条款应提前区分「提供服务所必需」与「模型训练」两类用途，并给出可操作的退出路径，否则一旦监管或舆情问责，解释成本极高。欧盟反对权的行使细则也值得继续跟。",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业动态 02",
+          "source": "Polygon（@Polygon）· 游戏媒体",
+          "tags": [
+            "Polygon",
+            "年度盘点",
+            "Roguelike",
+            "2026"
+          ],
+          "title": "Polygon 评 2026 年度最佳 Roguelike：Slay the Spire 2、Mewgenics、Saros、Vampire Crawlers 等 10 款，称今年是「类型实验」最猛的一年",
+          "en_title": "The Best Roguelikes of 2026 https://t.co/NWw2NETStS https://t.co/yO1mji8XJ5",
+          "full_text": "The Best Roguelikes of 2026 https://t.co/NWw2NETStS https://t.co/yO1mji8XJ5",
+          "author": "Polygon",
+          "date": "2026-12-29",
+          "likes": 43,
+          "views": 12758,
+          "link": "https://x.com/Polygon/status/2137916587399164203",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HatnzqAXwAAi0LE.jpg"
+          },
+          "summary": "Polygon 记者 Giovanni Colantonio 于 12 月 29 日发布 2026 年度最佳 Roguelike 榜单。文章开头写道：2025 年《Hades 2》正式版上线后，本以为 2026 对 roguelike 会是安静的一年，结果不只产量健康，还出现大量对「以局为单位（run-based）」公式的实验。10 款入选作品：1) Slay the Spire 2（Mega Crit，PC 抢先体验，加入合作模式，上线后迅速霸榜 Steam）；2) Mewgenics（Edmund McMillen 做了 14 年的畸形猫战棋，PS5/Switch 2/PC/Xbox Series X）；3) Saros（Housemarque，PS5，把 roguelike 与大预算叙事结合）；4) Vampire Crawlers（Poncle，把《Vampire Survivors》的底子改成回合制卡牌地牢）；5) Titanium Court（AP Thomson/Fellow Traveller，三消改战场 + 策略阶段）；6) Sol Cesto（只能选行的运气格子地牢，靠构筑操盘概率）；7) Star Wars: Galactic Racer（Fuse Games/Secret Mode，把竞速单人战役改造成 roguelike）；8) Dicevaders（Pengonauts/Playstack，掷骰驱动兵种，把《Space Invaders》反着做）；9) Blood Dungeon（Messhof，类《Vampire Survivors》的 2D 平台跳跃）；10) Burn With Me（Nozomu Games/Inner Pocket，用动物牌组摆五芒星召唤恶魔）。文末提到 2027 年还有 Armatus、Windblown。推文获 43 赞、12,758 播放。",
+          "recommendation": "Polygon 2026 年度最佳 Roguelike：Slay the Spire 2、Mewgenics、Saros 等 10 款，类型实验最强的一年——43 赞",
+          "analysis": "榜单的共同点不是「又一个 Hades」，而是把 run 结构嫁接到别的品类：竞速、掷骰、卡牌、三消、抽签解谜。对国内立项最有参考价值的是 Star Wars: Galactic Racer、Dicevaders、Burn With Me 的思路——先找到一个成熟的非 roguelike 玩法，再问「如果每局重开，它的决策结构会变成什么」。Slay the Spire 2 靠合作模式在抢先体验期就霸榜，也再次说明老牌 IP 的续作靠一个结构性增量就能重新占位。",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业动态 03",
+          "source": "Digital Foundry（@digitalfoundry）· 技术评测媒体",
+          "tags": [
+            "PS5",
+            "AI 超分",
+            "QSSR",
+            "Digital Foundry"
+          ],
+          "title": "Digital Foundry 实测 PS5 的 AI 超分「QSSR」第二波：三款新游戏已用上——267 赞 / 2.5 万播放",
+          "en_title": "QSSR's Second Wave Tested: Sony's PS5 AI Upscaler Comes to Three New Games https://t.co/FZGTDWmNlD",
+          "full_text": "QSSR's Second Wave Tested: Sony's PS5 AI Upscaler Comes to Three New Games https://t.co/FZGTDWmNlD",
+          "author": "Digital Foundry",
+          "date": "2026-12-29",
+          "likes": 267,
+          "views": 24981,
+          "link": "https://x.com/digitalfoundry/status/2137926638729834838",
+          "media": null,
+          "summary": "Digital Foundry 发推发布文章《QSSR's Second Wave Tested: Sony's PS5 AI Upscaler Comes to Three New Games》，称对索尼 PS5 的 AI 超分方案 QSSR 的第二波应用做了测试，涉及三款新游戏。推文正文未给出游戏名、分辨率/帧率对比与延迟等具体结论，画质分析与数据在 digitalfoundry.net 原文中（抓取时原文返回 403，此处仅基于推文标题，未补写结论）。推文获 267 赞、24,981 播放、11 条评论、31 次分享。",
+          "recommendation": "Digital Foundry 实测 PS5 AI 超分 QSSR 第二波：已覆盖三款新游戏——267 赞 / 2.5 万播放",
+          "analysis": "主机端 AI 超分从「首发少数游戏」走向「第二波多款新作」，意味着性能预算的分配方式正在改变：原生分辨率让位给重建质量与帧时间稳定性。对开发团队的实际影响是尽早把超分路径纳入画面验证流程（尤其 UI、粒子与透明通道在重建下的稳定性）；媒体持续做逐帧对比，也会让「首发画质翻车」的舆论代价越来越高。"
+        }
+      ]
+    },
+    {
+      "id": "indie",
+      "title": "新游推文",
+      "title_en": "INDIE GAMES",
+      "color": "#E8B04B",
+      "items": [
+        {
+          "idx": "新游推文 01",
+          "source": "Niche Gamer（@nichegamer）· 游戏媒体",
+          "tags": [
+            "Drakantos",
+            "像素风 MMORPG",
+            "抢先体验",
+            "免费游玩"
+          ],
+          "title": "《Drakantos》：Wingeon Game Studios 的怀旧像素风 MMORPG 定档 2027 年 4 月，超 20 位可玩英雄，本体免费",
+          "en_title": "Promising pixel MMORPG Drakantos launches in April 2027! \n\nhttps://t.co/p9bEhCSl7B \n\nJoin up with friends in this pixelated MMORPG with over a dozen heroes, each with their own unique mechanics, traits, and story roles~ https://t.co/tbeShAusWy",
+          "full_text": "Promising pixel MMORPG Drakantos launches in April 2027! \n\nhttps://t.co/p9bEhCSl7B \n\nJoin up with friends in this pixelated MMORPG with over a dozen heroes, each with their own unique mechanics, traits, and story roles~ https://t.co/tbeShAusWy",
+          "author": "Niche Gamer",
+          "date": "2026-12-29",
+          "likes": 1,
+          "views": 270,
+          "link": "https://x.com/nichegamer/status/2137958927480287632",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2137958876100112384/pu/img/pTg4tATyhDigWHHT.jpg",
+            "video_url": "https://x.com/nichegamer/status/2137958927480287632"
+          },
+          "summary": "Niche Gamer 报道：独立开发商 Wingeon Game Studios 为像素风免费 MMORPG《Drakantos》公布发售窗口——2027 年 4 月全球上线 Windows PC（Steam）。团队在更新中说明：「我们知道很多人希望更早玩到，我们也是。游戏目前已能从开头玩到结尾，但仍有大量测试、平衡与打磨要做，不想让第一周变成我们发现哪里坏了的一周。4 月给了我们足够时间。」抢先体验需购买 Founder's Pack：每个礼包都会以商城货币形式返还高于定价的价值，「不是买门票，而是以最好的汇率买商城货币，抢先体验随之附送」，且从抢先体验到 1.0 不会清进度；游戏本体在 1.0 时对所有人免费。不直接开放给所有人的原因是大规模免费涌入的压力——抢先体验让服务器可以逐步扩容、按真实玩家数据调平衡。Founder's Pack 价格、确切发售日与 1.0 路线图将在 4 月前公布。推文称游戏有十几位以上英雄（Steam 商店简介写超过 20 位可玩英雄），各有独特机制、特性与故事定位。推文获 1 赞、270 播放。",
+          "recommendation": "《Drakantos》：Wingeon 的怀旧像素风 MMORPG 定档 2027 年 4 月，20+ 可玩英雄、本体免费——270 播放",
+          "featured": true,
+          "game_ref": "Drakantos",
+          "enrichment": {
+            "game_name": "Drakantos",
+            "genre": "MMORPG / 像素风 / 动作冒险",
+            "developer": "Wingeon Game Studios LLC（独立开发，同时自发行）",
+            "platforms": [
+              "Windows PC (Steam)",
+              "Linux"
+            ],
+            "price": "免费游玩（F2P）；抢先体验需购买 Founder's Pack（内含高于定价的商城货币）",
+            "release_date": "2027年4月（Steam 抢先体验）",
+            "steam_rating": "未发售 · 暂无用户评测",
+            "steam_url": "https://store.steampowered.com/app/2454980/Drakantos/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2454980/header.jpg?t=1797532888",
+            "youtube_video": null,
+            "pcu": "暂未发售",
+            "current_players": "暂未发售",
+            "estimated_sales": "暂无官方数据",
+            "gi_summary": "「怀旧像素风」套「MMORPG」：Wingeon Game Studios 独立开发，超 20 位可玩英雄，本体免费，2027 年 4 月 Steam 抢先体验",
+            "description": "【核心玩法】《Drakantos》是一款致敬旧世代像素风的免费 MMORPG，玩家与好友组队冒险，可从超过 20 位可玩英雄中选择角色，每位英雄都有各自独特的机制、特性与故事定位。Steam 商店标签为动作、冒险、独立、大型多人在线、角色扮演，支持多人合作、在线合作与玩家对战。\n\n【开发与进度】由 Wingeon Game Studios 独立开发与发行。团队在 12 月 29 日的更新中确认游戏已能从开头玩到结尾，2027 年 4 月进入 Steam 抢先体验；剩余时间用于测试、平衡与打磨，Founder's Pack 价格、确切发售日与 1.0 路线图将在 4 月前公布。\n\n【商业模式】本体免费游玩（F2P），1.0 时任何玩家都能免费下载；抢先体验需购买 Founder's Pack，礼包会以商城货币形式返还高于定价的价值，团队特意强调「不是买门票」，且抢先体验到 1.0 不会重置进度。\n\n【优势】20+ 英雄的像素 MMORPG 在独立体量里很少见；团队明确「不重置进度、不做门票式收费」的沟通降低了玩家对 EA 的疑虑；PC 与 Linux 双平台支持。\n\n【风险与不足】抢先体验期服务器容量与数值平衡仍待验证；免费 + 商城货币模式对长期留存与内容更新速度要求高；目前只公布 Windows 与 Linux，主机与移动端未提。\n\n【综合评价】一款把「像素怀旧 + 现代 MMO 运营」拼在一起的小团队作品，节奏上选择用 Founder's Pack 换容量与时间，属于对独立团队比较稳妥的抢先体验路径。",
+            "why_notable": "独立团队 Wingeon 的像素风 MMORPG 定档 2027 年 4 月抢先体验，超 20 位可玩英雄、本体免费且承诺不清进度"
+          }
+        },
+        {
+          "idx": "新游推文 02",
+          "source": "Niche Gamer（@nichegamer）· 游戏媒体",
+          "tags": [
+            "Anomaly Inspector Simulator",
+            "SCP",
+            "Papers Please",
+            "恐怖模拟"
+          ],
+          "title": "《Anomaly Inspector Simulator》：「《Papers, Please》× SCP」第一人称恐怖模拟，检查橡皮鸭等异常物并决定其命运，免费 Demo 已上线",
+          "en_title": "Papers, Please meets SCP in new horror game Anomaly Inspector Simulator: https://t.co/wW3TRRPrdn https://t.co/LBVZ9oQq2M",
+          "full_text": "Papers, Please meets SCP in new horror game Anomaly Inspector Simulator: https://t.co/wW3TRRPrdn https://t.co/LBVZ9oQq2M",
+          "author": "Niche Gamer",
+          "date": "2026-12-29",
+          "likes": 2,
+          "views": 172,
+          "link": "https://x.com/nichegamer/status/2137959388098724068",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HauOu9nXgAAN-Vr.jpg"
+          },
+          "summary": "Niche Gamer 报道：独立开发者 Mind Creations 公布第一人称恐怖模拟游戏《Anomaly Inspector Simulator》，灵感来自《Papers, Please》与 SCP 宇宙。玩家是秘密政府机构「异常管控局」的检查员，每天有数十件物品送进部门——从花园小矮人到充气火烈鸟，其中一些拥有能打破物理与现实法则的危险特性。玩家用伽马扫描仪、红外相机等专用设备逐件检查，进行实验、填写必要文书，最终决定每件异常物的处置。报道称游戏后期会明显变暗：可以把人当作实验对象，去验证一件看似无害的物品是否具有致命特性；一旦异常逃逸，还要一边维持日常检查一边收容它，升级工作台能让工作更从容。游戏正在为 PC（Steam）开发，发售日未定；已可下载免费可玩 Demo，内容覆盖入职异常接收部门的最初几天。推文获 2 赞、172 播放。",
+          "recommendation": "《Anomaly Inspector Simulator》：「《Papers, Please》× SCP」式恐怖模拟，检查异常物并决定其命运——172 播放",
+          "game_ref": "Anomaly Inspector Simulator",
+          "enrichment": {
+            "game_name": "Anomaly Inspector Simulator",
+            "genre": "恐怖 / 模拟 / 独立",
+            "developer": "Mind Creations（独立开发）",
+            "platforms": [
+              "Windows PC (Steam)"
+            ],
+            "price": "未公布（免费 Demo 已上线）",
+            "release_date": null,
+            "steam_rating": "未发售 · 暂无用户评测",
+            "steam_url": "https://store.steampowered.com/app/4663760/Anomaly_Inspector_Simulator/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4663760/02a85710d700e252385eb65d141efe40c14bb087/header.jpg?t=1795177255",
+            "youtube_video": null,
+            "pcu": "暂未发售",
+            "current_players": "暂未发售",
+            "estimated_sales": "暂无官方数据",
+            "gi_summary": "「SCP 风设定」套「《Papers, Please》检查式玩法」：Mind Creations 开发的第一人称恐怖模拟，免费 Demo 已上线",
+            "description": "【核心玩法】玩家是秘密政府机构「异常管控局」的特工，每天要检查数十件送来的可疑物品——从花园小矮人到充气火烈鸟，其中一些带有能打破物理与现实法则的危险特性。玩家使用伽马扫描仪、红外相机等专业设备检查物品、做实验、填写文书，并最终决定它的处置方式。Steam 商店把本作一句话概括为「SCP 风格设定下的《Papers, Please》」。\n\n【玩法递进】随着流程推进，游戏会引入更黑暗的内容：可以把人当作实验体，去验证某件看似无害的物品是否具备致命特性；一旦异常逃逸，还要在维持日常检查的同时进行收容。工作台可以升级，让检查与应对更从容。\n\n【类型与标签】Steam 归类为休闲、独立、模拟，单人游玩，支持 Steam 成就与云存档；商店与媒体都强调 SCP 式设定与文书、鉴定驱动的节奏。\n\n【优势】把「审阅—判断」的文书玩法与 SCP 怪谈结合，题材辨识度高；免费 Demo 覆盖入职头几天，降低试错门槛。\n\n【不足与未知】开发者是小型独立团队，发售日尚未确定；恐怖演出与重复性文书的平衡仍需观察，Demo 之后的系统深度未公布。\n\n【综合评价】属于「SCP + 文书判定」细分品类里题材最直白的一款，值不值得追要看后续能否在异常物种类与判定逻辑上做出足够多的变化。",
+            "why_notable": "《Papers, Please》式文书检查 + SCP 怪谈，免费 Demo 已可玩；由独立开发者 Mind Creations 打造"
+          }
+        },
+        {
+          "idx": "新游推文 03",
+          "source": "Niche Gamer（@nichegamer）· 游戏媒体",
+          "tags": [
+            "Grime II",
+            "类银河恶魔城",
+            "评测",
+            "Clover Bite"
+          ],
+          "title": "Niche Gamer 评测《Grime II》：「华丽、怪诞、令人满足」的类银河恶魔城，8.5 分——Clover Bite 开发、Kwalee 发行，Steam 已累计 2,147 篇用户评测",
+          "en_title": "[REVIEW] Grime 2 is gorgeous, grotesque, and highly gratifying!\n\nhttps://t.co/BXcXJPEK73 \n\nTough as nails and artfully directed-visually, practically, and musically-Grime II delivers a Metroidvania experience that should thrill fans of the genre~ https://t.co/T0jWDWtpSF",
+          "full_text": "[REVIEW] Grime 2 is gorgeous, grotesque, and highly gratifying!\n\nhttps://t.co/BXcXJPEK73 \n\nTough as nails and artfully directed-visually, practically, and musically-Grime II delivers a Metroidvania experience that should thrill fans of the genre~ https://t.co/T0jWDWtpSF",
+          "author": "Niche Gamer",
+          "date": "2026-12-29",
+          "likes": 18,
+          "views": 4375,
+          "link": "https://x.com/nichegamer/status/2137717772700332415",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2137717728106438657/pu/img/HDTTQQW8PI_-Ehn3.jpg",
+            "video_url": "https://x.com/nichegamer/status/2137717772700332415"
+          },
+          "summary": "Niche Gamer 于 12 月 28 日发布《Grime II》评测（作者 Calvin Barrett，评分 8.5/10）。评测信息：《Grime II》由 Clover Bite 开发、Kwalee 发行，平台为 PC（Steam）、PS5、Xbox Series X|S 与 Switch 2（评测用 Switch 2 版），2026 年 4 月 1 日发售（Switch 2 版 11 月 26 日），价格 27.99 美元。评测称本作是经典类银河恶魔城：玩家扮演从虚无中诞生、被造物主厌恶的「形态窃取者」，在 2D 平面跑跳战斗，双手可化作卷须吞噬敌人，敌人眩晕时冲刺可复制其形态并召唤「幻体」助战；武器包括巨斧、手刀、飞刀与重锤，各有专属特殊攻击；核心是高风险高回报的招架 + 闪避 + 体力管理，Boss 战需反复试错背板。评测认为约 25 小时通关，美术与配乐是最大亮点，NPC 对话自然；主要扣分点是性能——Switch 2 版切换武器或进入新区域时会卡顿甚至冻结数秒、检查点有加载画面、掉帧常见，还遇到一次 Boss 场地没有敌人的 glitch 被迫重启，报道称其他平台也有类似性能问题。推文获 18 赞、4,375 播放。",
+          "recommendation": "Niche Gamer 给《Grime II》打 8.5 分：华丽怪诞的类银河恶魔城，战斗与美术出色、Switch 2 版掉帧——4,375 播放",
+          "game_ref": "Grime II",
+          "enrichment": {
+            "game_name": "Grime II",
+            "genre": "类银河恶魔城 / 动作 / 角色扮演",
+            "developer": "Clover Bite（开发）· Kwalee（发行）",
+            "platforms": [
+              "Steam (PC)",
+              "PS5",
+              "Xbox Series X|S",
+              "Switch 2"
+            ],
+            "price": "¥72.00（Steam 现 25% 折扣，原价 ¥96.00）；评测标注 $27.99",
+            "release_date": "已发售 · 2026年3月31日（Steam）/ 评测标注 2026年4月1日；Switch 2 版 2026年11月26日",
+            "steam_rating": "Steam 2,147 篇用户评测",
+            "steam_url": "https://store.steampowered.com/app/2529790/GRIME_II/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/5bf707f80269c434755227da6c2a96df9e7c2d85/header.jpg?t=1795773527",
+            "youtube_video": null,
+            "pcu": "暂无当日榜单数据",
+            "current_players": "暂无",
+            "estimated_sales": "暂无官方数据",
+            "gi_summary": "「手绘怪诞美术」套「类银河恶魔城」：Clover Bite 开发、Kwalee 发行，Steam 2,147 篇用户评测，Niche Gamer 评 8.5 分",
+            "description": "【核心玩法】《Grime II》是 Clover Bite 开发、Kwalee 发行的类银河恶魔城动作游戏，场景在 2D 平面上展开。玩家扮演从虚无中诞生、被造物主厌恶的「形态窃取者」，双手可化作卷须吞噬敌人；把敌人打进眩晕后冲刺穿过去，可以复制其形态并召唤同形态的「幻体」在需要时替你作战。\n\n【战斗系统】武器含巨斧、手刀、飞刀与重锤，各有专属特殊攻击与攻击节奏，攻击会消耗体力，无脑连按反而最差。核心是高风险高回报的招架（parry）：在攻击命中前的瞬间招架可吸收伤害并加倍奉还，配合闪避与无敌帧处理不同敌人；Boss 战需要反复试错、记住攻击模式。\n\n【内容与流程】评测认为通关约 25 小时；地图线性但留有分支捷径与「高路/低路」选择（低路怪物更强但可能有回报），NPC 对话自然、把世界观讲得可信。\n\n【美术与音乐】手绘质感的怪诞世界（「Goopy, grotesquely beautiful」）是最大亮点，配乐以打击乐为主、随战斗与探索切换，评测称几乎没有洗脑旋律但很契合氛围。\n\n【优势】招架与武器系统深度足、探索与战斗节奏统一、美术与 NPC 文本质量高。\n\n【不足】性能问题明显：Switch 2 版切武器/进新区域会卡顿甚至冻结数秒，检查点有加载画面、掉帧常见，评测中还遇到 Boss 场地没有敌人的 glitch 需重启；报道称其他平台也存在类似性能问题。\n\n【综合评价】Niche Gamer 给出 8.5/10，认为若能接受性能瑕疵，这是 2026 年类银河恶魔城的一个优秀范例。",
+            "why_notable": "类银河恶魔城，Niche Gamer 8.5 分；Clover Bite 开发、Kwalee 发行，Steam 累计 2,147 篇用户评测、现价 ¥72"
+          }
+        },
+        {
+          "idx": "新游参考 01",
+          "source": "RagerYT（@RagerrrYT）· 开发者/玩家",
+          "tags": [
+            "AI 做游戏",
+            "演示视频",
+            "vibe coding"
+          ],
+          "title": "RagerYT 转发一段「AI 味」游戏演示并放话：「你敢说这是 AI 垃圾吗？欢迎来到下一代游戏」——479 赞 / 4.6 万播放",
+          "en_title": "🚨 I dare you to call this game AI slop.\n\nWelcome to the next generation of gaming. https://t.co/7m8GvtjuQf",
+          "full_text": "🚨 I dare you to call this game AI slop.\n\nWelcome to the next generation of gaming. https://t.co/7m8GvtjuQf",
+          "author": "RagerYT",
+          "date": "2026-12-28",
+          "likes": 479,
+          "views": 45945,
+          "link": "https://x.com/RagerrrYT/status/2137647274167615516",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2136897725954449409/img/lyXGvdh2s-14h7cS.jpg",
+            "video_url": "https://x.com/RagerrrYT/status/2137647274167615516"
+          },
+          "summary": "RagerYT 发推附一段游戏演示视频，配文「I dare you to call this game AI slop. Welcome to the next generation of gaming.」（你敢说这是 AI 垃圾吗？欢迎来到下一代游戏）。推文外链指向 @cabinw 的原帖视频。推文未给出游戏名、开发者、平台与试玩地址，仅凭视频难以核实制作方式。推文获 479 赞、45,945 播放、79 条评论、22 次分享。",
+          "recommendation": "RagerYT 放话「你敢说这是 AI 垃圾吗」的游戏演示：原帖来自 @cabinw，未署名——479 赞 / 4.6 万播放",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 02",
+          "source": "Windpress（@Windpress）· 开发者",
+          "tags": [
+            "vibe coding",
+            "农场",
+            "演示视频"
+          ],
+          "title": "vibe coding 出的农场游戏：Windpress 称「一口吃掉整个农场」，可能是他见过最奇怪的 Vibe Coded 游戏之一",
+          "en_title": "Eating the ENTIRE farm in one single bite.  This might be one of the strangest Vibe Coded games I have seen. https://t.co/w3svOFl5sT",
+          "full_text": "Eating the ENTIRE farm in one single bite.  This might be one of the strangest Vibe Coded games I have seen. https://t.co/w3svOFl5sT",
+          "author": "Windpress",
+          "date": "2026-12-29",
+          "likes": 159,
+          "views": 31551,
+          "link": "https://x.com/Windpress/status/2137820922912677956",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2137817021886681088/img/p2gb3OEy-W6LR-yq.jpg",
+            "video_url": "https://x.com/Windpress/status/2137820922912677956"
+          },
+          "summary": "Windpress 发推展示一段游戏视频，配文「Eating the ENTIRE farm in one single bite. This might be one of the strangest Vibe Coded games I have seen.」（一口吃掉整个农场。这可能是我见过最奇怪的 vibe coding 游戏之一）。推文未给出游戏名、开发者与试玩链接。推文获 159 赞、31,551 播放、5 条评论、8 次分享。",
+          "recommendation": "vibe coding 农场游戏演示：「一口吃掉整个农场」，Windpress 称见过最奇怪的 vibe coded 游戏——159 赞",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 03",
+          "source": "Niche Gamer（@nichegamer）· 游戏媒体",
+          "tags": [
+            "The Awakener: Battle Tendency",
+            "PS5 移植",
+            "刷宝 ARPG"
+          ],
+          "title": "Niche Gamer：《The Awakener: Battle Tendency》突袭登陆 PS5——Taner Games 的 3D 刷宝动作 RPG，2026 年 5 月已上 Steam",
+          "en_title": "The Awakener: Battle Tendency got a surprise PS5 port: https://t.co/mh05wf8cV6 https://t.co/JGCqtLLB6d",
+          "full_text": "The Awakener: Battle Tendency got a surprise PS5 port: https://t.co/mh05wf8cV6 https://t.co/JGCqtLLB6d",
+          "author": "Niche Gamer",
+          "date": "2026-12-29",
+          "likes": 4,
+          "views": 381,
+          "link": "https://x.com/nichegamer/status/2137957446949716458",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HauM97GWQAAz1Ii.jpg"
+          },
+          "summary": "Niche Gamer 报道：开发商 Taner Games 为其地牢爬行式砍杀动作 RPG《The Awakener: Battle Tendency》突然推出 PS5 移植版，现已在全球 PS5 上线；本作此前于 2026 年 5 月登陆 PC（Steam）。官方介绍称本作是第三人称动作 RPG，结合砍杀战斗、刷装备与词缀驱动的构筑：玩家指挥「觉醒者」在变换的幻影战场上与众英雄并肩作战、对抗侵蚀之王；装备有随机词缀，可组合出连锁闪电、暴击落陨石、叠攻速等流派，团队在测试时见过玩家研究出他们没想到的 build；官方称内容约 20–50 小时，并强调不做每日打卡的 live service、不卖 pay-to-win 外观、不搞 FOMO 机制。推文获 4 赞、381 播放。",
+          "recommendation": "《The Awakener: Battle Tendency》突袭登陆 PS5：Taner Games 的刷宝 ARPG，5 月已上 Steam——381 播放",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 04",
+          "source": "にゅーる（@Neu_L3）· 日本独立开发者",
+          "tags": [
+            "Dogeza Truck",
+            "独立游戏",
+            "土下座"
+          ],
+          "title": "日本开发者 にゅーる 做了个「卡车土下座」游戏：让卡车行日式谢罪礼，标签 #DogezaTruck",
+          "en_title": "I made a game where a truck does Dogeza \n(extreme Japanese apology) 🚚\n\n#gamedev #indiegame #DogezaTruck https://t.co/9sYJPOV2bl",
+          "full_text": "I made a game where a truck does Dogeza \n(extreme Japanese apology) 🚚\n\n#gamedev #indiegame #DogezaTruck https://t.co/9sYJPOV2bl",
+          "author": "にゅーる",
+          "date": "2026-12-29",
+          "likes": 1,
+          "views": 29,
+          "link": "https://x.com/Neu_L3/status/2137926616269652186",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2137826413776699392/img/t6BPnLTEPvstPhVD.jpg",
+            "video_url": "https://x.com/Neu_L3/status/2137926616269652186"
+          },
+          "summary": "日本独立开发者 にゅーる（@Neu_L3）发推介绍自己做的游戏：「I made a game where a truck does Dogeza (extreme Japanese apology)」，附演示视频并带 #gamedev #indiegame #DogezaTruck 标签。推文未给出平台与发售信息。推文获 1 赞、29 播放。",
+          "recommendation": "日本开发者做了个「卡车土下座」游戏：让卡车行日式谢罪礼，带 #DogezaTruck——29 播放",
+          "unselected": true
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "开发工具",
+      "title_en": "DEV TOOLS",
+      "color": "#60a5fa",
+      "items": [
+        {
+          "idx": "开发工具 01",
+          "source": "Jack（@Jackmudr）· 中文游戏开发资讯作者",
+          "tags": [
+            "GitHub 开源",
+            "Godot",
+            "Unity MCP",
+            "AI 协作"
+          ],
+          "title": "Jack 整理 20 个游戏开发 GitHub 开源项目：Godot/Unity MCP、SuperTuxKart、City Builder、LimboAI、Veloren、Nakama 等，并附给 AI 的提示词",
+          "en_title": "为什么别人用 Claude Opus 5.6 已经开始做赛车、射击甚至开放世界游戏了，你让 AI 写个小游戏，还在跟人物穿模、碰撞失效较劲？🤯\n\n很多游戏开发中最难搞的功能，GitHub 上早就有人写好了，根本没必要让 AI 从头实现一遍。\n\n整理了20个游戏开发项目，从游戏引擎、现成游戏源码，到地形生成、敌人行为、多人联机，全都有。\n\n🎮 一、让 AI 直接操控游戏引擎\n\n▪️ Godot：免费的2D/3D游戏引擎，独立游戏开发首选之一。\n\nhttps://t.co/094zrDSOEj\n\n▪️ Godot AI：通过 MCP 让 Claude Code 直接操作 Godot，创建场景、编写脚本和调试游戏。\n\nhttps://t.co/PdswGBju6X\n\n▪️ Unity MCP：让 AI 直接参与 Unity 游戏开发。\n\nhttps://t.co/nfADeoXXRV\n\n▪️ GDevelop：可视化游戏开发工具，不会编程也能上手。\n\nhttps://t.co/b2n2wqZUkv\n\n🏎️ 二、赛车、飞行与模拟经营\n\n▪️ SuperTuxKart：一款拥有完整玩法的开源3D赛车游戏，可以直接研究源码进行二次开发。\n\nhttps://t.co/IBrbIEiecw\n\n▪️ Road Generator：快速生成3D公路、赛道、交叉路口和车辆行驶路径。\n\nhttps://t.co/NBibbdXNIF\n\n▪️ JSBSim：飞行动力学模拟引擎，用于实现更真实的飞机操控。\n\nhttps://t.co/x3vIjJJ0Dt\n\n▪️ City Builder：现成的3D城市建造游戏模板，建筑放置、拆除、镜头控制和存档功能都做好了。\n\nhttps://t.co/w725eFrrjR\n\n🔫 三、射击、格斗与角色控制\n\n▪️ Starter Kit FPS：现成的第一人称射击游戏开发模板。\n\nhttps://t.co/ZaJKSjwGU1\n\n▪️ LimboAI：给敌人和 NPC 添加巡逻、追踪、攻击等行为逻辑。\n\nhttps://t.co/MDQ364tcH6\n\n▪️ Phantom Camera：实现角色跟随、镜头切换和动态运镜。\n\nhttps://t.co/p6hBGGncwE\n\n▪️ Material Maker：程序化生成金属、岩石、木材等游戏材质。\n\nhttps://t.co/JyswdYyhvF\n\n🌍 四、开放世界与剧情游戏\n\n▪️ Veloren：完整的开源体素世界 RPG，可以研究地图、角色、战斗和多人游戏的实现。\n\nhttps://t.co/DukWAwNgU3\n\n▪️ Terrain3D：高性能3D地形系统，用来制作山脉、峡谷和大型游戏地图。\n\nhttps://t.co/y16nR3y7kQ\n\n▪️ Scatter：自动在地图上分布树木、草地、岩石等场景物体。\n\nhttps://t.co/RoGZwh4W3r\n\n▪️ Dialogic：实现角色对话、剧情分支和玩家选项。\n\nhttps://t.co/hi9EmnpTL5\n\n▪️ Ren’Py：专门用于制作视觉小说、恋爱模拟和互动剧情游戏。\n\nhttps://t.co/3vEA9rpoKR\n\n🕹️ 五、多人联机、VR与移动端\n\n▪️ Nakama：提供多人联机、好友、排行榜、匹配等游戏后端功能。\n\nhttps://t.co/rZ7OCUoHrk\n\n▪️ A-Frame：直接在浏览器中开发3D和VR游戏。\n\nhttps://t.co/02EwstPJMH\n\n▪️ Defold：支持移动端、网页和桌面平台的轻量级游戏引擎。\n\nhttps://t.co/VrPlyvx7nb\n\n🔥 不需要把20个项目全部安装。\n\n想做什么类型的游戏，就把这份清单连同下面的提示词一起发给 Claude Code 或 Codex：\n\n「我想开发一款【填写游戏类型】游戏。请阅读上述 GitHub 项目的文档，根据我的需求选择合适的游戏引擎、现成模板和功能插件。\n\n检查版本兼容性与许可证，优先复用成熟代码，不要重复实现已有功能。\n\n完成环境配置、项目搭建、核心玩法开发和自动化测试，先交付一个可以实际运行和操作的游戏 Demo，再逐步完善画面和玩法。」\n\n尤其是那些一直想做一款属于自己的游戏，却被编程和游戏引擎劝退的兄弟。\n\n先挑一个现成的游戏模板，让 AI 按照你自己的想法改一版试试。 https://t.co/ZWlAk2TzlN",
+          "full_text": "为什么别人用 Claude Opus 5.6 已经开始做赛车、射击甚至开放世界游戏了，你让 AI 写个小游戏，还在跟人物穿模、碰撞失效较劲？🤯\n\n很多游戏开发中最难搞的功能，GitHub 上早就有人写好了，根本没必要让 AI 从头实现一遍。\n\n整理了20个游戏开发项目，从游戏引擎、现成游戏源码，到地形生成、敌人行为、多人联机，全都有。\n\n🎮 一、让 AI 直接操控游戏引擎\n\n▪️ Godot：免费的2D/3D游戏引擎，独立游戏开发首选之一。\n\nhttps://t.co/094zrDSOEj\n\n▪️ Godot AI：通过 MCP 让 Claude Code 直接操作 Godot，创建场景、编写脚本和调试游戏。\n\nhttps://t.co/PdswGBju6X\n\n▪️ Unity MCP：让 AI 直接参与 Unity 游戏开发。\n\nhttps://t.co/nfADeoXXRV\n\n▪️ GDevelop：可视化游戏开发工具，不会编程也能上手。\n\nhttps://t.co/b2n2wqZUkv\n\n🏎️ 二、赛车、飞行与模拟经营\n\n▪️ SuperTuxKart：一款拥有完整玩法的开源3D赛车游戏，可以直接研究源码进行二次开发。\n\nhttps://t.co/IBrbIEiecw\n\n▪️ Road Generator：快速生成3D公路、赛道、交叉路口和车辆行驶路径。\n\nhttps://t.co/NBibbdXNIF\n\n▪️ JSBSim：飞行动力学模拟引擎，用于实现更真实的飞机操控。\n\nhttps://t.co/x3vIjJJ0Dt\n\n▪️ City Builder：现成的3D城市建造游戏模板，建筑放置、拆除、镜头控制和存档功能都做好了。\n\nhttps://t.co/w725eFrrjR\n\n🔫 三、射击、格斗与角色控制\n\n▪️ Starter Kit FPS：现成的第一人称射击游戏开发模板。\n\nhttps://t.co/ZaJKSjwGU1\n\n▪️ LimboAI：给敌人和 NPC 添加巡逻、追踪、攻击等行为逻辑。\n\nhttps://t.co/MDQ364tcH6\n\n▪️ Phantom Camera：实现角色跟随、镜头切换和动态运镜。\n\nhttps://t.co/p6hBGGncwE\n\n▪️ Material Maker：程序化生成金属、岩石、木材等游戏材质。\n\nhttps://t.co/JyswdYyhvF\n\n🌍 四、开放世界与剧情游戏\n\n▪️ Veloren：完整的开源体素世界 RPG，可以研究地图、角色、战斗和多人游戏的实现。\n\nhttps://t.co/DukWAwNgU3\n\n▪️ Terrain3D：高性能3D地形系统，用来制作山脉、峡谷和大型游戏地图。\n\nhttps://t.co/y16nR3y7kQ\n\n▪️ Scatter：自动在地图上分布树木、草地、岩石等场景物体。\n\nhttps://t.co/RoGZwh4W3r\n\n▪️ Dialogic：实现角色对话、剧情分支和玩家选项。\n\nhttps://t.co/hi9EmnpTL5\n\n▪️ Ren’Py：专门用于制作视觉小说、恋爱模拟和互动剧情游戏。\n\nhttps://t.co/3vEA9rpoKR\n\n🕹️ 五、多人联机、VR与移动端\n\n▪️ Nakama：提供多人联机、好友、排行榜、匹配等游戏后端功能。\n\nhttps://t.co/rZ7OCUoHrk\n\n▪️ A-Frame：直接在浏览器中开发3D和VR游戏。\n\nhttps://t.co/02EwstPJMH\n\n▪️ Defold：支持移动端、网页和桌面平台的轻量级游戏引擎。\n\nhttps://t.co/VrPlyvx7nb\n\n🔥 不需要把20个项目全部安装。\n\n想做什么类型的游戏，就把这份清单连同下面的提示词一起发给 Claude Code 或 Codex：\n\n「我想开发一款【填写游戏类型】游戏。请阅读上述 GitHub 项目的文档，根据我的需求选择合适的游戏引擎、现成模板和功能插件。\n\n检查版本兼容性与许可证，优先复用成熟代码，不要重复实现已有功能。\n\n完成环境配置、项目搭建、核心玩法开发和自动化测试，先交付一个可以实际运行和操作的游戏 Demo，再逐步完善画面和玩法。」\n\n尤其是那些一直想做一款属于自己的游戏，却被编程和游戏引擎劝退的兄弟。\n\n先挑一个现成的游戏模板，让 AI 按照你自己的想法改一版试试。 https://t.co/ZWlAk2TzlN",
+          "author": "Jack",
+          "date": "2026-12-29",
+          "likes": 142,
+          "views": 18248,
+          "link": "https://x.com/Jackmudr/status/2137751963857211672",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2137492532263038976/img/eautwz7omXRDmjqL.jpg",
+            "video_url": "https://x.com/Jackmudr/status/2137751963857211672"
+          },
+          "summary": "Jack 发推整理 20 个游戏开发相关的 GitHub 开源项目，分五类：一、让 AI 直接操控引擎——Godot、Godot AI（通过 MCP 让 Claude Code 操作 Godot 创建场景/写脚本/调试）、Unity MCP、GDevelop；二、赛车、飞行与模拟经营——SuperTuxKart（开源 3D 赛车，可直接研究源码二次开发）、Road Generator（生成 3D 公路/赛道/交叉路口与行驶路径）、JSBSim（飞行动力学模拟）、City Builder（3D 城市建造模板，含建造/拆除/镜头/存档）；三、射击格斗与角色控制——Starter Kit FPS、LimboAI（敌人/NPC 巡逻、追踪、攻击行为）、Phantom Camera（跟随、切换与动态运镜）、Material Maker（程序化材质）；四、开放世界与剧情——Veloren（开源体素世界 RPG）、Terrain3D（高性能 3D 地形）、Scatter（场景物体自动分布）、Dialogic（对话与剧情分支）、Ren'Py（视觉小说与互动剧情）；五、多人联机、VR 与移动端——Nakama（联机/好友/排行榜/匹配后端）、A-Frame（浏览器 3D/VR）、Defold（移动/网页/桌面的轻量引擎）。文末给出一段提示词：让 Claude Code/Codex 先读这些项目文档，再按需求选引擎、模板与插件，检查版本兼容性与许可证、优先复用成熟代码，先交付可运行 Demo。推文获 142 赞、18,248 播放、8 条评论、25 次分享。",
+          "recommendation": "Jack 整理 20 个游戏开发 GitHub 项目：引擎/MCP/地形/敌人 AI/联机，附一段让 AI 直接上手的提示词——142 赞",
+          "analysis": "把「让 AI 做游戏」从空转 prompt 变成「先选工程底座再动手」：用 MCP 接引擎、用成熟模板接管通用功能（地形、镜头、对话、联机），Agent 只负责组合与改动。真正稀缺的从此不是代码，而是选型与验收能力。对团队的启发是维护一份「可复用底座清单」并配好许可证检查，让 AI 生成的第一步就站在可靠轮子上。",
+          "featured": true
+        },
+        {
+          "idx": "开发工具 02",
+          "source": "makery, inc.（@makeryinc）· 日本游戏开发资讯",
+          "tags": [
+            "游戏手感",
+            "动作设计",
+            "参数化",
+            "game feel"
+          ],
+          "title": "makery 日文详解「20 个让游戏手感变好的设计技巧」：土狼时间 0.1 秒、输入缓冲、受击判定缩小、命中停顿 0.05 秒、延迟血条等",
+          "en_title": "ゲームを「触っていて気持ちいい」と感じさせる20の工夫を図解したポストが話題です。\n\n具体的な手順やよくある失敗まで網羅されており、大変参考になったので日本語で要約してみました。\n(番号は引用元の画像と合わせてあります)\n\n---\n\n■ 移動・ジャンプの快適さ\n\n1. コヨーテタイム\n足場から落ちた直後も0.1秒ほどジャンプを受け付けます。\n\n2. 先行入力\n着地直前のジャンプ入力を接地と同時に発動させます。\n\n5. 速い落下\n落下時だけ重力を1.5倍ほど強め、次の動きへ素早く移れるようにします。\n\n6. ジャンプの高さ調整\nボタンを短く押せば低く、長く押せば高く跳べます。\n\n17. ダッシュの回復\n着地で空中ダッシュが回復します。小さな足場も次の動きを考える拠点になります。\n\n■ 戦闘の手触りとやさしさ\n\n4. やさしい当たり判定\n被弾判定を見た目より少し小さくします。かすった弾は避けた扱いにします。\n\n8. 動作のキャンセル\n攻撃ヒット後の隙は回避で中断できます。空振り時の隙は長めに残します。\n\n10. 無敵時間\n回避中の一瞬だけダメージを無効化します。タイミングが合えば刃もすり抜けられます。\n\n11. 弾の補正\nわずかに逸れた弾の軌道を微調整し、狙いどおりに当たった感覚を作ります。\n\n12. 最後のチャンス\n致命傷を受けても一度だけ体力1で耐えさせます。次の判断の重みが増します。\n\n■ 敵の設計と視認性\n\n7. カメラの先読み\n進行方向へカメラを少しずらし、罠に反応する余裕を作ります。\n\n9. 攻撃の予兆\n敵に攻撃前の予備動作を入れ、見てから対応できる時間を作ります。\n\n14. 攻撃枠\n大勢の敵に囲まれても同時攻撃の数を制限します（目安は2体）。\n\n15. 画面外からの攻撃\n死角からの攻撃は方向が分かる音と画面端の警告で知らせます。\n\n■ 手応えを生む演出\n\n3. ヒットストップ\n攻撃が当たった瞬間に0.05秒ほど動きを止め、衝撃を目で捉えやすくします。\n\n13. 遅れて減る体力バー\n体力はすぐ減らし、減った分を薄い色で一瞬だけ残してダメージ量を見せます。\n\n18. 効果音の重ねがけ\n鋭い音・低い衝撃音・空間の響きを重ね、それぞれに別の役割を持たせます。\n\n■ テンポと学習設計\n\n16. アイテムの吸い寄せ\n近くのコインを自動で引き寄せ、細かく位置を合わせて拾う手間を省きます。\n\n19. すぐに再挑戦\n難所の直前から再開させ、タイミングを覚えているうちにやり直せるようにします。\n\n20. 教える→試す→ひねる\n安全な場所で教え、障害物で試し、最後にルールを1つ変えて応用させます。\n\n---\n\n元投稿の画像とあわせて見るとよりイメージしやすいです。\n\nコーディング自体の敷居は下がったのものの、やはりこういったゲーム体験の設計に関する知識を持っているか否かでクオリティに差が出ますので、しっかりと学んで制作に活かしましょう。",
+          "full_text": "ゲームを「触っていて気持ちいい」と感じさせる20の工夫を図解したポストが話題です。\n\n具体的な手順やよくある失敗まで網羅されており、大変参考になったので日本語で要約してみました。\n(番号は引用元の画像と合わせてあります)\n\n---\n\n■ 移動・ジャンプの快適さ\n\n1. コヨーテタイム\n足場から落ちた直後も0.1秒ほどジャンプを受け付けます。\n\n2. 先行入力\n着地直前のジャンプ入力を接地と同時に発動させます。\n\n5. 速い落下\n落下時だけ重力を1.5倍ほど強め、次の動きへ素早く移れるようにします。\n\n6. ジャンプの高さ調整\nボタンを短く押せば低く、長く押せば高く跳べます。\n\n17. ダッシュの回復\n着地で空中ダッシュが回復します。小さな足場も次の動きを考える拠点になります。\n\n■ 戦闘の手触りとやさしさ\n\n4. やさしい当たり判定\n被弾判定を見た目より少し小さくします。かすった弾は避けた扱いにします。\n\n8. 動作のキャンセル\n攻撃ヒット後の隙は回避で中断できます。空振り時の隙は長めに残します。\n\n10. 無敵時間\n回避中の一瞬だけダメージを無効化します。タイミングが合えば刃もすり抜けられます。\n\n11. 弾の補正\nわずかに逸れた弾の軌道を微調整し、狙いどおりに当たった感覚を作ります。\n\n12. 最後のチャンス\n致命傷を受けても一度だけ体力1で耐えさせます。次の判断の重みが増します。\n\n■ 敵の設計と視認性\n\n7. カメラの先読み\n進行方向へカメラを少しずらし、罠に反応する余裕を作ります。\n\n9. 攻撃の予兆\n敵に攻撃前の予備動作を入れ、見てから対応できる時間を作ります。\n\n14. 攻撃枠\n大勢の敵に囲まれても同時攻撃の数を制限します（目安は2体）。\n\n15. 画面外からの攻撃\n死角からの攻撃は方向が分かる音と画面端の警告で知らせます。\n\n■ 手応えを生む演出\n\n3. ヒットストップ\n攻撃が当たった瞬間に0.05秒ほど動きを止め、衝撃を目で捉えやすくします。\n\n13. 遅れて減る体力バー\n体力はすぐ減らし、減った分を薄い色で一瞬だけ残してダメージ量を見せます。\n\n18. 効果音の重ねがけ\n鋭い音・低い衝撃音・空間の響きを重ね、それぞれに別の役割を持たせます。\n\n■ テンポと学習設計\n\n16. アイテムの吸い寄せ\n近くのコインを自動で引き寄せ、細かく位置を合わせて拾う手間を省きます。\n\n19. すぐに再挑戦\n難所の直前から再開させ、タイミングを覚えているうちにやり直せるようにします。\n\n20. 教える→試す→ひねる\n安全な場所で教え、障害物で試し、最後にルールを1つ変えて応用させます。\n\n---\n\n元投稿の画像とあわせて見るとよりイメージしやすいです。\n\nコーディング自体の敷居は下がったのものの、やはりこういったゲーム体験の設計に関する知識を持っているか否かでクオリティに差が出ますので、しっかりと学んで制作に活かしましょう。",
+          "author": "makery, inc.",
+          "date": "2026-12-29",
+          "likes": 287,
+          "views": 16543,
+          "link": "https://x.com/makeryinc/status/2137837435342233735",
+          "media": null,
+          "summary": "日本游戏开发资讯账号 makery 发推称，一张图解「让游戏玩起来很舒服（触っていて気持ちいい）的 20 个设计技巧」的帖文正在被热议，原帖连具体步骤与常见失败都写了；makery 把 20 条按编号整理成日文详解：移动与跳跃舒适度——1 土狼时间（离开平台后约 0.1 秒内仍接受跳跃输入）、2 输入缓冲（落地前一瞬的跳跃输入在接地瞬间触发）、5 更快的下落（下落时重力约 ×1.5）、6 跳跃高度可调（短按低跳、长按高跳）、17 冲刺落地回复；战斗手感——4 更宽容的受击判定（被打判定比看起来略小，擦弹算躲开）、8 动作取消（命中后用闪避取消后摇，挥空则保留较长硬直）、10 无敌时间（闪避瞬间无敌，可穿过刀刃）、11 子弹修正（对略微偏掉的弹道做微调强化「打中了」的感觉）、12 最后机会（受到致命伤可一次以 1 点体力存活）；敌人设计与可读性——7 镜头前瞻（朝前进方向偏移给反应余量）、9 攻击预兆（攻击前给预备动作）、14 攻击名额（同时攻击的敌人限制在约 2 体）、15 屏幕外攻击需有方向音与边缘警告；打击演出——3 命中停顿（命中瞬间停顿约 0.05 秒）、13 延迟血条（血量立刻扣，扣掉的部分用浅色短暂残留）、18 音效叠层（锐利音 + 低沉冲击音 + 空间混响各司其职）；节奏与学习设计——16 道具吸附（附近金币自动吸引）、19 立即重试（从难处前一点重新开始）、20 教→试→扭（安全处教学、障碍处验证、最后改一个规则做应用）。文末强调：写代码门槛降低了，但有没有这些游戏体验设计知识，品质差距会很大。推文获 287 赞、16,543 播放、1 条评论、19 次分享。",
+          "recommendation": "20 个让游戏手感变好的设计技巧日文详解：土狼时间 0.1 秒、输入缓冲、受击判定缩小、命中停顿 0.05 秒——287 赞",
+          "analysis": "这份清单的价值在于把「手感」拆成了可调参数：土狼时间 0.1 秒、下落重力 ×1.5、命中停顿 0.05 秒、同时攻击敌人上限 2 体——每一条都能直接写进策划文档与验收清单。对于用 AI 起项目的团队更是刚需：模型能一天搭出系统，但这些 0.05 秒级的细节决定了「能玩」还是「好玩」。建议把 20 条转成内部 checklist，每次垂直切片评审逐项过。",
+          "featured": true
+        },
+        {
+          "idx": "开发工具 03",
+          "source": "Edward（@HHAJIMINB）· 中文 AI 动画实践者",
+          "tags": [
+            "AI 3D 动画",
+            "提示词",
+            "IK/FK",
+            "角色动作"
+          ],
+          "title": "Edward 总结 AI 3D 动画提示词要点：先研究运动生物力学、定义步态参数、设关节解剖限制、IK 锁脚 + FK 收腿、自动检查脚滑与循环",
+          "en_title": "提示词在AI 3D动画里面尤其是手部的重要性太高了\n\n不管是什么模型，只要提示词不够精确动作还是会很僵硬\n\n在制作3D动画或者游戏的过程中可以跟AI这样说：\n\n1 ：让 AI 在生成关键帧之前先研究运动生物力学\n\n2 ：为每种动作定义步态参数，包括步频、步长和躯干前倾\n\n3 ：设定关节旋转、腕部偏斜和肘部屈曲的解剖限制\n\n4 ：用 IK 固定脚掌，用髋部驱动的 FK 完成腿部回收\n\n5 ：实现骨盆与躯干的反向旋转，以及头部稳定\n\n6 ：在肩、肘、腕之间加入时间偏移，让动作自然地延续下去\n\n7 ：要求自动检查脚部滑动、关节跳变和动画循环的连续性\n\n让你的提示词对人体骨骼更细致，做出来的效果就会不僵硬\n\n直出：                            正确的提示词： https://t.co/XcyYKb2l0F",
+          "full_text": "提示词在AI 3D动画里面尤其是手部的重要性太高了\n\n不管是什么模型，只要提示词不够精确动作还是会很僵硬\n\n在制作3D动画或者游戏的过程中可以跟AI这样说：\n\n1 ：让 AI 在生成关键帧之前先研究运动生物力学\n\n2 ：为每种动作定义步态参数，包括步频、步长和躯干前倾\n\n3 ：设定关节旋转、腕部偏斜和肘部屈曲的解剖限制\n\n4 ：用 IK 固定脚掌，用髋部驱动的 FK 完成腿部回收\n\n5 ：实现骨盆与躯干的反向旋转，以及头部稳定\n\n6 ：在肩、肘、腕之间加入时间偏移，让动作自然地延续下去\n\n7 ：要求自动检查脚部滑动、关节跳变和动画循环的连续性\n\n让你的提示词对人体骨骼更细致，做出来的效果就会不僵硬\n\n直出：                            正确的提示词： https://t.co/XcyYKb2l0F",
+          "author": "Edward",
+          "date": "2026-12-29",
+          "likes": 12,
+          "views": 1790,
+          "link": "https://x.com/HHAJIMINB/status/2137774249620447572",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2137177737185873920/img/dFTg9aaCjtOxnYS0.jpg",
+            "video_url": "https://x.com/HHAJIMINB/status/2137774249620447572"
+          },
+          "summary": "Edward 发推指出，提示词在 AI 3D 动画里（尤其手部）重要性很高：不管什么模型，提示词不够精确动作就会僵硬。他给出做 3D 动画或游戏时可对 AI 说的 7 条：1) 在生成关键帧之前先研究运动生物力学；2) 为每种动作定义步态参数（步频、步长、躯干前倾）；3) 设定关节旋转、腕部偏斜、肘部屈曲的解剖限制；4) 用 IK 固定脚掌、用髋部驱动的 FK 完成腿部回收；5) 实现骨盆与躯干的反向旋转以及头部稳定；6) 在肩、肘、腕之间加入时间偏移，让动作自然延续；7) 要求自动检查脚部滑动、关节跳变和动画循环的连续性。推文附对比视频（「直出 vs 正确的提示词」），获 12 赞、1,790 播放、10 条评论。",
+          "recommendation": "AI 3D 动画提示词 7 步：研究运动生物力学、定步态参数、IK 锁脚 + FK 收腿、自动查脚滑与循环——12 赞",
+          "analysis": "AI 生成动作最常见的毛病是僵硬与脚滑，这条把原因归到提示词缺少人体力学约束，并给出可执行结构（步态参数 → 关节限制 → IK/FK 分工 → 自检项）。这和 12-30 的 three.js 雪景 12 层词表是同一方法论：把美术直觉翻译成模型可读的规格。团队的用法是先固化 3–5 条角色基础动作的提示模板，再把脚滑、关节跳变、循环连续性做成自动检查，减少逐条人工返工。"
+        }
+      ]
+    }
+  ],
+  "daily_summary": "**数据说明：2027-01-01 推特数据接口未同步，本期为本地最新 raw（2026-12-30）未收录候选补档**\n推特爬虫接口对 2026-12-31 与 2027-01-01 均返回 0 条（自 2026-12-30 后未再同步）。本期按「API JSON > 本地 raw-data > Excel」兜底，取 raw-data/2026-12-30.json（130 条）中未被 2026-12-28～12-30 日报收录的 75 条候选生成，推文发布日期为 12-27～12-29，互动数据为抓取时点快照；与 12-30 日报无重复条目。\n\n**AI：8 个开源 UI 动效库 + 一段提示词喂给 Muse；Opus 5.6 + Unity 一条 prompt 做出完整 Roguelike；Agent 自主执行与自验收提示词**\n开发者 half 吐槽「许愿式需求」没用，整理 8 个全开源 UI 动效库（Liquid Glass React、Motion、NumberFlow、dnd kit、Animate UI、React Bits、Magic UI、Bézier Easing）并给出整段提示词让 Muse 按项目直接实现（3,988 赞、575,030 播放）；开发者 Hit 展示 Opus 5.6 + Unity「ONE prompt」生成的完整 Roguelike 实机视频（477 赞、36,087 播放）；Charles棠 拆解土豆姐 1 小时访谈，给出让 Agent 自主执行、自我验收、错误修复并把经验沉淀为 Skills 的提示词（87 赞、13,619 播放）。\n\n**行业：索尼新隐私政策允许用玩家个人数据训练 AI 模型；Polygon 年度最佳 Roguelike；Digital Foundry 实测 PS5 AI 超分 QSSR 第二波**\nNiche Gamer 报道索尼互动娱乐更新 PlayStation 隐私政策，明确可将个人信息用于开发与训练 AI/ML 模型，条款据报 9 月 29 日生效、玩家 12 月 26 日才收到邮件，个人信息定义覆盖账号、交易、语音文本通信、游玩录像与菜单导航，且没有专门的退出选项（219 播放）；Polygon 评出 2026 年度最佳 Roguelike 10 款——Slay the Spire 2、Mewgenics、Saros、Vampire Crawlers、Titanium Court、Sol Cesto、Star Wars: Galactic Racer、Dicevaders、Blood Dungeon、Burn With Me（43 赞）；Digital Foundry 发文实测 PS5 的 AI 超分 QSSR 第二波，三款新游戏已用上（267 赞、24,981 播放）。\n\n**新游：《Drakantos》定档 2027 年 4 月抢先体验；《Anomaly Inspector Simulator》「《Papers, Please》× SCP」；Niche Gamer 给《Grime II》8.5 分**\nWingeon Game Studios 的怀旧像素风 MMORPG《Drakantos》定档 2027 年 4 月 Steam 抢先体验，本体免费、超 20 位可玩英雄，抢先体验需 Founder's Pack 且承诺不清进度（270 播放）；Mind Creations 公布第一人称恐怖模拟《Anomaly Inspector Simulator》，用伽马扫描仪与红外相机检查异常物并决定处置，可把人当实验体，免费 Demo 已上线（172 播放）；Niche Gamer 评测 Clover Bite 开发、Kwalee 发行的类银河恶魔城《Grime II》：招架与武器系统出色、美术与 NPC 文本是亮点，Switch 2 版掉帧卡顿，8.5/10（4,375 播放，Steam 2,147 篇用户评测、现价 ¥72）。\n\n**工具：20 个游戏开发 GitHub 开源项目；20 个手感设计技巧日文详解；AI 3D 动画提示词 7 步**\nJack 整理 20 个游戏开发 GitHub 项目（Godot/Unity MCP、SuperTuxKart、City Builder、LimboAI、Veloren、Nakama 等）并附让 AI 直接上手的提示词（142 赞、18,248 播放）；makery 日文详解「20 个让游戏手感变好的设计技巧」：土狼时间约 0.1 秒、输入缓冲、受击判定缩小、命中停顿约 0.05 秒、延迟血条、同时攻击敌人上限 2 体等（287 赞、16,543 播放）；Edward 总结 AI 3D 动画提示词 7 条：先研究运动生物力学、定义步态参数、设关节解剖限制、IK 锁脚 + FK 收腿、自动检查脚滑与循环连续性（12 赞）。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
