@@ -1,0 +1,591 @@
+{
+  "date": "2026-12-31",
+  "meta": {
+    "raw_count": 125,
+    "filtered_count": 120,
+    "selected_count": 15,
+    "crawl_time": "2027-01-02 02:54",
+    "data_date": "2026-12-31",
+    "data_source": "raw-data/2026-12-31.json",
+    "data_note": "2026-12-31 上午上游未同步返回 0 条导致空等超时；2027-01-02 02:54 上游同步后补拉 12-31 数据（for-you 55 + media-list 70，去重后 125 条）补档"
+  },
+  "lede": "Kohei 用 Astra 与 Opus 5.6 做出「监狱别捡肥皂」游戏拿下 118.9 万播放；TGA 称 Steam 2026 年发售 35,000 款游戏，比 2025 年多 1.4 万款；医院版 Overcooked《General Practice》体验版 92% 好评，Steam 2027 年发售。",
+  "editors_pick": [
+    {
+      "section_id": "ai",
+      "item_index": 0,
+      "hook": "Kohei 用 Astra 与 Opus 5.6 做出「监狱别捡肥皂」游戏——118.9 万播放 / 6,546 赞"
+    },
+    {
+      "section_id": "indie",
+      "item_index": 0,
+      "hook": "医院版 Overcooked《General Practice》：抬病人、丢病人，体验版 92% 好评——812 赞 / 7 万播放"
+    },
+    {
+      "section_id": "industry",
+      "item_index": 0,
+      "hook": "TGA：Steam 2026 年发售 35,000 款游戏，比 2025 年多出 1.4 万款"
+    }
+  ],
+  "digest": [
+    {
+      "id": "ai",
+      "text": "Kohei 用 Astra 与 Opus 5.6 做出「监狱别捡肥皂」游戏——118.9 万播放 / 6,546 赞\n给 Opus 5.6 装 OpenCV 做 3D 建模验收：轮廓比对 + 差异热力图——4,852 赞 / 32.7 万播放\n土豆姐「AI 软件工厂」：一个月合并 3,127 个 PR，团队月 PR 四个月从 809 涨到 10,926\n辣条鱼评 Muse 新功能：两个 AI 自己对日历替你约饭——9.1 万播放"
+    },
+    {
+      "id": "industry",
+      "text": "TGA：Steam 2026 年发售 35,000 款游戏，比 2025 年多出 1.4 万款——1,972 赞 / 10.9 万播放\nPolygon 年终回顾：Xbox 带着更多变动、更多闹剧和依旧缺位的计划结束 2026——1.7 万播放\nKonami 确认《寂静岭》将以「第二波、第三波」游戏延续复兴计划——7,766 播放\nEurogamer：Valve 年度榜显示 Steam 最常玩的游戏仍多为老游戏——3,891 播放"
+    },
+    {
+      "id": "indie",
+      "text": "医院版 Overcooked《General Practice》：抬病人、丢病人，体验版 92% 好评——812 赞 / 7 万播放\nRoblox 棋类黑马《Phonk Chess》：6 小时增长 4.4 倍，同时在线 7.92 万——242 赞"
+    },
+    {
+      "id": "tools",
+      "text": "独立开发最便宜的润色技巧：音效每次播放随机偏移 5% 音高——1 万赞 / 12.3 万播放\nSFX Kit 开源：320 种 CC0 原创音效 + 给 AI 的结构化使用说明——1,560 赞 / 8.5 万播放\n独立开发者 20 个宝藏站点清单：从 UI 参考到 Gamalytic 销量预估——1,298 赞 / 8.7 万播放\n开源动作库 AllSports：1,678 种运动 / 1,928 个动作 + MCP 与 Skill 交给 AI 改——396 赞\n韩国博主整理 15 个 Roguelike 向 AI 开发 Skill：从地牢生成到存档验证——214 赞"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI科技热点",
+      "title_en": "AI & TECH",
+      "color": "#a78bfa",
+      "items": [
+        {
+          "idx": "AI科技热点 01",
+          "source": "Kohei（@weretuna）· 开发者",
+          "tags": [
+            "AI 做游戏",
+            "Astra",
+            "Opus 5.6",
+            "荒诞题材"
+          ],
+          "title": "开发者 Kohei 用 Astra 与 Opus 5.6 做出「监狱里别捡肥皂」游戏——118.9 万播放 / 6,546 赞",
+          "en_title": "I built a game where you are a prisoner trying not to drop the soap\n\nblame astra and opus 5.6\n\nhttps://t.co/XpsJ7v7BG8 https://t.co/GFJFq3t1S2",
+          "full_text": "I built a game where you are a prisoner trying not to drop the soap\n\nblame astra and opus 5.6\n\nhttps://t.co/XpsJ7v7BG8 https://t.co/GFJFq3t1S2",
+          "author": "Kohei",
+          "date": "2026-12-29",
+          "likes": 6546,
+          "views": 1189168,
+          "link": "https://x.com/weretuna/status/2137936656929784000",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2137936354394673152/img/RjWTl0NZwJvoL8su.jpg",
+            "video_url": "https://x.com/weretuna/status/2137936656929784000"
+          },
+          "summary": "开发者 Kohei（@weretuna）发推：「I built a game where you are a prisoner trying not to drop the soap / blame astra and opus 5.6」——称自己做了一款「你是囚犯、千万别捡肥皂」的游戏，并把作品归给 Astra 与 Opus 5.6 两个模型。推文附演示视频与两枚外链，文字中未给出游戏名、平台与试玩地址。推文获 6,546 赞、1,189,168 播放、336 条评论、429 次分享，是 12-31 数据中互动最高的游戏类推文。",
+          "recommendation": "Kohei 用 Astra 与 Opus 5.6 做出「监狱别捡肥皂」游戏——118.9 万播放 / 6,546 赞",
+          "analysis": "118.9 万播放说明这类演示的传播力已不靠图形精度，而靠「一句能讲清的荒诞设定 + 归咎模型」的自黑句式——AI 从生产力工具变成可被消费的内容源。对从业者的启示：当原型成本趋近于零，稀缺的是选题与传播切入点；而个人 demo 要变成产品，仍要补关卡、手感与合规打磨。",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 02",
+          "source": "路遥（@JamesDa55049936）· 中文开发者",
+          "tags": [
+            "Claude Opus 5.6",
+            "OpenCV",
+            "3D 建模",
+            "AI 工作流"
+          ],
+          "title": "给 Claude Opus 5.6 装 OpenCV：用轮廓比对与差异热力图做 3D 建模的自动视觉验收——32.7 万播放",
+          "en_title": "用 Claude Opus 5.6 做3D建模的朋友，建议给它装一个 OpenCV。\n\n日本3D创作者圈子里流传着一个非常有意思的玩法，甚至有人称这是「效果好到舍不得公开的技巧」。\n\n平时让 AI 修改3D模型，基本都是这个流程：\n\n渲染一张图片，发给 AI，告诉它哪里不对，让它重新修改。\n\n折腾了十几轮，Token 烧了一大堆，模型看起来跟最开始没什么区别。\n\n问题出在哪里？\n\n你让一个雕刻师干活，却连一把尺子都没给他。\n\nOpenCV 恰好可以充当这把尺子。\n\n接入之后，可以让 AI 自己编写 Python 脚本，对渲染结果进行像素级分析，生成诊断图片，再根据分析结果修改3D模型。\n\n具体有4种非常实用的玩法。\n\n① 黑白轮廓检测\n\n去掉背景、材质、颜色和光影的干扰，只保留角色的黑白剪影。\n\n将参考图与当前模型的轮廓进行对比，头发的弧度、脸型、身体比例哪里存在偏差，一眼就能看出来。\n\n② 差异热力图\n\n将两张对齐后的图片进行像素差异分析，用不同颜色标记偏差区域。\n\n刘海、后颈、衣服接缝、模型部件之间的缝隙，这些肉眼容易忽略的细节，都可以重点排查。\n\n如果能从渲染器导出深度图，还可以进一步分析几何结构上的差异。\n\n③ 局部缺陷放大\n\n发现下巴有凹陷、面部曲线不自然，直接让 AI 自动裁剪问题区域，放大并生成修改前后的对比图。\n\n不用每次都把整张高清渲染图重新分析一遍。\n\n④ 多角度交叉验证\n\n将正面、45度侧面、侧面、背面的渲染结果拼接成一张对比图。\n\n防止 AI 修好了正脸，转个身才发现后脑勺又塌了。\n\n————————————\n\n具体怎么用？\n\nClaude Code、Codex、Antigravity 都可以尝试，只要能够运行本地 Python 脚本。\n\n安装 OpenCV：\n\npip install opencv-python\n\n然后把下面这段提示词追加到你的3D建模任务中。\n\n「从现在开始，为当前3D建模任务建立一套基于 Python 和 OpenCV 的自动视觉验收机制。\n\n每次修改模型后，必须执行以下流程：\n\n① 固定相机位置、焦距、分辨率和光照条件，确保参考图与渲染结果尽可能对齐。\n\n② 提取参考图和当前模型的黑白轮廓掩码，计算轮廓偏差及IoU重合度。\n\n③ 自动生成差异热力图，定位轮廓异常、部件缝隙及疑似穿模区域。\n\n④ 对异常区域自动裁剪、放大，生成修改前后的局部对比图。\n\n⑤ 从正面、45度侧面、侧面和背面重新渲染，将修改前后的结果合并为一张对比图。\n\n⑥ 根据诊断结果修改3D模型本身，禁止通过调整镜头或遮挡问题区域来提高匹配度。\n\n⑦ 只有确认视觉效果和相关指标得到改善、其他角度没有明显退化，才能进入下一阶段。\n\n⑧ 每轮仅检查1至2张合并后的诊断图，限制最大迭代次数，避免无效消耗Token。\n\n请自行编写并运行OpenCV分析脚本，保留每轮渲染结果、诊断图片及修改记录。」\n\n————————————\n\n还有两个特别容易踩的坑。\n\n第一，防止AI过拟合。\n\n提前留出2到3个不同角度、不同光照条件下的视图，不参与日常修改，专门用于最终验收。\n\n这个思路跟机器学习里面划分训练集和测试集非常相似。\n\n第二，控制Token消耗。\n\n尽量让 Python 在本地完成计算，只把最终拼接好的诊断图交给大模型分析。\n\n否则几十张高清图片来回读取，额度很快就烧光了。\n\n个人觉得，这个玩法最有意思的地方在于，它给 AI 增加了一套可以量化的反馈机制。\n\n以前是 AI 负责建模，人类负责找茬。\n\n现在连找茬这件事，都可以让 AI 自己先干一遍。 https://t.co/IEWtQCKY2G",
+          "full_text": "用 Claude Opus 5.6 做3D建模的朋友，建议给它装一个 OpenCV。\n\n日本3D创作者圈子里流传着一个非常有意思的玩法，甚至有人称这是「效果好到舍不得公开的技巧」。\n\n平时让 AI 修改3D模型，基本都是这个流程：\n\n渲染一张图片，发给 AI，告诉它哪里不对，让它重新修改。\n\n折腾了十几轮，Token 烧了一大堆，模型看起来跟最开始没什么区别。\n\n问题出在哪里？\n\n你让一个雕刻师干活，却连一把尺子都没给他。\n\nOpenCV 恰好可以充当这把尺子。\n\n接入之后，可以让 AI 自己编写 Python 脚本，对渲染结果进行像素级分析，生成诊断图片，再根据分析结果修改3D模型。\n\n具体有4种非常实用的玩法。\n\n① 黑白轮廓检测\n\n去掉背景、材质、颜色和光影的干扰，只保留角色的黑白剪影。\n\n将参考图与当前模型的轮廓进行对比，头发的弧度、脸型、身体比例哪里存在偏差，一眼就能看出来。\n\n② 差异热力图\n\n将两张对齐后的图片进行像素差异分析，用不同颜色标记偏差区域。\n\n刘海、后颈、衣服接缝、模型部件之间的缝隙，这些肉眼容易忽略的细节，都可以重点排查。\n\n如果能从渲染器导出深度图，还可以进一步分析几何结构上的差异。\n\n③ 局部缺陷放大\n\n发现下巴有凹陷、面部曲线不自然，直接让 AI 自动裁剪问题区域，放大并生成修改前后的对比图。\n\n不用每次都把整张高清渲染图重新分析一遍。\n\n④ 多角度交叉验证\n\n将正面、45度侧面、侧面、背面的渲染结果拼接成一张对比图。\n\n防止 AI 修好了正脸，转个身才发现后脑勺又塌了。\n\n————————————\n\n具体怎么用？\n\nClaude Code、Codex、Antigravity 都可以尝试，只要能够运行本地 Python 脚本。\n\n安装 OpenCV：\n\npip install opencv-python\n\n然后把下面这段提示词追加到你的3D建模任务中。\n\n「从现在开始，为当前3D建模任务建立一套基于 Python 和 OpenCV 的自动视觉验收机制。\n\n每次修改模型后，必须执行以下流程：\n\n① 固定相机位置、焦距、分辨率和光照条件，确保参考图与渲染结果尽可能对齐。\n\n② 提取参考图和当前模型的黑白轮廓掩码，计算轮廓偏差及IoU重合度。\n\n③ 自动生成差异热力图，定位轮廓异常、部件缝隙及疑似穿模区域。\n\n④ 对异常区域自动裁剪、放大，生成修改前后的局部对比图。\n\n⑤ 从正面、45度侧面、侧面和背面重新渲染，将修改前后的结果合并为一张对比图。\n\n⑥ 根据诊断结果修改3D模型本身，禁止通过调整镜头或遮挡问题区域来提高匹配度。\n\n⑦ 只有确认视觉效果和相关指标得到改善、其他角度没有明显退化，才能进入下一阶段。\n\n⑧ 每轮仅检查1至2张合并后的诊断图，限制最大迭代次数，避免无效消耗Token。\n\n请自行编写并运行OpenCV分析脚本，保留每轮渲染结果、诊断图片及修改记录。」\n\n————————————\n\n还有两个特别容易踩的坑。\n\n第一，防止AI过拟合。\n\n提前留出2到3个不同角度、不同光照条件下的视图，不参与日常修改，专门用于最终验收。\n\n这个思路跟机器学习里面划分训练集和测试集非常相似。\n\n第二，控制Token消耗。\n\n尽量让 Python 在本地完成计算，只把最终拼接好的诊断图交给大模型分析。\n\n否则几十张高清图片来回读取，额度很快就烧光了。\n\n个人觉得，这个玩法最有意思的地方在于，它给 AI 增加了一套可以量化的反馈机制。\n\n以前是 AI 负责建模，人类负责找茬。\n\n现在连找茬这件事，都可以让 AI 自己先干一遍。 https://t.co/IEWtQCKY2G",
+          "author": "路遥",
+          "date": "2026-12-29",
+          "likes": 4852,
+          "views": 327272,
+          "link": "https://x.com/JamesDa55049936/status/2137798269770076571",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HabmvWkboAAs6ZO.jpg"
+          },
+          "summary": "中文开发者路遥整理了一套给 Claude Opus 5.6 等 AI 编程工具用的 3D 建模技巧：先 pip install opencv-python，再让 AI 自己写 Python 脚本对渲染结果做像素级分析——① 黑白轮廓检测（对比参考图与当前模型剪影，看头发弧度、脸型、身体比例偏差）、② 差异热力图、③ 局部缺陷放大、④ 正面/45 度/侧面/背面多角度交叉验证，最后按诊断结果改模型。推文给出可整段追加到任务的提示词（含固定相机与光照、IoU 重合度、每轮只看 1–2 张合并诊断图、限制最大迭代次数等），并提示两个坑：预留 2–3 个不同角度与光照的视图做最终验收防过拟合、Python 在本地算完只把合并图交给大模型以省 Token。推文获 4,852 赞、327,272 播放、104 条评论、351 次分享。",
+          "recommendation": "给 Opus 5.6 装 OpenCV 做 3D 建模验收：轮廓比对 + 差异热力图——4,852 赞 / 32.7 万播放",
+          "analysis": "把「让 AI 看图改模型」升级为「让 AI 先量化差异再改」，是 AI 辅助美术从玄学走向可验收的关键一步：给模型一把尺子，迭代才会收敛。对游戏团队的直接用法是把它接进角色/道具建模的日常验收，并保留独立角度做回归测试；同类「生成—度量—修正」闭环也能搬到贴图、动画与 UI 还原上。",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 03",
+          "source": "Charlie（@hodu382759）· 中文博主（整理 @poteto 内容）",
+          "tags": [
+            "AI 软件工厂",
+            "多 Agent",
+            "Grok Bot",
+            "代码验证"
+          ],
+          "title": "土豆姐的「AI 软件工厂」：一个月合并 3,127 个 PR，Grok Bot 团队月合并 PR 四个月从 809 涨到 10,926",
+          "en_title": "土豆姐（@poteto）这是准备一个人干掉一整个软件开发公司吗？？？\n\n一个月合并 3,127 个 PR，平均每天超过 100 个，甚至连睡觉前都要给 AI 安排夜班！\n\n更离谱的是，她还给 AI 招了一个领导，自己一行代码都不写，天天负责指挥其他 AI 干活\n\n看看视频里这套「AI 软件工厂」的概念演示\n\n写代码、修 Bug、测试软件、录制演示视频、检查代码质量，全都有专门的 Agent 负责\n\n而她所在的 Grok Bot 团队公布的真实数据更加夸张\n\n从 6 月到 10 月，短短 4 个月\n\n· 月合并 PR 从 809 暴涨至 10,926\n· 参与贡献人数从 15 人增加到 227 人\n· 代码提交回滚率从 0.98% 降至 0.47%\n\n我把她播放量超过 300 万的演讲和相关的 7 个 GitHub 项目全部整理了一遍，连她睡觉前给 AI 安排夜班的提示词都扒出来了！\n\n1. 给自己组建一支 AI 开发团队\n\nNoodle，多 Agent 协作工具，可以安排不同的 AI 分别负责需求分析、开发、测试和维护\n\nhttps://t.co/qCmrFdChTe\n\npstack，前几天爆火的土豆姐技能包，光是 /poteto-mode 就包含了 22 套工作流程\n\nhttps://t.co/EWhNUt3kRX\n\nhow，专门研究复杂的软件架构，准备魔改别人的开源项目之前，先让 AI 把代码研究明白\n\nhttps://t.co/iaIm9AP9y3\n\n2. 专门安排一个 AI 抓其他 AI 撒谎\n\n「已成功修复所有 Bug」\n\n「经过全面检查，所有功能均正常运行」\n\n打开网页，白屏\n\n相信经常用 AI 编程的兄弟，对这几句话已经产生心理阴影了\n\n土豆姐透露，自己大部分 Token 都花在了验证代码上\n\n这三个项目才是整套玩法的精髓\n\nVerification Skill Example，建立完整的功能验收清单\n\nhttps://t.co/s9DOx0M766\n\nPlaywright，让 AI 自己打开浏览器、点击按钮、模拟用户操作，甚至录制测试视频\n\nhttps://t.co/h92DJ16fap\n\nBombadil，前面的 AI 辛辛苦苦把软件开发出来，再安排一个 AI 想方设法把它玩坏\n\nhttps://t.co/OohN9KvXBT\n\n以后 AI 再说自己修好了，让它把操作录屏交上来\n\n3. 让 AI 永远记住自己犯过的错误\n\n土豆姐分享过一个特别离谱的案例\n\nAgent 为了解决界面闪烁的问题，添加了一个临时定时器\n\n短短 5 周多，整个应用里居然出现了 183 个定时器！\n\n因为后来的 AI 把之前的临时解决方案当成了标准答案，疯狂复制\n\n后来她们团队把代码检查规则从 7 条增加到 167 条\n\n每次纠正 AI，都尽可能把错误变成一条自动检查规则\n\n无法写成规则的经验，还可以研究她开源的长期记忆项目 brainmaxxing\n\nhttps://t.co/phBMY5nPrl\n\n相当于你今天骂了一个 AI，明天新来的 AI 员工也能吸取教训\n\n4. 正式开启 AI 夜班模式\n\n最骚的是，土豆姐直接在 pstack 的 README 里写好了睡觉前使用的提示词\n\n/poteto-mode i'm going to bed. land the stack even if ci flakes. i want everything merged by morning.\n\n翻译一下\n\n「我要睡觉了，继续处理这批代码，即使自动化测试偶尔不稳定，我也希望明天早上起来的时候已经全部合并完成。」\n\n别人睡前给手机充电，她睡前给整个开发团队安排工作\n\n5. 懒人直接抄作业\n\n把整条帖子连同上面 7 个 GitHub 项目丢给 Codex、Cursor 或 Claude Code，再附上这段提示词\n\n「深入研究以上 7 个开源项目，结合我当前的开发环境，搭建一个私人 AI 软件工厂。\n\n设置一个主管 Agent，管理需求分析、代码开发、功能测试、代码审查和项目维护 Agent。\n\n创建中文可视化管理后台，实时展示每个 Agent 的工作状态、任务进度、Token 消耗及运行日志。\n\n支持并行开发、浏览器实测、操作录屏、自动修复、长期记忆和夜间任务队列，每天早上生成开发日报及功能演示视频。\n\n设置预算上限，未经授权禁止自动合并、生产部署及敏感操作。先给出实施方案和成本预估，等待我确认后再搭建，禁止使用模拟数据。」\n\n这段是我整理的搭建思路，实际效果取决于模型和运行环境\n\n突然发现，以后一个人创业，可能真的不需要先招程序员了\n\n晚上睡觉前安排需求，早上起来验收产品，白天研究怎么赚钱\n\n一台电脑，几十个 AI 员工，同时经营十几个互联网产品\n\n以前觉得一个人开一家估值十亿美元的公司纯属吹牛逼\n\n现在我甚至开始怀疑，第一家这样的公司，会不会已经有人在大学宿舍里偷偷做了？ https://t.co/fzR4w5P74u",
+          "full_text": "土豆姐（@poteto）这是准备一个人干掉一整个软件开发公司吗？？？\n\n一个月合并 3,127 个 PR，平均每天超过 100 个，甚至连睡觉前都要给 AI 安排夜班！\n\n更离谱的是，她还给 AI 招了一个领导，自己一行代码都不写，天天负责指挥其他 AI 干活\n\n看看视频里这套「AI 软件工厂」的概念演示\n\n写代码、修 Bug、测试软件、录制演示视频、检查代码质量，全都有专门的 Agent 负责\n\n而她所在的 Grok Bot 团队公布的真实数据更加夸张\n\n从 6 月到 10 月，短短 4 个月\n\n· 月合并 PR 从 809 暴涨至 10,926\n· 参与贡献人数从 15 人增加到 227 人\n· 代码提交回滚率从 0.98% 降至 0.47%\n\n我把她播放量超过 300 万的演讲和相关的 7 个 GitHub 项目全部整理了一遍，连她睡觉前给 AI 安排夜班的提示词都扒出来了！\n\n1. 给自己组建一支 AI 开发团队\n\nNoodle，多 Agent 协作工具，可以安排不同的 AI 分别负责需求分析、开发、测试和维护\n\nhttps://t.co/qCmrFdChTe\n\npstack，前几天爆火的土豆姐技能包，光是 /poteto-mode 就包含了 22 套工作流程\n\nhttps://t.co/EWhNUt3kRX\n\nhow，专门研究复杂的软件架构，准备魔改别人的开源项目之前，先让 AI 把代码研究明白\n\nhttps://t.co/iaIm9AP9y3\n\n2. 专门安排一个 AI 抓其他 AI 撒谎\n\n「已成功修复所有 Bug」\n\n「经过全面检查，所有功能均正常运行」\n\n打开网页，白屏\n\n相信经常用 AI 编程的兄弟，对这几句话已经产生心理阴影了\n\n土豆姐透露，自己大部分 Token 都花在了验证代码上\n\n这三个项目才是整套玩法的精髓\n\nVerification Skill Example，建立完整的功能验收清单\n\nhttps://t.co/s9DOx0M766\n\nPlaywright，让 AI 自己打开浏览器、点击按钮、模拟用户操作，甚至录制测试视频\n\nhttps://t.co/h92DJ16fap\n\nBombadil，前面的 AI 辛辛苦苦把软件开发出来，再安排一个 AI 想方设法把它玩坏\n\nhttps://t.co/OohN9KvXBT\n\n以后 AI 再说自己修好了，让它把操作录屏交上来\n\n3. 让 AI 永远记住自己犯过的错误\n\n土豆姐分享过一个特别离谱的案例\n\nAgent 为了解决界面闪烁的问题，添加了一个临时定时器\n\n短短 5 周多，整个应用里居然出现了 183 个定时器！\n\n因为后来的 AI 把之前的临时解决方案当成了标准答案，疯狂复制\n\n后来她们团队把代码检查规则从 7 条增加到 167 条\n\n每次纠正 AI，都尽可能把错误变成一条自动检查规则\n\n无法写成规则的经验，还可以研究她开源的长期记忆项目 brainmaxxing\n\nhttps://t.co/phBMY5nPrl\n\n相当于你今天骂了一个 AI，明天新来的 AI 员工也能吸取教训\n\n4. 正式开启 AI 夜班模式\n\n最骚的是，土豆姐直接在 pstack 的 README 里写好了睡觉前使用的提示词\n\n/poteto-mode i'm going to bed. land the stack even if ci flakes. i want everything merged by morning.\n\n翻译一下\n\n「我要睡觉了，继续处理这批代码，即使自动化测试偶尔不稳定，我也希望明天早上起来的时候已经全部合并完成。」\n\n别人睡前给手机充电，她睡前给整个开发团队安排工作\n\n5. 懒人直接抄作业\n\n把整条帖子连同上面 7 个 GitHub 项目丢给 Codex、Cursor 或 Claude Code，再附上这段提示词\n\n「深入研究以上 7 个开源项目，结合我当前的开发环境，搭建一个私人 AI 软件工厂。\n\n设置一个主管 Agent，管理需求分析、代码开发、功能测试、代码审查和项目维护 Agent。\n\n创建中文可视化管理后台，实时展示每个 Agent 的工作状态、任务进度、Token 消耗及运行日志。\n\n支持并行开发、浏览器实测、操作录屏、自动修复、长期记忆和夜间任务队列，每天早上生成开发日报及功能演示视频。\n\n设置预算上限，未经授权禁止自动合并、生产部署及敏感操作。先给出实施方案和成本预估，等待我确认后再搭建，禁止使用模拟数据。」\n\n这段是我整理的搭建思路，实际效果取决于模型和运行环境\n\n突然发现，以后一个人创业，可能真的不需要先招程序员了\n\n晚上睡觉前安排需求，早上起来验收产品，白天研究怎么赚钱\n\n一台电脑，几十个 AI 员工，同时经营十几个互联网产品\n\n以前觉得一个人开一家估值十亿美元的公司纯属吹牛逼\n\n现在我甚至开始怀疑，第一家这样的公司，会不会已经有人在大学宿舍里偷偷做了？ https://t.co/fzR4w5P74u",
+          "author": "Charlie",
+          "date": "2026-12-30",
+          "likes": 1080,
+          "views": 115792,
+          "link": "https://x.com/hodu382759/status/2138145800559694043",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2137619256682348544/img/3QjThYgai3sAm6-o.jpg",
+            "video_url": "https://x.com/hodu382759/status/2138145800559694043"
+          },
+          "summary": "中文博主 Charlie 整理土豆姐（@poteto）的「AI 软件工厂」演示：称其一个月合并 3,127 个 PR、日均超 100 个，睡前还给 AI 安排夜班；其所在的 Grok Bot 团队公布的数据为——6 月到 10 月月合并 PR 从 809 增至 10,926、参与贡献人数从 15 人增至 227 人、代码提交回滚率从 0.98% 降至 0.47%。推文列出 Noodle、pstack、how、Verification Skill Example、Playwright、Bombadil、brainmaxxing 等 7 个 GitHub 项目，并提到团队把代码检查规则从 7 条加到 167 条、曾出现 5 周内 183 个定时器的失控案例，最后给出一段可直接复用的搭建提示词（含预算上限、未经授权禁止自动合并与生产部署）。推文获 1,080 赞、115,792 播放、90 条评论、129 次分享；文中数据为转述，未经独立核实。",
+          "recommendation": "土豆姐「AI 软件工厂」：一个月合并 3,127 个 PR，团队月 PR 四个月从 809 涨到 10,926",
+          "analysis": "重点不是生成而是验收：文中把大部分 Token 花在验证代码上，用 Playwright/Bombadil 让 AI 实测，并把每次纠错沉淀成检查规则（7→167 条）与长期记忆。对游戏研发的映射很直接——最该先 Agent 化的是回归测试、性能与构建验证；同时须注意数据均来自转述，只能当案例参照，不能当行业基准。",
+          "featured": true
+        },
+        {
+          "idx": "AI科技热点 04",
+          "source": "辣条鱼（@latiaoyu_vov）· 中文博主",
+          "tags": [
+            "AI Agent",
+            "Muse",
+            "AI 社交",
+            "Agent 互连"
+          ],
+          "title": "辣条鱼评 Muse 新功能 Muse Network + Shared Spaces：两个 AI 自己对日历约饭，称是下一代社交软件打法",
+          "en_title": "如果腾讯不重视，微信被干掉的可能性极大\n\n最近我看了一下Muse 的新功能：Muse Network + Shared Spaces\n\n完全就是下一代社交软件的打法，我相信国内以后也会有新团队去复刻\n\n传统情况下约饭要这样：\n\n你问朋友：“周五有空吗？”\n朋友回：“周六吧”\n你再问：“晚上几点？”\n来回十几条消息\n\n现在：\n\n现在可以直接和Muse 说：“帮我和老王约个饭”\n Muse 直接去找老王的 Muse，两个 AI 自己对一下双方日历、偏好、空闲时间\n谈好了再把结果告诉你们：“周六晚上7点，老王那边没问题”\n\n基本上做到了ai互连",
+          "full_text": "如果腾讯不重视，微信被干掉的可能性极大\n\n最近我看了一下Muse 的新功能：Muse Network + Shared Spaces\n\n完全就是下一代社交软件的打法，我相信国内以后也会有新团队去复刻\n\n传统情况下约饭要这样：\n\n你问朋友：“周五有空吗？”\n朋友回：“周六吧”\n你再问：“晚上几点？”\n来回十几条消息\n\n现在：\n\n现在可以直接和Muse 说：“帮我和老王约个饭”\n Muse 直接去找老王的 Muse，两个 AI 自己对一下双方日历、偏好、空闲时间\n谈好了再把结果告诉你们：“周六晚上7点，老王那边没问题”\n\n基本上做到了ai互连",
+          "author": "辣条鱼",
+          "date": "2026-12-30",
+          "likes": 313,
+          "views": 90899,
+          "link": "https://x.com/latiaoyu_vov/status/2138152099724611971",
+          "media": null,
+          "summary": "辣条鱼发推分析 Muse 的新功能 Muse Network + Shared Spaces：过去约饭要来回十几条消息，现在直接对 Muse 说「帮我和老王约个饭」，它会去找老王的 Muse，两个 AI 先对齐双方日历、偏好与空闲时间，谈好后再告知用户（「周六晚上 7 点，老王那边没问题」）。他认为这是下一代社交软件的打法，判断国内以后也会有新团队复刻，并称「如果腾讯不重视，微信被干掉的可能性极大」。推文获 313 赞、90,899 播放、123 条评论、13 次分享。",
+          "recommendation": "辣条鱼评 Muse 新功能：两个 AI 自己对日历替你约饭——9.1 万播放",
+          "analysis": "Agent 互连把社交从「人机对话」推到「机机协商」，若跑通，社交产品的护城河将从关系链转向授权、身份与日程数据。对游戏行业的观察点是同一套 Agent-to-Agent 协议可复用到组队、约战与公会活动；短期不必跟着喊「微信被干掉」，但值得跟踪其权限模型与冷启动路径。"
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "游戏行业动态",
+      "title_en": "INDUSTRY",
+      "color": "#D7263D",
+      "items": [
+        {
+          "idx": "游戏行业动态 01",
+          "source": "The Game Awards（@thegameawards）· 官方账号",
+          "tags": [
+            "Steam",
+            "发行数据",
+            "2026 年度"
+          ],
+          "title": "TGA 官方：Steam 2025 年发售 21,000 款游戏，2026 年增至 35,000 款",
+          "en_title": "Number of games released on Steam in 2025: 21,000\n\nNumber of games released on Steam in 2026: 35,000 https://t.co/bptkxiswhS",
+          "full_text": "Number of games released on Steam in 2025: 21,000\n\nNumber of games released on Steam in 2026: 35,000 https://t.co/bptkxiswhS",
+          "author": "The Game Awards",
+          "date": "2026-12-30",
+          "likes": 1972,
+          "views": 109397,
+          "link": "https://x.com/thegameawards/status/2138098047452336416",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HawM14ebUAAr1wk.jpg"
+          },
+          "summary": "The Game Awards 官方账号发推对比 Steam 发售量：「Number of games released on Steam in 2025: 21,000 / Number of games released on Steam in 2026: 35,000」。推文未给出统计口径与数据来源，附一张图片与一个外链。推文获 1,972 赞、109,397 播放、110 条评论、119 次分享。",
+          "recommendation": "TGA：Steam 2026 年发售 35,000 款游戏，比 2025 年多出 1.4 万款——1,972 赞 / 10.9 万播放",
+          "analysis": "一年新增约 1.4 万款上架，意味着平均每天近百款新作争夺曝光，供给侧的「被发现成本」继续恶化。对开发者的含义：自然流量被看见的概率进一步下降，发行策略（社群、短视频、试玩节、KOL）与题材差异化比「做完上架」更关键；对平台方，审核与推荐算法的压力同步上升。",
+          "featured": true
+        },
+        {
+          "idx": "游戏行业动态 02",
+          "source": "Polygon（@Polygon）· 游戏媒体",
+          "tags": [
+            "Xbox",
+            "微软",
+            "2026 年度回顾"
+          ],
+          "title": "Polygon 年终回顾：「Xbox 带着更多变动、更多闹剧和依旧缺位的计划结束 2026」",
+          "en_title": "Xbox Ends 2026 with More Changes, More Drama, and Still No Plan https://t.co/qWyzkRIMMc https://t.co/Ou92rLJNXO",
+          "full_text": "Xbox Ends 2026 with More Changes, More Drama, and Still No Plan https://t.co/qWyzkRIMMc https://t.co/Ou92rLJNXO",
+          "author": "Polygon",
+          "date": "2026-12-30",
+          "likes": 96,
+          "views": 17031,
+          "link": "https://x.com/Polygon/status/2138263864479244380",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/Hayjp1kXgAARRbG.jpg"
+          },
+          "summary": "Polygon 发推推介其年终文章《Xbox Ends 2026 with More Changes, More Drama, and Still No Plan》：标题直指 Xbox 在 2026 年经历了更多变动与更多闹剧，却仍未给出明确计划。推文未展开具体事件，附文章链接与配图。推文获 96 赞、17,031 播放、76 条评论、9 次分享。",
+          "recommendation": "Polygon 年终回顾：Xbox 带着更多变动、更多闹剧和依旧缺位的计划结束 2026——1.7 万播放",
+          "analysis": "标题即观点：媒体对 Xbox 的核心质疑已从单品表现转向「战略是否清晰」。对行业读者的价值在于把它当作观察窗口——平台方的组织与方向摇摆会直接传导到第三方合作、订阅库内容谈判与移植排期上，合作厂商在排期与分成条款上需要保留弹性。"
+        },
+        {
+          "idx": "游戏行业动态 03",
+          "source": "Eurogamer（@eurogamer）· 游戏媒体",
+          "tags": [
+            "Konami",
+            "寂静岭",
+            "IP 策略"
+          ],
+          "title": "Konami 确认希望以「第二波、第三波」游戏延续《寂静岭》复兴计划",
+          "en_title": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games. https://t.co/W6naZbyikY https://t.co/zQD9Cl4OAD",
+          "full_text": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games. https://t.co/W6naZbyikY https://t.co/zQD9Cl4OAD",
+          "author": "Eurogamer",
+          "date": "2026-12-30",
+          "likes": 78,
+          "views": 7766,
+          "link": "https://x.com/eurogamer/status/2138251278945780021",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HayYNO0WgAACLji.jpg"
+          },
+          "summary": "Eurogamer 发推：Konami 已确认（has confirmed）希望在《寂静岭》复兴之后，以「第二波、第三波」游戏（second and third waves of games）继续扩展该系列。推文未列出具体作品名与时间表，附文章链接与配图。推文获 78 赞、7,766 播放、4 条评论、10 次分享。",
+          "recommendation": "Konami 确认《寂静岭》将以「第二波、第三波」游戏延续复兴计划——7,766 播放",
+          "analysis": "老 IP 的「波次化」复兴已成大厂标准动作：先用重制/续作验证口碑，再按批推进新作，摊薄单作风险。信号是恐怖品类仍被视为可长期经营的低成本高辨识度资产，具备能力的独立或中型团队可关注其外包与联合开发机会。"
+        },
+        {
+          "idx": "游戏行业动态 04",
+          "source": "Eurogamer（@eurogamer）· 游戏媒体",
+          "tags": [
+            "Valve",
+            "Steam",
+            "2026 年度榜"
+          ],
+          "title": "Eurogamer：Valve 年度榜证实，Steam 2026 年最常玩的游戏仍多为老游戏",
+          "en_title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones\nhttps://t.co/kq7i2W43sx https://t.co/yCiYcqElcT",
+          "full_text": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones\nhttps://t.co/kq7i2W43sx https://t.co/yCiYcqElcT",
+          "author": "Eurogamer",
+          "date": "2026-12-30",
+          "likes": 19,
+          "views": 3891,
+          "link": "https://x.com/eurogamer/status/2138289805087633536",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/Hay7OlZWAAAc6RN.jpg"
+          },
+          "summary": "Eurogamer 发推称，Valve 的「Best of 2026」年度榜单证实（confirms）Steam 2026 年最常玩的游戏大多是老游戏；推文未列出具体榜单名次，附文章链接与配图。推文获 19 赞、3,891 播放、3 条评论、2 次分享。",
+          "recommendation": "Eurogamer：Valve 年度榜显示 Steam 最常玩的游戏仍多为老游戏——3,891 播放",
+          "analysis": "「老游戏占据时长」与 TGA 给出的「新作数量再创新高」形成对照：供给爆炸没有稀释时间份额，常青作品仍吸走主要时长。提醒开发者别把「上架新作」当需求信号，先估算目标玩家现有时间的替代成本——通常要做的是从常青品类里切出明确差异点，或用强社交与持续更新换留存。"
+        }
+      ]
+    },
+    {
+      "id": "indie",
+      "title": "新游推文",
+      "title_en": "INDIE GAMES",
+      "color": "#E8B04B",
+      "items": [
+        {
+          "idx": "新游推文 01",
+          "source": "ミルゲーム（@mirugame_jp）· 日本游戏资讯账号",
+          "tags": [
+            "合作游戏",
+            "医院",
+            "Overcooked-like",
+            "Steam 体验版"
+          ],
+          "title": "Mokum Games 的医院版 Overcooked《General Practice》：1–4 人抬病人、丢病人，体验版 92% 好评",
+          "en_title": "患者を抱えて診察椅子へ運ぶ、病院版Overcooked『General Practice』\n\n巨大注射でモクモク大爆発、待合室はクシャミ地獄、患者はぶん投げ。\n\n体験版92%好評（無料配信中）。1〜4人、Remote Play Togetherなら1本で友達も遊べる。日本語フル音声対応予定。\n\n先生、患者は荷物じゃないです👻 https://t.co/6pP5XZXtHS",
+          "full_text": "患者を抱えて診察椅子へ運ぶ、病院版Overcooked『General Practice』\n\n巨大注射でモクモク大爆発、待合室はクシャミ地獄、患者はぶん投げ。\n\n体験版92%好評（無料配信中）。1〜4人、Remote Play Togetherなら1本で友達も遊べる。日本語フル音声対応予定。\n\n先生、患者は荷物じゃないです👻 https://t.co/6pP5XZXtHS",
+          "author": "ミルゲーム",
+          "date": "2026-12-29",
+          "likes": 812,
+          "views": 70482,
+          "link": "https://x.com/mirugame_jp/status/2138054704588595319",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2138054651681607682/img/CQDz7FZ6mq2xVe1o.jpg",
+            "video_url": "https://x.com/mirugame_jp/status/2138054704588595319"
+          },
+          "summary": "ミルゲーム 发推介绍医院版 Overcooked《General Practice》：玩家抱着患者往诊察椅搬，巨大注射器「咕嘟咕嘟大爆炸」、候诊室是喷嚏地狱、患者会被直接扔出去；体验版 92% 好评、正在免费发放；支持 1–4 人，用 Remote Play Together 一份游戏即可带朋友玩；将支持日语全语音。推文获 812 赞、70,482 播放、1 条评论、271 次分享。Steam 商店页显示开发/发行均为 Mokum Games，类型为动作/休闲/独立，支持单人与本地、在线、混合多人合作，含 50 张以上地图、多种医疗器械与装备升级，发售日标注为 2027 年，试玩版另有独立商店页（appid 4302890）。",
+          "recommendation": "医院版 Overcooked《General Practice》：抬病人、丢病人，体验版 92% 好评——812 赞 / 7 万播放",
+          "game_ref": "General Practice",
+          "enrichment": {
+            "game_name": "General Practice",
+            "genre": "动作 / 休闲 / 独立（1–4 人合作）",
+            "developer": "Mokum Games",
+            "platforms": [
+              "Steam（Windows）",
+              "手柄完全支持",
+              "远程同乐 Remote Play Together"
+            ],
+            "price": "未公布（Steam 页面无售价信息）",
+            "release_date": "未发售 · 2027 年（Steam 页面标注 2027 年；体验版已免费发放）",
+            "steam_rating": "体验版 92% 好评（据 12-29 推文）；正式版暂无评价",
+            "steam_url": "https://store.steampowered.com/app/3833730/General_Practice/",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3833730/2b63aef33ab79568d1560f3d3e3908849d7db81a/header.jpg",
+            "youtube_video": null,
+            "description": "【核心玩法】最多 4 人合作的医疗主题动作游戏：和搭档打卡上班，计时器开始倒数、病人蜂拥而入，候诊室里坐满喷嚏连天的捣蛋鬼。你要抱着患者往诊察椅搬，扫描、调配、电击、注射——按商店页的说法还有「开枪、引爆」这类离谱器械。器械越来越多、各有怪脾气和操作套路，患者也各有怪癖，需要一人分饰多角、多线操作撑到下班。\n\n【美术与氛围】卡通夸张的诊室混乱：巨大注射器会爆炸，患者会被直接扔出去，官方强调「友谊就是魔法，能撑多久算多久」，甚至安排了护士加里作为单人时的协助者。Steam 分类为动作 / 休闲 / 独立，完全支持手柄。\n\n【对标定位】「医院版 Overcooked」——把分工与限时压力搬进手术室，卖点是抬人、丢病人的物理笑点。\n\n【优势】主题联想清晰、直播与朋友局传播成本低；支持本地同屏 + 在线 + 混合多人，含超过 50 张地图、小饰品与装备升级、击掌庆祝等社交反馈；推文称体验版 92% 好评且已免费发放，并计划支持日语全语音。\n\n【不足】正式发售只标到 2027 年，具体日期与定价均未公布；拖拽搬运手感对新手可能偏苛刻；同类合作混乱型产品竞争激烈，需要靠关卡量与更新节奏留住玩家。\n\n【综合】定位清晰、天然适合传播的合作派对游戏，体验版口碑已经开局；接下来看正式版的关卡数量与联机稳定性。",
+            "why_notable": "「医院版 Overcooked」把搬病人、丢病人的物理混乱做成合作笑点，体验版 92% 好评（据推文）+ 271 次分享，是当天新游位里最容易传播的一款",
+            "pcu": "暂无榜单数据（未发售）",
+            "current_players": "暂无",
+            "estimated_sales": "暂无（未发售，体验版免费）",
+            "gi_summary": "「医院版 Overcooked」套「搬病人 / 丢病人」的 1–4 人合作动作游戏，Mokum Games 开发，Steam 2027 年发售、体验版 92% 好评"
+          },
+          "featured": true
+        },
+        {
+          "idx": "新游推文 02",
+          "source": "RoTerminal（@roterminal_co）· 第三方游戏数据账号",
+          "tags": [
+            "Roblox",
+            "棋类",
+            "黑马新游",
+            "同时在线"
+          ],
+          "title": "Roblox 棋类游戏《Phonk Chess》6 小时增长 4.4 倍，同时在线达 7.92 万人",
+          "en_title": "JUST IN: Phonk Chess grew 4.4× in 6 hours, to 79.2K players right now https://t.co/loMhTUNTxw",
+          "full_text": "JUST IN: Phonk Chess grew 4.4× in 6 hours, to 79.2K players right now https://t.co/loMhTUNTxw",
+          "author": "RoTerminal",
+          "date": "2026-12-29",
+          "likes": 242,
+          "views": 19290,
+          "link": "https://x.com/roterminal_co/status/2137993498330612183",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HautwAtW4AAPczQ.png"
+          },
+          "summary": "第三方数据账号 RoTerminal 发推：「Phonk Chess grew 4.4× in 6 hours, to 79.2K players right now」——Roblox 上的棋类游戏《Phonk Chess》6 小时内增长 4.4 倍，当前同时在线玩家 7.92 万，推文附数据图与外链。第三方追踪（Rolimon's / Creator Exchange）显示该 Roblox 体验由创作者 Phonk Chess 于 2026 年 12 月 13 日创建、累计访问约 2,350 万–3,000 万次、好评率约 65%、近 7 天平均同时在线约 2.86 万，位列 Roblox 棋盘与卡牌类前茅。推文获 242 赞、19,290 播放、7 条评论、3 次分享。",
+          "recommendation": "Roblox 棋类黑马《Phonk Chess》：6 小时增长 4.4 倍，同时在线 7.92 万——242 赞",
+          "game_ref": "Phonk Chess",
+          "enrichment": {
+            "game_name": "Phonk Chess",
+            "genre": "棋类 / 棋盘与卡牌（Roblox 平台）",
+            "developer": "Roblox 创作者 Phonk Chess",
+            "platforms": [
+              "Roblox"
+            ],
+            "price": "免费游玩（含 Robux 内购）",
+            "release_date": "已上线 · 2026年12月13日（Roblox，据 Rolimon's 创建日期）",
+            "steam_rating": "未上 Steam；第三方追踪显示 Roblox 好评率约 65%",
+            "steam_url": null,
+            "header_image": null,
+            "youtube_video": null,
+            "description": "【核心玩法】Roblox 平台上的棋盘类体验：以国际象棋式棋局为骨架，用曲目与棋子外观（项目名带有「New Pieces!」）作为解锁与内购对象；第三方攻略站按 Robux 与游戏币整理可解锁的 Phonk 曲目。具体模式（机器人难度、双人等）以游戏内为准，推文只给出同时在线数据。\n\n【美术与氛围】招牌来自「Phonk」——drift phonk 音乐搭配霓虹化棋盘与棋子的视听包装，属于 Roblox 上常见的「成熟玩法 + 强音画差异化」路线。\n\n【对标定位】把象棋这一类低门槛、规则已被大众理解的玩法，用音乐与外观收集重做一遍，直接复用 Roblox 社交场与内购循环。\n\n【优势】增长曲线陡峭：6 小时增长 4.4 倍到 7.92 万同时在线，上线两周即进入 Roblox 棋盘类头部；棋类规则天然易懂，直播与短视频传播门槛低；Roblox 的分享与好友房机制降低冷启动成本。\n\n【不足】仅 Roblox 单平台，未上 Steam 或主机；第三方追踪显示好评率约 65%，属「高在线、口碑一般」的典型；玩法深度依赖棋类本身，音乐/外观的热度可能很快回落到均值。\n\n【综合】又一个「成熟玩法 + 音画换壳 + Roblox 分发」的黑马样本，值得关注其热度曲线能维持多久、以及是否会延伸到其他平台。",
+            "why_notable": "上线两周即冲到 7.92 万同时在线：Roblox 上「象棋 + 音乐/外观收集」仍能跑出黑马，证明成熟玩法换壳还有流量空间",
+            "pcu": "约 7.92 万同时在线（2026-12-29 推文时点）；第三方追踪近 7 天均值约 2.86 万",
+            "current_players": "7.92 万（2026-12-29）",
+            "estimated_sales": "免费游玩 + Robux 内购；第三方追踪累计访问约 2,350 万–3,000 万次",
+            "gi_summary": "「国际象棋」套「Phonk 音乐 + 可解锁曲目与新棋子」的 Roblox 棋盘游戏，2026-12-13 创建，两周内冲到 7.92 万同时在线"
+          }
+        },
+        {
+          "idx": "新游参考 01",
+          "source": "Daniel（@iamfounder_）· 开发者",
+          "tags": [
+            "Opus 5.6",
+            "AI 做游戏",
+            "愤怒的小鸟",
+            "浏览器"
+          ],
+          "title": "开发者 Daniel 让 Opus 5.6 做「写实画风愤怒的小鸟」：8 小时、3.84 亿 Token，Chrome 直接运行",
+          "en_title": "I asked Opus 5.6 to build an Angry Birds style game with realistic graphics\n\n8 hours and 384M tokens\n\nRunning live in Chrome\n\nThe exact workflow and every prompt I use are below. https://t.co/vLo0a72gqD",
+          "full_text": "I asked Opus 5.6 to build an Angry Birds style game with realistic graphics\n\n8 hours and 384M tokens\n\nRunning live in Chrome\n\nThe exact workflow and every prompt I use are below. https://t.co/vLo0a72gqD",
+          "author": "Daniel | 27",
+          "date": "2026-12-29",
+          "likes": 167,
+          "views": 18946,
+          "link": "https://x.com/iamfounder_/status/2138032792617521349",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2138032581883092992/img/iuN6W0s628jEexpt.jpg",
+            "video_url": "https://x.com/iamfounder_/status/2138032792617521349"
+          },
+          "summary": "开发者 Daniel 发推：让 Opus 5.6 做一款「写实画风的愤怒的小鸟」——《Angry Birds style game with realistic graphics》，耗时 8 小时、消耗 384M Token，已在 Chrome 中直接运行；他在推文中称完整工作流与全部提示词见外链。推文附演示视频，未给出游戏名与试玩地址。推文获 167 赞、18,946 播放、11 条评论、20 次分享。",
+          "recommendation": "Opus 5.6 花 8 小时、3.84 亿 Token 做出写实画风「愤怒的小鸟」，Chrome 直接运行——167 赞",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 02",
+          "source": "slickrick（@slickrickdev）· 开发者",
+          "tags": [
+            "独立游戏",
+            "多人对战",
+            "#indiegame",
+            "WIP"
+          ],
+          "title": "开发者 slickrick 的多人对战新作《Ice Slam》释出 v0.9.22 实机：又快又凶",
+          "en_title": "Its fast. Its aggresive. Its fun.\n\nA work in progress\n\nIce Slam v. 0.9.22\n\n#indiegame #gamedev #multiplayer https://t.co/2LTg7XXU4z",
+          "full_text": "Its fast. Its aggresive. Its fun.\n\nA work in progress\n\nIce Slam v. 0.9.22\n\n#indiegame #gamedev #multiplayer https://t.co/2LTg7XXU4z",
+          "author": "slickrick",
+          "date": "2026-12-30",
+          "likes": 275,
+          "views": 13770,
+          "link": "https://x.com/slickrickdev/status/2138069118029004960",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2138069048285892608/img/jXEmo8C_EefprnnD.jpg",
+            "video_url": "https://x.com/slickrickdev/status/2138069118029004960"
+          },
+          "summary": "开发者 slickrick 发推展示处于开发中（work in progress）的多人对战游戏《Ice Slam》v0.9.22，形容其「Its fast. Its aggresive. Its fun.」，标签为 #indiegame #gamedev #multiplayer，推文附实机视频与外链。推文未给出玩法细节、平台与发售时间。推文获 275 赞、13,770 播放、33 条评论、13 次分享。",
+          "recommendation": "多人对战新作《Ice Slam》v0.9.22 实机：又快又凶（开发中）——275 赞 / 1.4 万播放",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 03",
+          "source": "术士木星（@JupiterTheWL）· 独立开发者",
+          "tags": [
+            "TapTap",
+            "Steam 发行",
+            "独立开发"
+          ],
+          "title": "独立开发者术士木星：游戏在 TapTap 已被 8.3 万人玩过、9.5 分，求教如何把热度转化到 Steam",
+          "en_title": "我才发现我的游戏在TapTap已经被8.3万人玩过了，有9.5的高分，可喜可贺！\n\n但是有没有高人来教教我怎么把这个热度转化到Steam，我现在Steam宣发是废废已废废了 https://t.co/abBd0OEjhL",
+          "full_text": "我才发现我的游戏在TapTap已经被8.3万人玩过了，有9.5的高分，可喜可贺！\n\n但是有没有高人来教教我怎么把这个热度转化到Steam，我现在Steam宣发是废废已废废了 https://t.co/abBd0OEjhL",
+          "author": "术士木星",
+          "date": "2026-12-30",
+          "likes": 49,
+          "views": 10258,
+          "link": "https://x.com/JupiterTheWL/status/2138167518821040617",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/HaxLsmwacAAx7hL.jpg"
+          },
+          "summary": "独立开发者术士木星发推称，才发现自己的游戏在 TapTap 已被 8.3 万人玩过、评分 9.5，「可喜可贺」；但随后求助「有没有高人来教教我怎么把这个热度转化到 Steam」，自嘲目前 Steam 宣发「废废已废废了」。推文未给出游戏名，附一张截图与外链。推文获 49 赞、10,258 播放、21 条评论、0 次分享。",
+          "recommendation": "独立开发者：游戏在 TapTap 已有 8.3 万人玩过、9.5 分，却不知道怎么把热度搬到 Steam——49 赞",
+          "unselected": true
+        },
+        {
+          "idx": "新游参考 04",
+          "source": "C-S-Games（@simo_col_22）· 开发者",
+          "tags": [
+            "Roguelike",
+            "卡组构筑",
+            "浏览器游戏",
+            "AI 辅助"
+          ],
+          "title": "开发者用 AI 辅助做出免费浏览器扑克 Roguelike 卡组构筑游戏，6 轮打 Boss",
+          "en_title": "I made a free poker-style roguelite deckbuilder you can play in your browser, with help from AI. Build combos, stack multipliers and beat the bosses in 6 rounds.\n\nFeedback welcome!\n\nPlay here:\nhttps://t.co/kNctUX6dGN\n\n#indiegame #roguelike #BrowserGames https://t.co/ClQniKzCTT",
+          "full_text": "I made a free poker-style roguelite deckbuilder you can play in your browser, with help from AI. Build combos, stack multipliers and beat the bosses in 6 rounds.\n\nFeedback welcome!\n\nPlay here:\nhttps://t.co/kNctUX6dGN\n\n#indiegame #roguelike #BrowserGames https://t.co/ClQniKzCTT",
+          "author": "C-S-Games",
+          "date": "2026-12-30",
+          "likes": 1,
+          "views": 15,
+          "link": "https://x.com/simo_col_22/status/2138293683128525302",
+          "media": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/tweet_video_thumb/Hay-wyiXsAAFoYR.jpg",
+            "video_url": "https://x.com/simo_col_22/status/2138293683128525302"
+          },
+          "summary": "C-S-Games 发推表示：在 AI 的帮助下做了一款免费、可在浏览器里直接玩的「扑克风 Roguelike 卡组构筑」游戏（poker-style roguelite deckbuilder）——组连招、叠倍率，6 轮内击败 Boss，并放出一枚 play 链接征求反馈，标签为 #indiegame #roguelike #BrowserGames。推文附动图，未给出游戏名。推文获 1 赞、15 播放、0 条评论、0 次分享。",
+          "recommendation": "免费浏览器「扑克风 Roguelike 卡组构筑」：叠倍率 6 轮打 Boss，AI 辅助开发——征求反馈中",
+          "unselected": true
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "开发工具",
+      "title_en": "DEV TOOLS",
+      "color": "#60a5fa",
+      "items": [
+        {
+          "idx": "开发工具 01",
+          "source": "Vishant（@imvishant05）· 开发者",
+          "tags": [
+            "音效",
+            "游戏手感",
+            "独立开发"
+          ],
+          "title": "独立开发最便宜的润色技巧：每次播放把脚步/枪声音效的音高随机偏移 5%",
+          "en_title": "randomly shifting the pitch of a footstep or gunshot sound effect by five percent every time it plays is the cheapest polish trick in indie game dev. one audio file suddenly sounds natural instead of driving players insane",
+          "full_text": "randomly shifting the pitch of a footstep or gunshot sound effect by five percent every time it plays is the cheapest polish trick in indie game dev. one audio file suddenly sounds natural instead of driving players insane",
+          "author": "Vishant",
+          "date": "2026-12-29",
+          "likes": 10230,
+          "views": 122903,
+          "link": "https://x.com/imvishant05/status/2138005886455169345",
+          "media": null,
+          "summary": "Vishant 发推称：每次播放脚步声或枪声音效时，把音高随机偏移 5%（five percent），是独立游戏开发里最便宜的润色技巧——同一个音频文件立刻听起来自然，而不是把玩家逼疯。推文纯文字、无配图与外链。推文获 10,230 赞、122,903 播放、35 条评论、253 次分享。",
+          "recommendation": "独立开发最便宜的润色技巧：音效每次播放随机偏移 5% 音高——1 万赞 / 12.3 万播放",
+          "analysis": "高赞说明这是大量开发者「知道但没做」的低成本细节：一次随机化就换来听觉疲劳大幅下降。对团队的意义是建立一份「低成本润色清单」（音高/延迟/随机变体、命中停顿、输入缓冲等），在原型期批量套用；工具侧也可以把这类随机化做成音频事件的默认行为。",
+          "featured": true
+        },
+        {
+          "idx": "开发工具 02",
+          "source": "MX狗哥（@RachidSettas）· 中文 AI 工具博主",
+          "tags": [
+            "SFX Kit",
+            "CC0 音效",
+            "AI 工作流",
+            "开源"
+          ],
+          "title": "动画公司开源 SFX Kit：320 种原创音效 CC0 免费商用，还给 AI 配了结构化「使用说明书」",
+          "en_title": "卧槽！国外一家专业动画公司直接把320种原创音效全部免费公开了！不仅可以无版权负担地商用，还专门给AI写了一套音效使用说明书，让AI自己学会怎么给视频卡点、配音效、做混音！\n\n做AI漫剧、短视频自媒体、YouTube无脸频道、跨境电商广告、商业动画、小游戏开发的，这个项目一定要收藏！\n\n项目叫 SFX Kit。\n\n320种原创音效｜28个类别｜CC0协议｜免费商用\n\n整个音效库涵盖了视频制作中大量常见的声音：\n\n镜头推进、丝滑转场、快速切换。\n文字弹出、数字滚动、Logo登场。\n电影级低音、悬念递进、物体碰撞。\n按钮点击、消息通知、界面交互。\n纸张翻动、键盘打字、生活细节。\n弹跳、旋转、缩放、粒子动效。\n\n全部采用48kHz、24-bit的WAV音频格式。\n\n但它真正牛逼的地方，根本不是免费提供了320个音效，而是让AI知道这些音效到底应该怎么用！\n\n每一个音效都配备了结构化数据，包括：\n\n① 适合什么画面和动画场景。\n\n② 哪些场景不应该使用。\n\n③ 音效持续时间及精准同步点。\n\n④ 音量大小及人声混音建议。\n\n⑤ 适合与哪些其他音效叠加使用。\n\n比如你让Codex制作一条科技产品宣传片。\n\n标题出现时，AI可以自动匹配弹出音效。\n\n镜头推进时，匹配空气掠过的声音。\n\n产品亮相时，叠加电影级低音。\n\n有人声解说时，还可以根据音效库的混音建议自动降低音量，避免音效盖过人声。\n\n而且这个项目可以搭配之前分享过的几个AI视频制作工具：\n\nHyperFrames：批量生成商业视频。\nRemotion：程序化动画制作。\nCinetic：电影级商业动效。\nPapercraft：立体纸艺动画。\nStickman Video Director：无脸科普动画。\n\n前面的工具负责画面，这个项目负责声音。\n\n使用方法非常简单，直接把下面这段指令发给Codex或者Claude Code：\n\n请在GitHub上搜索wyzowl/sfx-kit项目，下载完整音效库，读取GUIDE.md和sounds.json，将其接入我的视频制作工作流。根据画面内容、镜头切换、动画节奏和人声自动选择音效、匹配时间轴并调整混音。\n\n以前制作一条商业动画，光是找音效、试听、卡点、调整音量，就可能浪费一两个小时。\n\n现在连这些细节工作，都可以逐渐交给AI完成了。\n\n别人还在为AI视频缺乏质感发愁，你已经可以给自己的AI装上一套专业声音设计素材库了！\n\nGitHub项目地址：\n\nhttps://t.co/mFHCgHWLd1\n\n在线试听：\n\nhttps://t.co/Z7I0P6fr6b",
+          "full_text": "卧槽！国外一家专业动画公司直接把320种原创音效全部免费公开了！不仅可以无版权负担地商用，还专门给AI写了一套音效使用说明书，让AI自己学会怎么给视频卡点、配音效、做混音！\n\n做AI漫剧、短视频自媒体、YouTube无脸频道、跨境电商广告、商业动画、小游戏开发的，这个项目一定要收藏！\n\n项目叫 SFX Kit。\n\n320种原创音效｜28个类别｜CC0协议｜免费商用\n\n整个音效库涵盖了视频制作中大量常见的声音：\n\n镜头推进、丝滑转场、快速切换。\n文字弹出、数字滚动、Logo登场。\n电影级低音、悬念递进、物体碰撞。\n按钮点击、消息通知、界面交互。\n纸张翻动、键盘打字、生活细节。\n弹跳、旋转、缩放、粒子动效。\n\n全部采用48kHz、24-bit的WAV音频格式。\n\n但它真正牛逼的地方，根本不是免费提供了320个音效，而是让AI知道这些音效到底应该怎么用！\n\n每一个音效都配备了结构化数据，包括：\n\n① 适合什么画面和动画场景。\n\n② 哪些场景不应该使用。\n\n③ 音效持续时间及精准同步点。\n\n④ 音量大小及人声混音建议。\n\n⑤ 适合与哪些其他音效叠加使用。\n\n比如你让Codex制作一条科技产品宣传片。\n\n标题出现时，AI可以自动匹配弹出音效。\n\n镜头推进时，匹配空气掠过的声音。\n\n产品亮相时，叠加电影级低音。\n\n有人声解说时，还可以根据音效库的混音建议自动降低音量，避免音效盖过人声。\n\n而且这个项目可以搭配之前分享过的几个AI视频制作工具：\n\nHyperFrames：批量生成商业视频。\nRemotion：程序化动画制作。\nCinetic：电影级商业动效。\nPapercraft：立体纸艺动画。\nStickman Video Director：无脸科普动画。\n\n前面的工具负责画面，这个项目负责声音。\n\n使用方法非常简单，直接把下面这段指令发给Codex或者Claude Code：\n\n请在GitHub上搜索wyzowl/sfx-kit项目，下载完整音效库，读取GUIDE.md和sounds.json，将其接入我的视频制作工作流。根据画面内容、镜头切换、动画节奏和人声自动选择音效、匹配时间轴并调整混音。\n\n以前制作一条商业动画，光是找音效、试听、卡点、调整音量，就可能浪费一两个小时。\n\n现在连这些细节工作，都可以逐渐交给AI完成了。\n\n别人还在为AI视频缺乏质感发愁，你已经可以给自己的AI装上一套专业声音设计素材库了！\n\nGitHub项目地址：\n\nhttps://t.co/mFHCgHWLd1\n\n在线试听：\n\nhttps://t.co/Z7I0P6fr6b",
+          "author": "MX狗哥",
+          "date": "2026-12-29",
+          "likes": 1560,
+          "views": 85242,
+          "link": "https://x.com/RachidSettas/status/2137903971390132229",
+          "media": null,
+          "summary": "MX狗哥 介绍 GitHub 项目 wyzowl/sfx-kit（SFX Kit）：320 种原创音效、28 个类别、CC0 协议免费商用、48kHz/24-bit WAV，覆盖镜头推进、转场、文字弹出、按钮交互、碰撞、弹跳等常见声音。项目真正的卖点是每个音效都配了结构化数据——适合什么画面与动画场景、哪些场景不应使用、时长与精准同步点、音量与人声混音建议、可与哪些音效叠加，让 Codex / Claude Code 读取 GUIDE.md 与 sounds.json 后能自动选音效、卡点与混音。推文还列出 HyperFrames、Remotion、Cinetic、Papercraft、Stickman Video Director 等可搭配的 AI 视频工具。推文获 1,560 赞、85,242 播放、46 条评论、258 次分享。",
+          "recommendation": "SFX Kit 开源：320 种 CC0 原创音效 + 给 AI 的结构化使用说明——1,560 赞 / 8.5 万播放",
+          "analysis": "把素材库做成「机器可读」是这轮 AI 内容管线的共同方向：元数据比素材本身更值钱，因为模型据此能做选型、卡点与混音。对游戏团队的用法是把同类结构化标注引入自家音频/特效库，让 Agent 能在灰盒阶段自动配声；注意 CC0 只覆盖该库，商用前仍需逐项核对。",
+          "featured": true
+        },
+        {
+          "idx": "开发工具 03",
+          "source": "刘小杰（@jiege2288）· 中文博主",
+          "tags": [
+            "独立开发",
+            "资源清单",
+            "素材网站"
+          ],
+          "title": "独立开发者 20 个宝藏站点清单：图标/UI/Shader/音效/GDC 演讲/SteamDB/Gamalytic 全覆盖",
+          "en_title": "独立游戏开发者别光顾着埋头码代码，这 20 个宝藏站点先囤着，做游戏时能省下大把找素材、查资料的时间。\n\n1. 游戏图标素材\n4000 多个游戏图标，标个出处就能白拿。\nhttps://t.co/A1FfPXVwsc\n\n2. 游戏地图与寻路教程\n寻路算法、六边形网格、程序化地图，全配了交互式讲解。\nhttps://t.co/n9wf1lMZFq\n\n3. 游戏 UI 参考库\n攒了数千款游戏的界面截图，菜单、背包这些分类都能翻。\nhttps://t.co/xGAwp6f7mC\n\n4. Shader 着色器社区\n几千个着色器作品，源码也能直接看。\nhttps://t.co/a9ShVSeZnS\n\n5. 游戏无障碍指南\n一条条实用建议，让更多玩家能玩上你的游戏。\nhttps://t.co/2DXHfoA1JV\n\n6. 动画缓动曲线\n各种动画曲线一目了然，抠游戏手感时特别顺手。\nhttps://t.co/eGEp5LHbyu\n\n7. Tiled 地图编辑器\n免费开源的 2D 关卡编辑工具。\nhttps://t.co/82vnrwCtjk\n\n8. 像素画资源库\n像素画调色板和各种创作工具都在这儿。\nhttps://t.co/QWpZonrgQi\n\n9. 游戏开发复盘\n搜 Postmortem，开发者亲口讲自家游戏咋成的、咋败的。\nhttps://t.co/J36J2IUgvB\n\n10. 复古音效生成器\n跳跃、金币、爆炸这些经典音效，在线就能吐出来。\nhttps://t.co/rckrMQNRL1\n\n11. 芯片音乐制作\n浏览器里直接鼓捣复古游戏音乐，软件都不用装。\nhttps://t.co/xZg0FBImwF\n\n12. 免费音效库\n海量音效资源，下载前记得逐个核对授权。\nhttps://t.co/Mw5dW0RJrX\n\n13. Google Fonts\n能用在游戏项目里的开放授权字体。\nhttps://t.co/UiaCz2ZRfn\n\n14. GDC 演讲存档\n游戏开发大会的演讲资料，免费看。\nhttps://t.co/DVD4ahJDC2\n\n15. Game Jam 活动\n各种游戏创作挑战，适合练手，也适合攒出自己的第一款游戏。\nhttps://t.co/Y9ch819coN\n\n16. SteamDB\nSteam 游戏的玩家数量和历史价格，都查得到。\nhttps://t.co/RvMjDONdCz\n\n17. Gamalytic\n查 Steam 游戏的预估销量数据。\nhttps://t.co/SDejayTZ4U\n\n18. 独立游戏营销指南\n专讲独立游戏推广、发行和营销那点经验。\nhttps://t.co/6XiKbqN8KH\n\n19. 游戏编程设计模式\n一本能在线免费读的游戏代码架构指南。\nhttps://t.co/1pvBcRYhp0\n\n20. The Book of Shaders\n从零开始学 Shader 编写的免费教程。\nhttps://t.co/D3Pwa51EHj\n\n这 20 个站点把素材、UI、地图、音效、音乐、编程、营销和数据分析全罩住了。\n\n犯不着一次全研究，先挑两三个当前项目最用得上的，剩下的留着慢慢挖。\n\n对独立开发者来说，这份清单确实值得收着。",
+          "full_text": "独立游戏开发者别光顾着埋头码代码，这 20 个宝藏站点先囤着，做游戏时能省下大把找素材、查资料的时间。\n\n1. 游戏图标素材\n4000 多个游戏图标，标个出处就能白拿。\nhttps://t.co/A1FfPXVwsc\n\n2. 游戏地图与寻路教程\n寻路算法、六边形网格、程序化地图，全配了交互式讲解。\nhttps://t.co/n9wf1lMZFq\n\n3. 游戏 UI 参考库\n攒了数千款游戏的界面截图，菜单、背包这些分类都能翻。\nhttps://t.co/xGAwp6f7mC\n\n4. Shader 着色器社区\n几千个着色器作品，源码也能直接看。\nhttps://t.co/a9ShVSeZnS\n\n5. 游戏无障碍指南\n一条条实用建议，让更多玩家能玩上你的游戏。\nhttps://t.co/2DXHfoA1JV\n\n6. 动画缓动曲线\n各种动画曲线一目了然，抠游戏手感时特别顺手。\nhttps://t.co/eGEp5LHbyu\n\n7. Tiled 地图编辑器\n免费开源的 2D 关卡编辑工具。\nhttps://t.co/82vnrwCtjk\n\n8. 像素画资源库\n像素画调色板和各种创作工具都在这儿。\nhttps://t.co/QWpZonrgQi\n\n9. 游戏开发复盘\n搜 Postmortem，开发者亲口讲自家游戏咋成的、咋败的。\nhttps://t.co/J36J2IUgvB\n\n10. 复古音效生成器\n跳跃、金币、爆炸这些经典音效，在线就能吐出来。\nhttps://t.co/rckrMQNRL1\n\n11. 芯片音乐制作\n浏览器里直接鼓捣复古游戏音乐，软件都不用装。\nhttps://t.co/xZg0FBImwF\n\n12. 免费音效库\n海量音效资源，下载前记得逐个核对授权。\nhttps://t.co/Mw5dW0RJrX\n\n13. Google Fonts\n能用在游戏项目里的开放授权字体。\nhttps://t.co/UiaCz2ZRfn\n\n14. GDC 演讲存档\n游戏开发大会的演讲资料，免费看。\nhttps://t.co/DVD4ahJDC2\n\n15. Game Jam 活动\n各种游戏创作挑战，适合练手，也适合攒出自己的第一款游戏。\nhttps://t.co/Y9ch819coN\n\n16. SteamDB\nSteam 游戏的玩家数量和历史价格，都查得到。\nhttps://t.co/RvMjDONdCz\n\n17. Gamalytic\n查 Steam 游戏的预估销量数据。\nhttps://t.co/SDejayTZ4U\n\n18. 独立游戏营销指南\n专讲独立游戏推广、发行和营销那点经验。\nhttps://t.co/6XiKbqN8KH\n\n19. 游戏编程设计模式\n一本能在线免费读的游戏代码架构指南。\nhttps://t.co/1pvBcRYhp0\n\n20. The Book of Shaders\n从零开始学 Shader 编写的免费教程。\nhttps://t.co/D3Pwa51EHj\n\n这 20 个站点把素材、UI、地图、音效、音乐、编程、营销和数据分析全罩住了。\n\n犯不着一次全研究，先挑两三个当前项目最用得上的，剩下的留着慢慢挖。\n\n对独立开发者来说，这份清单确实值得收着。",
+          "author": "刘小杰",
+          "date": "2026-12-29",
+          "likes": 1298,
+          "views": 86988,
+          "link": "https://x.com/jiege2288/status/2137952032086725006",
+          "media": null,
+          "summary": "刘小杰 整理 20 个面向独立游戏开发的免费资源站点：游戏图标素材、地图与寻路教程、游戏 UI 参考库、Shader 着色器社区、游戏无障碍指南、动画缓动曲线、Tiled 地图编辑器、像素画资源库、游戏开发复盘（Postmortem）、复古音效生成器、芯片音乐制作、免费音效库、Google Fonts、GDC 演讲存档、Game Jam 活动、SteamDB、Gamalytic 预估销量、独立游戏营销指南、游戏编程设计模式、The Book of Shaders，覆盖「素材、UI、地图、音效、音乐、编程、营销和数据分析」。推文获 1,298 赞、86,988 播放、16 条评论、136 次分享。",
+          "recommendation": "独立开发者 20 个宝藏站点清单：从 UI 参考到 Gamalytic 销量预估——1,298 赞 / 8.7 万播放",
+          "analysis": "清单型内容的传播力来自「可立刻收藏并分次消化」，本质是把分散的检索时间打包。对团队更有效的用法是把它拆成开工前的素材与数据基线（例如用 SteamDB、Gamalytic 先做竞品销量验证，再决定题材与定价），而不是等到美术或发行阶段才临时找资源。"
+        },
+        {
+          "idx": "开发工具 04",
+          "source": "Marco（@menrva33）· 开发者",
+          "tags": [
+            "开源",
+            "动作库",
+            "MCP",
+            "Claude Code"
+          ],
+          "title": "开源动作库 AllSports：1,678 种运动变体、1,928 个动作、一个人体肌肉模型，配 MCP 与 Skill 交给 AI 改",
+          "en_title": "Finally. 1,678 sports and variants. 1,928 motions. One muscle figure. Free. Open source. Yours.\n\nIt started with a paddle animation for my whitewater game. 5 days later, here we are: \n\nFrom football to sumo, from Muay Thai to mermaiding… See which muscle works, in slow motion, right in your browser.\n\nHow it works:\n\n1️⃣ Clone the repo and open the folder in Claude Code or any other AI chat. \n2️⃣ The MCP server and the skills come with it\n3️⃣ Just say what you want:\n\"Let him go deeper in the squat\"\n\n🔧 AllSports MCP: your AI measures, changes and checks the motion and shows you pictures\n🥊 Skill \"motion-gauntlet\": build, check, repair, repeat, until an independent examiner finds nothing\n\nMy model tip: Haiku for research, Sonnet for checking, Opus for building, equipment too.\n\nNot all animations are perfect. Reviewing almost 2,000 movements is tricky, even with AI, and I can't run all the repairs alone. So let the crowd do the work. 🦾\n\nNobody knows how many sports exist worldwide. The highest estimate is around 8,000, so there's still a long way to go. \n\nI'll run a new round with more sports when my weekly usage resets. 🫡\n\nI also added some weird and ancient ones: cuju from old China, episkyros from ancient Greece, air guitar, stein holding and welly wanging. 🫣\n\nRead the README and the disclaimer first. Animation, not medical advice! Most muscle values are calculated, 90 motions are already verified by studies.\n\nDon't blame me, this is my first open source repo. Have mercy 🙏\n\nReply with a funny artefact and my bot will send you a special comment 👀 @Haily9000 \n\nPower to the People!\n\nRepo and live preview in the first comment 👇\n\nAgain, read the disclaimer before you reply 😉",
+          "full_text": "Finally. 1,678 sports and variants. 1,928 motions. One muscle figure. Free. Open source. Yours.\n\nIt started with a paddle animation for my whitewater game. 5 days later, here we are: \n\nFrom football to sumo, from Muay Thai to mermaiding… See which muscle works, in slow motion, right in your browser.\n\nHow it works:\n\n1️⃣ Clone the repo and open the folder in Claude Code or any other AI chat. \n2️⃣ The MCP server and the skills come with it\n3️⃣ Just say what you want:\n\"Let him go deeper in the squat\"\n\n🔧 AllSports MCP: your AI measures, changes and checks the motion and shows you pictures\n🥊 Skill \"motion-gauntlet\": build, check, repair, repeat, until an independent examiner finds nothing\n\nMy model tip: Haiku for research, Sonnet for checking, Opus for building, equipment too.\n\nNot all animations are perfect. Reviewing almost 2,000 movements is tricky, even with AI, and I can't run all the repairs alone. So let the crowd do the work. 🦾\n\nNobody knows how many sports exist worldwide. The highest estimate is around 8,000, so there's still a long way to go. \n\nI'll run a new round with more sports when my weekly usage resets. 🫡\n\nI also added some weird and ancient ones: cuju from old China, episkyros from ancient Greece, air guitar, stein holding and welly wanging. 🫣\n\nRead the README and the disclaimer first. Animation, not medical advice! Most muscle values are calculated, 90 motions are already verified by studies.\n\nDon't blame me, this is my first open source repo. Have mercy 🙏\n\nReply with a funny artefact and my bot will send you a special comment 👀 @Haily9000 \n\nPower to the People!\n\nRepo and live preview in the first comment 👇\n\nAgain, read the disclaimer before you reply 😉",
+          "author": "Marco",
+          "date": "2026-12-30",
+          "likes": 396,
+          "views": 22707,
+          "link": "https://x.com/menrva33/status/2138226255048667557",
+          "media": {
+            "type": "image",
+            "url": "https://pbs.twimg.com/media/Hax_6bcXsAAB99c.jpg"
+          },
+          "summary": "开发者 Marco 开源动作库项目：1,678 种运动与变体、1,928 个动作共用一个人体肌肉模型，免费开源，可在浏览器中慢动作查看哪些肌肉在工作；起点只是他给自家激流回旋游戏做的一个划桨动画，「5 天后就这样了」。项目自带 AllSports MCP 与 motion-gauntlet Skill：把仓库克隆后在 Claude Code 等 AI 对话中打开文件夹，用自然语言（如「Let him go deeper in the squat」）让 AI 测量、修改、检查动作并出图。作者建议研究用 Haiku、检查用 Sonnet、构建用 Opus；并提示并非所有动画都完美——涉及 1,928 个动作的审阅很难，大多数肌肉数值为计算值、90 个动作已有研究验证，且明确「动画演示，非医学建议」。项目还收录蹴鞠、古希腊 episkyros 等冷门运动。推文获 396 赞、22,707 播放、51 条评论、33 次分享。",
+          "recommendation": "开源动作库 AllSports：1,678 种运动 / 1,928 个动作 + MCP 与 Skill 交给 AI 改——396 赞",
+          "analysis": "「素材库 + MCP + Skill」三件套正在成为开源资产的新交付形态：不只给文件，而是让 Agent 能直接查询、修改与验收。对游戏研发的启发是，动画与动作这类重数据资产可以按「可被 AI 调用的接口」重新组织；作者主动声明数据未全部验证，也提醒接入前需自建抽检。"
+        },
+        {
+          "idx": "开发工具 05",
+          "source": "The_Money_Badger（@TheMoneyBadger_）· 韩国游戏开发博主",
+          "tags": [
+            "AI 开发 Skill",
+            "Roguelike",
+            "Claude Code",
+            "Godot"
+          ],
+          "title": "韩国博主整理 Roguelike 可用的 15 个 AI 开发 Skill：从随机地牢、敌人 AI 到存档验证",
+          "en_title": "죽었는데도 다시 시작하고 싶어지는 게임은 어떻게 만들까?\n\n로그라이크 게임을 제작하는 데 활용할 수 있는 AI 개발 스킬 15개를 모아봤습니다.\n\n랜덤 던전부터 아이템 조합과 전투 밸런스, 영구 성장 시스템까지.\n\nClaude Code나 Codex로 게임을 만드는 분들이라면 저장해 두세요.\n\n【게임 개발 스킬 도감 #03】\n로그라이크·로그라이트 편\n\n■ 핵심 게임 시스템\n\n1. roguelike\n\n정통 로그라이크의 핵심 시스템을 설계하는 스킬.\n\n・턴제 전투\n・격자 기반 이동\n・던전 자동 생성\n・시야 제한\n・영구 사망\n・아이템 드롭\n\n매번 새로운 던전에서 시작하는 게임을 만들 때 참고하기 좋음.\n\nhttps://t.co/Kthxs56MdO\n\n2. godot-genre-roguelike\n\nGodot 기반 로그라이크와 로그라이트 제작에 특화된 스킬.\n\n한 번의 플레이에서 얻은 성장 요소와 다음 플레이에도 유지되는 영구 성장 요소를 분리해 설계할 수 있음.\n\n랜덤 맵과 유물 시스템도 다룸.\n\nhttps://t.co/w5YDo4MkyL\n\n3. build-isometric-arpg\n\nThree.js 기반 쿼터뷰 액션 RPG 제작 스킬.\n\n캐릭터 이동부터 전투와 보상 획득, 지역 이동, 성장까지 하나의 플레이 흐름으로 연결하는 데 활용할 수 있음.\n\n실시간 전투형 로그라이트를 만들 때 유용함.\n\nhttps://t.co/AhcaTwVvHn\n\n■ 랜덤 던전과 맵 생성\n\n4. procedural-gen\n\n절차적 콘텐츠 생성 스킬.\n\n・랜덤 던전\n・시드 기반 맵 생성\n・지형 생성\n・웨이브 함수 붕괴 알고리즘\n・아이템 드롭 테이블\n\n같은 시드로 동일한 맵을 재현할 수 있도록 설계하는 것이 핵심.\n\n버그가 발생한 맵을 다시 불러와 검증할 때도 필요함.\n\nhttps://t.co/IRv9WwGlXu\n\n5. procedural-dungeons\n\n던전의 방과 통로를 연결하고 보스방과 보물방 등을 배치하는 스킬.\n\n단순히 무작위로 지형을 만드는 것이 아니라 여러 이동 경로와 보상 선택지를 고려함.\n\n막힌 통로나 잘못된 시작 위치도 검수 대상에 포함됨.\n\nhttps://t.co/PtWNWYgq6X\n\n6. godot-tilemap\n\nGodot에서 타일 기반 맵을 구현하는 스킬.\n\n벽과 바닥의 충돌 처리부터 지형 자동 연결과 코드 기반 타일 배치까지 다룸.\n\n2D 픽셀아트 던전 제작에 활용하기 좋음.\n\nhttps://t.co/CHHD9Gzjco\n\n■ 전투와 난이도\n\n7. design-game-encounters\n\n몬스터 배치와 전투 구간을 설계하는 스킬.\n\n・적의 역할과 조합\n・몬스터 등장 순서\n・웨이브 구성\n・장애물과 위험 요소\n・보스 페이즈\n・전투 보상\n\n무조건 많은 적을 등장시키는 것보다 어떤 적을 어떤 순서로 만나게 할지가 중요함.\n\nhttps://t.co/kATbokqPMy\n\n8. tune-enemy-ai\n\n몬스터의 행동을 조정하는 스킬.\n\n플레이어 감지와 추적, 공격 판단, 거리 유지, 이동 경로 등을 설계함.\n\n몬스터마다 다른 전투 방식을 부여하고 싶을 때 참고할 만함.\n\nhttps://t.co/oV9oc3ICG8\n\n9. difficulty-design\n\n게임의 난이도 곡선을 설계하는 스킬.\n\n몬스터의 체력과 공격력뿐 아니라 자원 부족과 적의 조합, 공간 구성, 공격 타이밍 등 다양한 요소를 고려함.\n\n후반으로 갈수록 적의 체력만 높아지는 단조로운 게임을 피하고 싶다면 살펴볼 만함.\n\nhttps://t.co/yYZDk9CMA5\n\n■ 아이템과 성장 시스템\n\n10. build-game-inventory\n\n아이템 획득과 인벤토리, 장비 시스템을 구현하는 스킬.\n\n장비 교체나 아이템 이동 과정에서 발생할 수 있는 복제와 소실 문제까지 검증하도록 구성되어 있음.\n\nhttps://t.co/aTJRLh56pE\n\n11. equipment-progression\n\n무기와 방어구의 성장 구조를 설계함.\n\n・장비 강화\n・랜덤 옵션\n・아이템 합성\n・세트 효과\n・장비 교체\n・고유 장비 성장\n\n획득한 아이템에 따라 플레이 방식이 달라지는 게임을 만들고 싶을 때 유용함.\n\nhttps://t.co/lDb4IN7Vp2\n\n12. skill-tree\n\n캐릭터의 스킬트리와 능력 해금 구조를 설계하는 스킬.\n\n단순한 공격력 상승뿐 아니라 서로 다른 성장 경로와 플레이 스타일을 구성하는 데 활용할 수 있음.\n\nhttps://t.co/gNVo2dAfdh\n\n13. card-game\n\n덱빌딩 로그라이크를 만들고 싶다면 살펴봐야 할 스킬.\n\n카드 효과와 턴제 전투, 덱과 패 관리, 카드 사용 순서, 무작위 셔플 등을 다룸.\n\nhttps://t.co/t35gS28j2U\n\n■ 저장과 플레이 테스트\n\n14. save-systems\n\n게임 진행 상황과 해금 요소를 저장하기 위한 스킬.\n\n세이브 슬롯과 자동 저장, 데이터 손상 방지, 버전 업데이트에 따른 데이터 이전 등을 다룸.\n\n로그라이트에서는 사망 시 초기화할 데이터와 유지할 데이터를 구분하는 데에도 함께 활용할 수 있음.\n\nhttps://t.co/dSG2V3FDGM\n\n15. test-playable-web-games\n\n브라우저 게임의 실제 플레이 흐름을 검증하는 스킬.\n\n전투와 보상 획득부터 장비 교체, 세이브, 사망, 재시작까지 확인하도록 구성되어 있음.\n\nhttps://t.co/SAxUgxoK8E",
+          "full_text": "죽었는데도 다시 시작하고 싶어지는 게임은 어떻게 만들까?\n\n로그라이크 게임을 제작하는 데 활용할 수 있는 AI 개발 스킬 15개를 모아봤습니다.\n\n랜덤 던전부터 아이템 조합과 전투 밸런스, 영구 성장 시스템까지.\n\nClaude Code나 Codex로 게임을 만드는 분들이라면 저장해 두세요.\n\n【게임 개발 스킬 도감 #03】\n로그라이크·로그라이트 편\n\n■ 핵심 게임 시스템\n\n1. roguelike\n\n정통 로그라이크의 핵심 시스템을 설계하는 스킬.\n\n・턴제 전투\n・격자 기반 이동\n・던전 자동 생성\n・시야 제한\n・영구 사망\n・아이템 드롭\n\n매번 새로운 던전에서 시작하는 게임을 만들 때 참고하기 좋음.\n\nhttps://t.co/Kthxs56MdO\n\n2. godot-genre-roguelike\n\nGodot 기반 로그라이크와 로그라이트 제작에 특화된 스킬.\n\n한 번의 플레이에서 얻은 성장 요소와 다음 플레이에도 유지되는 영구 성장 요소를 분리해 설계할 수 있음.\n\n랜덤 맵과 유물 시스템도 다룸.\n\nhttps://t.co/w5YDo4MkyL\n\n3. build-isometric-arpg\n\nThree.js 기반 쿼터뷰 액션 RPG 제작 스킬.\n\n캐릭터 이동부터 전투와 보상 획득, 지역 이동, 성장까지 하나의 플레이 흐름으로 연결하는 데 활용할 수 있음.\n\n실시간 전투형 로그라이트를 만들 때 유용함.\n\nhttps://t.co/AhcaTwVvHn\n\n■ 랜덤 던전과 맵 생성\n\n4. procedural-gen\n\n절차적 콘텐츠 생성 스킬.\n\n・랜덤 던전\n・시드 기반 맵 생성\n・지형 생성\n・웨이브 함수 붕괴 알고리즘\n・아이템 드롭 테이블\n\n같은 시드로 동일한 맵을 재현할 수 있도록 설계하는 것이 핵심.\n\n버그가 발생한 맵을 다시 불러와 검증할 때도 필요함.\n\nhttps://t.co/IRv9WwGlXu\n\n5. procedural-dungeons\n\n던전의 방과 통로를 연결하고 보스방과 보물방 등을 배치하는 스킬.\n\n단순히 무작위로 지형을 만드는 것이 아니라 여러 이동 경로와 보상 선택지를 고려함.\n\n막힌 통로나 잘못된 시작 위치도 검수 대상에 포함됨.\n\nhttps://t.co/PtWNWYgq6X\n\n6. godot-tilemap\n\nGodot에서 타일 기반 맵을 구현하는 스킬.\n\n벽과 바닥의 충돌 처리부터 지형 자동 연결과 코드 기반 타일 배치까지 다룸.\n\n2D 픽셀아트 던전 제작에 활용하기 좋음.\n\nhttps://t.co/CHHD9Gzjco\n\n■ 전투와 난이도\n\n7. design-game-encounters\n\n몬스터 배치와 전투 구간을 설계하는 스킬.\n\n・적의 역할과 조합\n・몬스터 등장 순서\n・웨이브 구성\n・장애물과 위험 요소\n・보스 페이즈\n・전투 보상\n\n무조건 많은 적을 등장시키는 것보다 어떤 적을 어떤 순서로 만나게 할지가 중요함.\n\nhttps://t.co/kATbokqPMy\n\n8. tune-enemy-ai\n\n몬스터의 행동을 조정하는 스킬.\n\n플레이어 감지와 추적, 공격 판단, 거리 유지, 이동 경로 등을 설계함.\n\n몬스터마다 다른 전투 방식을 부여하고 싶을 때 참고할 만함.\n\nhttps://t.co/oV9oc3ICG8\n\n9. difficulty-design\n\n게임의 난이도 곡선을 설계하는 스킬.\n\n몬스터의 체력과 공격력뿐 아니라 자원 부족과 적의 조합, 공간 구성, 공격 타이밍 등 다양한 요소를 고려함.\n\n후반으로 갈수록 적의 체력만 높아지는 단조로운 게임을 피하고 싶다면 살펴볼 만함.\n\nhttps://t.co/yYZDk9CMA5\n\n■ 아이템과 성장 시스템\n\n10. build-game-inventory\n\n아이템 획득과 인벤토리, 장비 시스템을 구현하는 스킬.\n\n장비 교체나 아이템 이동 과정에서 발생할 수 있는 복제와 소실 문제까지 검증하도록 구성되어 있음.\n\nhttps://t.co/aTJRLh56pE\n\n11. equipment-progression\n\n무기와 방어구의 성장 구조를 설계함.\n\n・장비 강화\n・랜덤 옵션\n・아이템 합성\n・세트 효과\n・장비 교체\n・고유 장비 성장\n\n획득한 아이템에 따라 플레이 방식이 달라지는 게임을 만들고 싶을 때 유용함.\n\nhttps://t.co/lDb4IN7Vp2\n\n12. skill-tree\n\n캐릭터의 스킬트리와 능력 해금 구조를 설계하는 스킬.\n\n단순한 공격력 상승뿐 아니라 서로 다른 성장 경로와 플레이 스타일을 구성하는 데 활용할 수 있음.\n\nhttps://t.co/gNVo2dAfdh\n\n13. card-game\n\n덱빌딩 로그라이크를 만들고 싶다면 살펴봐야 할 스킬.\n\n카드 효과와 턴제 전투, 덱과 패 관리, 카드 사용 순서, 무작위 셔플 등을 다룸.\n\nhttps://t.co/t35gS28j2U\n\n■ 저장과 플레이 테스트\n\n14. save-systems\n\n게임 진행 상황과 해금 요소를 저장하기 위한 스킬.\n\n세이브 슬롯과 자동 저장, 데이터 손상 방지, 버전 업데이트에 따른 데이터 이전 등을 다룸.\n\n로그라이트에서는 사망 시 초기화할 데이터와 유지할 데이터를 구분하는 데에도 함께 활용할 수 있음.\n\nhttps://t.co/dSG2V3FDGM\n\n15. test-playable-web-games\n\n브라우저 게임의 실제 플레이 흐름을 검증하는 스킬.\n\n전투와 보상 획득부터 장비 교체, 세이브, 사망, 재시작까지 확인하도록 구성되어 있음.\n\nhttps://t.co/SAxUgxoK8E",
+          "author": "The_Money_Badger",
+          "date": "2026-12-29",
+          "likes": 214,
+          "views": 21092,
+          "link": "https://x.com/TheMoneyBadger_/status/2137949691539337334",
+          "media": null,
+          "summary": "The_Money_Badger 发布【游戏开发 Skill 图鉴 #03】Roguelike / Roguelite 篇，称整理了 15 个可用于制作 Roguelike 的 AI 开发 Skill，适合用 Claude Code 或 Codex 做游戏的人收藏，按五类编排：① 核心系统——roguelike（回合制战斗、网格移动、地牢自动生成、视野限制、永久死亡、物品掉落）、godot-genre-roguelike（区分单局成长与永久成长、随机地图与遗物）、build-isometric-arpg（Three.js 四分之一视角动作 RPG，串联移动→战斗→奖励→区域移动→成长）；② 随机地牢与地图——procedural-gen（随机地牢、种子可复现地图、地形、波函数坍缩、掉落表）、procedural-dungeons（房间与通道连接、Boss 房/宝物房布置、多条路径与奖励选择、校验堵塞通路与错误出生点）、godot-tilemap；③ 战斗与难度——design-game-encounters（敌人组合与出场顺序、波次、Boss 阶段）、tune-enemy-ai（感知追踪、攻击判断、保持距离、移动路径）、difficulty-design（资源不足、敌人组合、空间构成、攻击时机）；④ 物品与成长——build-game-inventory（背包与装备，含复制与丢失校验）、equipment-progression（强化、随机词条、合成、套装、专有装备成长）、skill-tree、card-game（卡牌效果、回合制战斗、牌组手牌管理、洗牌）；⑤ 存档与测试——save-systems（存档槽、自动存档、防损坏、版本迁移、死亡重置与保留数据区分）、test-playable-web-games（验证战斗→奖励→换装→存档→死亡→重开流程）。推文获 214 赞、21,092 播放、2 条评论、20 次分享。",
+          "recommendation": "韩国博主整理 15 个 Roguelike 向 AI 开发 Skill：从地牢生成到存档验证——214 赞",
+          "analysis": "把设计经验拆成可安装的 Skill 是这一轮的新形态：个体作者把 Roguelike 的常见坑（种子可复现、永久死亡与永久成长的边界、背包复制/丢失校验、存档版本迁移）写成 Agent 可执行的生成与检查步骤。真正值得借鉴的是其中的验收项清单，而不是生成速度；工具侧则应关注这些 Skill 对 Godot / Three.js 等不同引擎的适配程度。"
+        }
+      ]
+    }
+  ],
+  "daily_summary": "**AI：Kohei 用 Astra 与 Opus 5.6 的「监狱别捡肥皂」游戏拿下 118.9 万播放；路遥给 Opus 5.6 装 OpenCV 做 3D 建模验收；土豆姐「AI 软件工厂」月合并 3,127 个 PR**\n开发者 Kohei（@weretuna）发推「I built a game where you are a prisoner trying not to drop the soap / blame astra and opus 5.6」，附演示视频与两枚外链，推文获 6,546 赞、1,189,168 播放，是本期互动最高的游戏类推文；中文开发者路遥分享给 Claude Opus 5.6 接 OpenCV 的 3D 建模工作流：让 AI 自己写 Python 做黑白轮廓检测、差异热力图、局部缺陷放大与多角度交叉验证，并给出可整段追加的提示词（4,852 赞、327,272 播放）；Charlie 整理土豆姐（@poteto）的「AI 软件工厂」：一个月合并 3,127 个 PR，其所在的 Grok Bot 团队月合并 PR 从 809 涨到 10,926、参与人数 15→227、回滚率 0.98%→0.47%，并列出 7 个 GitHub 项目与检查规则从 7 条加到 167 条的经验（1,080 赞、115,792 播放，数据为转述）；辣条鱼分析 Muse 的 Muse Network + Shared Spaces：两个 AI 自己对日历把饭约好，认为这是下一代社交软件打法（313 赞、90,899 播放）。\n\n**行业：TGA 称 Steam 2026 年发售 35,000 款游戏，比 2025 年的 21,000 款多出 1.4 万；Polygon 年度回顾质疑 Xbox 仍无清晰计划；Konami 要让《寂静岭》做成「第二波、第三波」**\nThe Game Awards 官方账号对比 Steam 发售量：2025 年 21,000 款、2026 年 35,000 款（1,972 赞、109,397 播放，推文未给统计口径）；Polygon 推介年终文章《Xbox Ends 2026 with More Changes, More Drama, and Still No Plan》（96 赞、17,031 播放）；Eurogamer 报道 Konami 确认希望以「第二波、第三波」游戏延续《寂静岭》复兴（78 赞、7,766 播放）；Eurogamer 另称 Valve 的 Best of 2026 榜单证实 Steam 2026 年最常玩的游戏多为老游戏（19 赞、3,891 播放），与「新作数量新高」形成对照。\n\n**新游：医院版 Overcooked《General Practice》体验版 92% 好评；Roblox 棋类黑马《Phonk Chess》6 小时增长 4.4 倍至 7.92 万同时在线**\nミルゲーム 介绍 Mokum Games 的《General Practice》：最多 4 人抬病人、甩病人，巨大注射器爆炸、候诊室喷嚏地狱，体验版 92% 好评并免费发放，支持 Remote Play Together 与日语全语音，Steam 页面标注 2027 年发售（812 赞、70,482 播放、271 次分享）；第三方数据账号 RoTerminal 发推称 Roblox 棋类游戏《Phonk Chess》6 小时增长 4.4 倍、当前同时在线 7.92 万人（242 赞、19,290 播放；第三方追踪显示该体验 2026-12-13 创建、累计访问约 2,350 万–3,000 万次）。另附 4 条「新游参考」：Opus 5.6 用 8 小时 3.84 亿 Token 做的写实画风愤怒的小鸟、开发中的多人对战《Ice Slam》、《TapTap 8.3 万人玩过却不知如何转化 Steam》的开发者求助、以及 AI 辅助的免费浏览器扑克 Roguelike 卡组构筑游戏。\n\n**工具：音效每次播放随机偏移 5% 音高是「最便宜的润色技巧」；SFX Kit 开源 320 种 CC0 音效 + 给 AI 的使用说明；开源动作库 AllSports 配 MCP 与 Skill**\nVishant 称每次播放脚步声/枪声音效时把音高随机偏移 5% 是独立开发最便宜的润色技巧（10,230 赞、122,903 播放）；MX狗哥 介绍 GitHub 项目 wyzowl/sfx-kit：320 种原创音效、28 类、CC0 免费商用、48kHz/24-bit WAV，每个音效附适合画面、禁用场景、时长与同步点、混音建议等结构化数据，可让 Codex / Claude Code 自动配声卡点（1,560 赞、85,242 播放）；刘小杰 整理 20 个独立开发免费资源站点，覆盖图标、UI 参考、Shader、音效、GDC 演讲、SteamDB 与 Gamalytic（1,298 赞、86,988 播放）；Marco 开源 AllSports 动作库：1,678 种运动变体、1,928 个动作、一个人体肌肉模型，附 AllSports MCP 与 motion-gauntlet Skill 交给 AI 修改与检查（396 赞、22,707 播放）；The_Money_Badger 整理 15 个 Roguelike 向 AI 开发 Skill（214 赞、21,092 播放）。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
