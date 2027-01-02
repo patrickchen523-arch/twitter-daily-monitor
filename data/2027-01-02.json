@@ -1,0 +1,638 @@
+{
+ "date": "2027-01-02",
+ "meta": {
+  "raw_count": 119,
+  "filtered_count": 115,
+  "selected_count": 14,
+  "crawl_time": "2027-01-02 09:35",
+  "data_date": "2027-01-02",
+  "data_source": "raw-data/2027-01-02.json",
+  "data_note": "真实 2027-01-02 批次（for-you 55 + media-list 66，去重后 119 条）；与 2026-12-31 / 2027-01-01 两期日报链接去重后仅 1 条重复（路遥 20 个游戏开发开源项目，已剔除）"
+ },
+ "lede": "AI 社区用 1,500 个 Agent 把《宝可梦 绿宝石》3D 化、Opus 5.6 九小时做出「100 人 vs 大猩猩」浏览器游戏；独立开发者自制免费浏览器游戏《いけいけペンペン》以 260 万播放引爆社媒；PC Gamer 复盘 GTA 6 泄密者 Cyberleek 逍遥法外 4 个月。",
+ "editors_pick": [
+  {
+   "section_id": "ai",
+   "item_index": 0,
+   "hook": "1,500 个 Agent 花 24 小时把《宝可梦 绿宝石》3D 化，iPhone 可跑——189K 播放"
+  },
+  {
+   "section_id": "indie",
+   "item_index": 0,
+   "hook": "《いけいけペンペン》：变成企鹅游过虎鲸海域的免费浏览器游戏——1.7 万赞 / 260 万播放"
+  },
+  {
+   "section_id": "industry",
+   "item_index": 0,
+   "hook": "GTA 6 泄密者 Cyberleek 逍遥法外 4 个月，近完整 Xbox 构建外流仍未落网"
+  }
+ ],
+ "digest": [
+  {
+   "id": "ai",
+   "text": "1,500 个 Agent 花 24 小时把《宝可梦 绿宝石》3D 化，iPhone 可跑——189K 播放\nOpus 5.6 花 9 小时做出「100 人 vs 大猩猩」浏览器游戏——1.5 万赞\n马斯克：Grok 5 直到 12 月 12 日才开始训练——632 万播放\nxQc：在 AI 生成游戏的 prompt 里加「PBR MATERIALS」画面立刻提升——7,219 赞"
+  },
+  {
+   "id": "industry",
+   "text": "PC Gamer：GTA 6 泄密者 Cyberleek 逍遥法外 4 个月，Take-Two 追查未果——303 赞\nPC Gamer：EverQuest Legends 与 WoW: Forever 用 MUD 式高摩擦设计赢回 MMO 黑子\n《恋与深空》中国区 Google Play 评分一夜回到 4.0，玩家质疑评价被重置——165 赞\nPolygon 公布 2027 年最受期待的 50 款游戏榜单"
+  },
+  {
+   "id": "indie",
+   "text": "《いけいけペンペン》：变成企鹅游过虎鲸海域的免费浏览器游戏——1.7 万赞 / 260 万播放\n《UNFIT》：8 人同场、40+ 款 3 分钟即死 PvP 小游戏的派对游戏上线——2,587 赞\n《KANKERI》：1 只鬼对 4 名罐猎人的在线踢罐子，Steam 抢先体验上线——297 赞\n《Necrowave》新攻击系统实机演示：157 万播放——2.1 万赞"
+  },
+  {
+   "id": "tools",
+   "text": "Wet Pixels：MIT 开源的 AI 像素美术 Skill + Godot 实时光影工具，GitHub 约 5.3k Star——1,005 赞\nAjian Motion 6.5：开源程序化人体动画引擎，200 个动作 + Codex Skill——936 赞"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "title": "AI科技热点",
+   "title_en": "AI & TECH",
+   "color": "#a78bfa",
+   "items": [
+    {
+     "author": "Luck怠け",
+     "date": "2026-12-31",
+     "likes": 325,
+     "views": 189164,
+     "link": "https://x.com/Luckhaybt/status/2138694702262349948",
+     "idx": "AI科技热点 01",
+     "source": "Luck怠け（@Luckhaybt）· 推文转述",
+     "tags": [
+      "AI 3D 化",
+      "宝可梦 绿宝石",
+      "AI Agent",
+      "iPhone"
+     ],
+     "title": "日本社区演示用 1,500 个 AI Agent、100 亿 Token 在 24 小时内把《宝可梦 绿宝石》3D 化，成品可在 iPhone 运行",
+     "en_title": "任天堂の法務部\nお正月から忙しくなりそうｗｗｗ\n\nあの『ポケモン エメラルド』をAIで3D化した猛者が現れた🤯\n\nしかもこれ、iPhoneで動いてる。\n\n使用したAIエージェントは1,500体。\n消費トークンは100億。\n制作時間はわずか24時間。\n\n一番驚いたのが、裏では実際にGBA版のエメラルドが動いていて、いつでも当時のドット絵に切り替えられること。\n\n子供の頃、脳内で補完してたポケモンの世界って、まさにこんな感じだったんだよなぁ…🥹 https://t.co/fbC2yfPxlo",
+     "full_text": "任天堂の法務部\nお正月から忙しくなりそうｗｗｗ\n\nあの『ポケモン エメラルド』をAIで3D化した猛者が現れた🤯\n\nしかもこれ、iPhoneで動いてる。\n\n使用したAIエージェントは1,500体。\n消費トークンは100億。\n制作時間はわずか24時間。\n\n一番驚いたのが、裏では実際にGBA版のエメラルドが動いていて、いつでも当時のドット絵に切り替えられること。\n\n子供の頃、脳内で補完してたポケモンの世界って、まさにこんな感じだったんだよなぁ…🥹 https://t.co/fbC2yfPxlo",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2138313661303365634/img/hCQD6LxtF-GrnxNj.jpg",
+      "video_url": "https://x.com/Luckhaybt/status/2138694702262349948"
+     },
+     "summary": "Luck怠け 转述一则日本社区视频：有人用 AI 把 GBA《宝可梦 绿宝石》3D 化，成品可在 iPhone 上运行；据称调用了 1,500 个 AI Agent、消耗 100 亿 Token、制作时间仅 24 小时。最特别的是底层仍在运行真实的 GBA 版《绿宝石》，可随时切回当年的像素画画面。推文获 325 赞、189,164 播放、24 次分享。",
+     "analysis": "把「AI 重制经典」从概念演示推进到可玩的 3D 视角 + 原版切换双轨运行，说明大规模 Agent 编排已经能做整包的内容改造；对从业者来说，既是 IP 改编效率的样本，也提醒经典资产再利用会同步放大版权与法务风险。",
+     "recommendation": "1,500 个 Agent 花 24 小时把《宝可梦 绿宝石》3D 化，iPhone 可跑——189K 播放",
+     "featured": true
+    },
+    {
+     "author": "Leo",
+     "date": "2026-12-31",
+     "likes": 15011,
+     "views": 2856569,
+     "link": "https://x.com/Leo_Elory/status/2138710640244265329",
+     "idx": "AI科技热点 02",
+     "source": "Leo（@Leo_Elory）· 开发者/创作者",
+     "tags": [
+      "Claude Opus 5.6",
+      "AI 编程",
+      "浏览器游戏",
+      "AI 做游戏"
+     ],
+     "title": "Leo 让 Claude Opus 5.6 用 9 小时做出「100 人 vs 大猩猩」浏览器游戏",
+     "en_title": "I asked Opus 5.6 to build me a 100 men vs gorilla game\n\n9 hours of work\n\nRuns fully in the browser https://t.co/eVzlKDzkr0",
+     "full_text": "I asked Opus 5.6 to build me a 100 men vs gorilla game\n\n9 hours of work\n\nRuns fully in the browser https://t.co/eVzlKDzkr0",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2138709984783351808/img/EitoP6vyuY-xyuSf.jpg",
+      "video_url": "https://x.com/Leo_Elory/status/2138710640244265329"
+     },
+     "summary": "Leo 发推称，他让 Opus 5.6 制作一款「100 men vs gorilla」游戏，耗时 9 小时，完全在浏览器中运行，并附上实机视频。推文获 15,011 赞、2,856,569 播放、806 条评论、1,011 次分享。",
+     "analysis": "286 万播放的高互动演示，验证「一句需求 + 长时程 Agent」可以交付可玩原型；对游戏团队而言，验证创意概念的成本继续下降，但「技术 demo ≠ 完整游戏」的边界仍需用留存、手感与内容量来判断。",
+     "recommendation": "Opus 5.6 花 9 小时做出「100 人 vs 大猩猩」浏览器游戏——1.5 万赞",
+     "featured": true
+    },
+    {
+     "author": "Elon Musk",
+     "date": "2026-12-31",
+     "likes": 50722,
+     "views": 6325762,
+     "link": "https://x.com/elonmusk/status/2138774005779755413",
+     "idx": "AI科技热点 03",
+     "source": "Elon Musk（@elonmusk）· xAI",
+     "tags": [
+      "Grok 5",
+      "xAI",
+      "模型训练",
+      "马斯克"
+     ],
+     "title": "马斯克：Grok 5 直到 12 月 12 日才开始训练",
+     "en_title": "Grok 5 only started training on Dec 12",
+     "full_text": "Grok 5 only started training on Dec 12",
+     "media": null,
+     "summary": "马斯克在 X 发文称，Grok 5 直到 12 月 12 日才开始训练。推文只有一句话，获 50,722 赞、6,325,762 播放、2,539 条评论、2,186 次分享。",
+     "analysis": "以 632 万播放成为当日最高互动 AI 条目，一句话明确了 Grok 5 的训练起点，意味着离发布仍有训练与后训练周期；对游戏与工具团队而言，前沿模型竞争继续按季度推进，选型路线图需把 Grok 5 的时间点纳入假设。",
+     "recommendation": "马斯克：Grok 5 直到 12 月 12 日才开始训练——632 万播放"
+    },
+    {
+     "author": "xQc",
+     "date": "2027-01-01",
+     "likes": 7219,
+     "views": 442306,
+     "link": "https://x.com/xQc/status/2138920129639408064",
+     "idx": "AI科技热点 04",
+     "source": "xQc（@xQc）· 主播/内容创作者",
+     "tags": [
+      "AI Prompt",
+      "PBR 材质",
+      "AI 做游戏",
+      "xQc"
+     ],
+     "title": "xQc 称「PBR MATERIALS」是他 AI 生成游戏时最有效的提示词补强",
+     "en_title": "\"PBR MATERIALS\" is currently the most based prompt addition in my arsenal. By far the strongest spell in the book to make the games come alive. Try it in your next prompt and see the difference side by side 🪵🧱🧶",
+     "full_text": "\"PBR MATERIALS\" is currently the most based prompt addition in my arsenal. By far the strongest spell in the book to make the games come alive. Try it in your next prompt and see the difference side by side 🪵🧱🧶",
+     "media": null,
+     "summary": "xQc 发推称，在 prompt 中加入「PBR MATERIALS」是目前他最倚重的提示词技巧，并称它是让游戏「活起来」的最强咒语，建议在自己的下一个 prompt 里做前后对比。推文获 7,219 赞、442,306 播放、215 条评论、87 次分享。",
+     "analysis": "头部主播用两个词直接提升 AI 生成游戏的画面质感，说明「美术术语提示词」正在成为 AI 游戏创作的实用经验；对工具与引擎方而言，把 PBR、光照等专业词汇内置成默认预设，比让用户自己摸索更有产品价值。",
+     "recommendation": "xQc：在 AI 生成游戏的 prompt 里加「PBR MATERIALS」画面立刻提升——7,219 赞"
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "游戏行业动态",
+   "title_en": "INDUSTRY",
+   "color": "#D7263D",
+   "items": [
+    {
+     "author": "PC Gamer",
+     "date": "2027-01-01",
+     "likes": 303,
+     "views": 31095,
+     "link": "https://x.com/pcgamer/status/2138999031087165480",
+     "idx": "游戏行业动态 01",
+     "source": "PC Gamer（@pcgamer）· 游戏媒体",
+     "tags": [
+      "GTA 6",
+      "Cyberleek",
+      "Take-Two",
+      "游戏泄密"
+     ],
+     "title": "PC Gamer：GTA 6 泄密者 Cyberleek 逍遥法外已 4 个月，Take-Two 追查仍未果",
+     "en_title": "Does gaming finally have its own D.B. Cooper? GTA 6 leaker Cyberleek remains anonymous and at large https://t.co/2BJaQlidCh",
+     "full_text": "Does gaming finally have its own D.B. Cooper? GTA 6 leaker Cyberleek remains anonymous and at large https://t.co/2BJaQlidCh",
+     "media": null,
+     "summary": "PC Gamer 长篇复盘 GTA 6 泄密事件：自 2026 年 8 月 18 日首批实机片段与全地图截图流出起，泄密者「Cyberleek」已活跃约 4 个月，期间发表宣言、推出加密代币并套现超 20 万美元；11 月 19 日主机版发售当天放出号称接近完整的 Xbox 版构建，11 月 23 日又放出可执行文件。报道称 Take-Two 已向 Discord、微软发出传票并申请封存最新传票请求，但 Cyberleek 至今匿名且在逃；文章提及 GTA 6 发售首日零售额达 37.9 亿美元，PC 版尚未推出。推文获 303 赞、31,095 播放。",
+     "analysis": "这已是史上量级最大的游戏泄密之一：接近完整的 Xbox 构建与可执行文件外流，直接催生 PC 端非官方重编译/移植生态，而发行商的反制（传票、下架数千个非官方 PC 项目）仍在进行。对行业而言，3A 发售窗口期的构建访问权限、供应链与内部人管理将成为新的核心风险项。",
+     "recommendation": "GTA 6 泄密者 Cyberleek 逍遥法外 4 个月，近完整 Xbox 构建外流仍未落网——303 赞",
+     "featured": true
+    },
+    {
+     "author": "PC Gamer",
+     "date": "2027-01-01",
+     "likes": 14,
+     "views": 11914,
+     "link": "https://x.com/pcgamer/status/2138999687084745114",
+     "idx": "游戏行业动态 02",
+     "source": "PC Gamer（@pcgamer）· 游戏媒体",
+     "tags": [
+      "MMORPG",
+      "EverQuest Legends",
+      "WoW: Forever",
+      "复古设计"
+     ],
+     "title": "PC Gamer 专栏：EverQuest Legends 与 WoW: Forever 靠「MUD 味」赢回了从不玩 MMO 的作者",
+     "en_title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs https://t.co/4VKsgFzShI",
+     "full_text": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs https://t.co/4VKsgFzShI",
+     "media": null,
+     "summary": "PC Gamer 专栏作者 Joshua Wolens 撰文称，自称「MMO 黑子」的自己被 EverQuest Legends 与 World of Warcraft: Forever 两款复古版 MMO 吸引。他认为两者刻意剥离现代 MMO 的层层简化，回到更接近 MUD 的原始体验：EverQuest Legends 几乎在聊天窗口内完成全部交互（如用 /consider 评估胜算），WoW: Forever 则用粗粝与不便重新迫使玩家互相求助，「未来看起来很像过去」。推文获 14 赞、11,914 播放。",
+     "analysis": "《魔兽世界：Forever》《EverQuest Legends》以「去现代化」回潮，说明复古 MMO 已从单一怀旧产品变成可复制的品类路线；当主流 MMO 把体验越做越省心，反向提供高摩擦、强社交依赖的设计，反而可能成为差异化卖点。",
+     "recommendation": "PC Gamer：EverQuest Legends 与 WoW: Forever 用 MUD 式高摩擦设计赢回 MMO 黑子"
+    },
+    {
+     "author": "TheGamer",
+     "date": "2027-01-01",
+     "likes": 165,
+     "views": 16303,
+     "link": "https://x.com/thegamerwebsite/status/2138832651771388019",
+     "idx": "游戏行业动态 03",
+     "source": "TheGamer（@thegamerwebsite）· 游戏媒体",
+     "tags": [
+      "恋与深空",
+      "Love and Deepspace",
+      "手游运营",
+      "玩家口碑"
+     ],
+     "title": "TheGamer：《恋与深空》中国区 Google Play 评分一夜回升至 4.0，玩家质疑评价被重置",
+     "en_title": "Love And Deepspace’s Rating Has Made A Miraculous Recovery Seemingly Overnight https://t.co/4Kodetex34 https://t.co/oRWmJxiYWl",
+     "full_text": "Love And Deepspace’s Rating Has Made A Miraculous Recovery Seemingly Overnight https://t.co/4Kodetex34 https://t.co/oRWmJxiYWl",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/Ha6o9laWQAAm1ia.jpg"
+     },
+     "summary": "TheGamer 报道：《恋与深空》（Love and Deepspace，Papergames/InFold）在中国区 Google Play 的评分在一夜之间回到 4.0，部分玩家称最高曾达 4.3；此前围绕新男主 Valko（Ao Yin）被取消引发的抵制持续约半年，评分一度在 1.4 附近。报道指出这一变化只发生在中国区商店：中国区 10 万+ 下载仅 13.4K 条评价，而美区有 24.1 万条评价；有玩家怀疑是周年直播后清理了负面评价，但无法证实，其他应用商店暂未变化。推文获 165 赞、16,303 播放。",
+     "analysis": "半年抵制后的评分「一夜回春」，凸显抽卡手游的口碑高度脆弱；当玩家把评分变化解读为「删差评」，单平台评分数据的可信度与品牌修复成本同步上升。对厂商的启示是：角色/IP 风波后的信任修复，机制透明与沟通节奏比分数本身更重要。",
+     "recommendation": "《恋与深空》中国区 Google Play 评分一夜回到 4.0，玩家质疑评价被重置——165 赞"
+    },
+    {
+     "author": "Polygon",
+     "date": "2027-01-01",
+     "likes": 38,
+     "views": 16496,
+     "link": "https://x.com/Polygon/status/2138958437178364199",
+     "idx": "游戏行业动态 04",
+     "source": "Polygon（@Polygon）· 游戏媒体",
+     "tags": [
+      "2027 新游",
+      "年度期待榜",
+      "Polygon",
+      "游戏前瞻"
+     ],
+     "title": "Polygon 发布《2027 年最受期待的 50 款游戏》榜单",
+     "en_title": "The 50 Most Anticipated Games of 2027 https://t.co/7rtMWhmLmk https://t.co/ur0mkEHuBT",
+     "full_text": "The 50 Most Anticipated Games of 2027 https://t.co/7rtMWhmLmk https://t.co/ur0mkEHuBT",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/Ha8bXTgW0AAVRMJ.jpg"
+     },
+     "summary": "Polygon 发布专题《The 50 Most Anticipated Games of 2027》，并附配图推广。推文本身仅有标题与外链，未在推文中列出具体名单。推文获 38 赞、16,496 播放。",
+     "analysis": "年底年初的「年度期待榜」是观察 2027 年发行节奏与媒体选题的窗口；在 GTA 6 等大作的发售窗口之后，2027 年的产品管线与差异化新游将决定市场热度能否延续。",
+     "recommendation": "Polygon 公布 2027 年最受期待的 50 款游戏榜单"
+    }
+   ]
+  },
+  {
+   "id": "indie",
+   "title": "新游推文",
+   "title_en": "INDIE GAMES",
+   "color": "#E8B04B",
+   "items": [
+    {
+     "author": "ひかる",
+     "date": "2026-12-31",
+     "likes": 16851,
+     "views": 2601892,
+     "link": "https://x.com/Hikachof/status/2138675951840145485",
+     "idx": "新游推文 01",
+     "source": "ひかる（@Hikachof）· 日本独立开发者",
+     "tags": [
+      "浏览器游戏",
+      "独立开发",
+      "企鹅",
+      "免费"
+     ],
+     "title": "日本独立开发者 ひかる 自制浏览器游戏《いけいけペンペン》：扮演企鹅游过虎鲸海域，免费 PC/手机可玩",
+     "en_title": "ペンギンになって、シャチのいる海を泳ぎきるゲームを作りました🐧\n\n仲間が食べられても、止まらないでください。\n\n『いけいけペンペン』無料・スマホでもPCでもすぐ遊べます\nhttps://t.co/I2hpsxMm5C\n※少し出血表現あり\n\n#いけいけペンペン #ゲーム制作 #ブラウザゲーム #gamedev https://t.co/btnn0GAsX8",
+     "full_text": "ペンギンになって、シャチのいる海を泳ぎきるゲームを作りました🐧\n\n仲間が食べられても、止まらないでください。\n\n『いけいけペンペン』無料・スマホでもPCでもすぐ遊べます\nhttps://t.co/I2hpsxMm5C\n※少し出血表現あり\n\n#いけいけペンペン #ゲーム制作 #ブラウザゲーム #gamedev https://t.co/btnn0GAsX8",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2138670516890394624/img/Ne-hA-bMFiP542am.jpg",
+      "video_url": "https://x.com/Hikachof/status/2138675951840145485"
+     },
+     "summary": "日本独立开发者 ひかる 发推公布自制浏览器游戏《いけいけペンペン》：玩家扮演企鹅游过有虎鲸的海域，推文强调「即使同伴被吃掉，也不要停下来」；游戏免费，手机与 PC 均可直接游玩（官网 floe.hikachof.com），并注明含少量出血表现。推文附实机视频，获 16,851 赞、2,601,892 播放、2,179 次分享。",
+     "recommendation": "《いけいけペンペン》：变成企鹅游过虎鲸海域的免费浏览器游戏——1.7 万赞 / 260 万播放",
+     "game_ref": "いけいけペンペン",
+     "enrichment": {
+      "game_name": "いけいけペンペン（Ikeike Penpen）",
+      "genre": "浏览器休闲 / 街机闯关",
+      "developer": "ひかる（@Hikachof，日本独立开发者）",
+      "platforms": [
+       "Web（手机 / PC 浏览器）"
+      ],
+      "price": "免费",
+      "release_date": "已发售 · 2026年12月31日（推文公布）",
+      "steam_rating": "未上架 Steam（浏览器游戏）",
+      "steam_url": null,
+      "header_image": null,
+      "youtube_video": null,
+      "description": "【核心玩法】玩家扮演一只企鹅，游过有虎鲸出没的海域。推文给出的核心规则只有一句：即使同伴被吃掉，也不要停下来——以「同伴被虎鲸吃掉」的压迫感驱动持续前进，关卡压力来自附近虎鲸的威胁，而不是复杂的操作系统。官方站点（floe.hikachof.com）在加载页提示「出血表现があります」，说明游戏带有一定猎奇/紧张演出。\n\n【平台与门槛】纯浏览器游戏，免费，手机与 PC 均可即点即玩，无需安装客户端，这是其低门槛传播的基础。\n\n【传播表现】推文附实机视频，获 16,851 赞、2,601,892 播放、2,179 次分享，评论仅 38 条——高赞高转发的典型「一眼看懂前提」的社媒爆款；相较于完整商业游戏，它更像是一个话题性极强的轻量浏览器作品。\n\n【优势】前提极简、一眼可懂；企鹅 vs 虎鲸的反差与「同伴被吃掉也不能停」的黑色幽默带来强传播；免费+双端浏览器把试玩门槛降到最低。\n\n【不足】推文与官网未披露关卡数量、操作方式与后续更新计划；浏览器免费游戏缺少 Steam 页面与评价数据，长期内容量未知；含出血表现，受众面受限。\n\n【综合】这是一个典型的「社媒驱动型」独立浏览器游戏案例：核心前提极简、传播效率极高。按当前推文 260 万播放的热度，值得关注作者是否推出完整版或 Steam 版本。",
+      "why_notable": "独立开发者单条推文 260 万播放、1.68 万赞，免费浏览器游戏以「企鹅横渡虎鲸海域、同伴被吃也不能停」的极简前提引爆社媒传播",
+      "pcu": "暂无（浏览器游戏，无 Steam 榜单数据）",
+      "current_players": "暂无",
+      "estimated_sales": "免费（无销售数据）",
+      "gi_summary": "「企鹅游过虎鲸海域」的免费浏览器街机游戏，日本独立开发者 ひかる 制作，手机/PC 即点即玩"
+     },
+     "featured": true
+    },
+    {
+     "author": "ごだか",
+     "date": "2027-01-01",
+     "likes": 2587,
+     "views": 367463,
+     "link": "https://x.com/G_Godaka/status/2138893004891136137",
+     "idx": "新游推文 02",
+     "source": "ごだか（@G_Godaka）· 独立开发者",
+     "tags": [
+      "派对游戏",
+      "PvP 小游戏",
+      "Steam",
+      "即死机制"
+     ],
+     "title": "《UNFIT》：最大 8 人、40+ 款 3 分钟即死 PvP 小游戏的派对游戏，1 月 1 日发售",
+     "en_title": "【新作】最大8人で遊べる闇のゲーム集\n『UNFIT』\n\n本日リリース。\n失敗すれば即死。1ゲーム3分のPvPミニゲーム。\n不気味な工場で生き残れるのは1人だけ。\n\nミニゲームは40種以上。FPSゲームあり。\nMachine Partyライクな新作パーティー ゲーム。 https://t.co/PLy13AV75j",
+     "full_text": "【新作】最大8人で遊べる闇のゲーム集\n『UNFIT』\n\n本日リリース。\n失敗すれば即死。1ゲーム3分のPvPミニゲーム。\n不気味な工場で生き残れるのは1人だけ。\n\nミニゲームは40種以上。FPSゲームあり。\nMachine Partyライクな新作パーティー ゲーム。 https://t.co/PLy13AV75j",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2138889229904289792/pu/img/K11vRJBGDrHUr1dG.jpg",
+      "video_url": "https://x.com/G_Godaka/status/2138893004891136137"
+     },
+     "summary": "日本开发者 ごだか 发推宣布新作《UNFIT》于 1 月 1 日发售：最多 8 人游玩的「暗黑游戏合集」，一局 3 分钟的 PvP 小游戏，失败即死，在诡异工厂中只有一人能存活，收录 40 种以上小游戏（含 FPS 玩法），定位类似《Machine Party》的新派对游戏。Steam 页面（appid 5402540）显示开发商为 wyrz、am.，发行商 w/a team，售价 ¥33，支持 2–8 人。推文附实机视频，获 2,587 赞、367,463 播放、358 次分享。",
+     "recommendation": "《UNFIT》：8 人同场、40+ 款 3 分钟即死 PvP 小游戏的派对游戏上线——2,587 赞",
+     "game_ref": "UNFIT",
+     "enrichment": {
+      "game_name": "UNFIT",
+      "genre": "动作 / 休闲 / 独立（派对 PvP 小游戏合集）",
+      "developer": "wyrz、am.（Steam 页面开发商）",
+      "platforms": [
+       "Steam（Windows）"
+      ],
+      "price": "¥33",
+      "release_date": "已发售 · 2027年1月1日",
+      "steam_rating": "暂无评价（刚发售）",
+      "steam_url": "https://store.steampowered.com/app/5402540/UNFIT/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402540/7df4f0805aa6a207703549068af649ea09481e1e/header.jpg?t=1798793962",
+      "youtube_video": null,
+      "description": "【核心玩法】2–8 人同场的派对小游戏合集：超过 40 个短小又致命的挑战，推人、坑人、骗人，失败即死；每局约 3 分钟，在诡异工厂场景中最后只有一个人能活下来。挑战内容覆盖多种玩法，官方明确包含 FPS 类小游戏。\n\n【定位与对标】开发者将其定位为《Machine Party》like 的新派对游戏：以「短局、高淘汰、强互害」替代传统长流程合作玩法，适合直播与好友开黑场景。\n\n【美术与氛围】「暗のゲーム集」与诡异工厂的视觉设定，配合 40+ 种即死挑战，营造出黑色幽默式的派对氛围。\n\n【优势】一局 3 分钟的极短节奏与即死规则天然适合直播传播；40+ 小游戏+最多 8 人保证了重复可玩性；¥33 买断定价降低尝鲜门槛，发售首日即获 36.7 万播放。\n\n【不足】刚刚发售、暂无 Steam 玩家评价可参考；小游戏合集的打磨深度与服务器/联机稳定性有待验证；日系派对小游戏在国内的受众规模仍有上限。\n\n【综合】把「失败即死 + 3 分钟一局」做成 40+ 合集的《UNFIT》，是 2027 年开年值得关注的派对游戏新作，后续看口碑分化与直播热度能否持续。",
+      "why_notable": "《Machine Party》like 的暗黑派对小游戏合集：2–8 人、40+ 个 3 分钟即死挑战，首日推文 36.7 万播放 / 2,587 赞",
+      "pcu": "暂无榜单数据（2027-01-01 发售）",
+      "current_players": "暂无",
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "「暗黑派对小游戏合集」：2–8 人、40+ 个 3 分钟即死挑战，wyrz、am. 开发、w/a team 发行，Steam ¥33"
+     }
+    },
+    {
+     "author": "ファミ通.com",
+     "date": "2027-01-01",
+     "likes": 297,
+     "views": 79722,
+     "link": "https://x.com/famitsu/status/2138910779495911666",
+     "idx": "新游推文 03",
+     "source": "ファミ通.com（@famitsu）· 游戏媒体",
+     "tags": [
+      "非对称对战",
+      "Steam 抢先体验",
+      "踢罐子",
+      "Steam 创意工坊"
+     ],
+     "title": "ファミ通：在线踢罐子游戏《KANKERI》开启抢先体验，「1 只鬼 vs 4 名罐猎人」非对称对战，最多 30 人锦标赛",
+     "en_title": "オンライン缶蹴りゲーム『KANKERI』早期アクセス開始。「オニ1人 vs 缶ハンター4人」非対称型対戦ゲーム\nhttps://t.co/H7RgT5lzpX\n\n夕焼けチャイムが鳴るまで、あの日の放課後をもう一度……。肩車で遠くを見渡し、ジェスチャーで息を合わせて缶を狙え。最大30人トーナメントや自作ステージ機能も https://t.co/ig54xE1MyX",
+     "full_text": "オンライン缶蹴りゲーム『KANKERI』早期アクセス開始。「オニ1人 vs 缶ハンター4人」非対称型対戦ゲーム\nhttps://t.co/H7RgT5lzpX\n\n夕焼けチャイムが鳴るまで、あの日の放課後をもう一度……。肩車で遠くを見渡し、ジェスチャーで息を合わせて缶を狙え。最大30人トーナメントや自作ステージ機能も https://t.co/ig54xE1MyX",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2138910705567055873/pu/img/VY5wae4r8oVRRAPC.jpg",
+      "video_url": "https://x.com/famitsu/status/2138910779495911666"
+     },
+     "summary": "ファミ通报道：WAIWAI STUDIO 的在线踢罐子对战游戏《KANKERI - Kick the Can Online》于 2026 年 12 月 25 日在 Steam 开启抢先体验，定价 980 日元（含税），至 2027 年 1 月 8 日纪念促销价 588 日元。玩法为 1 名「鬼」对 4 名「罐猎人」，限时内踢到更多罐的一方获胜；支持角色自定义（速度/跳跃/安静等属性越低，踢罐得分越高）、手势配合加分、踩肩远眺、用脱下的衣服/丢鞋/拍手做假动作，以及最多 30 人锦标赛、单人打强 Bot、Steam 创意工坊自制关卡；官方列出 11 种语言（含简中）。推文获 297 赞、79,722 播放、59 次分享。Steam 页面（appid 5589530）显示国区 ¥21。",
+     "recommendation": "《KANKERI》：1 只鬼对 4 名罐猎人的在线踢罐子，Steam 抢先体验上线——297 赞 / 8 万播放",
+     "game_ref": "KANKERI",
+     "enrichment": {
+      "game_name": "KANKERI - Kick the Can Online",
+      "genre": "非对称在线对战 / 休闲 / 独立（Steam 抢先体验）",
+      "developer": "WAIWAI STUDIO",
+      "platforms": [
+       "Steam（Windows）"
+      ],
+      "price": "国区 ¥21（Steam）；日区 980 日元含税，2027-01-08 前促销 588 日元",
+      "release_date": "已发售（抢先体验）· 2026年12月24日（Steam 页面日期；ファミ通报道 12 月 25 日开卖）",
+      "steam_rating": "暂无评价（抢先体验新作）",
+      "steam_url": "https://store.steampowered.com/app/5589530/KANKERI_Kick_the_Can_Online/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589530/8255822deeefc07cab2e50da81d075860d4540d1/header.jpg?t=1798722388",
+      "youtube_video": null,
+      "description": "【核心玩法】把童年「踢罐子」做成在线非对称对战：1 名「鬼」守罐，4 名「罐猎人」在放学后的黄昏里想办法踢罐得分，限时内踢到更多罐的一方获胜。\n\n【进阶机制】玩家可自由自定义角色：速度、跳跃力、安静度等属性与技能可调，属性越低，踢到罐时的得分越高——形成「弱角色高风险高回报」的自定义平衡。与队友用手势对暗号、配合成功有加分；踩肩（肩车）可以望得更远。骗术系统包含脱下衣服留气息、扔鞋引开注意、拍手迷惑对手，鬼也可以反过来故意藏起来欺骗罐猎人。\n\n【模式与内容】单人可对强 Bot 练习；好友对战最多 5 人；另有排位赛、最多 30 人的锦标赛模式；支持自建关卡并在 Steam 创意工坊向全球公开或下载他人关卡；官方列出日、英、简中、繁中、韩、葡、德、法、波、土、爱沙尼亚 11 种语言。\n\n【优势】童年题材辨识度强 + 非对称对抗的即时欢乐；属性越低得分越高的反套路自定义让「菜」也有策略价值；30 人锦标赛与工坊关卡延长了生命周期；抢先体验阶段定价低（日区 980 日元，促销 588 日元）。\n\n【不足】抢先体验阶段官方自述仍存在细碎 bug 与待改进点；非对称 1v4 的平衡与匹配体验需要玩家基数支撑；踢罐子题材在海外市场的认知度有限。\n\n【综合】WAIWAI STUDIO 把放学后的踢罐子做成 1v4 在线非对称对战，并用创意工坊与锦标赛补足内容，是值得关注的休闲社交新游。",
+      "why_notable": "把童年「踢罐子」做成 1 鬼 vs 4 罐猎人的在线非对称对战，属性越低踢罐得分越高 + 假动作/肩车配合 + 30 人锦标赛 + 创意工坊关卡",
+      "pcu": "暂无榜单数据（抢先体验新作，未进 Top 500）",
+      "current_players": "暂无",
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "「踢罐子」非对称对战：1 鬼 vs 4 罐猎人，WAIWAI STUDIO 开发，Steam 抢先体验 980 日元（促销 588 日元）"
+     },
+     "featured": true
+    },
+    {
+     "author": "Arfhis 💀 Necrowave",
+     "date": "2026-12-31",
+     "likes": 21376,
+     "views": 1570894,
+     "link": "https://x.com/ArfhisTheWizard/status/2138491546228158491",
+     "idx": "新游推文 04",
+     "source": "Arfhis（@ArfhisTheWizard）· 独立开发者",
+     "tags": [
+      "独立开发",
+      "2D 平台动作",
+      "战斗系统",
+      "Steam"
+     ],
+     "title": "独立开发者 Arfhis 晒《Necrowave》新攻击系统实机：157 万播放，2D 动作打「解题式」战斗",
+     "en_title": "Testing new attack system https://t.co/MT8b286QXj",
+     "full_text": "Testing new attack system https://t.co/MT8b286QXj",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2138491326144630784/img/QWACNi15ednn5Zez.jpg",
+      "video_url": "https://x.com/ArfhisTheWizard/status/2138491546228158491"
+     },
+     "summary": "独立开发者 Arfhis（《Necrowave》）发推「Testing new attack system」并附战斗演示视频，获 21,376 赞、1,570,894 播放、110 条评论、1,216 次分享。Steam 页面（appid 1735370）显示《Necrowave》由 Arfhis The Wizard 一人开发并发行，定位 2D 平台动作：主角是屁股上卡着微波炉的僵尸，战斗强调「用脑」——不同敌人像谜题一样需要针对性解法，而非无脑砍杀；目前为 Coming Soon。",
+     "recommendation": "《Necrowave》新攻击系统实机演示：屁股卡微波炉的僵尸 2D 动作，157 万播放——2.1 万赞",
+     "game_ref": "Necrowave",
+     "enrichment": {
+      "game_name": "Necrowave",
+      "genre": "2D 平台动作 / 冒险 / 独立",
+      "developer": "Arfhis The Wizard（个人开发/发行）",
+      "platforms": [
+       "Steam（Windows / macOS / Linux）"
+      ],
+      "price": "未公布（Coming Soon）",
+      "release_date": null,
+      "steam_rating": "暂无评价（尚未推出）",
+      "steam_url": "https://store.steampowered.com/app/1735370/Necrowave/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1735370/03ef1ae859213664a91629053a86b46d84ee777b/header.jpg?t=1783828543",
+      "youtube_video": null,
+      "description": "【核心玩法】《Necrowave》是一款 2D 平台动作游戏，主角是屁股上卡着一台微波炉的僵尸。Steam 简介强调「批判性思维驱动的战斗」：每种敌人更像一道需要解开的谜题，而不是靠无脑连砍（brute hack & slash）解决。\n\n【开发进展】开发者 Arfhis 发布的「Testing new attack system」实机视频获得 21,376 赞、1,570,894 播放与 1,216 次分享，展示新攻击系统的打击演出与节奏，是高关注度的独立开发日志。\n\n【美术与氛围】僵尸 + 微波炉的荒诞设定配合 2D 像素/手绘风演出，在独立动作游戏中具备很强的辨识度（Steam 页面提供宣传图与截图）。\n\n【优势】「敌人即谜题」的战斗设计提供了差异化题材；社媒开发日志单条 157 万播放，证明其视觉演出具备传播力；单人开发者对风格的把控统一。\n\n【不足】Steam 页面尚未公布发售日期与价格，也未上线试玩；谜题式战斗的可重玩性与后期敌人数量的打磨需要验证；目前仅 1 条攻击系统演示，内容量未知。\n\n【综合】《Necrowave》以「僵尸+微波炉」的荒诞设定和解题式战斗切入 2D 动作赛道，新攻击系统演示拿到 157 万播放，值得持续关注其发售窗口。",
+      "why_notable": "「每个敌人都是谜题」的 2D 动作战斗 + 极高社媒互动（157 万播放、2.1 万赞），新攻击系统演示显示打击演出与内容方向",
+      "pcu": "暂无（尚未发售）",
+      "current_players": "暂无",
+      "estimated_sales": "暂无官方数据",
+      "gi_summary": "「屁股卡微波炉的僵尸」2D 平台动作，解题式战斗，Arfhis The Wizard 个人开发，Steam Coming Soon"
+     }
+    },
+    {
+     "author": "Niche Gamer",
+     "date": "2027-01-01",
+     "likes": 9,
+     "views": 1299,
+     "link": "https://x.com/nichegamer/status/2139006778763346381",
+     "idx": "新游参考 01",
+     "source": "Niche Gamer · 独立开发者/媒体",
+     "tags": [
+      "银河恶魔城",
+      "手绘",
+      "科幻",
+      "定档"
+     ],
+     "title": "Niche Gamer：手绘科幻银河恶魔城《Xplorite》定档 2027 年 3 月 18 日",
+     "en_title": "Hand-drawn sci-fi metroidvania Xplorite launches in March: https://t.co/RnTLPPX2Au https://t.co/kc7j0ea4wT",
+     "full_text": "Hand-drawn sci-fi metroidvania Xplorite launches in March: https://t.co/RnTLPPX2Au https://t.co/kc7j0ea4wT",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2139006719761997824/pu/img/zMifRkGdWbmVeTTd.jpg",
+      "video_url": "https://x.com/nichegamer/status/2139006778763346381"
+     },
+     "summary": "Niche Gamer 报道：发行商 Purple Play 与开发商 Indie Two Games 宣布手绘科幻银河恶魔城《Xplorite》将于 2027 年 3 月 18 日全球登陆 Windows（Steam）、Xbox Series X|S、Switch 与 PS5，PC 试玩 Demo 已上线。玩家扮演 Sy 前往 Nargal 星球寻找失联的 GSO 考察队，穿越手绘生态群落与隐藏通道、切换不同无人机改变战斗方式、用新能力回到此前到不了的位置，并与留守的 Nargal 居民交谈拼凑真相。推文获 9 赞、1,299 播放。",
+     "recommendation": "手绘科幻银河恶魔城《Xplorite》定档 2027 年 3 月 18 日，PC 已有试玩 Demo——9 赞",
+     "unselected": true
+    },
+    {
+     "author": "Niche Gamer",
+     "date": "2027-01-01",
+     "likes": 8,
+     "views": 1532,
+     "link": "https://x.com/nichegamer/status/2139004351846719939",
+     "idx": "新游参考 02",
+     "source": "Niche Gamer · 独立开发者/媒体",
+     "tags": [
+      "平台动作",
+      "Roguelite",
+      "独立游戏角色",
+      "定档"
+     ],
+     "title": "Niche Gamer：俄罗斯方块灵感 Roguelite 平台动作《Gunny Ascend》定档 2027 年 2 月 11 日，集结 55+ 独立游戏角色",
+     "en_title": "Frenetic puzzle/platformer Gunny Ascend launches next month: https://t.co/cdJeP1cQm8 https://t.co/csAUHdqL3V",
+     "full_text": "Frenetic puzzle/platformer Gunny Ascend launches next month: https://t.co/cdJeP1cQm8 https://t.co/csAUHdqL3V",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2139004312080523264/pu/img/wAYw2Q7P2jUxI2Zy.jpg",
+      "video_url": "https://x.com/nichegamer/status/2139004351846719939"
+     },
+     "summary": "Niche Gamer 报道：发行商 Outersloth 与开发商 Sunna Entertainment 宣布《Gunny Ascend》将于 2027 年 2 月 11 日登陆 Windows（Steam）、Xbox Series X|S 与 Switch，试玩 Demo 已上线。游戏把经典方块堆叠谜题改造成高压平台跳跃：玩家可在 55+ 位来自全球独立游戏的角色中解锁并使用其能力，搭配 85+ 件可组合道具，挑战 8 个机制各异的 Boss；含 Roguelite 剧情模式、在线 1v1 与本地多人/合作，另有 8 种核心玩法修饰器。推文获 8 赞、1,532 播放。",
+     "recommendation": "《Gunny Ascend》：俄罗斯方块 x Roguelite 平台动作，55+ 独立游戏角色集结——2 月 11 日发售",
+     "unselected": true
+    },
+    {
+     "author": "Niche Gamer",
+     "date": "2027-01-01",
+     "likes": 3,
+     "views": 1140,
+     "link": "https://x.com/nichegamer/status/2139009248038166871",
+     "idx": "新游参考 03",
+     "source": "Niche Gamer · 独立开发者/媒体",
+     "tags": [
+      "动作 Roguelite",
+      "非洲-巴西神话",
+      "手绘水彩",
+      "定档"
+     ],
+     "title": "Niche Gamer：非洲-巴西神话主题动作 Roguelite《Talaka》定档 2027 年 1 月 21 日",
+     "en_title": "Fast-paced action roguelite Talaka launches this month: https://t.co/3bHJ5geWmi https://t.co/Ugs6Ovlzel",
+     "full_text": "Fast-paced action roguelite Talaka launches this month: https://t.co/3bHJ5geWmi https://t.co/Ugs6Ovlzel",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/Ha9Jk1SXgAAb0Q1.jpg"
+     },
+     "summary": "Niche Gamer 报道：发行商 Acclaim 与开发商 Potato Kid 宣布《Talaka》将于 2027 年 1 月 21 日登陆 Windows（Steam）、Xbox Series X|S、Switch 2 与 PS5。游戏以非洲-巴西神话为主题，玩家扮演重新连接神祇力量的年轻战士，在水彩画风的梦境场景中高速战斗：150+ 武器与技能组合、每局变化的 Roguelite 结构，敌人被击败后化为墨水，还可查阅收录巴西民俗生物的游戏内图鉴；配乐与非洲-巴西音乐人合作。推文获 3 赞、1,140 播放。",
+     "recommendation": "《Talaka》：非洲-巴西神话 + 水彩画风动作 Roguelite，1 月 21 日发售——3 赞",
+     "unselected": true
+    },
+    {
+     "author": "Niche Gamer",
+     "date": "2027-01-01",
+     "likes": 11,
+     "views": 1269,
+     "link": "https://x.com/nichegamer/status/2139004525574848948",
+     "idx": "新游参考 04",
+     "source": "Niche Gamer · 独立开发者/媒体",
+     "tags": [
+      "温馨冒险",
+      "城镇建造",
+      "Raw Fury",
+      "玻利维亚"
+     ],
+     "title": "Niche Gamer：玻利维亚背景温馨冒险游戏《Llamalandia》获 Raw Fury 接手发行",
+     "en_title": "Cozy adventure game Llamalandia gets new publisher Raw Fury: https://t.co/LdvwyAS4Tp https://t.co/7ZwTmr1E2t",
+     "full_text": "Cozy adventure game Llamalandia gets new publisher Raw Fury: https://t.co/LdvwyAS4Tp https://t.co/7ZwTmr1E2t",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/Ha9FR9OWAAE6lIG.jpg"
+     },
+     "summary": "Niche Gamer 报道：Raw Fury 宣布接手发行 Paramo Games 的温馨玻利维亚冒险游戏《Llamalandia》，将登陆 Windows（Steam）、Xbox Series X|S、Switch 2 与 PS5（发售日待定）。玩家扮演羊驼寻找家人，探索 30+ 生态区（从金色沙漠到雪山），结识羊驼、原驼、犰狳等动物，建设并装饰羊驼庇护所；支持单人及最多 3 名好友合作，可互访庇护所。推文获 11 赞、1,269 播放。",
+     "recommendation": "《Llamalandia》：玻利维亚羊驼温馨冒险 + 城镇建造，Raw Fury 接手发行——11 赞",
+     "unselected": true
+    },
+    {
+     "author": "Frog",
+     "date": "2027-01-01",
+     "likes": 66,
+     "views": 4330,
+     "link": "https://x.com/NintendoDoomed/status/2138990534668759134",
+     "idx": "新游参考 05",
+     "source": "Frog · 独立开发者/媒体",
+     "tags": [
+      "Roblox",
+      "独立开发",
+      "AI 辅助",
+      "A/B 测试"
+     ],
+     "title": "独立开发者 Frog：零经验半个月把游戏做到 Roblox Top 10000，日活破万",
+     "en_title": "2026的最后一天，我的游戏进入了 Roblox Top 10000，日活也突破了一万，从零开始花了半个月的时间，或许终于可以自称独立游戏开发者了🥳\n\n没有游戏开发经验，但也没有什么提示词技巧，神奇 Skill 一句话做出游戏之类的。AI 替代的不是纺纱机，是纺织女工，所以我们依然使用做做互联网产品/游戏的标准流程即可，快速试错，A/B 测试，数据驱动，局部优化到瓶颈了就探索全局优化….如此即可，区别在于人人都拥有了丰富廉价的技术资源，高质量判断和决策更加关键\n\n社交媒体上有太多用 AI 一句话做出让人惊艳的游戏 Demo 的案例，但如果要做出有市场竞争力的产品，可能需要更加关注玩家每一步的体验，通过科学方法去不断优化，这半个月我平均每天大约开 4 个AB 实验，在没有 AI 的时代，一个小团队一周做到这个已经算是不错了, AI 时代赋予无限可能♾️\n\n鸣谢 @AnthropicAI @OpenAI @Muse",
+     "full_text": "2026的最后一天，我的游戏进入了 Roblox Top 10000，日活也突破了一万，从零开始花了半个月的时间，或许终于可以自称独立游戏开发者了🥳\n\n没有游戏开发经验，但也没有什么提示词技巧，神奇 Skill 一句话做出游戏之类的。AI 替代的不是纺纱机，是纺织女工，所以我们依然使用做做互联网产品/游戏的标准流程即可，快速试错，A/B 测试，数据驱动，局部优化到瓶颈了就探索全局优化….如此即可，区别在于人人都拥有了丰富廉价的技术资源，高质量判断和决策更加关键\n\n社交媒体上有太多用 AI 一句话做出让人惊艳的游戏 Demo 的案例，但如果要做出有市场竞争力的产品，可能需要更加关注玩家每一步的体验，通过科学方法去不断优化，这半个月我平均每天大约开 4 个AB 实验，在没有 AI 的时代，一个小团队一周做到这个已经算是不错了, AI 时代赋予无限可能♾️\n\n鸣谢 @AnthropicAI @OpenAI @Muse",
+     "media": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/Ha84jYFaEAAaRjE.jpg"
+     },
+     "summary": "独立开发者 Frog（@NintendoDoomed）发推称，自己在 2026 年最后一天把游戏做到 Roblox Top 10000、日活突破 1 万，从零开始仅用半个月。他强调自己没有游戏开发经验与提示词技巧，靠的是标准产品流程：快速试错、A/B 测试、数据驱动，平均每天开约 4 个 A/B 实验，局部优化到瓶颈再探索全局优化，并认为 AI 时代高质量判断与决策更加关键；推文致谢 Anthropic、OpenAI 与 Muse。推文获 66 赞、4,330 播放、15 条评论。",
+     "recommendation": "零经验半个月把 Roblox 游戏做到 Top 10000、日活破万：日均 4 个 A/B 实验——66 赞",
+     "unselected": true
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "开发工具",
+   "title_en": "DEV TOOLS",
+   "color": "#60a5fa",
+   "items": [
+    {
+     "author": "Fanz",
+     "date": "2026-12-31",
+     "likes": 1005,
+     "views": 56021,
+     "link": "https://x.com/Fanzzka/status/2138673176582279227",
+     "idx": "开发工具 01",
+     "source": "Fanz（@Fanzzka）· 技术博主",
+     "tags": [
+      "像素美术",
+      "AI Agent Skill",
+      "Godot",
+      "开源 MIT"
+     ],
+     "title": "Wet Pixels：MIT 开源的 AI 像素美术 Agent Skill + Python 工具，能在 Godot 里做实时 3D 光照与天气",
+     "en_title": "卧槽，游戏美术设计这行也要失业了？？？\n\nGitHub 今天突然爆火了一个项目，叫 Wet Pixels，\n一天狂涨 2700 多颗 Star。\n\n这玩意真的有点离谱。\n\n以前你想做个像素风游戏，角色要自己画，动作要自己做，动画要一帧一帧调，连下雨、打光、昼夜变化都得自己折腾。\n\n现在直接把需求扔给 AI 。\n\n它不仅能帮你画角色、设计场景，还能制作走路、奔跑等动画，甚至把素材直接导出成游戏能用的精灵图。\n\n更离谱的是，\n它还能在 Godot 里实现实时光照、天气和昼夜变化。\n\n大白话就是：你只需要告诉 AI，你想做一个什么样的游戏，它就能帮你把游戏里的美术素材也做出来。\n\n而且还是开源的，MIT 协议，核心工具可以免费使用，\n不需要额外购买美术 API！！！\n\n现在不会写代码的人可以用 AI 编程，\n不会画画的人可以用 AI 做美术。\n\n这下好了，AI既会编程，又会美术...\n\n各位游戏美术师，今晚睡得着吗？？？🤣\n\nGitHub：https://t.co/tKbfXOdxhw",
+     "full_text": "卧槽，游戏美术设计这行也要失业了？？？\n\nGitHub 今天突然爆火了一个项目，叫 Wet Pixels，\n一天狂涨 2700 多颗 Star。\n\n这玩意真的有点离谱。\n\n以前你想做个像素风游戏，角色要自己画，动作要自己做，动画要一帧一帧调，连下雨、打光、昼夜变化都得自己折腾。\n\n现在直接把需求扔给 AI 。\n\n它不仅能帮你画角色、设计场景，还能制作走路、奔跑等动画，甚至把素材直接导出成游戏能用的精灵图。\n\n更离谱的是，\n它还能在 Godot 里实现实时光照、天气和昼夜变化。\n\n大白话就是：你只需要告诉 AI，你想做一个什么样的游戏，它就能帮你把游戏里的美术素材也做出来。\n\n而且还是开源的，MIT 协议，核心工具可以免费使用，\n不需要额外购买美术 API！！！\n\n现在不会写代码的人可以用 AI 编程，\n不会画画的人可以用 AI 做美术。\n\n这下好了，AI既会编程，又会美术...\n\n各位游戏美术师，今晚睡得着吗？？？🤣\n\nGitHub：https://t.co/tKbfXOdxhw",
+     "media": null,
+     "summary": "Fanz 发推介绍 GitHub 开源项目 Wet Pixels：据其转述项目一天涨 2700+ Star，可让 AI 绘制像素风角色与场景、制作走路/奔跑动画，并导出游戏可用精灵图，还能在 Godot 里实现实时光照、天气与昼夜变化；MIT 协议，核心工具免费且无需额外购买美术 API。GitHub（DeadInternetStudios/wet-pixels，创作者 numbers）页面实际显示约 5.3k Star、271 Fork，README 说明其为 AI agent skill + Python 工具包：在 Claude Code 用 /pixel、Codex 用 $pixel 调用，推荐模型为 Astra 6.3 / Opus 5.6 / Sonnet 5.6，Godot 实时光照与天气渲染基于 Godot 4.8。推文获 1,005 赞、56,021 播放、118 次分享。",
+     "analysis": "把「像素美术生产管线」打包成可被 Agent 调用的 Skill + 本地 Python 工具，并用 Godot 4.8 实时渲染验证效果，意味着 AI 美术正从「生成单张图」走向「可导入引擎的完整资产工作流」；对独立团队而言，角色动画、精灵图导出与光影效果的前期成本被大幅压缩。",
+     "recommendation": "Wet Pixels：MIT 开源的 AI 像素美术 Skill + Godot 实时光影工具，GitHub 约 5.3k Star——1,005 赞",
+     "featured": true
+    },
+    {
+     "author": "TY",
+     "date": "2027-01-01",
+     "likes": 936,
+     "views": 41666,
+     "link": "https://x.com/dycwjb5992363/status/2138961160070390031",
+     "idx": "开发工具 02",
+     "source": "TY（@dycwjb5992363）· 开发者/Ajian Motion 作者",
+     "tags": [
+      "程序化动画",
+      "开源工具",
+      "Codex Skill",
+      "BVH/JSON"
+     ],
+     "title": "Ajian Motion 6.5：开源程序化人体动画引擎，200 个可直接用的角色动作 + Codex Skill",
+     "en_title": "Happy New Year! 🎁 Here are 200 character animations you can use in your games or animated projects.\n\nNeed a different move? Describe it to Codex and generate it with Ajian Motion.\n\nAlready using Ajian Motion? Update to 6.5 for better results.\n\nhttps://t.co/DSs8UKWOvq https://t.co/MMbB6jmroz",
+     "full_text": "Happy New Year! 🎁 Here are 200 character animations you can use in your games or animated projects.\n\nNeed a different move? Describe it to Codex and generate it with Ajian Motion.\n\nAlready using Ajian Motion? Update to 6.5 for better results.\n\nhttps://t.co/DSs8UKWOvq https://t.co/MMbB6jmroz",
+     "media": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2138959082862317568/img/IDDFDHt3ujpdGVFw.jpg",
+      "video_url": "https://x.com/dycwjb5992363/status/2138961160070390031"
+     },
+     "summary": "TY 发推送出新年礼包：200 个可用于游戏或动画项目的角色动作，并介绍 Ajian Motion 6.5——想要不同动作时，描述给 Codex 即可用 Ajian Motion 生成。GitHub（Ajian-Motion/ajian-motion，MIT 协议，约 986 Star）显示其为开源程序化人体动画引擎：可生成/编辑步行、奔跑、转身、挥手等动作并导出 JSON 与 BVH（51 关节），内置 200 个动作预设与 3D 预览器，6.5 版新增全身动作、楼梯、冲刺转弯、翻越与连续跑酷等；引擎与示例动作采用 MIT 协议，Ajian 角色模型另有非商用条款。推文获 936 赞、41,666 播放、65 次分享。",
+     "analysis": "程序化人体动画 + Codex Skill 的组合，把「用代码生成角色动作」变成可被 Agent 直接调用的能力，对缺动画师的独立团队尤其友好；MIT 引擎 + 独立授权的角色模型，也给出了开源动画工具在商用边界上的一个样例。",
+     "recommendation": "Ajian Motion 6.5：开源程序化人体动画引擎，200 个动作 + Codex Skill 生成——986 Star"
+    }
+   ]
+  }
+ ],
+ "daily_summary": "**AI：1,500 个 Agent 24 小时把《宝可梦 绿宝石》3D 化；Opus 5.6 九小时做出「100 人 vs 大猩猩」浏览器游戏；Grok 5 训练起点曝光**\n日本社区演示用 1,500 个 AI Agent、100 亿 Token 在 24 小时内把 GBA《宝可梦 绿宝石》3D 化，可在 iPhone 运行且底层仍是真实 GBA 版、随时切回像素画（325 赞、189,164 播放）；Leo 让 Claude Opus 5.6 花 9 小时做出「100 men vs gorilla」浏览器游戏，实机视频获 15,011 赞、2,856,569 播放；马斯克称 Grok 5 直到 12 月 12 日才开始训练，一句话拿下 50,722 赞、6,325,762 播放；xQc 分享在 AI 生成游戏 prompt 里加「PBR MATERIALS」的画面提升技巧（7,219 赞、442,306 播放）。\n\n**行业：GTA 6 泄密者 Cyberleek 仍未落网；EverQuest/WoW 复古 MMO 回潮；《恋与深空》评分一夜回升**\nPC Gamer 复盘 GTA 6 泄密事件：Cyberleek 自 2026 年 8 月起活跃约 4 个月仍在逃，11 月 19 日放出号称接近完整的 Xbox 版构建、11 月 23 日又放出可执行文件，Take-Two 传票追查未果，文章提及 GTA 6 发售首日零售额 37.9 亿美元（303 赞）；PC Gamer 专栏称 EverQuest Legends 与 WoW: Forever 用更接近 MUD 的高摩擦设计赢回了 MMO 黑子；TheGamer 报道《恋与深空》中国区 Google Play 评分从约 1.4 一夜回到 4.0，玩家质疑周年直播后评价被重置（165 赞）；Polygon 发布 2027 年最受期待的 50 款游戏榜单。\n\n**新游：免费浏览器游戏《いけいけペンペン》260 万播放领衔，UNFIT / KANKERI / Necrowave 三款新作动态**\n日本独立开发者 ひかる 的免费浏览器游戏《いけいけペンペン》（扮演企鹅游过虎鲸海域、同伴被吃也不能停）附视频获 16,851 赞、2,601,892 播放；《UNFIT》1 月 1 日发售，2–8 人、40+ 款 3 分钟即死 PvP 小游戏，Steam ¥33；ファミ通报道 WAIWAI STUDIO 的《KANKERI》在 Steam 开启抢先体验，1 鬼 vs 4 名罐猎人的在线踢罐子，支持 30 人锦标赛与创意工坊；《Necrowave》晒新攻击系统实机，21,376 赞、1,570,894 播放。另有 Xplorite、Gunny Ascend、Talaka、Llamalandia 与 Roblox Top 10000 开发者复盘等 5 条「新游参考」列在页面末尾。\n\n**工具：Wet Pixels 像素美术 Agent Skill 与 Ajian Motion 6.5 程序化动画引擎**\nFanz 介绍的 MIT 开源项目 Wet Pixels（DeadInternetStudios/wet-pixels）提供 AI 像素美术 Agent Skill + Python 工具，可导出精灵图并在 Godot 4.8 中做实时 3D 光照、天气与昼夜变化，GitHub 约 5.3k Star、推文 1,005 赞；TY 发布 Ajian Motion 6.5，开源程序化人体动画引擎预置 200 个角色动作，可让 Codex 按描述生成并导出 JSON/BVH，约 986 Star、推文 936 赞。\n\n详情请点击下方【当日速览】的条目跳转到对应推文。"
+}
